@@ -1,0 +1,388 @@
+﻿record_id,excel_cell,pdf_page,headword,dialect_id,text_status,diacritic_status,tone_status,notes,crop_path
+yndy2016-p0025-t01-r03-c01,D2,25,天,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r03-c01.png
+yndy2016-p0025-t01-r03-c02,D3,25,天空,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r03-c02.png
+yndy2016-p0025-t01-r04-c01,E2,25,天,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r04-c01.png
+yndy2016-p0025-t01-r04-c02,E3,25,天空,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 路南黑彝天空：原图末调35；整格成音节标记与送气编码仍待核。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r04-c02.png
+yndy2016-p0025-t01-r04-c03,E4,25,天神,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r04-c03.png
+yndy2016-p0025-t01-r05-c02,F3,25,天空,05,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r05-c02.png
+yndy2016-p0025-t01-r05-c03,F4,25,天神,05,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r05-c03.png
+yndy2016-p0025-t01-r07-c01,H2,25,天,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r07-c01.png
+yndy2016-p0025-t01-r07-c02,H3,25,天空,07,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r07-c02.png
+yndy2016-p0025-t01-r07-c03,H4,25,天神,07,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 昆明天神：原图末尾ne上标33，Excel仅ASCII 3。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r07-c03.png
+yndy2016-p0025-t01-r08-c03,I4,25,天神,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r08-c03.png
+yndy2016-p0025-t01-r09-c02,J3,25,天空,09,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r09-c02.png
+yndy2016-p0025-t01-r10-c02,K3,25,天空,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r10-c02.png
+yndy2016-p0025-t01-r10-c03,K4,25,天神,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r10-c03.png
+yndy2016-p0025-t01-r11-c02,L3,25,天空,11,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r11-c02.png
+yndy2016-p0025-t01-r11-c03,L4,25,天神,11,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r11-c03.png
+yndy2016-p0025-t01-r12-c01,M2,25,天,12,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r12-c01.png
+yndy2016-p0025-t01-r12-c02,M3,25,天空,12,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r12-c02.png
+yndy2016-p0025-t01-r13-c02,N3,25,天空,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r13-c02.png
+yndy2016-p0025-t01-r13-c03,N4,25,天神,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r13-c03.png
+yndy2016-p0025-t01-r14-c02,O3,25,天空,14,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r14-c02.png
+yndy2016-p0025-t01-r15-c02,P3,25,天空,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r15-c02.png
+yndy2016-p0025-t01-r15-c03,P4,25,天神,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r15-c03.png
+yndy2016-p0025-t01-r16-c01,Q2,25,天,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r16-c01.png
+yndy2016-p0025-t01-r16-c02,Q3,25,天空,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r16-c02.png
+yndy2016-p0025-t01-r16-c03,Q4,25,天神,16,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r16-c03.png
+yndy2016-p0025-t01-r17-c01,R2,25,天,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r17-c01.png
+yndy2016-p0025-t01-r17-c02,R3,25,天空,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r17-c02.png
+yndy2016-p0025-t01-r17-c03,R4,25,天神,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r17-c03.png
+yndy2016-p0025-t01-r18-c01,S2,25,天,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r18-c01.png
+yndy2016-p0025-t01-r18-c02,S3,25,天空,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r18-c02.png
+yndy2016-p0025-t01-r18-c03,S4,25,天神,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r18-c03.png
+yndy2016-p0025-t01-r19-c01,T2,25,天,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r19-c01.png
+yndy2016-p0025-t01-r19-c02,T3,25,天空,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r19-c02.png
+yndy2016-p0025-t01-r19-c03,T4,25,天神,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r19-c03.png
+yndy2016-p0025-t01-r20-c01,U2,25,天,20,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r20-c01.png
+yndy2016-p0025-t01-r20-c02,U3,25,天空,20,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r20-c02.png
+yndy2016-p0025-t01-r20-c03,U4,25,天神,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r20-c03.png
+yndy2016-p0025-t01-r21-c01,V2,25,天,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r21-c01.png
+yndy2016-p0025-t01-r21-c02,V3,25,天空,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r21-c02.png
+yndy2016-p0025-t01-r21-c03,V4,25,天神,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r21-c03.png
+yndy2016-p0025-t01-r24-c02,Y3,25,天空,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r24-c02.png
+yndy2016-p0025-t01-r25-c02,Z3,25,天空,25,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r25-c02.png
+yndy2016-p0025-t01-r26-c02,AA3,25,天空,26,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r26-c02.png
+yndy2016-p0025-t01-r27-c02,AB3,25,天空,27,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0025-t01-r27-c02.png
+yndy2016-p0025-t01-r27-c03,AB4,25,天神,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r27-c03.png
+yndy2016-p0025-t01-r28-c01,AC2,25,天,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r28-c01.png
+yndy2016-p0025-t01-r28-c02,AC3,25,天空,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0025-t01-r28-c02.png
+yndy2016-p0025-t01-r28-c03,AC4,25,天神,28,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0025-t01-r28-c03.png
+yndy2016-p0026-t01-r01-c01,B5,26,太阳,01,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r01-c01.png
+yndy2016-p0026-t01-r01-c02,B6,26,阳光,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r01-c02.png
+yndy2016-p0026-t01-r01-c03,B7,26,月亮,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r01-c03.png
+yndy2016-p0026-t01-r01-c04,B8,26,月晕,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 保留人工原录疑问标记。,derived/pilot/crops/yndy2016-p0026-t01-r01-c04.png
+yndy2016-p0026-t01-r02-c01,C5,26,太阳,02,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r02-c01.png
+yndy2016-p0026-t01-r02-c02,C6,26,阳光,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r02-c02.png
+yndy2016-p0026-t01-r02-c03,C7,26,月亮,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r02-c03.png
+yndy2016-p0026-t01-r02-c04,C8,26,月晕,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r02-c04.png
+yndy2016-p0026-t01-r03-c02,D6,26,阳光,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r03-c02.png
+yndy2016-p0026-t01-r03-c03,D7,26,月亮,03,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r03-c03.png
+yndy2016-p0026-t01-r04-c01,E5,26,太阳,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r04-c01.png
+yndy2016-p0026-t01-r04-c03,E7,26,月亮,04,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 路南黑彝月亮：原图h后还有撇号形符号，Excel仅hu，勿无声丢弃。,derived/pilot/crops/yndy2016-p0026-t01-r04-c03.png
+yndy2016-p0026-t01-r04-c04,E8,26,月晕,04,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 路南黑彝月晕：原图h后还有撇号形符号，Excel仅hu，勿无声丢弃。,derived/pilot/crops/yndy2016-p0026-t01-r04-c04.png
+yndy2016-p0026-t01-r05-c02,F6,26,阳光,05,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r05-c02.png
+yndy2016-p0026-t01-r06-c01,G5,26,太阳,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r06-c01.png
+yndy2016-p0026-t01-r06-c02,G6,26,阳光,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r06-c02.png
+yndy2016-p0026-t01-r06-c04,G8,26,月晕,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 威宁月晕：le调值原图21，Excel13。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r06-c04.png
+yndy2016-p0026-t01-r07-c02,H6,26,阳光,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r07-c02.png
+yndy2016-p0026-t01-r07-c03,H7,26,月亮,07,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r07-c03.png
+yndy2016-p0026-t01-r07-c04,H8,26,月晕,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r07-c04.png
+yndy2016-p0026-t01-r08-c01,I5,26,太阳,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r08-c01.png
+yndy2016-p0026-t01-r08-c02,I6,26,阳光,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r08-c02.png
+yndy2016-p0026-t01-r08-c03,I7,26,月亮,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r08-c03.png
+yndy2016-p0026-t01-r08-c04,I8,26,月晕,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r08-c04.png
+yndy2016-p0026-t01-r09-c02,J6,26,阳光,09,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r09-c02.png
+yndy2016-p0026-t01-r09-c04,J8,26,月晕,09,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r09-c04.png
+yndy2016-p0026-t01-r10-c02,K6,26,阳光,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r10-c02.png
+yndy2016-p0026-t01-r10-c03,K7,26,月亮,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 阿细月亮：首调22，非21。,derived/pilot/crops/yndy2016-p0026-t01-r10-c03.png
+yndy2016-p0026-t01-r10-c04,K8,26,月晕,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r10-c04.png
+yndy2016-p0026-t01-r11-c02,L6,26,阳光,11,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r11-c02.png
+yndy2016-p0026-t01-r11-c03,L7,26,月亮,11,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 阿哲月亮：首调22，非21。,derived/pilot/crops/yndy2016-p0026-t01-r11-c03.png
+yndy2016-p0026-t01-r11-c04,L8,26,月晕,11,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r11-c04.png
+yndy2016-p0026-t01-r12-c01,M5,26,太阳,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r12-c01.png
+yndy2016-p0026-t01-r12-c02,M6,26,阳光,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r12-c02.png
+yndy2016-p0026-t01-r12-c03,M7,26,月亮,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r12-c03.png
+yndy2016-p0026-t01-r12-c04,M8,26,月晕,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r12-c04.png
+yndy2016-p0026-t01-r13-c02,N6,26,阳光,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r13-c02.png
+yndy2016-p0026-t01-r13-c03,N7,26,月亮,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r13-c03.png
+yndy2016-p0026-t01-r13-c04,N8,26,月晕,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r13-c04.png
+yndy2016-p0026-t01-r15-c01,P5,26,太阳,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r15-c01.png
+yndy2016-p0026-t01-r15-c02,P6,26,阳光,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r15-c02.png
+yndy2016-p0026-t01-r15-c04,P8,26,月晕,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r15-c04.png
+yndy2016-p0026-t01-r16-c01,Q5,26,太阳,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r16-c01.png
+yndy2016-p0026-t01-r16-c02,Q6,26,阳光,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r16-c02.png
+yndy2016-p0026-t01-r16-c04,Q8,26,月晕,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r16-c04.png
+yndy2016-p0026-t01-r17-c01,R5,26,太阳,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r17-c01.png
+yndy2016-p0026-t01-r17-c02,R6,26,阳光,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r17-c02.png
+yndy2016-p0026-t01-r17-c03,R7,26,月亮,17,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r17-c03.png
+yndy2016-p0026-t01-r18-c01,S5,26,太阳,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r18-c01.png
+yndy2016-p0026-t01-r18-c02,S6,26,阳光,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r18-c02.png
+yndy2016-p0026-t01-r18-c03,S7,26,月亮,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r18-c03.png
+yndy2016-p0026-t01-r18-c04,S8,26,月晕,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 永仁月晕：首音节元音原图疑为o，而Excel为ɯ；附标、送气另核。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r18-c04.png
+yndy2016-p0026-t01-r19-c01,T5,26,太阳,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r19-c01.png
+yndy2016-p0026-t01-r19-c02,T6,26,阳光,19,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 保留人工原录疑问标记。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r19-c02.png
+yndy2016-p0026-t01-r20-c01,U5,26,太阳,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r20-c01.png
+yndy2016-p0026-t01-r20-c04,U8,26,月晕,20,verified,needs_review,verified,成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0026-t01-r20-c04.png
+yndy2016-p0026-t01-r21-c01,V5,26,太阳,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r21-c01.png
+yndy2016-p0026-t01-r21-c02,V6,26,阳光,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r21-c02.png
+yndy2016-p0026-t01-r21-c03,V7,26,月亮,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r21-c03.png
+yndy2016-p0026-t01-r21-c04,V8,26,月晕,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r21-c04.png
+yndy2016-p0026-t01-r22-c01,W5,26,太阳,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r22-c01.png
+yndy2016-p0026-t01-r22-c02,W6,26,阳光,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 元谋阳光：首音节调值原图21，Excel33；元音字形也应复核。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r22-c02.png
+yndy2016-p0026-t01-r22-c03,W7,26,月亮,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r22-c03.png
+yndy2016-p0026-t01-r22-c04,W8,26,月晕,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r22-c04.png
+yndy2016-p0026-t01-r23-c02,X6,26,阳光,23,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r23-c02.png
+yndy2016-p0026-t01-r23-c03,X7,26,月亮,23,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r23-c03.png
+yndy2016-p0026-t01-r23-c04,X8,26,月晕,23,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r23-c04.png
+yndy2016-p0026-t01-r24-c01,Y5,26,太阳,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r24-c01.png
+yndy2016-p0026-t01-r24-c02,Y6,26,阳光,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r24-c02.png
+yndy2016-p0026-t01-r25-c01,Z5,26,太阳,25,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r25-c01.png
+yndy2016-p0026-t01-r25-c02,Z6,26,阳光,25,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r25-c02.png
+yndy2016-p0026-t01-r26-c01,AA5,26,太阳,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r26-c01.png
+yndy2016-p0026-t01-r26-c02,AA6,26,阳光,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r26-c02.png
+yndy2016-p0026-t01-r27-c01,AB5,26,太阳,27,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0026-t01-r27-c01.png
+yndy2016-p0026-t01-r27-c04,AB8,26,月晕,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r27-c04.png
+yndy2016-p0026-t01-r28-c01,AC5,26,太阳,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0026-t01-r28-c01.png
+yndy2016-p0026-t01-r28-c02,AC6,26,阳光,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0026-t01-r28-c02.png
+yndy2016-p0027-t01-r01-c01,B9,27,月食,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r01-c01.png
+yndy2016-p0027-t01-r01-c02,B10,27,日晕,01,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r01-c02.png
+yndy2016-p0027-t01-r01-c03,B11,27,日食,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r01-c03.png
+yndy2016-p0027-t01-r02-c01,C9,27,月食,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r02-c01.png
+yndy2016-p0027-t01-r02-c02,C10,27,日晕,02,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r02-c02.png
+yndy2016-p0027-t01-r02-c03,C11,27,日食,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r02-c03.png
+yndy2016-p0027-t01-r03-c01,D9,27,月食,03,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r03-c01.png
+yndy2016-p0027-t01-r03-c03,D11,27,日食,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r03-c03.png
+yndy2016-p0027-t01-r04-c01,E9,27,月食,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r04-c01.png
+yndy2016-p0027-t01-r04-c02,E10,27,日晕,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0027-t01-r04-c02.png
+yndy2016-p0027-t01-r04-c03,E11,27,日食,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0027-t01-r04-c03.png
+yndy2016-p0027-t01-r05-c01,F9,27,月食,05,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r05-c01.png
+yndy2016-p0027-t01-r06-c01,G9,27,月食,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r06-c01.png
+yndy2016-p0027-t01-r06-c02,G10,27,日晕,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 威宁日晕：le调值原图21，Excel13。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r06-c02.png
+yndy2016-p0027-t01-r06-c03,G11,27,日食,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r06-c03.png
+yndy2016-p0027-t01-r07-c01,H9,27,月食,07,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r07-c01.png
+yndy2016-p0027-t01-r08-c01,I9,27,月食,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r08-c01.png
+yndy2016-p0027-t01-r08-c02,I10,27,日晕,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r08-c02.png
+yndy2016-p0027-t01-r08-c03,I11,27,日食,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r08-c03.png
+yndy2016-p0027-t01-r09-c01,J9,27,月食,09,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r09-c01.png
+yndy2016-p0027-t01-r09-c02,J10,27,日晕,09,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r09-c02.png
+yndy2016-p0027-t01-r09-c03,J11,27,日食,09,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r09-c03.png
+yndy2016-p0027-t01-r10-c01,K9,27,月食,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r10-c01.png
+yndy2016-p0027-t01-r11-c01,L9,27,月食,11,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r11-c01.png
+yndy2016-p0027-t01-r12-c01,M9,27,月食,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r12-c01.png
+yndy2016-p0027-t01-r12-c02,M10,27,日晕,12,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r12-c02.png
+yndy2016-p0027-t01-r12-c03,M11,27,日食,12,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r12-c03.png
+yndy2016-p0027-t01-r13-c01,N9,27,月食,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r13-c01.png
+yndy2016-p0027-t01-r13-c02,N10,27,日晕,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r13-c02.png
+yndy2016-p0027-t01-r13-c03,N11,27,日食,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r13-c03.png
+yndy2016-p0027-t01-r15-c01,P9,27,月食,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r15-c01.png
+yndy2016-p0027-t01-r15-c02,P10,27,日晕,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r15-c02.png
+yndy2016-p0027-t01-r15-c03,P11,27,日食,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r15-c03.png
+yndy2016-p0027-t01-r16-c01,Q9,27,月食,16,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r16-c01.png
+yndy2016-p0027-t01-r16-c02,Q10,27,日晕,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 巍山日晕：dʑi调值原图55，Excel21。,derived/pilot/crops/yndy2016-p0027-t01-r16-c02.png
+yndy2016-p0027-t01-r16-c03,Q11,27,日食,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0027-t01-r16-c03.png
+yndy2016-p0027-t01-r17-c03,R11,27,日食,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0027-t01-r17-c03.png
+yndy2016-p0027-t01-r18-c01,S9,27,月食,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r18-c01.png
+yndy2016-p0027-t01-r18-c02,S10,27,日晕,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r18-c02.png
+yndy2016-p0027-t01-r18-c03,S11,27,日食,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r18-c03.png
+yndy2016-p0027-t01-r19-c01,T9,27,月食,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r19-c01.png
+yndy2016-p0027-t01-r19-c03,T11,27,日食,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r19-c03.png
+yndy2016-p0027-t01-r20-c01,U9,27,月食,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r20-c01.png
+yndy2016-p0027-t01-r20-c02,U10,27,日晕,20,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r20-c02.png
+yndy2016-p0027-t01-r20-c03,U11,27,日食,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r20-c03.png
+yndy2016-p0027-t01-r21-c01,V9,27,月食,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r21-c01.png
+yndy2016-p0027-t01-r21-c02,V10,27,日晕,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r21-c02.png
+yndy2016-p0027-t01-r21-c03,V11,27,日食,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r21-c03.png
+yndy2016-p0027-t01-r22-c01,W9,27,月食,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r22-c01.png
+yndy2016-p0027-t01-r22-c02,W10,27,日晕,22,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 保留人工原录疑问标记。 | 元谋日晕：首调13，舌尖元音仍存疑。,derived/pilot/crops/yndy2016-p0027-t01-r22-c02.png
+yndy2016-p0027-t01-r22-c03,W11,27,日食,22,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 保留人工原录疑问标记。 | 元谋日食：首调原图33，Excel13。,derived/pilot/crops/yndy2016-p0027-t01-r22-c03.png
+yndy2016-p0027-t01-r23-c01,X9,27,月食,23,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r23-c01.png
+yndy2016-p0027-t01-r23-c03,X11,27,日食,23,needs_review,needs_review,verified,保留人工原录疑问标记。,derived/pilot/crops/yndy2016-p0027-t01-r23-c03.png
+yndy2016-p0027-t01-r24-c01,Y9,27,月食,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r24-c01.png
+yndy2016-p0027-t01-r24-c02,Y10,27,日晕,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 红河日晕：首调原图33，Excel21。,derived/pilot/crops/yndy2016-p0027-t01-r24-c02.png
+yndy2016-p0027-t01-r24-c03,Y11,27,日食,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r24-c03.png
+yndy2016-p0027-t01-r25-c01,Z9,27,月食,25,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r25-c01.png
+yndy2016-p0027-t01-r25-c02,Z10,27,日晕,25,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r25-c02.png
+yndy2016-p0027-t01-r25-c03,Z11,27,日食,25,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 石屏日食：第二个mo调值原图21，Excel33。,derived/pilot/crops/yndy2016-p0027-t01-r25-c03.png
+yndy2016-p0027-t01-r26-c01,AA9,27,月食,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r26-c01.png
+yndy2016-p0027-t01-r26-c02,AA10,27,日晕,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r26-c02.png
+yndy2016-p0027-t01-r26-c03,AA11,27,日食,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r26-c03.png
+yndy2016-p0027-t01-r27-c01,AB9,27,月食,27,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0027-t01-r27-c01.png
+yndy2016-p0027-t01-r27-c02,AB10,27,日晕,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r27-c02.png
+yndy2016-p0027-t01-r27-c03,AB11,27,日食,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r27-c03.png
+yndy2016-p0027-t01-r28-c01,AC9,27,月食,28,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0027-t01-r28-c01.png
+yndy2016-p0027-t01-r28-c03,AC11,27,日食,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0027-t01-r28-c03.png
+yndy2016-p0028-t01-r01-c01,B12,28,彩虹,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r01-c01.png
+yndy2016-p0028-t01-r01-c02,B13,28,星星,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r01-c02.png
+yndy2016-p0028-t01-r01-c03,B14,28,扫帚星,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r01-c03.png
+yndy2016-p0028-t01-r01-c04,B15,28,陨石,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r01-c04.png
+yndy2016-p0028-t01-r02-c01,C12,28,彩虹,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r02-c01.png
+yndy2016-p0028-t01-r02-c02,C13,28,星星,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r02-c02.png
+yndy2016-p0028-t01-r02-c03,C14,28,扫帚星,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r02-c03.png
+yndy2016-p0028-t01-r02-c04,C15,28,陨石,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r02-c04.png
+yndy2016-p0028-t01-r03-c01,D12,28,彩虹,03,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r03-c01.png
+yndy2016-p0028-t01-r03-c02,D13,28,星星,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r03-c02.png
+yndy2016-p0028-t01-r04-c01,E12,28,彩虹,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0028-t01-r04-c01.png
+yndy2016-p0028-t01-r04-c02,E13,28,星星,04,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r04-c02.png
+yndy2016-p0028-t01-r04-c04,E15,28,陨石,04,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r04-c04.png
+yndy2016-p0028-t01-r05-c02,F13,28,星星,05,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r05-c02.png
+yndy2016-p0028-t01-r05-c04,F15,28,陨石,05,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r05-c04.png
+yndy2016-p0028-t01-r06-c02,G13,28,星星,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r06-c02.png
+yndy2016-p0028-t01-r06-c04,G15,28,陨石,06,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 威宁陨石：首调原图13，Excel33。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r06-c04.png
+yndy2016-p0028-t01-r07-c01,H12,28,彩虹,07,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r07-c01.png
+yndy2016-p0028-t01-r07-c02,H13,28,星星,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r07-c02.png
+yndy2016-p0028-t01-r07-c04,H15,28,陨石,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r07-c04.png
+yndy2016-p0028-t01-r08-c01,I12,28,彩虹,08,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r08-c01.png
+yndy2016-p0028-t01-r08-c02,I13,28,星星,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r08-c02.png
+yndy2016-p0028-t01-r08-c03,I14,28,扫帚星,08,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r08-c03.png
+yndy2016-p0028-t01-r08-c04,I15,28,陨石,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r08-c04.png
+yndy2016-p0028-t01-r09-c01,J12,28,彩虹,09,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r09-c01.png
+yndy2016-p0028-t01-r09-c02,J13,28,星星,09,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r09-c02.png
+yndy2016-p0028-t01-r10-c04,K15,28,陨石,10,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r10-c04.png
+yndy2016-p0028-t01-r12-c01,M12,28,彩虹,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r12-c01.png
+yndy2016-p0028-t01-r12-c02,M13,28,星星,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r12-c02.png
+yndy2016-p0028-t01-r12-c03,M14,28,扫帚星,12,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r12-c03.png
+yndy2016-p0028-t01-r12-c04,M15,28,陨石,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r12-c04.png
+yndy2016-p0028-t01-r13-c01,N12,28,彩虹,13,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 文山彩虹：第二音节原图ni21，Excel mu21；只修订这一局部候选。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r13-c01.png
+yndy2016-p0028-t01-r13-c02,N13,28,星星,13,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r13-c02.png
+yndy2016-p0028-t01-r13-c04,N15,28,陨石,13,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r13-c04.png
+yndy2016-p0028-t01-r14-c02,O13,28,星星,14,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r14-c02.png
+yndy2016-p0028-t01-r14-c04,O15,28,陨石,14,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 富宁陨石：中间tɕi原图13，Excel33。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r14-c04.png
+yndy2016-p0028-t01-r15-c01,P12,28,彩虹,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 保留人工原录疑问标记。,derived/pilot/crops/yndy2016-p0028-t01-r15-c01.png
+yndy2016-p0028-t01-r15-c02,P13,28,星星,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r15-c02.png
+yndy2016-p0028-t01-r15-c04,P15,28,陨石,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r15-c04.png
+yndy2016-p0028-t01-r16-c01,Q12,28,彩虹,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r16-c01.png
+yndy2016-p0028-t01-r16-c02,Q13,28,星星,16,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 巍山星星：原图看作c，不是Excel的ɕ；列为候选，待结合该点c系列原图复核。,derived/pilot/crops/yndy2016-p0028-t01-r16-c02.png
+yndy2016-p0028-t01-r16-c03,Q14,28,扫帚星,16,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r16-c03.png
+yndy2016-p0028-t01-r16-c04,Q15,28,陨石,16,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r16-c04.png
+yndy2016-p0028-t01-r17-c01,R12,28,彩虹,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0028-t01-r17-c01.png
+yndy2016-p0028-t01-r17-c02,R13,28,星星,17,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r17-c02.png
+yndy2016-p0028-t01-r18-c01,S12,28,彩虹,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r18-c01.png
+yndy2016-p0028-t01-r18-c02,S13,28,星星,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r18-c02.png
+yndy2016-p0028-t01-r18-c04,S15,28,陨石,18,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r18-c04.png
+yndy2016-p0028-t01-r19-c02,T13,28,星星,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r19-c02.png
+yndy2016-p0028-t01-r19-c04,T15,28,陨石,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r19-c04.png
+yndy2016-p0028-t01-r20-c01,U12,28,彩虹,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r20-c01.png
+yndy2016-p0028-t01-r20-c02,U13,28,星星,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r20-c02.png
+yndy2016-p0028-t01-r20-c04,U15,28,陨石,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r20-c04.png
+yndy2016-p0028-t01-r21-c01,V12,28,彩虹,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r21-c01.png
+yndy2016-p0028-t01-r21-c02,V13,28,星星,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r21-c02.png
+yndy2016-p0028-t01-r22-c01,W12,28,彩虹,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r22-c01.png
+yndy2016-p0028-t01-r22-c02,W13,28,星星,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r22-c02.png
+yndy2016-p0028-t01-r23-c01,X12,28,彩虹,23,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r23-c01.png
+yndy2016-p0028-t01-r23-c04,X15,28,陨石,23,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 凉山陨石：su原图13，Excel33。,derived/pilot/crops/yndy2016-p0028-t01-r23-c04.png
+yndy2016-p0028-t01-r24-c01,Y12,28,彩虹,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r24-c01.png
+yndy2016-p0028-t01-r24-c02,Y13,28,星星,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r24-c02.png
+yndy2016-p0028-t01-r24-c04,Y15,28,陨石,24,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 红河陨石：末音节声母疑为ɬ，不是th；待符号册确认。,derived/pilot/crops/yndy2016-p0028-t01-r24-c04.png
+yndy2016-p0028-t01-r25-c01,Z12,28,彩虹,25,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r25-c01.png
+yndy2016-p0028-t01-r25-c04,Z15,28,陨石,25,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r25-c04.png
+yndy2016-p0028-t01-r26-c02,AA13,28,星星,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r26-c02.png
+yndy2016-p0028-t01-r26-c04,AA15,28,陨石,26,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r26-c04.png
+yndy2016-p0028-t01-r27-c01,AB12,28,彩虹,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r27-c01.png
+yndy2016-p0028-t01-r27-c02,AB13,28,星星,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r27-c02.png
+yndy2016-p0028-t01-r27-c03,AB14,28,扫帚星,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r27-c03.png
+yndy2016-p0028-t01-r27-c04,AB15,28,陨石,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0028-t01-r27-c04.png
+yndy2016-p0028-t01-r28-c02,AC13,28,星星,28,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0028-t01-r28-c02.png
+yndy2016-p0029-t01-r01-c01,B16,29,天河,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r01-c01.png
+yndy2016-p0029-t01-r01-c02,B17,29,雷,01,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r01-c02.png
+yndy2016-p0029-t01-r02-c02,C17,29,雷,02,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r02-c02.png
+yndy2016-p0029-t01-r04-c01,E16,29,天河,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r04-c01.png
+yndy2016-p0029-t01-r04-c02,E17,29,雷,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r04-c02.png
+yndy2016-p0029-t01-r04-c03,E18,29,闪电,04,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r04-c03.png
+yndy2016-p0029-t01-r05-c02,F17,29,雷,05,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r05-c02.png
+yndy2016-p0029-t01-r07-c02,H17,29,雷,07,verified,needs_review,verified,成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r07-c02.png
+yndy2016-p0029-t01-r07-c03,H18,29,闪电,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r07-c03.png
+yndy2016-p0029-t01-r08-c02,I17,29,雷,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r08-c02.png
+yndy2016-p0029-t01-r09-c02,J17,29,雷,09,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r09-c02.png
+yndy2016-p0029-t01-r10-c02,K17,29,雷,10,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r10-c02.png
+yndy2016-p0029-t01-r11-c01,L16,29,天河,11,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r11-c01.png
+yndy2016-p0029-t01-r11-c02,L17,29,雷,11,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r11-c02.png
+yndy2016-p0029-t01-r11-c03,L18,29,闪电,11,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r11-c03.png
+yndy2016-p0029-t01-r12-c01,M16,29,天河,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r12-c01.png
+yndy2016-p0029-t01-r12-c02,M17,29,雷,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r12-c02.png
+yndy2016-p0029-t01-r12-c03,M18,29,闪电,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r12-c03.png
+yndy2016-p0029-t01-r13-c01,N16,29,天河,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r13-c01.png
+yndy2016-p0029-t01-r13-c02,N17,29,雷,13,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r13-c02.png
+yndy2016-p0029-t01-r14-c02,O17,29,雷,14,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r14-c02.png
+yndy2016-p0029-t01-r14-c03,O18,29,闪电,14,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r14-c03.png
+yndy2016-p0029-t01-r15-c01,P16,29,天河,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r15-c01.png
+yndy2016-p0029-t01-r15-c02,P17,29,雷,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r15-c02.png
+yndy2016-p0029-t01-r17-c03,R18,29,闪电,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r17-c03.png
+yndy2016-p0029-t01-r18-c03,S18,29,闪电,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r18-c03.png
+yndy2016-p0029-t01-r19-c01,T16,29,天河,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原录含零宽字符，保留并单列。,derived/pilot/crops/yndy2016-p0029-t01-r19-c01.png
+yndy2016-p0029-t01-r19-c02,T17,29,雷,19,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r19-c02.png
+yndy2016-p0029-t01-r20-c01,U16,29,天河,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r20-c01.png
+yndy2016-p0029-t01-r20-c02,U17,29,雷,20,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0029-t01-r20-c02.png
+yndy2016-p0029-t01-r20-c03,U18,29,闪电,20,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r20-c03.png
+yndy2016-p0029-t01-r21-c03,V18,29,闪电,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r21-c03.png
+yndy2016-p0029-t01-r22-c01,W16,29,天河,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 元谋天河：末音节ga调值原图33，Excel21。,derived/pilot/crops/yndy2016-p0029-t01-r22-c01.png
+yndy2016-p0029-t01-r22-c02,W17,29,雷,22,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r22-c02.png
+yndy2016-p0029-t01-r23-c03,X18,29,闪电,23,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r23-c03.png
+yndy2016-p0029-t01-r24-c01,Y16,29,天河,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r24-c01.png
+yndy2016-p0029-t01-r24-c02,Y17,29,雷,24,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r24-c02.png
+yndy2016-p0029-t01-r24-c03,Y18,29,闪电,24,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r24-c03.png
+yndy2016-p0029-t01-r25-c01,Z16,29,天河,25,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r25-c01.png
+yndy2016-p0029-t01-r25-c02,Z17,29,雷,25,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r25-c02.png
+yndy2016-p0029-t01-r25-c03,Z18,29,闪电,25,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r25-c03.png
+yndy2016-p0029-t01-r26-c01,AA16,29,天河,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r26-c01.png
+yndy2016-p0029-t01-r26-c02,AA17,29,雷,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r26-c02.png
+yndy2016-p0029-t01-r26-c03,AA18,29,闪电,26,needs_review,needs_review,verified,保留人工原录疑问标记。,derived/pilot/crops/yndy2016-p0029-t01-r26-c03.png
+yndy2016-p0029-t01-r27-c01,AB16,29,天河,27,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r27-c01.png
+yndy2016-p0029-t01-r27-c02,AB17,29,雷,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r27-c02.png
+yndy2016-p0029-t01-r27-c03,AB18,29,闪电,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0029-t01-r27-c03.png
+yndy2016-p0029-t01-r28-c02,AC17,29,雷,28,verified,needs_review,verified,成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r28-c02.png
+yndy2016-p0029-t01-r28-c03,AC18,29,闪电,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0029-t01-r28-c03.png
+yndy2016-p0030-t01-r01-c01,B19,30,云,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r01-c01.png
+yndy2016-p0030-t01-r01-c02,B20,30,白云,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r01-c02.png
+yndy2016-p0030-t01-r01-c03,B21,30,乌云,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r01-c03.png
+yndy2016-p0030-t01-r02-c02,C20,30,白云,02,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r02-c02.png
+yndy2016-p0030-t01-r04-c02,E20,30,白云,04,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r04-c02.png
+yndy2016-p0030-t01-r04-c03,E21,30,乌云,04,needs_review,verified,verified,路南黑彝乌云：首调原图33，Excel23。,derived/pilot/crops/yndy2016-p0030-t01-r04-c03.png
+yndy2016-p0030-t01-r05-c02,F20,30,白云,05,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r05-c02.png
+yndy2016-p0030-t01-r07-c01,H19,30,云,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r07-c01.png
+yndy2016-p0030-t01-r07-c02,H20,30,白云,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r07-c02.png
+yndy2016-p0030-t01-r07-c03,H21,30,乌云,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r07-c03.png
+yndy2016-p0030-t01-r07-c04,H22,30,风,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r07-c04.png
+yndy2016-p0030-t01-r09-c02,J20,30,白云,09,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r09-c02.png
+yndy2016-p0030-t01-r10-c02,K20,30,白云,10,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r10-c02.png
+yndy2016-p0030-t01-r12-c01,M19,30,云,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r12-c01.png
+yndy2016-p0030-t01-r12-c02,M20,30,白云,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r12-c02.png
+yndy2016-p0030-t01-r12-c04,M22,30,风,12,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r12-c04.png
+yndy2016-p0030-t01-r13-c02,N20,30,白云,13,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 文山白云：末音节原书字形与Excel mɒ的对应尚待符号册核验。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r13-c02.png
+yndy2016-p0030-t01-r14-c02,O20,30,白云,14,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r14-c02.png
+yndy2016-p0030-t01-r15-c02,P20,30,白云,15,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r15-c02.png
+yndy2016-p0030-t01-r16-c01,Q19,30,云,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r16-c01.png
+yndy2016-p0030-t01-r16-c02,Q20,30,白云,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r16-c02.png
+yndy2016-p0030-t01-r16-c04,Q22,30,风,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r16-c04.png
+yndy2016-p0030-t01-r17-c01,R19,30,云,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r17-c01.png
+yndy2016-p0030-t01-r17-c02,R20,30,白云,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r17-c02.png
+yndy2016-p0030-t01-r17-c03,R21,30,乌云,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r17-c03.png
+yndy2016-p0030-t01-r17-c04,R22,30,风,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r17-c04.png
+yndy2016-p0030-t01-r18-c01,S19,30,云,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r18-c01.png
+yndy2016-p0030-t01-r18-c02,S20,30,白云,18,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r18-c02.png
+yndy2016-p0030-t01-r19-c01,T19,30,云,19,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r19-c01.png
+yndy2016-p0030-t01-r19-c02,T20,30,白云,19,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r19-c02.png
+yndy2016-p0030-t01-r19-c03,T21,30,乌云,19,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r19-c03.png
+yndy2016-p0030-t01-r20-c01,U19,30,云,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r20-c01.png
+yndy2016-p0030-t01-r20-c02,U20,30,白云,20,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r20-c02.png
+yndy2016-p0030-t01-r20-c03,U21,30,乌云,20,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r20-c03.png
+yndy2016-p0030-t01-r20-c04,U22,30,风,20,verified,needs_review,verified,成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r20-c04.png
+yndy2016-p0030-t01-r21-c01,V19,30,云,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r21-c01.png
+yndy2016-p0030-t01-r21-c02,V20,30,白云,21,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r21-c02.png
+yndy2016-p0030-t01-r21-c03,V21,30,乌云,21,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r21-c03.png
+yndy2016-p0030-t01-r22-c02,W20,30,白云,22,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r22-c02.png
+yndy2016-p0030-t01-r23-c02,X20,30,白云,23,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r23-c02.png
+yndy2016-p0030-t01-r24-c03,Y21,30,乌云,24,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r24-c03.png
+yndy2016-p0030-t01-r25-c02,Z20,30,白云,25,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r25-c02.png
+yndy2016-p0030-t01-r26-c01,AA19,30,云,26,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0030-t01-r26-c01.png
+yndy2016-p0030-t01-r26-c02,AA20,30,白云,26,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r26-c02.png
+yndy2016-p0030-t01-r26-c04,AA22,30,风,26,needs_review,not_applicable,verified,江城风：末调原图33，Excel13。,derived/pilot/crops/yndy2016-p0030-t01-r26-c04.png
+yndy2016-p0030-t01-r27-c02,AB20,30,白云,27,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0030-t01-r27-c02.png
+yndy2016-p0030-t01-r28-c01,AC19,30,云,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r28-c01.png
+yndy2016-p0030-t01-r28-c04,AC22,30,风,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0030-t01-r28-c04.png
+yndy2016-p0031-t01-r01-c02,B24,31,毛毛雨,01,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 禄劝毛毛雨：第三音节调值原图33，Excel21。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r01-c02.png
+yndy2016-p0031-t01-r03-c01,D23,31,雨,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r03-c01.png
+yndy2016-p0031-t01-r03-c03,D25,31,暴雨,03,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r03-c03.png
+yndy2016-p0031-t01-r04-c01,E23,31,雨,04,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r04-c01.png
+yndy2016-p0031-t01-r04-c03,E25,31,暴雨,04,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r04-c03.png
+yndy2016-p0031-t01-r07-c01,H23,31,雨,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r07-c01.png
+yndy2016-p0031-t01-r07-c02,H24,31,毛毛雨,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r07-c02.png
+yndy2016-p0031-t01-r07-c03,H25,31,暴雨,07,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r07-c03.png
+yndy2016-p0031-t01-r08-c01,I23,31,雨,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r08-c01.png
+yndy2016-p0031-t01-r08-c02,I24,31,毛毛雨,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r08-c02.png
+yndy2016-p0031-t01-r08-c03,I25,31,暴雨,08,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r08-c03.png
+yndy2016-p0031-t01-r11-c01,L23,31,雨,11,verified,not_applicable,needs_review,长串字号过小，调值仍需高质量图像或人工再核。,derived/pilot/crops/yndy2016-p0031-t01-r11-c01.png
+yndy2016-p0031-t01-r11-c02,L24,31,毛毛雨,11,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r11-c02.png
+yndy2016-p0031-t01-r12-c01,M23,31,雨,12,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。,derived/pilot/crops/yndy2016-p0031-t01-r12-c01.png
+yndy2016-p0031-t01-r15-c03,P25,31,暴雨,15,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 新平暴雨：原图第三音节前有星号，Excel未录；须保留原书标记，含义未定。 | 新平暴雨：首音节小大写A与Excel ɑ也不同，除星号外须核字形。,derived/pilot/crops/yndy2016-p0031-t01-r15-c03.png
+yndy2016-p0031-t01-r16-c01,Q23,31,雨,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r16-c01.png
+yndy2016-p0031-t01-r16-c02,Q24,31,毛毛雨,16,needs_review,needs_review,verified,成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r16-c02.png
+yndy2016-p0031-t01-r16-c03,Q25,31,暴雨,16,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r16-c03.png
+yndy2016-p0031-t01-r17-c01,R23,31,雨,17,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r17-c01.png
+yndy2016-p0031-t01-r17-c02,R24,31,毛毛雨,17,needs_review,verified,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r17-c02.png
+yndy2016-p0031-t01-r17-c03,R25,31,暴雨,17,verified,needs_review,verified,成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r17-c03.png
+yndy2016-p0031-t01-r21-c02,V24,31,毛毛雨,21,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r21-c02.png
+yndy2016-p0031-t01-r21-c03,V25,31,暴雨,21,needs_review,not_applicable,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r21-c03.png
+yndy2016-p0031-t01-r25-c02,Z24,31,毛毛雨,25,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r25-c02.png
+yndy2016-p0031-t01-r26-c02,AA24,31,毛毛雨,26,needs_review,not_applicable,verified,原书撇号形送气符号与Excel h写法不同；尚未生成忠实层替换。 | 依用户约定，送气h统一为U+2018撇号形；原录与OCR原串保持不变。,derived/pilot/crops/yndy2016-p0031-t01-r26-c02.png
+yndy2016-p0031-t01-r28-c01,AC23,31,雨,28,needs_review,needs_review,verified,已做首轮对照，整格字形/附标编码尚未全部裁决。 | 成音节标记：原图多为下点形，Excel U+0329；保留原录，符号映射需确认。,derived/pilot/crops/yndy2016-p0031-t01-r28-c01.png

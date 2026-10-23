@@ -1,0 +1,131 @@
+{
+  "pdf_page": 33,
+  "printed_page": 10,
+  "words": [
+    "热水",
+    "开水",
+    "温水"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 33,
+  "layout": {
+    "quad": [
+      [
+        93.0,
+        121.0
+      ],
+      [
+        909.0,
+        129.0
+      ],
+      [
+        893.0,
+        1373.0
+      ],
+      [
+        51.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2273611125177941,
+        0.04143823691780334,
+        -119.15861013120907
+      ],
+      [
+        -0.011407767363016545,
+        1.1635922710276911,
+        -139.7337424295901
+      ],
+      [
+        -4.957034752349008e-07,
+        2.5671544213920028e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8145049700983862,
+        -0.031051959299602302,
+        92.71627369918096
+      ],
+      [
+        0.008009137848518711,
+        0.8564609443049584,
+        120.63085072689135
+      ],
+      [
+        1.981460078802406e-07,
+        -2.2002067563358107e-05,
+        0.9969491795610854
+      ]
+    ],
+    "xs": [
+      12,
+      247,
+      457,
+      723,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      560,
+      607,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "e45b609d6d2f525067c823468f84844f5a9f026c905262f3d18334179e01e966",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-multimodal",
+    "date": "2026-10-23",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0033/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 33,
+    "printed_page": 10,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 11,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

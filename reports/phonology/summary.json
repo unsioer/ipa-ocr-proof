@@ -1,0 +1,33 @@
+{
+  "run_status": "complete",
+  "input_sha256": {
+    "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\excel_csv\\词汇表.csv": "318ee213a95618eba64fb202beebdcfca2648cd3fa1d995c91b6562c515ee8f4",
+    "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\excel_csv\\音系.csv": "6c9e2c894f1fc9ac0e781585580e5cbe0d55c8401026d0569798d6351687cb29",
+    "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\phonology_rules.json": "a40fcc3c54617d53428d0fc040c46becccb656b08aa4e63c0c8730cce5a26c36"
+  },
+  "input_unchanged": true,
+  "cells": 672,
+  "nonempty": 623,
+  "syllables": 1711,
+  "statuses": {
+    "parsed_reference_only": 436,
+    "warning": 187,
+    "empty_unknown": 49
+  },
+  "warning_count": 354,
+  "warning_codes": {
+    "REFERENCE_EXTENSION": 60,
+    "UNRESOLVED_SYLLABLE": 70,
+    "RHYME_NOT_IN_DIALECT": 71,
+    "NO_LOCAL_ANALYSIS": 91,
+    "DIACRITIC_REFERENCE_MISMATCH": 33,
+    "ONSET_NOT_IN_DIALECT": 20,
+    "UNCERTAINTY_MARKER": 7,
+    "INVISIBLE_CHARACTER": 1,
+    "MISSING_TONE": 1
+  },
+  "reference_warning_count": 3,
+  "tone_inventory_configured": [],
+  "interpretation": "warning=需复核；parsed_reference_only不是IPA已审定，empty_unknown不是无此词。",
+  "span_unit": "Python Unicode codepoint offsets, zero-based, end-exclusive"
+}

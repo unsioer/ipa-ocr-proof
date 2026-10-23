@@ -1,0 +1,127 @@
+import importlib.util
+import json
+import tempfile
+import threading
+import unittest
+from pathlib import Path
+from urllib.request import Request, build_opener, ProxyHandler
+from urllib.error import HTTPError
+
+SPEC = importlib.util.spec_from_file_location('serve_proof', Path(__file__).absolute().parents[1] / 'scripts/serve_proof.py')
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+urlopen = build_opener(ProxyHandler({})).open
+
+
+class ProofServerTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / 'data/proof').mkdir(parents=True)
+        (self.root / 'proof').mkdir()
+        (self.root / 'proof/index.html').write_text('proof', encoding='utf-8')
+        self.record = dict(record_id='r1', book_entry_id='009-1', headword_raw='雪', dialect_id='01',
+                           pdf_page=32, printed_page=9, base_value='m̩³³', base_fingerprint='hash1',
+                           sources=[{'method':'human_entered_unverified','raw':'m̩³³'}])
+        (self.root / 'data/proof/corpus.jsonl').write_text(json.dumps(self.record, ensure_ascii=False)+'\n', encoding='utf-8')
+        self.server = MODULE.make_server(self.root, 0)
+        self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
+        self.thread.start()
+        self.url = f'http://127.0.0.1:{self.server.server_port}'
+
+    def tearDown(self):
+        self.server.shutdown()
+        self.server.server_close()
+        self.thread.join()
+        self.tmp.cleanup()
+
+    def post(self, **overrides):
+        body = dict(record_id='r1', expected_revision=None, base_fingerprint='hash1', value='ṃ³³', note='下点待核', action='draft')
+        body.update(overrides)
+        return urlopen(Request(self.url+'/api/reviews', json.dumps(body).encode(), {'Content-Type':'application/json'}))
+
+    def test_append_only_conflict_and_restart(self):
+        event = json.load(self.post())
+        self.assertEqual(event['old_value'], 'm̩³³')
+        with self.assertRaises(HTTPError) as error:
+            self.post(value='other')
+        self.assertEqual(error.exception.code, 409)
+        with self.assertRaises(HTTPError) as error:
+            self.post(expected_revision=event['revision'], base_fingerprint='stale')
+        self.assertEqual(error.exception.code, 409)
+        self.post(expected_revision=event['revision'], value='m̩³³', action='confirm', reviewer='甲',
+                  text_status='verified', diacritic_status='verified', tone_status='verified').close()
+        store = MODULE.ReviewStore([self.record], self.root/'data/proof/reviews.jsonl')
+        self.assertEqual(len(store.events), 2)
+        self.assertEqual(store.latest['r1']['reviewed_by'], 'human')
+        self.assertEqual(store.events[0]['note'], '下点待核')
+        original = json.loads((self.root/'data/proof/corpus.jsonl').read_text(encoding='utf-8'))
+        self.assertEqual(original, self.record)
+
+    def test_export_unicode_bom_and_provenance(self):
+        self.post().close()
+        raw = urlopen(self.url+'/api/export?format=csv').read()
+        self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
+        self.assertIn('ṃ³³', raw.decode('utf-8-sig'))
+        current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertEqual(current['sources'], self.record['sources'])
+        self.assertEqual(current['base_value'], 'm̩³³')
+        self.assertEqual(current['current_value'], 'ṃ³³')
+        self.assertEqual(len(urlopen(self.url+'/api/export?format=history').read().splitlines()), 1)
+
+    def test_confirmation_and_static_boundaries(self):
+        with self.assertRaises(HTTPError) as error:
+            self.post(action='confirm')
+        self.assertEqual(error.exception.code, 400)
+        with self.assertRaises(HTTPError) as error:
+            self.post(text_status='assumed')
+        self.assertEqual(error.exception.code, 400)
+        self.assertEqual(urlopen(self.url+'/proof/').read(), b'proof')
+        for path in ('/.git/config','/data/proof/corpus.jsonl','/proof/%2e%2e/data/proof/corpus.jsonl'):
+            with self.assertRaises(HTTPError) as error:
+                urlopen(self.url+path)
+            self.assertEqual(error.exception.code, 404)
+
+    def test_cross_origin_write_is_rejected(self):
+        body = dict(record_id='r1', expected_revision=None, base_fingerprint='hash1', value='x')
+        request = Request(self.url+'/api/reviews', json.dumps(body).encode(),
+                          {'Content-Type':'application/json', 'Origin':'https://example.invalid'})
+        with self.assertRaises(HTTPError) as error:
+            urlopen(request)
+        self.assertEqual(error.exception.code, 403)
+        self.assertFalse((self.root/'data/proof/reviews.jsonl').exists())
+
+    def test_source_update_invalidates_current_review_and_preserves_chain(self):
+        first = json.load(self.post(value='旧校订', action='confirm', reviewer='甲',
+                                    text_status='verified', diacritic_status='verified', tone_status='verified'))
+        self.server.shutdown()
+        self.server.server_close()
+        self.thread.join()
+        self.record.update(base_value='最新人工录入', base_fingerprint='hash2')
+        (self.root/'data/proof/corpus.jsonl').write_text(json.dumps(self.record, ensure_ascii=False)+'\n', encoding='utf-8')
+        self.server = MODULE.make_server(self.root, 0)
+        self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
+        self.thread.start()
+        self.url = f'http://127.0.0.1:{self.server.server_port}'
+        current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertTrue(current['source_conflict'])
+        self.assertIsNone(current['current_review'])
+        self.assertEqual(current['current_value'], '最新人工录入')
+        self.assertEqual(current['stale_review']['value'], '旧校订')
+        import csv
+        import io
+        row = next(csv.DictReader(io.StringIO(urlopen(self.url+'/api/export?format=csv').read().decode('utf-8-sig'))))
+        self.assertEqual(row['当前读音'], '最新人工录入')
+        self.assertEqual(row['保存方式'], '')
+        self.assertEqual(row['stale_revision'], first['revision'])
+        second = json.load(self.post(base_fingerprint='hash2', expected_revision=first['revision'], value='新校订'))
+        self.assertEqual(second['old_value'], '最新人工录入')
+        self.assertEqual(second['previous_review_value'], '旧校订')
+        self.assertEqual(second['previous_revision'], first['revision'])
+        current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertFalse(current['source_conflict'])
+        self.assertEqual(current['current_value'], '新校订')
+
+
+if __name__ == '__main__':
+    unittest.main()

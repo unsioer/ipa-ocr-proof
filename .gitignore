@@ -1,0 +1,8 @@
+# Regenerable page images, crops, contact sheets, and inspection intermediates.
+/derived/
+/tmp/
+__pycache__/
+*.pyc
+
+*.xlsx
+*.pdf

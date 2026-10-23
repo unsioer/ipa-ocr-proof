@@ -1,0 +1,27 @@
+{
+  "cells": 672,
+  "headwords": 24,
+  "ocr_cells": 672,
+  "layout_checked": 672,
+  "source_blank": 49,
+  "accepted_nonblank": 236,
+  "needs_review": 387,
+  "agent_local_revisions": 23,
+  "human_reviewed": 0,
+  "text_status": {
+    "verified": 242,
+    "needs_review": 381,
+    "not_applicable": 49
+  },
+  "diacritic_status": {
+    "not_applicable": 441,
+    "needs_review": 177,
+    "verified": 54
+  },
+  "tone_status": {
+    "verified": 622,
+    "not_applicable": 49,
+    "needs_review": 1
+  },
+  "note": "Initial pilot, not a complete gold standard. No OCR accuracy score until unresolved symbol conventions are adjudicated."
+}

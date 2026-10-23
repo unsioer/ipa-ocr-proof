@@ -1,0 +1,20 @@
+﻿book_entry_id,headword,dialect,current_csv_cell,position,old_value,new_value,status,reason,record_id,crop_path
+002-2,天空,4. 路南 (黑彝),F3,last,m̩³³k‘ε³⁵,m̩³³k‘ε³⁵,already_correct,用户已修订或此前已应用，跳过。,yndy2016-p0025-t01-r04-c02,derived/pilot/crops/yndy2016-p0025-t01-r04-c02.png
+002-3,天神,7. 昆明,I4,last,ne⁵¹p‘ɑ²¹mɒ³³ʐɿ²¹ne³³,ne⁵¹p‘ɑ²¹mɒ³³ʐɿ²¹ne³³,already_correct,用户已修订或此前已应用，跳过。,yndy2016-p0025-t01-r07-c03,derived/pilot/crops/yndy2016-p0025-t01-r07-c03.png
+003-2,阳光,22. 元谋,X6,first,mɒ²¹ts‘o⁵⁵,mɒ²¹ts‘o⁵⁵,already_correct,用户已修订或此前已应用，跳过。,yndy2016-p0026-t01-r22-c02,derived/pilot/crops/yndy2016-p0026-t01-r22-c02.png
+003-3,月亮,10. 弥勒 (阿细),L7,first,ɬo²²bo³³,ɬo²²bo³³,already_correct,用户已修订或此前已应用，跳过。,yndy2016-p0026-t01-r10-c03,derived/pilot/crops/yndy2016-p0026-t01-r10-c03.png
+003-3,月亮,11. 弥勒 (阿哲),M7,first,lo²²bo²²,lo²²bo²²,already_correct,用户已修订或此前已应用，跳过。,yndy2016-p0026-t01-r11-c03,derived/pilot/crops/yndy2016-p0026-t01-r11-c03.png
+003-4,月晕,6. 威宁,H8,third,lo²¹bo²¹le¹³k‘ɤ⁵⁵te¹³,lo²¹bo²¹le²¹k‘ɤ⁵⁵te¹³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0026-t01-r06-c04,derived/pilot/crops/yndy2016-p0026-t01-r06-c04.png
+004-2,日晕,6. 威宁,H10,third,ȵi²¹ȵdʑi²¹lε¹³k‘ɤ⁵⁵ɖi¹³,ȵi²¹ȵdʑi²¹lε²¹k‘ɤ⁵⁵ɖi¹³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0027-t01-r06-c02,derived/pilot/crops/yndy2016-p0027-t01-r06-c02.png
+004-2,日晕,16. 巍山,R10,third,m̩²¹ɣɯ⁵⁵dʑi²¹tʂu̪²¹,m̩²¹ɣɯ⁵⁵dʑi⁵⁵tʂu̪²¹,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0027-t01-r16-c02,derived/pilot/crops/yndy2016-p0027-t01-r16-c02.png
+004-2,日晕,22. 元谋,X10,first,dʑʅ/?³³ʐɔ³³,dʑʅ/?¹³ʐɔ³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0027-t01-r22-c02,derived/pilot/crops/yndy2016-p0027-t01-r22-c02.png
+004-2,日晕,24. 红河,Z10,first,ŋɤ²¹dʑi³³lo²¹dɛ³³,ŋɤ³³dʑi³³lo²¹dɛ³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0027-t01-r24-c02,derived/pilot/crops/yndy2016-p0027-t01-r24-c02.png
+004-3,日食,22. 元谋,X11,first,dzʅ/?¹³sʅ/?³³,dzʅ/?³³sʅ/?³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0027-t01-r22-c03,derived/pilot/crops/yndy2016-p0027-t01-r22-c03.png
+004-3,日食,25. 石屏,AA11,sixth,xo²¹dʑe²¹mo²¹lo²¹dzo³³mo³³lo̠²¹dzo³³,xo²¹dʑe²¹mo²¹lo²¹dzo³³mo²¹lo̠²¹dzo³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0027-t01-r25-c03,derived/pilot/crops/yndy2016-p0027-t01-r25-c03.png
+005-4,陨石,6. 威宁,H15,first,tɕe³³t‘i³³,tɕe¹³t‘i³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0028-t01-r06-c04,derived/pilot/crops/yndy2016-p0028-t01-r06-c04.png
+005-4,陨石,14. 富宁,P15,second,mo²¹tɕi³³k‘ɛ¹³,mo²¹tɕi¹³k‘ɛ¹³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0028-t01-r14-c04,derived/pilot/crops/yndy2016-p0028-t01-r14-c04.png
+005-4,陨石,23. 凉山,Y15,third,mu³³vu⁵⁵ʂɯ³³lu̠³³,mu³³vu⁵⁵ʂɯ¹³lu̠³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0028-t01-r23-c04,derived/pilot/crops/yndy2016-p0028-t01-r23-c04.png
+006-1,天河,22. 元谋,X16,last,tʂɤ²¹ɡa²¹,tʂɤ²¹ɡa³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0029-t01-r22-c01,derived/pilot/crops/yndy2016-p0029-t01-r22-c01.png
+007-3,乌云,4. 路南 (黑彝),F21,first,dɛ²³nɑ̠³³,dɛ³³nɑ̠³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0030-t01-r04-c03,derived/pilot/crops/yndy2016-p0030-t01-r04-c03.png
+007-4,风,26. 江城,AB22,last,me³³ɬi¹³,me³³ɬi³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0030-t01-r26-c04,derived/pilot/crops/yndy2016-p0030-t01-r26-c04.png
+008-2,毛毛雨,1. 禄劝,C24,third,mo³³ɦo³³ts‘i²¹ɕi̠²¹bu³³,mo³³ɦo³³ts‘i³³ɕi̠²¹bu³³,applied,仍为已确认旧调值，且目标音节上下文一致；仅替换该数字串。,yndy2016-p0031-t01-r01-c02,derived/pilot/crops/yndy2016-p0031-t01-r01-c02.png

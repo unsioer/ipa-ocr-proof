@@ -1,0 +1,13 @@
+{
+  "validation": "passed",
+  "source_hashes_unchanged": 2,
+  "raw_csv_sheets_roundtrip": 3,
+  "csv_encoding": "UTF-8 with BOM",
+  "pages": 839,
+  "pilot_cells": 672,
+  "unique_excel_coordinates": 672,
+  "source_blank": 49,
+  "verified_nonblank": 236,
+  "needs_review": 387,
+  "validation_scope": "structural and source-preservation checks; not an independent second visual review"
+}

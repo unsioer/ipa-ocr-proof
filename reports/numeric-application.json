@@ -1,0 +1,9 @@
+{
+  "already_correct": 5,
+  "applied": 14,
+  "pending": 0,
+  "conflict": 0,
+  "backup_folder": "data/change_history/numeric-20261023T225431137758",
+  "before_sha256": "d36699d470dcc6de914e56ad0618003d88190ab2f3feafb34f889b2957acbaa1",
+  "after_sha256": "318ee213a95618eba64fb202beebdcfca2648cd3fa1d995c91b6562c515ee8f4"
+}

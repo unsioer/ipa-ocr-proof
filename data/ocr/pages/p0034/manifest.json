@@ -1,0 +1,132 @@
+{
+  "pdf_page": 34,
+  "printed_page": 11,
+  "words": [
+    "漩涡",
+    "泡沫（肥皂泡沫）",
+    "冰",
+    "冰块"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 33,
+  "layout": {
+    "quad": [
+      [
+        63.0,
+        121.0
+      ],
+      [
+        970.0,
+        131.0
+      ],
+      [
+        975.0,
+        1378.0
+      ],
+      [
+        43.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1085640142389561,
+        0.017851272370997685,
+        -71.99953685394496
+      ],
+      [
+        -0.012796373726342106,
+        1.1606310969792468,
+        -139.63019118972932
+      ],
+      [
+        3.846413712287563e-06,
+        2.230309209075639e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9016759181969557,
+        -0.015075450752401612,
+        62.81526043170717
+      ],
+      [
+        0.009498568262256589,
+        0.8591357585069299,
+        120.64518273391381
+      ],
+      [
+        -3.680066058475694e-06,
+        -1.9103397519948948e-05,
+        0.997067625900114
+      ]
+    ],
+    "xs": [
+      1,
+      237,
+      499,
+      717,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      277,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6e590bad86d4f2543a2ea58f4b12b0bec62d21e46cc014f6245734c51882080d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-multimodal",
+    "date": "2026-10-23",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0034/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 34,
+    "printed_page": 11,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 97,
+    "human_verified": 0
+  }
+}

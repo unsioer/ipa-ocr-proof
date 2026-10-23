@@ -1,0 +1,42 @@
+{
+  "source_id": "yndy2016",
+  "audit_date": "2026-10-23",
+  "sources": [
+    {
+      "file": "云南彝语方言词语汇编.pdf",
+      "bytes": 118908878,
+      "sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915"
+    },
+    {
+      "file": "云南彝语方言词语汇编 -赵小保 20261023.xlsx",
+      "bytes": 34031,
+      "sha256": "c855ee5c2ddf706b3ad2363c62c2cddfa2e9420b2ad2c1b5a533736ace71ee6d"
+    }
+  ],
+  "excel_sheets": [
+    {
+      "sheet": "词汇表",
+      "rows": 25,
+      "columns": 29,
+      "csv": "data/source_csv/词汇表.csv",
+      "sha256": "92020c2cfc78757a3ea4ff51de731886c8daf80934758c0d78a188ddddc7662a",
+      "nonempty": 676
+    },
+    {
+      "sheet": "音系",
+      "rows": 30,
+      "columns": 160,
+      "csv": "data/source_csv/音系.csv",
+      "sha256": "6c9e2c894f1fc9ac0e781585580e5cbe0d55c8401026d0569798d6351687cb29",
+      "nonempty": 1690
+    },
+    {
+      "sheet": "词表说明",
+      "rows": 2,
+      "columns": 1,
+      "csv": "data/source_csv/词表说明.csv",
+      "sha256": "07cf671e4ba6baf6a96fd82e2359158fdab36199c37c94efb08f2c9de4018ce9",
+      "nonempty": 2
+    }
+  ]
+}

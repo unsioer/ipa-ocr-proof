@@ -1,0 +1,83 @@
+"""Validate actual source-to-proof output boundaries, not just generator internals."""
+import csv
+import hashlib
+import io
+import json
+import unittest
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).absolute().parents[1]
+
+
+def jl(path):
+    return [json.loads(s) for s in (ROOT/path).read_text(encoding='utf-8').splitlines() if s]
+
+
+class OutputEvidenceTest(unittest.TestCase):
+    def test_latest_manual_roundtrip_and_source_snapshot(self):
+        raw = (ROOT/'data/excel_csv/词汇表.csv').read_bytes()
+        manifest = json.loads((ROOT/'data/proof/manifest.json').read_text(encoding='utf-8'))
+        self.assertEqual(manifest['manual_sha256'], hashlib.sha256(raw).hexdigest())
+        self.assertEqual(raw,(ROOT/manifest['manual_snapshot']).read_bytes())
+        table = list(csv.reader(io.StringIO(raw.decode('utf-8-sig'))))
+        imported = {(r['book_entry_id'],r['dialect_id']):r for r in jl('data/proof/corpus.jsonl') if r['base_provenance']=='human_entered_unverified'}
+        self.assertEqual(len(imported),(len(table)-1)*28)
+        for row in table[1:]:
+            for ci,value in enumerate(row[2:],1):
+                record = imported[(row[0],f'{ci:02}')]
+                self.assertEqual(record['base_value'],value)
+                self.assertEqual(record['sources'][0]['raw'],value)
+                self.assertEqual(record['text_status'],'unreviewed')
+                self.assertEqual(record['tone_status'],'unreviewed')
+        # The manually corrected tone must survive import; old Excel ne3 must not become current again.
+        self.assertTrue(imported[('002-3','07')]['base_value'].endswith('ne³³'))
+
+    def test_all_new_cells_have_real_images_and_unclipped_coordinates(self):
+        ids=set();total=0;blanks=0
+        for page,count in [(32,112),(33,84),(34,112),(35,84)]:
+            rows=jl(f'data/ocr/pages/p{page:04}/cells.jsonl')
+            self.assertEqual(len(rows),count)
+            self.assertEqual({r['dialect_id'] for r in rows},{f'{n:02}' for n in range(1,29)})
+            for r in rows:
+                self.assertNotIn(r['record_id'],ids);ids.add(r['record_id'])
+                self.assertEqual(r['layout_status'],'verified')
+                self.assertEqual(r['reviewer'],'agent:Codex-multimodal')
+                self.assertIn('Windows.Media.Ocr/en-US',r['ocr_raw_by_method'])
+                self.assertEqual(r['book_entry_id'],f"{page-23:03}-{r['word_column']}")
+                w,h=r['image_size'];x0,y0,x1,y1=r['bbox_image']
+                self.assertTrue(0<=x0<x1<=w and 0<=y0<y1<=h)
+                for x,y in r['polygon_image']: self.assertTrue(x0<=x<=x1 and y0<=y<=y1)
+                with Image.open(io.BytesIO((ROOT/r['crop_path']).read_bytes())) as crop:
+                    self.assertEqual(crop.size,(x1-x0,y1-y0))
+                self.assertTrue((ROOT/r['comparison_sheet']).is_file())
+                if r['diacritic_status']=='needs_review': self.assertIsNone(r['transcription_diplomatic'])
+                if not r['agent_candidate']:
+                    blanks+=1;self.assertEqual(r['blank_status'],'source_blank_agent_checked')
+                total+=1
+        self.assertEqual((total,blanks),(392,18))
+
+    def test_review_revision_chain_and_bom_export(self):
+        initial={r['record_id']:r for p in range(32,36) for r in jl(f'data/ocr/pages/p{p:04}/cells_initial.jsonl')}
+        current={r['record_id']:r for p in range(32,36) for r in jl(f'data/ocr/pages/p{p:04}/cells.jsonl')}
+        revisions=jl('data/ocr/B001_revisions.jsonl')
+        self.assertEqual(len(revisions),12)
+        for event in revisions:
+            r=current[event['record_id']]
+            self.assertEqual(event['old_value'],r['ocr_raw_by_method']['agent_visual_initial'])
+            self.assertEqual(event['new_value'],r['agent_candidate'])
+            self.assertNotEqual(event['old_value'],event['new_value'])
+            self.assertEqual(initial[r['record_id']]['bbox_image'],r['bbox_image'])
+        for path in (ROOT/'data/ocr/exports').glob('*.csv'):
+            self.assertTrue(path.read_bytes().startswith(b'\xef\xbb\xbf'))
+        with (ROOT/'data/ocr/exports/batch-B001.csv').open(encoding='utf-8-sig') as stream:
+            rows=list(csv.reader(stream))
+        self.assertEqual((len(rows),len(rows[0])),(15,30))
+        # Preserve visibly printed three-digit 213, rather than a whitelist repair.
+        self.assertEqual(current['yndy2016-p0034-t01-r09-c01']['agent_candidate'],'ɕi²¹³ɔ³³')
+        corpus=jl('data/proof/corpus.jsonl')
+        self.assertEqual(len(corpus),1064)
+        self.assertEqual(len({r['record_id'] for r in corpus}),1064)
+
+
+if __name__=='__main__': unittest.main()

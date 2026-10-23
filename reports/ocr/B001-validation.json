@@ -1,0 +1,22 @@
+{
+  "records": 1064,
+  "manual_cells": 672,
+  "new_ocr_cells": 392,
+  "source_snapshot_equal": true,
+  "new_agent_revisions": 12,
+  "diacritic_pending": 91,
+  "all_new_csv_have_bom": true,
+  "tests_passed": 21,
+  "browser_qa": [
+    "latest manual value",
+    "crop loaded",
+    "source polygon coordinate alignment",
+    "independent scrolling",
+    "page bottom highlight visible",
+    "draft saved and recovered after reload",
+    "agent revision old/new/reason visible"
+  ],
+  "browser_test_review_file": "tmp/proof-qa/reviews.jsonl",
+  "formal_human_reviews": 0,
+  "file_protocol_browser_qa": "not verified; local HTTP tested"
+}

@@ -1,0 +1,34 @@
+{
+  "reviewer": "agent:Codex-multimodal",
+  "review_date": "2026-10-23",
+  "scope": "Viewed all four full-page grid overlays and all 16 enlarged seven-row crop sheets, covering every one of 392 source cells; compared initial visual readings; checked tone strings, mark presence, cell completeness and source blanks. Legacy glyph encoding remains explicitly provisional where flagged. This is agent review, not human approval.",
+  "layout": {"32": "verified", "33": "verified", "34": "verified", "35": "verified"},
+  "corrections": [
+    {"page":32,"row":13,"column":2,"new":"vɒ⁴⁴ko̠⁵⁵lo̠⁵⁵mɒ³³","reason":"放大切片可见 lo 的下横标；首读漏标。"},
+    {"page":32,"row":24,"column":2,"new":"ɣo³³ɬu²¹","reason":"首音与同页第24行雪一致；首读误为 x。"},
+    {"page":34,"row":4,"column":3,"new":"ɣu³³ṇ²¹","reason":"放大切片基字呈 n，下有点形；不补读为 ŋ，点形编码仍待定。"},
+    {"page":34,"row":12,"column":2,"new":"ʑe̠³³lᴀ²¹p‘ɣ⁵⁵","reason":"首调原图为33，首读误为31。"},
+    {"page":34,"row":13,"column":1,"new":"ʑi²¹tu⁵⁵lu⁵⁵mɒ³³","reason":"第二调原图为55，首读误为51。"},
+    {"page":34,"row":17,"column":1,"new":"çyn⁵⁵ɣo¹³t‘aŋ¹³","reason":"首辅音可见 c 下钩形，首读误为ɕ；旧式字形编码保留复核。"},
+    {"page":34,"row":20,"column":1,"new":"çan⁵⁵toŋ⁵⁵","reason":"首辅音可见 c 下钩形，首读误为ɕ；旧式字形编码保留复核。"},
+    {"page":34,"row":21,"column":4,"new":"ɣœ³³ʑʌ²¹","reason":"末元音呈小写倒v/小型A形，首读i不符；候选ʌ仍待旧式字形编码核对。"},
+    {"page":34,"row":25,"column":1,"new":"ʑi²¹çe⁵⁵du³³","reason":"第二音节首辅音可见 c 下钩形；保留字形复核。"},
+    {"page":34,"row":26,"column":1,"new":"ʑi²¹tsᴀ⁵⁵mo²¹","reason":"第二调原图为55，首读误为35。"},
+    {"page":34,"row":27,"column":2,"new":"xɣ̠̃²¹","reason":"放大切片可见元音上方波形；首读漏鼻化标，元音与下标编码仍待核。"},
+    {"page":35,"row":20,"column":1,"new":"a⁵⁵ʑi⁵⁵tʂ‘o³³li⁵⁵ti⁵⁵","reason":"末音节图形未见足以支持ɕ的部分；改为ti候选并保留t/ʈ及元音字形疑点。"}
+  ],
+  "specific_issues": [
+    {"page":34,"row":9,"column":1,"code":"SOURCE_THREE_DIGIT_TONE","message":"原图第一调可见213；按原书保留，不能自动改成21或13。"},
+    {"page":34,"row":20,"column":4,"code":"LONG_READING_CHECK","message":"长串读音接近右格线；已看整格，当前切片包含首尾；音段/附标编码仍需复核。"},
+    {"page":34,"row":21,"column":1,"code":"LEGACY_VOWEL_CHECK","message":"ko/ɷ及后续元音形状需与符号册核对；当前仅候选，不据音系补字。"},
+    {"page":35,"row":20,"column":1,"code":"SOURCE_SEGMENT_CHECK","message":"末音节 t/ʈ、i/旧式元音尚未裁定；ti只是当前候选。"},
+    {"page":32,"row":22,"column":4,"code":"LEGACY_VOWEL_CHECK","message":"首音节 e/ε 字形编码待核，候选e暂存。"}
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

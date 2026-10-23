@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "onset_last_header": "lɡ",
+  "aspiration_mark": "‘",
+  "tone_digits": "12345",
+  "tone_lengths": [2, 3],
+  "tone_inventory_by_dialect": {},
+  "syllabic_nuclei": ["m̩", "n̩", "ŋ̩", "ɳ̩", "ȵ̩", "ɲ̩", "l̩"],
+  "notes": [
+    "音系表原值未完全对图审定；未见于表只报warning，不判定原书错误。",
+    "tone_inventory_by_dialect当前为空，不据词汇反推合法调类；只检查1至5及两位/三位格式。",
+    "syllabic_nuclei只支持识别成音节辅音结构，未见于该点韵母表时仍报REFERENCE_EXTENSION，不能视为附标已审定。",
+    "不合并ε/ɛ、ȵ/ɲ、ᴀ/ɑ/a，不删除附标，不做NFKC。"
+  ]
+}

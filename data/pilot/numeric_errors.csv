@@ -1,0 +1,20 @@
+﻿book_entry_id,headword,dialect,position,old,correct,original_excel_cell,pdf_page,record_id,note,crop_path
+002-2,天空,4. 路南 (黑彝),last,³³,³⁵,E3,25,yndy2016-p0025-t01-r04-c02,路南黑彝天空：原图末调35；整格成音节标记与送气编码仍待核。,derived/pilot/crops/yndy2016-p0025-t01-r04-c02.png
+002-3,天神,7. 昆明,last,3,³³,H4,25,yndy2016-p0025-t01-r07-c03,昆明天神：原图末尾ne上标33，Excel仅ASCII 3。,derived/pilot/crops/yndy2016-p0025-t01-r07-c03.png
+003-2,阳光,22. 元谋,first,³³,²¹,W6,26,yndy2016-p0026-t01-r22-c02,元谋阳光：首音节调值原图21，Excel33；元音字形也应复核。,derived/pilot/crops/yndy2016-p0026-t01-r22-c02.png
+003-3,月亮,10. 弥勒 (阿细),first,²¹,²²,K7,26,yndy2016-p0026-t01-r10-c03,阿细月亮：首调22，非21。,derived/pilot/crops/yndy2016-p0026-t01-r10-c03.png
+003-3,月亮,11. 弥勒 (阿哲),first,²¹,²²,L7,26,yndy2016-p0026-t01-r11-c03,阿哲月亮：首调22，非21。,derived/pilot/crops/yndy2016-p0026-t01-r11-c03.png
+003-4,月晕,6. 威宁,third,¹³,²¹,G8,26,yndy2016-p0026-t01-r06-c04,威宁月晕：le调值原图21，Excel13。,derived/pilot/crops/yndy2016-p0026-t01-r06-c04.png
+004-2,日晕,6. 威宁,third,¹³,²¹,G10,27,yndy2016-p0027-t01-r06-c02,威宁日晕：le调值原图21，Excel13。,derived/pilot/crops/yndy2016-p0027-t01-r06-c02.png
+004-2,日晕,16. 巍山,third,²¹,⁵⁵,Q10,27,yndy2016-p0027-t01-r16-c02,巍山日晕：dʑi调值原图55，Excel21。,derived/pilot/crops/yndy2016-p0027-t01-r16-c02.png
+004-2,日晕,22. 元谋,first,³³,¹³,W10,27,yndy2016-p0027-t01-r22-c02,元谋日晕：首调13，舌尖元音仍存疑。,derived/pilot/crops/yndy2016-p0027-t01-r22-c02.png
+004-2,日晕,24. 红河,first,²¹,³³,Y10,27,yndy2016-p0027-t01-r24-c02,红河日晕：首调原图33，Excel21。,derived/pilot/crops/yndy2016-p0027-t01-r24-c02.png
+004-3,日食,22. 元谋,first,¹³,³³,W11,27,yndy2016-p0027-t01-r22-c03,元谋日食：首调原图33，Excel13。,derived/pilot/crops/yndy2016-p0027-t01-r22-c03.png
+004-3,日食,25. 石屏,sixth,³³,²¹,Z11,27,yndy2016-p0027-t01-r25-c03,石屏日食：第二个mo调值原图21，Excel33。,derived/pilot/crops/yndy2016-p0027-t01-r25-c03.png
+005-4,陨石,6. 威宁,first,³³,¹³,G15,28,yndy2016-p0028-t01-r06-c04,威宁陨石：首调原图13，Excel33。,derived/pilot/crops/yndy2016-p0028-t01-r06-c04.png
+005-4,陨石,14. 富宁,second,³³,¹³,O15,28,yndy2016-p0028-t01-r14-c04,富宁陨石：中间tɕi原图13，Excel33。,derived/pilot/crops/yndy2016-p0028-t01-r14-c04.png
+005-4,陨石,23. 凉山,third,³³,¹³,X15,28,yndy2016-p0028-t01-r23-c04,凉山陨石：su原图13，Excel33。,derived/pilot/crops/yndy2016-p0028-t01-r23-c04.png
+006-1,天河,22. 元谋,last,²¹,³³,W16,29,yndy2016-p0029-t01-r22-c01,元谋天河：末音节ga调值原图33，Excel21。,derived/pilot/crops/yndy2016-p0029-t01-r22-c01.png
+007-3,乌云,4. 路南 (黑彝),first,²³,³³,E21,30,yndy2016-p0030-t01-r04-c03,路南黑彝乌云：首调原图33，Excel23。,derived/pilot/crops/yndy2016-p0030-t01-r04-c03.png
+007-4,风,26. 江城,last,¹³,³³,AA22,30,yndy2016-p0030-t01-r26-c04,江城风：末调原图33，Excel13。,derived/pilot/crops/yndy2016-p0030-t01-r26-c04.png
+008-2,毛毛雨,1. 禄劝,third,²¹,³³,B24,31,yndy2016-p0031-t01-r01-c02,禄劝毛毛雨：第三音节调值原图33，Excel21。,derived/pilot/crops/yndy2016-p0031-t01-r01-c02.png

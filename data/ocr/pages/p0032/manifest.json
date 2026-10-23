@@ -1,0 +1,132 @@
+{
+  "pdf_page": 32,
+  "printed_page": 9,
+  "words": [
+    "雪",
+    "雪花",
+    "水",
+    "冷水"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 31,
+  "layout": {
+    "quad": [
+      [
+        61.0,
+        122.0
+      ],
+      [
+        966.0,
+        127.0
+      ],
+      [
+        976.0,
+        1374.0
+      ],
+      [
+        46.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1122256895982492,
+        0.013443501485877316,
+        -69.48587424677024
+      ],
+      [
+        -0.00641895594141305,
+        1.1618310253957365,
+        -141.35182878585366
+      ],
+      [
+        4.9702486006413915e-06,
+        2.234524056161296e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8987595574080924,
+        -0.011569168126589171,
+        60.8157705119172
+      ],
+      [
+        0.004410057628048836,
+        0.8583200186102783,
+        121.63154102383437
+      ],
+      [
+        -4.5656022311099755e-06,
+        -1.9121865653003017e-05,
+        0.9969798444576589
+      ]
+    ],
+    "xs": [
+      1,
+      238,
+      507,
+      717,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      183,
+      230,
+      277,
+      323,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "dbbfb118736684b01c30872443a30c1b538c16e2f731af799e79f8b7b62752a0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-multimodal",
+    "date": "2026-10-23",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0032/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 32,
+    "printed_page": 9,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 82,
+    "human_verified": 0
+  }
+}

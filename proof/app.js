@@ -1,0 +1,105 @@
+'use strict';
+const $ = id => document.getElementById(id);
+const labels = {unreviewed:'未核',verified:'已核',needs_review:'待复核',unreadable:'不可辨',not_applicable:'不适用'};
+let records=[], reviews={}, events=[], visible=[], selected=null, word=null, online=false, dirty=false;
+const localDrafts = new Map();
+const esc = text => String(text ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const asset = path => '../'+String(path||'').replaceAll('\\','/').replace(/^\/+/, '');
+const dialectDisplay = r => String(r.dialect_name||'').replace(/^\s*0?\d{1,2}\s*[.．、:：]\s*/, '');
+const currentReview = r => reviews[r.record_id]?.base_fingerprint===r.base_fingerprint?reviews[r.record_id]:null;
+const sourceConflict = r => !!reviews[r.record_id]&&!currentReview(r);
+const valueOf = r => localDrafts.get(r.record_id)?.value ?? currentReview(r)?.value ?? r.base_value;
+function isHuman(r){return /human|manual|人工/i.test(typeof r.base_provenance==='string'?r.base_provenance:JSON.stringify(r.base_provenance));}
+function matches(r){
+ const q=$('search').value.trim().toLowerCase(), kind=$('source').value, filter=$('filter').value, review=currentReview(r);
+ return (!q || [r.book_entry_id,r.headword_raw,r.dialect_name,r.record_id,valueOf(r)].some(v=>String(v||'').toLowerCase().includes(q))) &&
+ (kind==='all'||(kind==='human')===isHuman(r)) &&
+ (filter==='all'||filter==='issues'&&((r.issues||[]).length>0||sourceConflict(r))||filter==='edited'&&!!reviews[r.record_id]||filter==='confirmed'&&review?.action==='confirm'||filter==='pending'&&review?.action!=='confirm');
+}
+function retainDraft(){if(selected&&dirty){localDrafts.set(selected.record_id,form());dirty=false;}}
+function form(){return {value:$('value').value,note:$('note').value,reviewer:$('reviewer').value,text_status:$('text_status').value,diacritic_status:$('diacritic_status').value,tone_status:$('tone_status').value};}
+function renderWords(){
+ retainDraft(); visible=records.filter(matches);const groups=[...new Map(visible.map(r=>[r.book_entry_id,r])).values()];
+ $('counts').textContent=`${groups.length} 词 · ${visible.length} 格`;
+ if(!groups.some(r=>r.book_entry_id===word)) word=groups[0]?.book_entry_id;
+ $('words').innerHTML=groups.map(r=>`<button data-word="${esc(r.book_entry_id)}" class="${r.book_entry_id===word?'active':''}"><span>${esc(r.headword_raw)}</span><small>${esc(r.book_entry_id)}</small></button>`).join('');
+ $('words').querySelectorAll('button').forEach(b=>b.onclick=()=>{retainDraft();word=b.dataset.word;selected=null;renderWords();});
+ renderCells();
+}
+function renderCells(){
+ const rows=visible.filter(r=>r.book_entry_id===word), first=rows[0];
+ $('word-title').innerHTML=first?`${esc(first.headword_raw)}<small>${esc(word)} · PDF ${first.pdf_page} / 印刷页 ${first.printed_page}</small>`:'没有匹配的词目';
+ $('cells').innerHTML=rows.map(r=>{const rev=currentReview(r),state=sourceConflict(r)?'来源已更新':rev?.action==='confirm'?'人工确认':localDrafts.has(r.record_id)?'未保存草稿':rev?'已有草稿':(r.issues||[]).length?'有疑点':isHuman(r)?'人工未审':'OCR 未审';return `<tr data-id="${esc(r.record_id)}" class="${selected?.record_id===r.record_id?'selected':''}"><td>${esc(r.dialect_id)} ${esc(dialectDisplay(r))}</td><td title="${esc(valueOf(r))}">${esc(valueOf(r))||'<span style="font-size:12px;color:#999">空格</span>'}</td><td><span class="badge ${rev?.action==='confirm'?'good':''}">${state}</span></td></tr>`;}).join('');
+ $('cells').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>select(rows.find(r=>r.record_id===tr.dataset.id)));
+ if(rows.length){if(!rows.some(r=>r.record_id===selected?.record_id))select(rows[0]);else updateSelection();}
+ else{selected=null;$('cell-title').textContent='没有匹配的来源格';$('save').disabled=$('confirm').disabled=true;}
+}
+function select(r){retainDraft();selected=r;updateSelection();}
+function updateSelection(){
+ if(!selected)return;const r=selected, rev=currentReview(r), draft=localDrafts.get(r.record_id), latest=draft||rev||r;
+ document.querySelectorAll('#cells tr').forEach(tr=>tr.classList.toggle('selected',tr.dataset.id===r.record_id));
+ $('cell-title').textContent=`${r.headword_raw} · ${r.dialect_id} ${dialectDisplay(r)}`;
+ $('location').textContent=`${r.record_id} · PDF ${r.pdf_page} · 印刷页 ${r.printed_page} · 布局：${labels[r.layout_status]||r.layout_status||'未核'}`;
+ $('crop').src=asset(r.crop_path);$('page').src=asset(r.page_image);
+ $('full-page').href=asset(r.page_image);
+ let [w,h]=r.image_size||[1,1]; $('overlay').setAttribute('viewBox',`0 0 ${w} ${h}`);
+ let p=r.polygon_image;if(!p&&r.bbox_image){const [x,y,xx,yy]=r.bbox_image;p=[[x,y],[xx,y],[xx,yy],[x,yy]];}
+ $('overlay').querySelector('polygon').setAttribute('points',(p||[]).map(p=>p.join(',')).join(' '));
+ $('value').value=latest.value??r.base_value??'';$('note').value=latest.note||'';$('reviewer').value=latest.reviewer&&latest.reviewer!=='未署名'?latest.reviewer:(sessionStorage.getItem('yi-reviewer')||'');
+ ['text_status','diacritic_status','tone_status'].forEach(k=>$(k).value=latest[k]||'unreviewed');
+ $('provenance').textContent=isHuman(r)?'人工最新录入 · 尚未人工审定':'本批视觉 OCR 候选';
+ $('sources').innerHTML=(r.sources||[]).map(s=>`<div class="source"><strong>${esc(s.method||s.source||'来源')}</strong><div class="ipa">${esc(s.raw)||'（空）'}</div>${s.cell?`<small>${esc(s.cell)}</small>`:''}</div>`).join('')+(r.historical_review?`<div class="source"><strong>历史核查（不等于当前值已审定）</strong><pre>${esc(JSON.stringify(r.historical_review,null,2))}</pre></div>`:'');
+ $('issues').innerHTML=(r.issues||[]).map(i=>`<div class="issue"><strong>${esc(i.code)}</strong> ${esc(i.message||i.note||'')}</div>`).join('');
+ if(sourceConflict(r))$('issues').innerHTML+='<div class="issue">来源已更新：当前显示最新来源原值。旧修订不再作为当前值或已确认状态，已保留在修订历史；请重新核查并保存。</div>';
+ const savedHistory=events.filter(e=>e.record_id===r.record_id).slice().reverse().map(e=>`<div class="history-event"><strong>${esc(e.timestamp)} · ${esc(e.reviewer)} · ${e.action==='confirm'?'人工确认':'草稿'}</strong><div class="ipa">${esc(e.old_value)} → ${esc(e.value)}</div><div>${esc(e.note)}</div></div>`).join('');
+ const sourceHistory=(r.historical_revisions||[]).slice().reverse().map(e=>`<div class="history-event"><strong>${esc(e.date)} · ${esc(e.reviewer)} · ${esc(e.layer)}</strong><div class="ipa">${esc(e.old_value)} → ${esc(e.new_value)}</div><div>${esc(e.reason)}</div></div>`).join('');
+ $('history').innerHTML=savedHistory+sourceHistory||'尚无已落盘修订。';
+ $('save-message').textContent=draft?'有未保存草稿，切换词目会暂存在本页内存；关闭网页前请保存。':sourceConflict(r)?'需重新校对：已显示更新后的来源值，旧确认已失效。':rev?`已保存 · ${rev.timestamp}`:'尚无修订。原有来源值完整保留。';
+ $('save').disabled=$('confirm').disabled=!online; dirty=false;
+ if(!$('page-view').hidden){document.querySelector('.inspector').scrollTop=0;requestAnimationFrame(centerPageSelection);}
+}
+async function save(action){
+ if(!online||!selected)return;const r=selected, body={...form(),action,record_id:r.record_id,base_fingerprint:r.base_fingerprint,expected_revision:reviews[r.record_id]?.revision||null};
+ $('save').disabled=$('confirm').disabled=true;
+ try{const response=await fetch('/api/reviews',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const result=await response.json();if(!response.ok)throw new Error(result.error||'保存失败');reviews[r.record_id]=result;events.push(result);localDrafts.delete(r.record_id);dirty=false;sessionStorage.setItem('yi-reviewer',body.reviewer);renderCells();$('save-message').textContent=action==='confirm'?'已确认人工校对，并追加修订记录。':'草稿已写入修订记录。';}
+ catch(error){$('save-message').textContent=`保存未完成：${error.message}`;}
+ finally{$('save').disabled=$('confirm').disabled=!online;}
+}
+async function init(){
+ const fullPage=document.createElement('a');fullPage.id='full-page';fullPage.target='_blank';fullPage.rel='noopener';fullPage.textContent='打开全尺寸原图 ↗';$('page-view').querySelector('p').append(' ',fullPage);
+ const positionHint=document.createElement('p');positionHint.id='page-position';positionHint.hidden=true;positionHint.textContent='已定位当前格，可上下滚动查看原页';$('page-view').before(positionHint);
+ for(const k of ['text_status','diacritic_status','tone_status'])$(k).innerHTML=Object.entries(labels).map(([v,t])=>`<option value="${v}">${t}</option>`).join('');
+ let data=window.PROOF_DATA||{records:[]};
+ if(location.protocol!=='file:')try{const response=await fetch('/api/corpus');if(!response.ok)throw Error();data=await response.json();online=true;reviews=data.reviews||{};const response2=await fetch('/api/reviews');events=(await response2.json()).events||[];}catch(e){online=false;}
+ records=data.records||[];
+ $('connection').textContent=online?`本地保存已连接 · ${records.length} 个来源格 · 人工录入与 OCR 分层保存 · 修订文件独立于来源`:'只读快照：请运行本地校对服务器后保存。此模式的编辑不会落盘。';$('connection').classList.toggle('offline',!online);
+ if(!online){document.querySelectorAll('.exports a').forEach(a=>{a.removeAttribute('href');a.title='请连接本地服务器导出';});$('value').readOnly=$('note').readOnly=true;}
+ ['search','source','filter'].forEach(k=>$(k).addEventListener(k==='search'?'input':'change',renderWords));
+ ['value','note','reviewer','text_status','diacritic_status','tone_status'].forEach(k=>$(k).addEventListener('input',()=>{dirty=true;$('save-message').textContent='尚未保存。';}));
+ $('save').onclick=()=>save('draft');$('confirm').onclick=()=>save('confirm');
+ $('crop-tab').onclick=()=>showPage(false);$('page-tab').onclick=()=>showPage(true);
+ $('page').addEventListener('load',()=>{if(!$('page-view').hidden)centerPageSelection();});
+ $('previous').onclick=()=>moveWord(-1);$('next').onclick=()=>moveWord(1);
+ for(const symbol of ['‘','¹','²','³','⁴','⁵','\u0329','\u0323','\u0325','\u0320','\u032a','\u0330','\u0303','[?]']){let b=document.createElement('button');b.textContent=/^\p{M}/u.test(symbol)?'◌'+symbol:symbol;b.title='插入 '+symbol+' · '+[...symbol].map(c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')).join(' ');b.onclick=()=>{if(!online)return;const t=$('value'),start=t.selectionStart,end=t.selectionEnd;t.setRangeText(symbol,start,end,'end');t.focus();t.dispatchEvent(new Event('input'));};$('symbols').append(b);}
+ window.addEventListener('beforeunload',e=>{if(dirty||localDrafts.size){e.preventDefault();e.returnValue='';}});
+ document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){const rows=visible.filter(r=>r.book_entry_id===word),i=rows.findIndex(r=>r.record_id===selected?.record_id);const r=rows[i+(e.key==='ArrowDown'?1:-1)];if(r){e.preventDefault();select(r);document.querySelector('#cells tr.selected')?.scrollIntoView({block:'nearest'});}}});
+ renderWords();
+}
+function centerPageSelection(){
+ if(!selected||$('page-view').hidden)return;
+ const r=selected,view=$('page-view'),stage=view.querySelector('.page-stage'),width=r.image_size?.[0];
+ if(!width||!stage.clientWidth)return;
+ let polygon=r.polygon_image;
+ if(!polygon&&r.bbox_image){const [x,y,xx,yy]=r.bbox_image;polygon=[[x,y],[xx,yy]];}
+ if(!polygon?.length)return;
+ const cy=polygon.reduce((sum,p)=>sum+p[1],0)/polygon.length;
+ const scale=stage.clientWidth/width;
+ // The page polygon remains in original pixels; only viewport scroll changes.
+ const stageTop=stage.getBoundingClientRect().top-view.getBoundingClientRect().top+view.scrollTop;
+ view.scrollTop=Math.max(0,stageTop+cy*scale-view.clientHeight/2);
+ $('page-tab').title='已定位当前格，可上下滚动查看原页';
+ $('page-position').textContent='已定位当前格，可上下滚动查看原页';
+}
+function showPage(show){$('page-view').hidden=!show;$('crop-view').hidden=show;$('page-tab').classList.toggle('active',show);$('crop-tab').classList.toggle('active',!show);$('page-position').hidden=!show;if(show){document.querySelector('.inspector').scrollTop=0;requestAnimationFrame(centerPageSelection);}}
+function moveWord(delta){retainDraft();const groups=[...new Set(visible.map(r=>r.book_entry_id))],i=groups.indexOf(word),next=groups[i+delta];if(next){word=next;selected=null;renderWords();}}
+init();
