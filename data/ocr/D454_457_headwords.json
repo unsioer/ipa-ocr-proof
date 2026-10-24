@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 477,
+    "printed_page": 454,
+    "words": [
+      "建筑",
+      "竖（柱子）",
+      "拆（房子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 478,
+    "printed_page": 455,
+    "words": [
+      "垮（房子垮）",
+      "顶",
+      "砌（墙）",
+      "垫（桌脚）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 479,
+    "printed_page": 456,
+    "words": [
+      "填（填平）",
+      "埋（埋东西）",
+      "炸（石头）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 480,
+    "printed_page": 457,
+    "words": [
+      "糊（用泥糊墙）",
+      "抵（石灰）",
+      "春（春墙）",
+      "盖（瓦）"
+    ],
+    "has_dialect_labels": false
+  }
+]

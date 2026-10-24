@@ -1,0 +1,130 @@
+{
+  "pdf_page": 527,
+  "printed_page": 504,
+  "words": [
+    "烫（水烫着）",
+    "照（照镜子）",
+    "照（用灯照）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        87.0,
+        125.0
+      ],
+      [
+        985.0,
+        127.0
+      ],
+      [
+        987.0,
+        1370.0
+      ],
+      [
+        60.0,
+        1372.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1121503401216075,
+        0.024080239922440586,
+        -99.76710958088493
+      ],
+      [
+        -0.0025867785911232433,
+        1.1614635874143264,
+        -144.95789868936308
+      ],
+      [
+        -3.5843131221337568e-06,
+        2.5901364245544684e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8993907120882894,
+        -0.020581264175400665,
+        86.74619492170575
+      ],
+      [
+        0.002397684081660902,
+        0.8581534959143219,
+        124.63533753118642
+      ],
+      [
+        3.1615946425184356e-06,
+        -2.230111597151838e-05,
+        0.9970827002494913
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      503,
+      767,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      562,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6ce1d7ad097d64fc4968e7566784cf2a63224c1b3cbb1075b0021eb98def54f8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB6",
+    "date": "2026-10-24T09:19:38.221069+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0527/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 527,
+    "printed_page": 504,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

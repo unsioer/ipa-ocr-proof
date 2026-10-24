@@ -1,0 +1,131 @@
+{
+  "pdf_page": 470,
+  "printed_page": 447,
+  "words": [
+    "趴（趴在地）",
+    "靠（人靠树）",
+    "挨（两人挨着坐）",
+    "住（住在家里）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        52.0,
+        121.0
+      ],
+      [
+        935.0,
+        123.0
+      ],
+      [
+        948.0,
+        1369.0
+      ],
+      [
+        46.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1374746150801807,
+        0.005495046449662709,
+        -59.813580604578576
+      ],
+      [
+        -0.0026120166792115334,
+        1.1532053638718665,
+        -139.40202416117685
+      ],
+      [
+        3.5007669710408034e-06,
+        1.7343614410292537e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8789694144082129,
+        -0.004968580405018221,
+        51.88167775199777
+      ],
+      [
+        0.001615521004548084,
+        0.865324903713851,
+        120.72467323061025
+      ],
+      [
+        -3.1050860678899586e-06,
+        -1.4990467627461704e-05,
+        0.9977245721538035
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      509,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      230,
+      277,
+      324,
+      370,
+      416,
+      463,
+      509,
+      555,
+      601,
+      648,
+      694,
+      741,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1020,
+      1066,
+      1113,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "86f260f6c86db3ff369a6bb819f1a93cfee557fc6c79787eade2c7c56064f37f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC3",
+    "date": "2026-10-24T08:57:46.635755+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0470/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 470,
+    "printed_page": 447,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 80,
+    "human_verified": 0
+  }
+}

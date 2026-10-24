@@ -1,0 +1,131 @@
+{
+  "pdf_page": 408,
+  "printed_page": 385,
+  "words": [
+    "泡（泡茶）",
+    "泡（泡衣服）",
+    "斟（斟酒）",
+    "咬（被人咬）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        39.0,
+        129.0
+      ],
+      [
+        929.0,
+        128.0
+      ],
+      [
+        954.0,
+        1374.0
+      ],
+      [
+        42.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1299893486679273,
+        -0.002731642261082813,
+        -43.71720274636949
+      ],
+      [
+        0.0013013645440159325,
+        1.158214444174226,
+        -149.4604165156918
+      ],
+      [
+        4.474142525564318e-06,
+        1.987088673730956e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8848084618728612,
+        0.0014195398319769704,
+        38.89351593394711
+      ],
+      [
+        -0.0015011708921318007,
+        0.8611872860166941,
+        128.64778347382506
+      ],
+      [
+        -3.928929569473625e-06,
+        -1.7118906243577723e-05,
+        0.9972696393319769
+      ]
+    ],
+    "xs": [
+      1,
+      242,
+      506,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3b88669fddc67691a4e06af37714a65eed5f4a7d3d7b91e24ae3eb93eed79211",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB1",
+    "date": "2026-10-24T08:37:35.239974+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0408/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 408,
+    "printed_page": 385,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 48,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

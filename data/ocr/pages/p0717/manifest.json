@@ -1,0 +1,130 @@
+{
+  "pdf_page": 717,
+  "printed_page": 694,
+  "words": [
+    "早（早去）",
+    "晚（睡得晚）",
+    "晚（晚起床）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        108.0,
+        109.0
+      ],
+      [
+        1017.0,
+        143.0
+      ],
+      [
+        966.0,
+        1385.0
+      ],
+      [
+        27.0,
+        1353.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0963789469369292,
+        0.07138801824910875,
+        -126.19022025834123
+      ],
+      [
+        -0.04344782447285463,
+        1.1615903660536722,
+        -121.92098485678197
+      ],
+      [
+        -3.6550555276254014e-06,
+        2.624393390776669e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9101394989253202,
+        -0.05836862128388031,
+        107.73434404353927
+      ],
+      [
+        0.0342973094013494,
+        0.856324277245471,
+        108.73188426616461
+      ],
+      [
+        2.4265140853139656e-06,
+        -2.268665828750974e-05,
+        0.9975402226253633
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      502,
+      764,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "79860d2fc6c8c48a2cb245e1e49f3de9f74a6d32e339ba860d64ccf0c4ca776f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB15",
+    "date": "2026-10-24T10:30:34.613089+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0717/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 717,
+    "printed_page": 694,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 39,
+    "human_verified": 0
+  }
+}

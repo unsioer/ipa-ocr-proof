@@ -1,0 +1,131 @@
+{
+  "pdf_page": 814,
+  "printed_page": 791,
+  "words": [
+    "多少",
+    "刚才",
+    "刚刚",
+    "先（去）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        64.0,
+        124.0
+      ],
+      [
+        880.0,
+        127.0
+      ],
+      [
+        912.0,
+        1370.0
+      ],
+      [
+        81.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.230693128219101,
+        -0.016886023551028816,
+        -76.67049328569487
+      ],
+      [
+        -0.004235980012360745,
+        1.1521865633621968,
+        -142.60003113612132
+      ],
+      [
+        3.7856741943854836e-06,
+        1.471449921074449e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8123919542979305,
+        0.011090464473962966,
+        63.867992456653184
+      ],
+      [
+        0.0026013653665511666,
+        0.8663727941332914,
+        123.74423538476557
+      ],
+      [
+        -3.113729045745042e-06,
+        -1.2790226680647646e-05,
+        0.9979373821352062
+      ]
+    ],
+    "xs": [
+      1,
+      267,
+      513,
+      755,
+      988
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "42786761a161d658110379aa52d63de294d26fde27311fbca03ab90977f98393",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB19",
+    "date": "2026-10-24T11:15:14.022789+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0814/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 814,
+    "printed_page": 791,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 85,
+    "human_verified": 0
+  }
+}

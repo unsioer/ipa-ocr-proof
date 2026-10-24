@@ -1,0 +1,64 @@
+{
+  "reviewer": "agent:Codex-LA6",
+  "review_date": "2026-10-24",
+  "scope": "Actual source, overlay, headers and all 16 seven-row sheets inspected; TSV saved before second inspection of all sheets; grapheme/diacritic, tones, multi-readings and blanks checked, unresolved encodings retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩɤɬᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 542,
+      "row": 23,
+      "column": 1,
+      "new": "tsᴇ²¹",
+      "reason": "Second image inspection: serif small-capital E shape is distinct from the epsilon-shaped vowel; retain temporary capital encoding with open legacy issue."
+    },
+    {
+      "page": 542,
+      "row": 23,
+      "column": 2,
+      "new": "tsᴇ¹³",
+      "reason": "Second image inspection: serif small-capital E shape is distinct from the epsilon-shaped vowel; retain temporary capital encoding with open legacy issue."
+    },
+    {
+      "page": 543,
+      "row": 28,
+      "column": 2,
+      "new": "çᴇ²¹",
+      "reason": "Second image inspection: serif small-capital E shape is distinct from the epsilon-shaped vowel; retain temporary capital encoding with open legacy issue."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 541,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "n后的下垂小形与成音节标记精确编码待核，暂保留n̩i。"
+    },
+    {
+      "page": 543,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "n下形与后舌尖元音精确编码待核。"
+    },
+    {
+      "page": 543,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "送气后旧式p状/开口元音暂记ɒ，精确字形待符号册。"
+    },
+    {
+      "page": 543,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调213，按图保留。"
+    }
+  ],
+  "tone_needs_review": []
+}

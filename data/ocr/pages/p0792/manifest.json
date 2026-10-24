@@ -1,0 +1,131 @@
+{
+  "pdf_page": 792,
+  "printed_page": 769,
+  "words": [
+    "个（一个戒指）",
+    "段（路）",
+    "盏（灯）",
+    "双（筷）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        124.0
+      ],
+      [
+        857.0,
+        123.0
+      ],
+      [
+        890.0,
+        1365.0
+      ],
+      [
+        61.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2359505592972362,
+        -0.015960620620464706,
+        -53.63865821143801
+      ],
+      [
+        0.001422664481380936,
+        1.1552035588811524,
+        -143.30926120292506
+      ],
+      [
+        2.968467856095619e-06,
+        1.6816668654467366e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8089738994171454,
+        0.010523384137360542,
+        44.90037289889021
+      ],
+      [
+        -0.0012914872731745655,
+        0.86382934775716,
+        123.72547198805299
+      ],
+      [
+        -2.379694503295688e-06,
+        -1.4557970242785924e-05,
+        0.9977860644197822
+      ]
+    ],
+    "xs": [
+      1,
+      272,
+      516,
+      754,
+      986
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      510,
+      557,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "e10e5913723ebce586444264aba3a3b75ed109dc85bb3256198aca0ef965bbbe",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB18",
+    "date": "2026-10-24T11:00:42.305863+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0792/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 792,
+    "printed_page": 769,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

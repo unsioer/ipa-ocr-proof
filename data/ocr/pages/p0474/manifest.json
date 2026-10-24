@@ -1,0 +1,131 @@
+{
+  "pdf_page": 474,
+  "printed_page": 451,
+  "words": [
+    "打鼾",
+    "咬牙",
+    "蜷缩",
+    "翻身"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        66.0,
+        112.0
+      ],
+      [
+        943.0,
+        138.0
+      ],
+      [
+        923.0,
+        1383.0
+      ],
+      [
+        25.0,
+        1355.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1417466377197254,
+        0.03766018676308024,
+        -79.57321900696687
+      ],
+      [
+        -0.03420915575581687,
+        1.1539011383789,
+        -126.97912321855287
+      ],
+      [
+        6.618448646009868e-07,
+        1.9348845573312427e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8749242244522631,
+        -0.02965940097467599,
+        65.85441219588871
+      ],
+      [
+        0.025819762599356196,
+        0.8639087867644084,
+        111.75294190817478
+      ],
+      [
+        -1.0786467041432624e-06,
+        -1.6696007782309998e-05,
+        0.997794124180132
+      ]
+    ],
+    "xs": [
+      0,
+      246,
+      506,
+      748,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      136,
+      183,
+      229,
+      276,
+      322,
+      369,
+      415,
+      461,
+      508,
+      554,
+      600,
+      646,
+      693,
+      739,
+      786,
+      832,
+      879,
+      925,
+      972,
+      1018,
+      1065,
+      1112,
+      1159,
+      1207,
+      1254,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7ca62b00a650d0eb05845dcc2d95f044885f7374441b44741791bc6bd6532504",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA4",
+    "date": "2026-10-24T09:03:50.696108+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0474/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 474,
+    "printed_page": 451,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 6,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 106,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 97,
+    "human_verified": 0
+  }
+}

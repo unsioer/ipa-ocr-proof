@@ -1,0 +1,91 @@
+{
+  "reviewer": "agent:Codex-LA1",
+  "review_date": "2026-10-24T08:38:03.880914+08:00",
+  "scope": "Actual source and overlay each page, all 16 seven-row sheets initial reading saved independently as TSV; then all 16 sheets viewed again for tones, marks, long readings and source blanks.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬʐɴɷωᴇ",
+    "legacy_glyph_message": "旧式字形已对图，Unicode对应仍待符号册/人工核定。",
+    "combining_message": "细下横、下点、成音节与鼻化已目视；附着和确切编码仍需符号册/人工核定。"
+  },
+  "corrections": [
+    {
+      "page": 401,
+      "row": 6,
+      "column": 3,
+      "new": "tɕ‘y³³na³³",
+      "reason": "二读辨元音为y形，初读ɣ形混淆；具体旧式字形仍待符号册。"
+    },
+    {
+      "page": 403,
+      "row": 6,
+      "column": 3,
+      "new": "p‘o²¹ɬy¹³t‘i¹³",
+      "reason": "二读辨ɬ后为y形，初读ɣ形混淆。"
+    },
+    {
+      "page": 401,
+      "row": 24,
+      "column": 2,
+      "new": "ni⁵⁵dze²¹",
+      "reason": "二读末元音为e形，初读ɛ键入不合来源。"
+    },
+    {
+      "page": 401,
+      "row": 25,
+      "column": 2,
+      "new": "n̩i⁵⁵dze²¹",
+      "reason": "二读末元音为e形，初读ɛ键入不合来源。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 403,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "中节原书为12，照录，不改常用21。"
+    },
+    {
+      "page": 404,
+      "row": 15,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "该格没有可见上标调值；不推补。"
+    },
+    {
+      "page": 403,
+      "row": 19,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "顶波浪鼻化可见，旧式元音编码仍待核。"
+    },
+    {
+      "page": 402,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印ω形，暂保ω而不替换为音系元音。"
+    },
+    {
+      "page": 404,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印撇号位于元音后、调值前，保留来源位置，功能待核。"
+    },
+    {
+      "page": 401,
+      "row": 6,
+      "column": 3,
+      "code": "LEGACY_Y_GAMMA_CHECK",
+      "message": "Source y-like vowel after aspirated affricate; candidate y versus gamma-shaped legacy form remains uncertain after crop review."
+    }
+  ],
+  "tone_needs_review": [
+    [
+      404,
+      15,
+      2
+    ]
+  ]
+}

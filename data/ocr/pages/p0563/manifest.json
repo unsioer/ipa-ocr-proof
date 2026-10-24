@@ -1,0 +1,130 @@
+{
+  "pdf_page": 563,
+  "printed_page": 540,
+  "has_dialect_labels": true,
+  "words": [
+    "堆（堆柴）",
+    "钉（钉钉子）",
+    "漆（漆桌子）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        89.0,
+        120.0
+      ],
+      [
+        997.0,
+        129.0
+      ],
+      [
+        984.0,
+        1370.0
+      ],
+      [
+        52.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0996015949230342,
+        0.032705192131955205,
+        -101.78916500398468
+      ],
+      [
+        -0.011463742902725773,
+        1.1565642839638872,
+        -137.76744095732386
+      ],
+      [
+        -3.008414049506493e-06,
+        2.1176093441141328e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9093781914773492,
+        -0.02734113993072213,
+        88.79812790220137
+      ],
+      [
+        0.009316042170678645,
+        0.8621742548367688,
+        119.7278129018445
+      ],
+      [
+        2.5385087480473588e-06,
+        -1.8339736052466917e-05,
+        0.9977317741820378
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      505,
+      770,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "303fe0d0678d53df4bac7d86e071471de9d2d4ca65a44e0d68f16f7c671ff81c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB8",
+    "date": "2026-10-24T09:33:06.463693+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0563/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 563,
+    "printed_page": 540,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 42,
+    "human_verified": 0
+  }
+}

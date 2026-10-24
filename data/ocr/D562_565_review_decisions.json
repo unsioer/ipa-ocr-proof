@@ -1,0 +1,91 @@
+{
+  "reviewer": "agent:Codex-LA7",
+  "review_date": "2026-10-24T09:40:41.407612+08:00",
+  "scope": "Actual four source pages/overlays, four enlarged headers and all 16 seven-row sheets first read; TSV independently saved, then all 16 sheets viewed again for tones, marks, long strings and blanks.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 585,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，待人工或声调原表核查。"
+    },
+    {
+      "page": 586,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，待人工或声调原表核查。"
+    },
+    {
+      "page": 586,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，待人工或声调原表核查。"
+    },
+    {
+      "page": 587,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，待人工或声调原表核查。"
+    },
+    {
+      "page": 585,
+      "row": 7,
+      "column": 1,
+      "code": "SOURCE_READING_CHECK",
+      "message": "长串中h与m下点形保留，不凭音系补元音。"
+    },
+    {
+      "page": 585,
+      "row": 28,
+      "column": 2,
+      "code": "SOURCE_READING_CHECK",
+      "message": "长串和下附标均保留，旧式元音仍需符号册。"
+    },
+    {
+      "page": 588,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印括号ni未见调值，保留括号，不给ni补调。"
+    },
+    {
+      "page": 588,
+      "row": 23,
+      "column": 4,
+      "code": "SOURCE_READING_CHECK",
+      "message": "f后下钩形字符暂编码ɿ̠，精确字形待人工裁决。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      585,
+      9,
+      3
+    ],
+    [
+      586,
+      9,
+      2
+    ],
+    [
+      586,
+      9,
+      4
+    ],
+    [
+      587,
+      9,
+      1
+    ]
+  ]
+}

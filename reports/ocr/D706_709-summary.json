@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "pdf_page": 729,
+      "printed_page": 706,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 20,
+      "unresolved_cells": 54,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 730,
+      "printed_page": 707,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 10,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 11,
+      "unresolved_cells": 41,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 731,
+      "printed_page": 708,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 7,
+      "unresolved_cells": 53,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 732,
+      "printed_page": 709,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 9,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 29,
+      "unresolved_cells": 72,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 3,
+  "source_blank": 21,
+  "unresolved_cells": 220,
+  "warning_count": 379,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 143,
+    "DIACRITIC_ENCODING_CHECK": 67,
+    "UNRESOLVED_SYLLABLE": 23,
+    "RHYME_NOT_IN_DIALECT": 60,
+    "NO_LOCAL_ANALYSIS": 62,
+    "DIACRITIC_REFERENCE_MISMATCH": 16,
+    "LEGACY_OMEGA_SHAPE": 2,
+    "SOURCE_MISSING_VOWEL": 1,
+    "SOURCE_THREE_DIGIT_TONE": 1,
+    "ONSET_NOT_IN_DIALECT": 2,
+    "SOURCE_SINGLE_DIGIT_TONE": 1,
+    "TONE_LENGTH": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "6cab141235612791ad4f85b2657fa6720084ae0d9cd1b7dfe785dbb298cf2f4f",
+  "decisions_sha256": "0604b151f4fd446c6f46d6856fd09ef6a1917cef71501e4117101246c8962011"
+}

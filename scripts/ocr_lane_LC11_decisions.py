@@ -1,0 +1,6 @@
+# -*- coding:utf-8 -*-
+from pathlib import Path
+import json,datetime,csv
+p=Path('data/ocr/D606_609_review_decisions.json')
+d=dict(reviewer='agent:Codex-LC11',review_date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),scope='Actual four original embedded images, enlarged headings, four overlays and all sixteen seven-row sheets initial reading; independent TSV saved before actual second inspection of all sixteen sheets, checking every tone/diacritic/blank/long sequence.',policies=dict(legacy_glyphs='ᴀɪɒεʅɿʑʂɣʐɴωʏɩᴇ',legacy_glyph_message='旧式字形暂编码，精确Unicode对应待符号册或人工裁决。',combining_message='下横、下点、鼻化等对图，细微附标形状及编码附着保留复核。'),corrections=[dict(page=630,row=6,column=2,new='mi³³dɛ¹³',reason='二读末元音为开口ɛ形，初读dɐ误读；保留原始候选。'),dict(page=631,row=16,column=1,new='mi⁵⁵ʔʅ̠³³',reason='二读末字形为下弯长钩，初读n误读；暂记ʅ并保留字形编码疑点。')],specific_issues=[dict(page=629,row=9,column=1,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录。'),dict(page=629,row=9,column=3,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录。'),dict(page=630,row=9,column=1,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录。'),dict(page=630,row=9,column=2,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录。'),dict(page=631,row=9,column=2,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录。')],tone_needs_review=[])
+p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

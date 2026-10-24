@@ -58,6 +58,21 @@ class ProofServerTest(unittest.TestCase):
         original = json.loads((self.root/'data/proof/corpus.jsonl').read_text(encoding='utf-8'))
         self.assertEqual(original, self.record)
 
+    def test_frozen_ocr_survives_manual_edit(self):
+        folder = self.root/'data/ocr/snapshots'
+        sid = 'a' * 64
+        (folder/sid).mkdir(parents=True)
+        (folder/'current.json').write_text(json.dumps({'snapshot_id': sid}), encoding='utf-8')
+        raw = 'record_id,OCR\r\nr1,m̩³³\r\n'.encode('utf-8-sig')
+        (folder/sid/'ocr.csv').write_bytes(raw)
+        before = urlopen(self.url+'/api/ocr-export?format=csv').read()
+        self.post(value='changed manually').close()
+        self.assertEqual(urlopen(self.url+'/api/ocr-export?format=csv').read(), before)
+        self.assertEqual((folder/sid/'ocr.csv').read_bytes(), raw)
+        current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertEqual(current['current_value'], 'changed manually')
+        self.assertEqual(current['base_value'], self.record['base_value'])
+
     def test_export_unicode_bom_and_provenance(self):
         self.post().close()
         raw = urlopen(self.url+'/api/export?format=csv').read()

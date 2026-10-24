@@ -1,0 +1,131 @@
+{
+  "pdf_page": 658,
+  "printed_page": 635,
+  "words": [
+    "长（猪长得快）",
+    "长（树长高了）",
+    "病（生病）",
+    "发病"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        123.0
+      ],
+      [
+        877.0,
+        132.0
+      ],
+      [
+        870.0,
+        1378.0
+      ],
+      [
+        25.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.206707880086307,
+        0.01848987880777405,
+        -55.36940181715371
+      ],
+      [
+        -0.012384609030105177,
+        1.146264369119731,
+        -140.44559460440226
+      ],
+      [
+        5.483486568219669e-06,
+        1.1753149502193878e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8283596134486252,
+        -0.013812290575384283,
+        43.92590092343042
+      ],
+      [
+        0.008381250959849321,
+        0.8710048534596676,
+        122.79285939958956
+      ],
+      [
+        -4.6408049095476886e-06,
+        -1.0161310750001477e-05,
+        0.9983159300779642
+      ]
+    ],
+    "xs": [
+      1,
+      259,
+      528,
+      762,
+      995
+    ],
+    "ys": [
+      2,
+      89,
+      135,
+      182,
+      228,
+      274,
+      320,
+      366,
+      412,
+      459,
+      505,
+      551,
+      597,
+      643,
+      690,
+      736,
+      782,
+      829,
+      875,
+      922,
+      969,
+      1016,
+      1063,
+      1110,
+      1157,
+      1205,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "f6e6b620b55c8e8dbd1a46f2894aca258c445c59c5273fdf759f6b383a7635a8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC12",
+    "date": "2026-10-24T10:05:05.539525+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0658/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 658,
+    "printed_page": 635,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

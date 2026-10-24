@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 529,
+    "printed_page": 506,
+    "words": [
+      "切（菜）",
+      "切（薄片）",
+      "酿（酒）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 530,
+    "printed_page": 507,
+    "words": [
+      "榨（油）",
+      "割（蜜）",
+      "腌（菜）",
+      "腌（腊肉）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 531,
+    "printed_page": 508,
+    "words": [
+      "炖（炖肉）",
+      "剁（剁肉）",
+      "剔（剔骨头）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 532,
+    "printed_page": 509,
+    "words": [
+      "剔（煮熟了剔骨头）",
+      "刮（刮猪毛）",
+      "刮（刮胡子）",
+      "剪（羊毛）"
+    ],
+    "has_dialect_labels": false
+  }
+]

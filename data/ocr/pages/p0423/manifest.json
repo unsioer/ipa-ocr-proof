@@ -1,0 +1,130 @@
+{
+  "pdf_page": 423,
+  "printed_page": 400,
+  "words": [
+    "拘（拘捕人）",
+    "捧（捧水）",
+    "捂（捂住嘴）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        123.0
+      ],
+      [
+        988.0,
+        133.0
+      ],
+      [
+        975.0,
+        1374.0
+      ],
+      [
+        53.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1116669864889417,
+        0.03476745186292601,
+        -106.54975933612253
+      ],
+      [
+        -0.012908810203277159,
+        1.1566293942136319,
+        -141.0778049495752
+      ],
+      [
+        -5.740535664419581e-06,
+        2.308528076897289e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8996886376589325,
+        -0.028875999301645784,
+        91.78784522280155
+      ],
+      [
+        0.010641159020254724,
+        0.861812000816128,
+        122.71635828700641
+      ],
+      [
+        4.919040567664299e-06,
+        -2.0060935712747463e-05,
+        0.9976939698130604
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      500,
+      760,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "7a7dccc6206f408520f052e8a89e430b8d2743db735e63956403b85c5f9ef4f6",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA1",
+    "date": "2026-10-24T08:42:19.777564+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0423/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 423,
+    "printed_page": 400,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

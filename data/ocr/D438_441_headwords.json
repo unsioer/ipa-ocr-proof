@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 461,
+    "printed_page": 438,
+    "words": [
+      "跷（跷拇指）",
+      "跷（跷脚）",
+      "踏（践踏）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 462,
+    "printed_page": 439,
+    "words": [
+      "跪",
+      "踩（踩着脚）",
+      "跳",
+      "站（自动）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 463,
+    "printed_page": 440,
+    "words": [
+      "站（使动）",
+      "跨（沟）",
+      "涉水"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 464,
+    "printed_page": 441,
+    "words": [
+      "骑（自动）",
+      "骑（使动）",
+      "走（走路）",
+      "走（走吧）"
+    ],
+    "has_dialect_labels": false
+  }
+]

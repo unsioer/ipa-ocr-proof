@@ -1,0 +1,130 @@
+{
+  "pdf_page": 427,
+  "printed_page": 404,
+  "words": [
+    "拔（拔衣）",
+    "挤（挤进去）",
+    "拦（拦住他）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        95.0,
+        119.0
+      ],
+      [
+        991.0,
+        127.0
+      ],
+      [
+        985.0,
+        1368.0
+      ],
+      [
+        62.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.113784507295821,
+        0.029521998988563943,
+        -109.32264607274213
+      ],
+      [
+        -0.010358489558593892,
+        1.1601508305625141,
+        -137.07389232887274
+      ],
+      [
+        -3.915025839558207e-06,
+        2.4142294620285505e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8979419972159622,
+        -0.02482163368141483,
+        94.76299721281885
+      ],
+      [
+        0.00840871238519118,
+        0.859272747970658,
+        118.70312282447833
+      ],
+      [
+        3.312460509744466e-06,
+        -2.0841993177932744e-05,
+        0.9975052338191456
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      472,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      234,
+      281,
+      327,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      654,
+      700,
+      746,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "667778398b229fd21e3d26a1d89bd64ec209c695553b04472b0b639ac31799b3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB2",
+    "date": "2026-10-24T08:45:14.101572+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0427/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 427,
+    "printed_page": 404,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

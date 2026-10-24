@@ -1,0 +1,130 @@
+{
+  "pdf_page": 795,
+  "printed_page": 772,
+  "words": [
+    "脚（踢一脚）",
+    "拳（一拳）",
+    "下（打一下）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        80.0,
+        131.0
+      ],
+      [
+        999.0,
+        128.0
+      ],
+      [
+        1001.0,
+        1372.0
+      ],
+      [
+        50.0,
+        1375.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0912425872489182,
+        0.026316139563880653,
+        -90.74682126278181
+      ],
+      [
+        0.0038133273938601104,
+        1.1681492916524672,
+        -153.33262339798196
+      ],
+      [
+        1.8035661889684732e-07,
+        2.8098357553245225e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9164521956792561,
+        -0.022563106172491423,
+        79.7054633357541
+      ],
+      [
+        -0.00300230565220948,
+        0.85298316175823,
+        130.51769621229732
+      ],
+      [
+        -8.092836169339149e-08,
+        -2.3963356460439275e-05,
+        0.9963182916969263
+      ]
+    ],
+    "xs": [
+      0,
+      242,
+      498,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      514,
+      561,
+      607,
+      654,
+      700,
+      747,
+      793,
+      840,
+      887,
+      933,
+      979,
+      1026,
+      1072,
+      1119,
+      1165,
+      1212,
+      1259,
+      1305,
+      1352,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "c4a50f898603f2b806a6cd8305f32a19ab289ffd41128d5e42fa712118d4844c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA15",
+    "date": "2026-10-24T11:01:25+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0795/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 795,
+    "printed_page": 772,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

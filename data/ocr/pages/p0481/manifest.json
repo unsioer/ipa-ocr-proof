@@ -1,0 +1,130 @@
+{
+  "pdf_page": 481,
+  "printed_page": 458,
+  "words": [
+    "盖（草）",
+    "搭（棚子）",
+    "锯（木头）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        107.0,
+        116.0
+      ],
+      [
+        1007.0,
+        135.0
+      ],
+      [
+        988.0,
+        1376.0
+      ],
+      [
+        67.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1062801988264646,
+        0.03551461312444509,
+        -122.49167639686733
+      ],
+      [
+        -0.02427659855090692,
+        1.1499441418850638,
+        -130.79592441372034
+      ],
+      [
+        -5.1395524882827586e-06,
+        1.851711281301727e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.903776173114713,
+        -0.029632248862270272,
+        106.82928114996852
+      ],
+      [
+        0.019566836419827198,
+        0.8671382348805149,
+        115.81492162052663
+      ],
+      [
+        4.282683762002598e-06,
+        -1.6209193018136654e-05,
+        0.9984044967286778
+      ]
+    ],
+    "xs": [
+      4,
+      257,
+      504,
+      767,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      372,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "302a8671e3d7234713f2bf296303af586d12a9b425c95cb977722fedcb4957de",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC4",
+    "date": "2026-10-24T09:01:42.941714+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0481/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 481,
+    "printed_page": 458,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 721,
+      "printed_page": 698,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 81,
+      "diacritic_needs_review": 11,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 722,
+      "printed_page": 699,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 20,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 92,
+      "diacritic_needs_review": 30,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 723,
+      "printed_page": 700,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 15,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 69,
+      "diacritic_needs_review": 16,
+      "unresolved_cells": 60,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 724,
+      "printed_page": 701,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 7,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 105,
+      "diacritic_needs_review": 28,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 44,
+  "unresolved_cells": 271,
+  "warning_count": 567,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 194,
+    "UNRESOLVED_SYLLABLE": 149,
+    "RHYME_NOT_IN_DIALECT": 47,
+    "NO_LOCAL_ANALYSIS": 50,
+    "DIACRITIC_ENCODING_CHECK": 85,
+    "DIACRITIC_REFERENCE_MISMATCH": 31,
+    "SOURCE_THREE_DIGIT_TONE": 5,
+    "SOURCE_SINGLE_TONE": 1,
+    "TONE_LENGTH": 1,
+    "ONSET_NOT_IN_DIALECT": 4
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "650c8d4a5c417057a04c1fdff5556a8d4b2f583487da029bd51b3c277fd4f5af",
+  "decisions_sha256": "df819057f32189106b407b6fc8a41717d9b74bbf0bbe9ec1da0ccbf899a4ca3a"
+}

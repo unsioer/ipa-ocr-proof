@@ -1,0 +1,130 @@
+{
+  "pdf_page": 491,
+  "printed_page": 468,
+  "words": [
+    "犁（犁地）",
+    "耙（地）",
+    "挖（洞）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        119.0
+      ],
+      [
+        991.0,
+        132.0
+      ],
+      [
+        979.0,
+        1373.0
+      ],
+      [
+        56.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1130100560415956,
+        0.03399869946107767,
+        -108.66879050377821
+      ],
+      [
+        -0.016804089711559545,
+        1.159482190097609,
+        -136.39879618872885
+      ],
+      [
+        -3.2838113790368088e-06,
+        2.3227820106880704e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8983150866338109,
+        -0.028219158452971526,
+        93.76975471334866
+      ],
+      [
+        0.013329655462729266,
+        0.8596850192545465,
+        118.7085192647712
+      ],
+      [
+        2.64027846427357e-06,
+        -2.0061275369459592e-05,
+        0.9975505820569008
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      503,
+      767,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "4a427c327309e3934db2008fa817ceb36f47e6a3a1140a9897232a79274de75d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC4",
+    "date": "2026-10-24T09:04:19.470602+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0491/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 491,
+    "printed_page": 468,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 39,
+    "human_verified": 0
+  }
+}

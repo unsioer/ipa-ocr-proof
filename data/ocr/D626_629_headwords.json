@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 649,
+    "printed_page": 626,
+    "words": [
+      "泡（豆子）",
+      "渗透",
+      "膨胀"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 650,
+    "printed_page": 627,
+    "words": [
+      "胀（肚子胀）",
+      "伸长（自动）",
+      "伸（腿伸开，使动）",
+      "缩（布缩短了）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 651,
+    "printed_page": 628,
+    "words": [
+      "漏（桶漏）",
+      "洒（水）",
+      "滴（水往下滴）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 652,
+    "printed_page": 629,
+    "words": [
+      "沸（水开）",
+      "变（蛹变蛾）",
+      "发情（牲畜发情）",
+      "脱（蝉脱壳）"
+    ],
+    "has_dialect_labels": false
+  }
+]

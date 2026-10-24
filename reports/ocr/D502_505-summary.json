@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 525,
+      "printed_page": 502,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 11,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 73,
+      "diacritic_needs_review": 29,
+      "unresolved_cells": 47,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 526,
+      "printed_page": 503,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 5,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 107,
+      "diacritic_needs_review": 27,
+      "unresolved_cells": 71,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 527,
+      "printed_page": 504,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 6,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 78,
+      "diacritic_needs_review": 17,
+      "unresolved_cells": 48,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 528,
+      "printed_page": 505,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 47,
+      "unresolved_cells": 71,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 24,
+  "unresolved_cells": 237,
+  "warning_count": 407,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 116,
+    "DIACRITIC_ENCODING_CHECK": 120,
+    "RHYME_NOT_IN_DIALECT": 38,
+    "NO_LOCAL_ANALYSIS": 44,
+    "UNRESOLVED_SYLLABLE": 50,
+    "DIACRITIC_REFERENCE_MISMATCH": 27,
+    "SOURCE_THREE_DIGIT_TONE": 3,
+    "ONSET_NOT_IN_DIALECT": 7,
+    "SYLLABIC_MARK_CHECK": 1,
+    "LONG_READING_CHECK": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "33f7205cfe1860d32e642c1a3edd584f72e3243a84fc03669fcd2fef730b4dbe",
+  "decisions_sha256": "95d8e0ef2cb3398645b5248ee633196371fb13fa6d002c37684317bf64c65568"
+}

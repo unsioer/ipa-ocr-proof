@@ -1,0 +1,131 @@
+{
+  "pdf_page": 560,
+  "printed_page": 537,
+  "words": [
+    "放（债）",
+    "包（东西）",
+    "捆",
+    "绑"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        54.0,
+        121.0
+      ],
+      [
+        923.0,
+        125.0
+      ],
+      [
+        931.0,
+        1371.0
+      ],
+      [
+        40.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1561243398541812,
+        0.013031997389660661,
+        -64.00758603627473
+      ],
+      [
+        -0.005329830954443252,
+        1.157905774852757,
+        -139.81878788564367
+      ],
+      [
+        3.4379638998992707e-06,
+        2.0453348419738043e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8647494604650403,
+        -0.010683911519361617,
+        53.85671393202362
+      ],
+      [
+        0.003612521398487204,
+        0.8614557894336499,
+        120.67893306990476
+      ],
+      [
+        -3.046865586373198e-06,
+        -1.7582924507373646e-05,
+        0.9973465542967335
+      ]
+    ],
+    "xs": [
+      1,
+      253,
+      513,
+      750,
+      997
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      186,
+      233,
+      279,
+      326,
+      372,
+      419,
+      465,
+      512,
+      558,
+      604,
+      651,
+      697,
+      743,
+      790,
+      836,
+      883,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "cb215f78994180a70fe02f4944a671aac6501cc6b46006237eee228383bde2a3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC8",
+    "date": "2026-10-24T09:32:35.014914+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0560/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 560,
+    "printed_page": 537,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 66,
+    "human_verified": 0
+  }
+}

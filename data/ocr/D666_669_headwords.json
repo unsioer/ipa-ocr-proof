@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 689,
+    "printed_page": 666,
+    "words": [
+      "少",
+      "多多少少",
+      "直（棍子直）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 690,
+    "printed_page": 667,
+    "words": [
+      "直（线直）",
+      "弯（棍子弯）",
+      "弯曲",
+      "弯弯曲曲"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 691,
+    "printed_page": 668,
+    "words": [
+      "弯（路弯）",
+      "蜷曲（蛇蜷曲）",
+      "歪斜"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 692,
+    "printed_page": 669,
+    "words": [
+      "横（横在路上）",
+      "竖（直立）",
+      "平（路平）",
+      "陡（坡陡）"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "pdf_page": 649,
+      "printed_page": 626,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 15,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 69,
+      "diacritic_needs_review": 18,
+      "unresolved_cells": 53,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 650,
+      "printed_page": 627,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 4,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 107,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 85,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 651,
+      "printed_page": 628,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 15,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 652,
+      "printed_page": 629,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 10,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 40,
+      "unresolved_cells": 79,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 31,
+  "unresolved_cells": 273,
+  "warning_count": 495,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 106,
+    "LEGACY_GLYPH_CHECK": 208,
+    "UNRESOLVED_SYLLABLE": 59,
+    "RHYME_NOT_IN_DIALECT": 40,
+    "NO_LOCAL_ANALYSIS": 45,
+    "DIACRITIC_REFERENCE_MISMATCH": 24,
+    "SOURCE_THREE_DIGIT_TONE": 2,
+    "ONSET_NOT_IN_DIALECT": 7,
+    "SOURCE_TONE_ABSENT": 1,
+    "MISSING_TONE": 1,
+    "NO_SYLLABLE": 1,
+    "SOURCE_GLYPH_CHECK": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "6c7ae2b4e7fd84002f5ad905a578570d333b64e1f6188addf10a25eb42f2157d",
+  "decisions_sha256": "e0206ae0c9f891279097edd420339ef979390d742206a62357de2eb95e8ca1ba"
+}

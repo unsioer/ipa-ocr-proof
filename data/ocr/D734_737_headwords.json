@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 757,
+    "printed_page": 734,
+    "words": [
+      "双数",
+      "一些",
+      "一点儿"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 758,
+    "printed_page": 735,
+    "words": [
+      "很多",
+      "几个（人）",
+      "倍（几倍）",
+      "个（一个人）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 759,
+    "printed_page": 736,
+    "words": [
+      "家（一家人）",
+      "代（一代人）",
+      "所（一所房子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 760,
+    "printed_page": 737,
+    "words": [
+      "间（一间房）",
+      "层（一层楼）",
+      "扇（一扇门）",
+      "堵（一堵墙）"
+    ],
+    "has_dialect_labels": false
+  }
+]

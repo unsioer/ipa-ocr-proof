@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 509,
+    "printed_page": 486,
+    "words": [
+      "散（街子散场）",
+      "卖",
+      "贩卖"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 510,
+    "printed_page": 487,
+    "words": [
+      "交换（物资）",
+      "换（相互换工）",
+      "雇（工）",
+      "数（数数目）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 511,
+    "printed_page": 488,
+    "words": [
+      "称（称东西）",
+      "教（书）",
+      "驯"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 512,
+    "printed_page": 489,
+    "words": [
+      "学",
+      "学习（文化）",
+      "写（字）",
+      "擦（窗子）"
+    ],
+    "has_dialect_labels": false
+  }
+]

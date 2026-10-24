@@ -1,0 +1,129 @@
+{
+  "pdf_page": 828,
+  "printed_page": 805,
+  "words": [
+    "在（在他家吃饭）",
+    "向（向东边走）",
+    "用（用粮食来换）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        58.0,
+        124.0
+      ],
+      [
+        842.0,
+        140.0
+      ],
+      [
+        872.0,
+        1377.0
+      ],
+      [
+        71.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2725696502583668,
+        -0.013330705441868484,
+        -72.1560322401936
+      ],
+      [
+        -0.023558485472035037,
+        1.1543657881296938,
+        -141.77496557070398
+      ],
+      [
+        -4.7425609981e-06,
+        1.766450478714181e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7861790178325719,
+        0.008193016732020037,
+        57.88912322239313
+      ],
+      [
+        0.01646666640302987,
+        0.8645728340745497,
+        123.76295309615078
+      ],
+      [
+        3.4376264399927313e-06,
+        -1.5233395084732587e-05,
+        0.998088331420571
+      ]
+    ],
+    "xs": [
+      1,
+      354,
+      681,
+      985
+    ],
+    "ys": [
+      4,
+      96,
+      144,
+      192,
+      239,
+      287,
+      334,
+      381,
+      427,
+      474,
+      521,
+      567,
+      614,
+      660,
+      706,
+      753,
+      799,
+      845,
+      891,
+      937,
+      983,
+      1028,
+      1074,
+      1120,
+      1166,
+      1212,
+      1259,
+      1305,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "04af9ddf8581271ddf6c0fb4a0eb31a4c54e9b4f76d623b0ef40461e5498aa02",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB19",
+    "date": "2026-10-24T11:37:56.319066+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0828/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 828,
+    "printed_page": 805,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 17,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 67,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

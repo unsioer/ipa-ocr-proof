@@ -1,0 +1,83 @@
+{
+  "pages": [
+    {
+      "pdf_page": 821,
+      "printed_page": 798,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 7,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 77,
+      "diacritic_needs_review": 27,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 822,
+      "printed_page": 799,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 15,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 97,
+      "diacritic_needs_review": 29,
+      "unresolved_cells": 81,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 823,
+      "printed_page": 800,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 8,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 76,
+      "diacritic_needs_review": 12,
+      "unresolved_cells": 62,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 824,
+      "printed_page": 801,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 8,
+      "agent_visual_checked": 112,
+      "layout_verified": 84,
+      "tone_verified": 103,
+      "diacritic_needs_review": 18,
+      "unresolved_cells": 94,
+      "human_verified": 0,
+      "layout_needs_review": 28
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 38,
+  "unresolved_cells": 298,
+  "warning_count": 583,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 226,
+    "DIACRITIC_ENCODING_CHECK": 86,
+    "RHYME_NOT_IN_DIALECT": 38,
+    "NO_LOCAL_ANALYSIS": 41,
+    "DIACRITIC_REFERENCE_MISMATCH": 25,
+    "UNRESOLVED_SYLLABLE": 118,
+    "SOURCE_THREE_DIGIT_TONE": 4,
+    "SOURCE_TONE_31": 1,
+    "ONSET_NOT_IN_DIALECT": 3,
+    "SOURCE_TEXT_OVERFLOW": 1,
+    "REFERENCE_EXTENSION": 1,
+    "MISSING_TONE": 10,
+    "SOURCE_OUTER_BORDER_CLIPPED": 28,
+    "SOURCE_UNUSUAL_SYLLABLE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "e787e208d7a1293aa52c3f933c3a4dbe2c8ae97d09186d72bb7173ff4b67ac3a",
+  "decisions_sha256": "8a8f7a3cf3b2e46a0a5d35792712e6f2571cd5416c7f17699fd3a699a7818f29"
+}

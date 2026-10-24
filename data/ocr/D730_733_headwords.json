@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 753,
+    "printed_page": 730,
+    "words": [
+      "三十",
+      "七十",
+      "一个"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 754,
+    "printed_page": 731,
+    "words": [
+      "二个",
+      "三个",
+      "九个",
+      "百"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 755,
+    "printed_page": 732,
+    "words": [
+      "千",
+      "万",
+      "半（一半）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 756,
+    "printed_page": 733,
+    "words": [
+      "半（一个半）",
+      "一天",
+      "整天",
+      "单数"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 425,
+    "printed_page": 402,
+    "words": [
+      "叉（叉腰）",
+      "按（按住）",
+      "搔（搔痒）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 426,
+    "printed_page": 403,
+    "words": [
+      "擦（擦火柴）",
+      "背（背柴，自动）",
+      "扭（扭着脚）",
+      "搭（搭车）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 427,
+    "printed_page": 404,
+    "words": [
+      "拔（拔衣）",
+      "挤（挤进去）",
+      "拦（拦住他）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 428,
+    "printed_page": 405,
+    "words": [
+      "闪（闪着腰）",
+      "阻（阻止）",
+      "压（压豆腐）",
+      "压（压在下面）"
+    ],
+    "has_dialect_labels": false
+  }
+]

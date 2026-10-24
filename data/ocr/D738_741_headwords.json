@@ -1,0 +1,80 @@
+[
+  {
+    "pdf_page": 761,
+    "printed_page": 738,
+    "words": [
+      "块（石头）",
+      "个（一个碗）",
+      "个（一个水杯）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 762,
+    "printed_page": 739,
+    "words": [
+      "棵（树）",
+      "筒（一筒）",
+      "丛（一丛草）",
+      "把（一把秧苗）"
+    ],
+    "has_dialect_labels": false,
+    "manual_quad": [
+      [
+        28,
+        118
+      ],
+      [
+        793,
+        136
+      ],
+      [
+        789,
+        1377
+      ],
+      [
+        0,
+        1358
+      ]
+    ]
+  },
+  {
+    "pdf_page": 763,
+    "printed_page": 740,
+    "words": [
+      "蔸（一蔸草）",
+      "列（队伍）",
+      "行（一行包谷）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 764,
+    "printed_page": 741,
+    "words": [
+      "行（一行树木）",
+      "支（一支笔）",
+      "枝（一枝花）",
+      "枝（树枝）"
+    ],
+    "has_dialect_labels": false,
+    "manual_quad": [
+      [
+        15,
+        116
+      ],
+      [
+        793,
+        137
+      ],
+      [
+        790,
+        1378
+      ],
+      [
+        -14,
+        1354
+      ]
+    ]
+  }
+]

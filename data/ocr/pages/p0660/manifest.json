@@ -1,0 +1,131 @@
+{
+  "pdf_page": 660,
+  "printed_page": 637,
+  "words": [
+    "伤风（感冒）",
+    "发热（发烧）",
+    "发冷",
+    "晕（头）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        124.0
+      ],
+      [
+        872.0,
+        133.0
+      ],
+      [
+        864.0,
+        1376.0
+      ],
+      [
+        23.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2131245896347038,
+        0.020578042312058807,
+        -55.92915919062228
+      ],
+      [
+        -0.012496457280553111,
+        1.1496740698108854,
+        -142.00974053620544
+      ],
+      [
+        4.534387927343405e-06,
+        1.28122883181869e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8239965029418418,
+        -0.015238205110656123,
+        43.92145803154857
+      ],
+      [
+        0.008481544149596383,
+        0.8682805021264326,
+        123.77865445254592
+      ],
+      [
+        -3.844987784140731e-06,
+        -1.1055564201015805e-05,
+        0.9982149552624671
+      ]
+    ],
+    "xs": [
+      1,
+      255,
+      528,
+      762,
+      995
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      182,
+      229,
+      275,
+      321,
+      368,
+      414,
+      460,
+      506,
+      553,
+      599,
+      645,
+      692,
+      738,
+      784,
+      831,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1160,
+      1207,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "f9761fb7b68886969233d1df2dac103288949df3e0d045930ca30bf49e772090",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC12",
+    "date": "2026-10-24T10:05:05.539525+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0660/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 660,
+    "printed_page": 637,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

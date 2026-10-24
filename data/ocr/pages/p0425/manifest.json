@@ -1,0 +1,130 @@
+{
+  "pdf_page": 425,
+  "printed_page": 402,
+  "words": [
+    "叉（叉腰）",
+    "按（按住）",
+    "搔（搔痒）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        118.0
+      ],
+      [
+        995.0,
+        125.0
+      ],
+      [
+        985.0,
+        1369.0
+      ],
+      [
+        62.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.112054391997518,
+        0.031212432814685765,
+        -111.5523430958922
+      ],
+      [
+        -0.009007554315152546,
+        1.1555405392867155,
+        -135.48005086726266
+      ],
+      [
+        -2.9555567808069357e-06,
+        2.22716257167567e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8992819297426027,
+        -0.026155792149246036,
+        96.77341831572943
+      ],
+      [
+        0.007302544292822642,
+        0.8629296185985992,
+        117.72436454903168
+      ],
+      [
+        2.495239272038112e-06,
+        -1.9296150414175692e-05,
+        0.997664106347726
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      761,
+      998
+    ],
+    "ys": [
+      3,
+      94,
+      141,
+      188,
+      235,
+      282,
+      329,
+      375,
+      422,
+      468,
+      515,
+      561,
+      607,
+      654,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "2d85522b08d991ecf2f7efc671d11a94210110748c5c398c36d43bc979bda467",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB2",
+    "date": "2026-10-24T08:45:14.101572+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0425/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 425,
+    "printed_page": 402,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 11,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 73,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

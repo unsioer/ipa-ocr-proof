@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 561,
+    "printed_page": 538,
+    "has_dialect_labels": true,
+    "words": [
+      "装（装进袋里）",
+      "塞（塞住洞口）",
+      "埋（埋于地下）"
+    ]
+  },
+  {
+    "pdf_page": 562,
+    "printed_page": 539,
+    "has_dialect_labels": false,
+    "words": [
+      "藏（收藏）",
+      "躲",
+      "挑选",
+      "堆（堆积泥土）"
+    ]
+  },
+  {
+    "pdf_page": 563,
+    "printed_page": 540,
+    "has_dialect_labels": true,
+    "words": [
+      "堆（堆柴）",
+      "钉（钉钉子）",
+      "漆（漆桌子）"
+    ]
+  },
+  {
+    "pdf_page": 564,
+    "printed_page": 541,
+    "has_dialect_labels": false,
+    "words": [
+      "点（点灯，使动）",
+      "点（包含）",
+      "要（我要这个）",
+      "想要"
+    ]
+  }
+]

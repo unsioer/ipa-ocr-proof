@@ -1,0 +1,131 @@
+{
+  "pdf_page": 498,
+  "printed_page": 475,
+  "words": [
+    "割（谷子）",
+    "割（玉米）",
+    "割（荞子）",
+    "间（苗）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        57.0,
+        128.0
+      ],
+      [
+        939.0,
+        125.0
+      ],
+      [
+        956.0,
+        1371.0
+      ],
+      [
+        54.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1401426494709106,
+        0.002756186904442173,
+        -65.3409229436105
+      ],
+      [
+        0.0039312870591213965,
+        1.1557983953816389,
+        -148.16627797121973
+      ],
+      [
+        4.601406276689502e-06,
+        1.8267455449947057e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8768640954501696,
+        -0.002989574619652435,
+        56.852155148717145
+      ],
+      [
+        -0.0034915920871571395,
+        0.8631933198814926,
+        127.66799752694378
+      ],
+      [
+        -3.9710254497065424e-06,
+        -1.575458926820757e-05,
+        0.997406230679248
+      ]
+    ],
+    "xs": [
+      1,
+      252,
+      509,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "23a38a76b97e3af987d1a003d0f64120a2a9629e5e489a6bd0b8a4989f474b6d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC5",
+    "date": "2026-10-24T09:08:09.357495+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0498/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 498,
+    "printed_page": 475,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 85,
+    "human_verified": 0
+  }
+}

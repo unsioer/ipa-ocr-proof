@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 805,
+    "printed_page": 782,
+    "words": [
+      "你们自己",
+      "他们自己",
+      "各人自己"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 806,
+    "printed_page": 783,
+    "words": [
+      "别人",
+      "人家",
+      "这",
+      "这个"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 807,
+    "printed_page": 784,
+    "words": [
+      "这么（这么大）",
+      "这样（这样做）",
+      "这种"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 808,
+    "printed_page": 785,
+    "words": [
+      "这里",
+      "这些",
+      "那（平行近指）",
+      "那儿（平行近指）"
+    ],
+    "has_dialect_labels": false
+  }
+]

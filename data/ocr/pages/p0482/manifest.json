@@ -1,0 +1,131 @@
+{
+  "pdf_page": 482,
+  "printed_page": 459,
+  "words": [
+    "锯（木板）",
+    "刨（用推刨刨平）",
+    "凿（眼）",
+    "弹（弹墨线）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        43.0,
+        127.0
+      ],
+      [
+        922.0,
+        124.0
+      ],
+      [
+        947.0,
+        1370.0
+      ],
+      [
+        45.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1433794506705133,
+        -0.0018411907418204674,
+        -48.93148515462087
+      ],
+      [
+        0.003955787643904804,
+        1.159045779664066,
+        -147.3689128860243
+      ],
+      [
+        3.7227434781455837e-06,
+        2.1046236512666742e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8744585698064703,
+        0.000610513759582115,
+        42.87852727586788
+      ],
+      [
+        -0.0033893421316099326,
+        0.860473723953024,
+        126.64123172174932
+      ],
+      [
+        -3.1840520415313435e-06,
+        -1.811200629336726e-05,
+        0.99717505292716
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1161,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "882a3ae02ada164d846bf6c3e60705ad30d2913573b55d48b7155d7f23426b2a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC4",
+    "date": "2026-10-24T09:01:42.941714+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0482/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 482,
+    "printed_page": 459,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

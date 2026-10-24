@@ -1,0 +1,50 @@
+{
+  "reviewer": "agent:Codex-LB6",
+  "review_date": "2026-10-24T09:16:32.936856+08:00",
+  "scope": "Actual source and overlays inspected; initial visual TSV preserved before independent second inspection of all 16 seven-row review sheets; Chinese headers enlarged separately. Tones, blanks and visible marks checked; legacy coding left open.",
+  "policies": {
+    "legacy_glyphs": "ɦɣᴀɒɪɿʅʂʐʑɭω",
+    "legacy_glyph_message": "原书旧式字形暂拟Unicode，仍待符号册/人工核对；未凭音系补字。",
+    "combining_message": "下横/下点及叠加附标可见，编码对应仍需人工核；保留原串。"
+  },
+  "corrections": [
+    {
+      "page": 517,
+      "row": 9,
+      "column": 1,
+      "new": "tʂᴀ̠⁵⁵",
+      "reason": "二读可见小型大写元音下短横，初稿漏记，补暂拟U+0320仍待编码核定。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 518,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 520,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 520,
+      "row": 16,
+      "column": 4,
+      "code": "SOURCE_VOWEL_ABSENCE",
+      "message": "原图仅ts送气后21，未见元音；忠实照录不补字，待人工确认。"
+    },
+    {
+      "page": 519,
+      "row": 28,
+      "column": 2,
+      "code": "SYLLABIC_MARK_CHECK",
+      "message": "m下点形暂拟下点，符号册对应未定。"
+    }
+  ],
+  "tone_needs_review": []
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 645,
+    "printed_page": 622,
+    "words": [
+      "断（子孙断绝）",
+      "断（扁担断）",
+      "折断"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 646,
+    "printed_page": 623,
+    "words": [
+      "朽（木头朽）",
+      "腐（木头腐）",
+      "连（树断皮连）",
+      "破（罐子破）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 647,
+    "printed_page": 624,
+    "words": [
+      "破（衣服破）",
+      "破（脚划破）",
+      "破（房子破了）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 648,
+    "printed_page": 625,
+    "words": [
+      "破坏",
+      "坏（东西坏了）",
+      "浸（种）",
+      "泡（饭）"
+    ],
+    "has_dialect_labels": false
+  }
+]

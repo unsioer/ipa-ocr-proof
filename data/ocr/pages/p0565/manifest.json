@@ -1,0 +1,130 @@
+{
+  "pdf_page": 565,
+  "printed_page": 542,
+  "words": [
+    "将要（他将要说话）",
+    "得到",
+    "收（收庄稼）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        102.0,
+        117.0
+      ],
+      [
+        1002.0,
+        138.0
+      ],
+      [
+        970.0,
+        1378.0
+      ],
+      [
+        48.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1059906180137762,
+        0.047970677407826436,
+        -118.42361229412087
+      ],
+      [
+        -0.026875405307135825,
+        1.1518030845915364,
+        -132.01966955588193
+      ],
+      [
+        -5.258303951547114e-06,
+        1.93127343057096e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9036948441502539,
+        -0.03934471488628641,
+        101.82453159778773
+      ],
+      [
+        0.021583099155945567,
+        0.8653466505313842,
+        116.79872742099182
+      ],
+      [
+        4.335073510495472e-06,
+        -1.691909641380741e-05,
+        0.9982797215469383
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      505,
+      771,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "11c232e424553d741ceb58030ff9fd8d2ea3ded9624b20b489ec74fc25983c26",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC8",
+    "date": "2026-10-24T09:35:57.628352+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0565/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 565,
+    "printed_page": 542,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

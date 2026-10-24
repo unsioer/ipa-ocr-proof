@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex-LB17",
+  "review_date": "2026-10-24T10:53:23.957570+08:00",
+  "scope": "实际四页原图、四张overlay与16张七行review初读，保存独立TSV后全部16片再次对图，另放大四页页头；核查调值、附标、空白与格线边缘。",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂʐɣɯɔəεɬᴇʉ",
+    "legacy_glyph_message": "旧式字形及Unicode对应未最终裁定，保留对图候选待符号册或人工。",
+    "combining_message": "已实际对图核查附标，编码及附着仍需人工确认。"
+  },
+  "corrections": [
+    {
+      "page": 777,
+      "row": 19,
+      "column": 3,
+      "new": "dʐo̠²¹",
+      "reason": "二读确认元音下短横，补记初读遗漏。"
+    },
+    {
+      "page": 778,
+      "row": 12,
+      "column": 1,
+      "new": "dʐᴀ̠²¹",
+      "reason": "二读见A形元音下短横，补记初读遗漏。"
+    },
+    {
+      "page": 780,
+      "row": 11,
+      "column": 3,
+      "new": "gʉ²²buɯ²²",
+      "reason": "二读首音节u形带横划，改用ʉ暂记并保留字形疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 778,
+      "row": 24,
+      "column": 3,
+      "code": "SOURCE_SINGLE_TONE",
+      "message": "原印仅单个上标5，保留⁵，不补55；原书调值疑点待人工。"
+    },
+    {
+      "page": 778,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，不改为常见两位调值。"
+    },
+    {
+      "page": 780,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印末调213照录，未按参考音系改动。"
+    },
+    {
+      "page": 779,
+      "row": 21,
+      "column": 1,
+      "code": "SOURCE_ASPIRATION_POSITION",
+      "message": "原印送气撇号在i后，保留次序，不静默移到声母后。"
+    },
+    {
+      "page": 780,
+      "row": 11,
+      "column": 3,
+      "code": "BARRED_U_CHECK",
+      "message": "首元音横划u形暂记ʉ，清晰字形的Unicode对应仍待人工。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      778,
+      24,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "reviewer": "agent:Codex-LC16",
+  "review_date": "2026-10-24",
+  "scope": "Actual source pages and enlarged headers, four overlays and all sixteen seven-row sheets inspected; independent initial TSV then full second visual reading; all cells tones, marks, blanks and boundaries checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇɤʐ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已对图，细微附标形状、编码及附着仍待复核。"
+  },
+  "corrections": [
+    {
+      "page": 735,
+      "row": 21,
+      "column": 1,
+      "new": "bɯ⁵⁵",
+      "reason": "二读见末元音为双竖连形ɯ，初读o误识。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 734,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，三位调值不删。"
+    },
+    {
+      "page": 736,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末音节原印213照录。"
+    }
+  ],
+  "tone_needs_review": []
+}

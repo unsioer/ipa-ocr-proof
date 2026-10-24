@@ -1,0 +1,43 @@
+{
+  "reviewer": "agent:Codex-LA13",
+  "review_date": "2026-10-24T10:44:10.167704+08:00",
+  "scope": "Actual source + overlay + 16 seven-row review sheets initial reading, independent TSV saved then all 16 sheets viewed again; four enlarged page headers checked; tones, marks, blanks and edges checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂɣωᴇ",
+    "legacy_glyph_message": "旧式字形Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+    "combining_message": "已对原图附标核查，附着与编码仍需人工裁定。"
+  },
+  "corrections": [
+    {
+      "page": 754,
+      "row": 28,
+      "column": 1,
+      "new": "ʔṇ²¹mɑ⁵⁵",
+      "reason": "二读鼻音下为点形非平横。"
+    },
+    {
+      "page": 756,
+      "row": 23,
+      "column": 4,
+      "new": "n̥a³⁵t‘i³³",
+      "reason": "二读下圈位于n下，修正附着对象。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 753,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_ASPIRATION_POSITION",
+      "message": "原印送气撇号位于ɑ后，保留不按声母规则移动，待人工。"
+    },
+    {
+      "page": 756,
+      "row": 28,
+      "column": 3,
+      "code": "SOURCE_ONSET_CHECK",
+      "message": "原格首音节见k与卷舌擦音组合，照录kʂ，不照邻格改ts。"
+    }
+  ],
+  "tone_needs_review": []
+}

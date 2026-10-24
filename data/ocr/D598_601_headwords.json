@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 621,
+    "printed_page": 598,
+    "words": [
+      "可以",
+      "能",
+      "过（河）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 622,
+    "printed_page": 599,
+    "words": [
+      "过（吃过）",
+      "经过",
+      "上（山）",
+      "上来"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 623,
+    "printed_page": 600,
+    "words": [
+      "上去",
+      "下（山）",
+      "下来"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 624,
+    "printed_page": 601,
+    "words": [
+      "下去",
+      "出（太阳）",
+      "出来",
+      "出去"
+    ],
+    "has_dialect_labels": false
+  }
+]

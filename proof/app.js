@@ -53,6 +53,9 @@ function updateSelection(){
  ['text_status','diacritic_status','tone_status'].forEach(k=>$(k).value=latest[k]||'unreviewed');
  $('provenance').textContent=isNote(r)?'原书说明 · 仅按来源行定位':isHuman(r)?'人工最新录入 · 尚未人工审定':'视觉 OCR 候选 · 代理核对，待人工审定';
  $('sources').innerHTML=(r.sources||[]).map(s=>`<div class="source"><strong>${esc(s.method||s.source||'来源')}</strong><div class="ipa">${s.provenance==='not_run'?'（未运行）':esc(s.raw)||'（空）'}</div>${s.cell?`<small>${esc(s.cell)}</small>`:''}</div>`).join('')+(r.source_annotations?.length?`<div class="source"><strong>原书符号注记</strong><pre>${esc(JSON.stringify(r.source_annotations,null,2))}</pre></div>`:'')+(r.historical_review?`<div class="source"><strong>历史核查（不等于当前值已审定）</strong><pre>${esc(JSON.stringify(r.historical_review,null,2))}</pre></div>`:'');
+ if(r.context_crop_path)$('sources').innerHTML+=`<div class="source"><a href="${esc(asset(r.context_crop_path))}" target="_blank" rel="noopener">查看完整上下文切片 ↗</a></div>`;
+ if(r.layout_status==='needs_review')$('sources').innerHTML+='<div class="source"><strong>扫描边界待核</strong><p>原书外框超出扫描范围；当前高亮只定位可见图像区域，不能据此确定原边界。</p></div>';
+ if(r.historical_layout_revisions?.length)$('sources').innerHTML+=`<div class="source"><strong>定位修订（非读音修订）</strong><pre>${esc(JSON.stringify(r.historical_layout_revisions,null,2))}</pre></div>`;
  $('issues').innerHTML=(r.issues||[]).map(i=>`<div class="issue"><strong>${esc(i.code)}</strong> ${esc(i.message||i.note||'')}</div>`).join('');
  if(isNote(r))$('issues').innerHTML='<div class="issue">本栏是原书说明。来源行仅用于定位，不代表该行调查点的读音。</div>'+$('issues').innerHTML;
  if(sourceConflict(r))$('issues').innerHTML+='<div class="issue">来源已更新：当前显示最新来源原值。旧修订不再作为当前值或已确认状态，已保留在修订历史；请重新核查并保存。</div>';

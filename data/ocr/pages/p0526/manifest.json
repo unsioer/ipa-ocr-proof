@@ -1,0 +1,131 @@
+{
+  "pdf_page": 526,
+  "printed_page": 503,
+  "words": [
+    "熏（用烟熏肉）",
+    "熏（烟子熏眼）",
+    "烫（火烫着）",
+    "烫（用火烫）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        58.0,
+        126.0
+      ],
+      [
+        932.0,
+        124.0
+      ],
+      [
+        951.0,
+        1371.0
+      ],
+      [
+        54.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1518952379918515,
+        0.003712796899248511,
+        -67.27773621283269
+      ],
+      [
+        0.0026552221477695553,
+        1.1603320785754077,
+        -146.355844785072
+      ],
+      [
+        5.5019557470805085e-06,
+        2.120118083855527e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8678671323845005,
+        -0.003833572005514381,
+        57.827070330940515
+      ],
+      [
+        -0.0025813425825865414,
+        0.8595351437572089,
+        125.62432520169838
+      ],
+      [
+        -4.720239045825503e-06,
+        -1.8202067876362598e-05,
+        0.9970184539817332
+      ]
+    ],
+    "xs": [
+      1,
+      253,
+      511,
+      750,
+      998
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      185,
+      232,
+      279,
+      325,
+      372,
+      419,
+      465,
+      512,
+      558,
+      605,
+      651,
+      697,
+      744,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1163,
+      1209,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "a8f3aa2c87668812378f672a75bb217ae06da24efd8b1df7000bf6aba5264945",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB6",
+    "date": "2026-10-24T09:19:38.221069+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0526/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 526,
+    "printed_page": 503,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 27,
+    "unresolved_cells": 71,
+    "human_verified": 0
+  }
+}

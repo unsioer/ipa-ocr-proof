@@ -1,0 +1,131 @@
+{
+  "pdf_page": 808,
+  "printed_page": 785,
+  "words": [
+    "这里",
+    "这些",
+    "那（平行近指）",
+    "那儿（平行近指）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        56.0,
+        126.0
+      ],
+      [
+        857.0,
+        144.0
+      ],
+      [
+        875.0,
+        1382.0
+      ],
+      [
+        61.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2458624597252366,
+        -0.005019590893332942,
+        -69.13582929205329
+      ],
+      [
+        -0.025785511528737946,
+        1.1474552630288417,
+        -143.13537449602472
+      ],
+      [
+        -3.559695536292352e-06,
+        1.3159590280297698e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8028760099156366,
+        0.002870914109398952,
+        55.918428130407065
+      ],
+      [
+        0.01836851541243102,
+        0.8701310992201486,
+        125.8164632934159
+      ],
+      [
+        2.6162720118079797e-06,
+        -1.1440349175741915e-05,
+        0.9985433594715548
+      ]
+    ],
+    "xs": [
+      1,
+      274,
+      517,
+      756,
+      990
+    ],
+    "ys": [
+      3,
+      94,
+      142,
+      189,
+      237,
+      284,
+      331,
+      378,
+      425,
+      472,
+      519,
+      565,
+      611,
+      658,
+      704,
+      750,
+      797,
+      843,
+      889,
+      935,
+      981,
+      1027,
+      1073,
+      1120,
+      1166,
+      1212,
+      1259,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5f1621facdb1fa110b7acffd4fbd6657db972505e90041a2067c95797b9f71f9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA15",
+    "date": "2026-10-24T11:08:46+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0808/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 808,
+    "printed_page": 785,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 91,
+    "human_verified": 0
+  }
+}

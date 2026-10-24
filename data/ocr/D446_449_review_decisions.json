@@ -1,0 +1,42 @@
+{
+  "reviewer": "agent:Codex-LC3",
+  "review_date": "2026-10-24T08:57:46.635755+08:00",
+  "scope": "实际逐页原嵌图、overlay与全部4张七行review初读；独立TSV落盘后全部16张review二读，逐格检查空白、调值、附标及长串；人工审定0。",
+  "policies": {
+    "legacy_glyphs": "ɬɣεᴀɿɪɑɒʐʂʑʔçɭ",
+    "legacy_glyph_message": "原书旧式/衬线字形暂用候选编码，保留待符号册及人工裁决，不据音系替换。",
+    "combining_message": "可见下附标/鼻化已对图，组合附着与字形编码仍保留人工复核。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 470,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印及二读均为213，忠实照录。"
+    },
+    {
+      "page": 470,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印及二读均为213，忠实照录。"
+    },
+    {
+      "page": 471,
+      "row": 1,
+      "column": 3,
+      "code": "DENSE_EDGE_READING",
+      "message": "两变体长串近右边框；整页与切片已检查，末音节细小字形编码保留待人工。"
+    },
+    {
+      "page": 472,
+      "row": 22,
+      "column": 4,
+      "code": "LOWER_MARK_SHAPE",
+      "message": "末音节u下钩形暂记ų；与齿化/下横的字形对应仍待符号册确认。"
+    }
+  ],
+  "tone_needs_review": []
+}

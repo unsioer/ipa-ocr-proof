@@ -1,0 +1,119 @@
+{
+  "reviewer": "agent:Codex-LA5",
+  "review_date": "2026-10-24",
+  "scope": "Actual source, overlay, headers and all 16 seven-row sheets inspected; TSV saved before second inspection of all sheets; grapheme/diacritic, tones, multi-readings and blanks checked, unresolved encodings retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 529,
+      "row": 3,
+      "column": 2,
+      "new": "χε²¹",
+      "reason": "Second inspection: initial crossing chi-shaped glyph differs from preceding column; retain source difference and issue."
+    },
+    {
+      "page": 532,
+      "row": 25,
+      "column": 4,
+      "new": "nɤ³³ 或 ts‘ε²¹",
+      "reason": "Second reading: legacy gamma-shaped vowel temporarily encoded as ɤ rather than consonant ɣ; underline retained where visible, exact legacy mapping remains open."
+    },
+    {
+      "page": 532,
+      "row": 26,
+      "column": 4,
+      "new": "nɤ̠³³",
+      "reason": "Second reading: legacy gamma-shaped vowel temporarily encoded as ɤ rather than consonant ɣ; underline retained where visible, exact legacy mapping remains open."
+    },
+    {
+      "page": 532,
+      "row": 27,
+      "column": 4,
+      "new": "nɤ³³",
+      "reason": "Second reading: legacy gamma-shaped vowel temporarily encoded as ɤ rather than consonant ɣ; underline retained where visible, exact legacy mapping remains open."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 529,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 529,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 530,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 531,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 531,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 532,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 532,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 532,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "Source 213 retained in full."
+    },
+    {
+      "page": 529,
+      "row": 5,
+      "column": 1,
+      "code": "SOURCE_TONE_12",
+      "message": "Source 12 retained, not changed to 21."
+    },
+    {
+      "page": 529,
+      "row": 3,
+      "column": 2,
+      "code": "SOURCE_CHI_SHAPE",
+      "message": "Crossing chi-shaped initial differs from adjacent gamma; precise source glyph unresolved."
+    }
+  ],
+  "tone_needs_review": [
+    [
+      529,
+      5,
+      1
+    ]
+  ]
+}

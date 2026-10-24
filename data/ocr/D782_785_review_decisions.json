@@ -1,0 +1,70 @@
+{
+  "reviewer": "agent:Codex-LA15",
+  "review_date": "2026-10-24T11:08:46+08:00",
+  "scope": "实际4原图、4overlay、16张七行review初读，TSV落盘后全部16片二读及4页页头放大；逐格调值附标空白与边缘核查。",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂʐɣɯɔəεʊɒɬǫɷ",
+    "legacy_glyph_message": "旧式字形编码仍需符号册裁定，不按音系补写。",
+    "combining_message": "已对图检查附标，细小附标编码及附着保留人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 808,
+      "row": 23,
+      "column": 3,
+      "new": "ɕi²¹n̥ɤ³⁴",
+      "reason": "二读小圈位于n下方，修正初读ŋ及圈位置。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 805,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_UNTONED_SEGMENT",
+      "message": "末dy后未见上标调值，原样保留，不据邻格补调。"
+    },
+    {
+      "page": 805,
+      "row": 11,
+      "column": 1,
+      "code": "SMALL_PRINT_LONG_READING",
+      "message": "本行字号显著小于邻行；长串和或均保留，附标及衬线元音仍需人工。"
+    },
+    {
+      "page": 805,
+      "row": 11,
+      "column": 2,
+      "code": "SMALL_PRINT_LONG_READING",
+      "message": "小字号长串调值已逐项二读；舌尖元音编码未定。"
+    },
+    {
+      "page": 805,
+      "row": 11,
+      "column": 3,
+      "code": "SMALL_PRINT_LONG_READING",
+      "message": "小字号多读长串保留，细微附标仍需人工。"
+    },
+    {
+      "page": 807,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_ASPIRATION_ABSENCE",
+      "message": "本格首音节未见邻格送气撇号，保留无送气初读，待人工。"
+    },
+    {
+      "page": 807,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_CONSONANT_TONE",
+      "message": "原图dz后直接33，未补元音。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      805,
+      6,
+      2
+    ]
+  ]
+}

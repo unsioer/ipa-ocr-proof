@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 693,
+    "printed_page": 670,
+    "has_dialect_labels": true,
+    "words": [
+      "崎岖",
+      "滑（路滑）",
+      "滑（鱼很滑）"
+    ]
+  },
+  {
+    "pdf_page": 694,
+    "printed_page": 671,
+    "has_dialect_labels": false,
+    "words": [
+      "光滑（石板光滑）",
+      "正（帽子戴正）",
+      "反（衣服穿反）",
+      "倒（字倒了）"
+    ]
+  },
+  {
+    "pdf_page": 695,
+    "printed_page": 672,
+    "has_dialect_labels": true,
+    "words": [
+      "歪（帽子戴歪）",
+      "歪（嘴歪）",
+      "歪（线画歪）"
+    ]
+  },
+  {
+    "pdf_page": 696,
+    "printed_page": 673,
+    "has_dialect_labels": false,
+    "words": [
+      "斜（线画斜）",
+      "侧（侧身睡）",
+      "轻",
+      "重"
+    ]
+  }
+]

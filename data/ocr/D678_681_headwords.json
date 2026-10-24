@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 701,
+    "printed_page": 678,
+    "has_dialect_labels": true,
+    "words": [
+      "黄",
+      "蓝",
+      "白"
+    ]
+  },
+  {
+    "pdf_page": 702,
+    "printed_page": 679,
+    "has_dialect_labels": false,
+    "words": [
+      "黑（色）",
+      "黑（天黑）",
+      "绿",
+      "紫"
+    ]
+  },
+  {
+    "pdf_page": 703,
+    "printed_page": 680,
+    "has_dialect_labels": true,
+    "words": [
+      "灰（色）",
+      "花（花布）",
+      "花花绿绿"
+    ]
+  },
+  {
+    "pdf_page": 704,
+    "printed_page": 681,
+    "has_dialect_labels": false,
+    "words": [
+      "稠（粥稠）",
+      "蜜（菜种的蜜）",
+      "密（筛子眼密）",
+      "焦（糊）"
+    ]
+  }
+]

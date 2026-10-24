@@ -1,0 +1,131 @@
+{
+  "pdf_page": 670,
+  "printed_page": 647,
+  "words": [
+    "守（狗守住门）",
+    "摇（狗摇尾巴）",
+    "嘶（马嘶）",
+    "嗥（狼嗥）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        34.0,
+        128.0
+      ],
+      [
+        861.0,
+        125.0
+      ],
+      [
+        865.0,
+        1372.0
+      ],
+      [
+        28.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2175884884847106,
+        0.005896312292904166,
+        -42.152736581971894
+      ],
+      [
+        0.004151786564901913,
+        1.1445091630579236,
+        -146.63833361462088
+      ],
+      [
+        7.796260594619546e-06,
+        9.786772759812051e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8210935847010514,
+        -0.004520427063120319,
+        33.94847369328805
+      ],
+      [
+        -0.0037939930895207917,
+        0.8726636660890346,
+        127.80601861002557
+      ],
+      [
+        -6.364328610680277e-06,
+        -8.505318568374827e-06,
+        0.998484520390825
+      ]
+    ],
+    "xs": [
+      1,
+      255,
+      529,
+      764,
+      995
+    ],
+    "ys": [
+      2,
+      89,
+      135,
+      182,
+      228,
+      274,
+      320,
+      366,
+      412,
+      458,
+      504,
+      551,
+      596,
+      643,
+      689,
+      735,
+      782,
+      828,
+      875,
+      921,
+      968,
+      1015,
+      1062,
+      1110,
+      1157,
+      1205,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d3b7e23927d9d46c19a0fded7b8fe8142a973d4b5a7d5cd233b8fa3663ee4809",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA11",
+    "date": "2026-10-24T10:08:07.350794+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0670/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 670,
+    "printed_page": 647,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 27,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

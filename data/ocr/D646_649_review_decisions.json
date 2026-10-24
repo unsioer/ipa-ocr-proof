@@ -1,0 +1,75 @@
+{
+  "reviewer": "agent:Codex-LA11",
+  "review_date": "2026-10-24T10:08:07.350794+08:00",
+  "scope": "实际检查4页原图、页头放大、整页overlay；全部16张七行review初读独立TSV落盘后再逐格二读，核查28行/全部列、调值、附标、原书空白及长串。",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɿʅɷʑʐʂɕʔɤɒ",
+    "legacy_glyph_message": "原印旧式字形对图暂录，Unicode对应待符号册核定。",
+    "combining_message": "可见附标已二读，细形与Unicode对应仍待人工/符号册核定。"
+  },
+  "corrections": [
+    {
+      "page": 669,
+      "row": 8,
+      "column": 1,
+      "new": "tɬɪ³³",
+      "reason": "二读见侧擦音ɬ的横画，初读普通l误识。"
+    },
+    {
+      "page": 669,
+      "row": 21,
+      "column": 1,
+      "new": "lʌ̤³³",
+      "reason": "二读见元音下双点形，不是波浪附标；编码暂记下双点待符号册。"
+    },
+    {
+      "page": 671,
+      "row": 1,
+      "column": 3,
+      "new": "dʑ̠o⁵⁵",
+      "reason": "二读补记辅音下横/折尾形，Unicode附着仍待符号册。"
+    },
+    {
+      "page": 672,
+      "row": 2,
+      "column": 1,
+      "new": "tʂo̠⁵⁵",
+      "reason": "二读见元音下短横，补记并保留编码疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 669,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_SINGLE_TONE",
+      "message": "原图仅印单个上标4，不补成44。"
+    },
+    {
+      "page": 671,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_NO_TONE",
+      "message": "原图vu下有附标但未见调值，不从邻格补。"
+    },
+    {
+      "page": 670,
+      "row": 23,
+      "column": 4,
+      "code": "FAINT_DIACRITIC",
+      "message": "ə下可见双点/小圈形，暂记下双点，需清晰符号册裁决。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      669,
+      9,
+      3
+    ],
+    [
+      671,
+      7,
+      2
+    ]
+  ]
+}

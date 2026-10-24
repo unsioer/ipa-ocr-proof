@@ -1,0 +1,131 @@
+{
+  "pdf_page": 804,
+  "printed_page": 781,
+  "words": [
+    "我自己",
+    "你自己",
+    "他自己",
+    "我们自己"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        60.0,
+        122.0
+      ],
+      [
+        874.0,
+        141.0
+      ],
+      [
+        886.0,
+        1381.0
+      ],
+      [
+        58.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2289411278322284,
+        0.00198216310940681,
+        -73.97829156928131
+      ],
+      [
+        -0.02683090601227244,
+        1.1494924996836837,
+        -138.62823060067305
+      ],
+      [
+        -6.431288457741361e-07,
+        1.389525462418421e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8136935336806775,
+        -0.002127208056356832,
+        59.90076639369573
+      ],
+      [
+        0.019024077706754395,
+        0.8684440082040782,
+        121.7982250005147
+      ],
+      [
+        2.5896537940431346e-07,
+        -1.2068618689704793e-05,
+        0.998346106561596
+      ]
+    ],
+    "xs": [
+      1,
+      269,
+      515,
+      755,
+      992
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "adf069fbf412cb41d9e43278f73d05a6dae01508d16b78c7a26902bcfe7e4194",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB18",
+    "date": "2026-10-24T11:04:44.571827+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0804/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 804,
+    "printed_page": 781,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 97,
+    "human_verified": 0
+  }
+}

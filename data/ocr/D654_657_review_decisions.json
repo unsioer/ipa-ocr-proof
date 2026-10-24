@@ -1,0 +1,42 @@
+{
+  "reviewer": "agent:Codex-LB13",
+  "review_date": "2026-10-24T10:12:58.048347+08:00",
+  "scope": "Actual source pages and all 4 overlay images checked; all 16 seven-row review sheets read initially, TSV saved, then all 16 independently re-opened for second multimodal inspection. Headers separately enlarged. Human verification 0.",
+  "policies": {
+    "legacy_glyphs": "ɣɪᴀɑɛʅɿωʑʐʂ",
+    "legacy_glyph_message": "旧式或相近字形按可见候选保留，Unicode映射待符号册裁决。",
+    "combining_message": "附标已实际对图；下横/齿化/鼻化/下点字形编码仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 677,
+      "row": 1,
+      "column": 2,
+      "new": "s̪ɭ̠⁵⁵do²¹",
+      "reason": "二读确认第二符号下另有平横，补下横"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 678,
+      "row": 21,
+      "column": 3,
+      "code": "SOURCE_SINGLE_TONE",
+      "message": "末音节上标原图单5，未补第二数字，待人工核对。"
+    },
+    {
+      "page": 677,
+      "row": 19,
+      "column": 1,
+      "code": "LEGACY_VOWEL_SHAPE",
+      "message": "原图细长下弯舌尖元音暂记ʅ，编码待符号册。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      678,
+      21,
+      3
+    ]
+  ]
+}

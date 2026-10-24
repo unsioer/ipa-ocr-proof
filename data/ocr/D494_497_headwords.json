@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 517,
+    "printed_page": 494,
+    "words": [
+      "熬（熬药）",
+      "煨（煨药）",
+      "炒（炒菜）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 518,
+    "printed_page": 495,
+    "words": [
+      "炸（油炸）",
+      "蒸（蒸饭）",
+      "滗（滗米汤）",
+      "铲（锅巴）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 519,
+    "printed_page": 496,
+    "words": [
+      "翻（粑粑）",
+      "翻（肠子）",
+      "晒（太阳）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 520,
+    "printed_page": 497,
+    "words": [
+      "烤（粑粑）",
+      "炕（粑粑）",
+      "烤（烤火）",
+      "点（点火烧草堆）"
+    ],
+    "has_dialect_labels": false
+  }
+]

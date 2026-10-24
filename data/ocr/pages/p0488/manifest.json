@@ -1,0 +1,131 @@
+{
+  "pdf_page": 488,
+  "printed_page": 465,
+  "words": [
+    "搬（家）",
+    "挪动",
+    "抬（菜）",
+    "抬（两人出力抬）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        122.0
+      ],
+      [
+        932.0,
+        128.0
+      ],
+      [
+        939.0,
+        1374.0
+      ],
+      [
+        40.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1454938390422857,
+        0.01383446665510008,
+        -64.68996607924795
+      ],
+      [
+        -0.007919783741163065,
+        1.1576083901666745,
+        -140.79263549457033
+      ],
+      [
+        3.3176409618411546e-06,
+        2.0271476984451895e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8727483003122126,
+        -0.011390713514376006,
+        54.854329367065716
+      ],
+      [
+        0.005604935769852578,
+        0.8616522627025648,
+        121.67687605058211
+      ],
+      [
+        -3.0090858369509397e-06,
+        -1.7429173714236052e-05,
+        0.9973514430375582
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      509,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "11b3a997e61c3b5da8166025c973d40bfe939701d076909f151fdc780e9db612",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:04:07.144554+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0488/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 488,
+    "printed_page": 465,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

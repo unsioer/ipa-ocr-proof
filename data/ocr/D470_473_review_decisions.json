@@ -1,0 +1,54 @@
+{
+  "reviewer": "agent:Codex-LB5",
+  "review_date": "2026-10-24T09:08:39.160591+08:00",
+  "scope": "Actual source and overlays inspected; initial visual TSV preserved before independent second inspection of all 16 seven-row review sheets; Chinese headers enlarged separately. Tones, blanks and visible marks checked; legacy coding left open.",
+  "policies": {
+    "legacy_glyphs": "ɦɣᴀɒɪɿʅʂʐʑɭω",
+    "legacy_glyph_message": "原书旧式字形暂拟Unicode，仍待符号册/人工核对；未凭音系补字。",
+    "combining_message": "下横/下点及叠加附标可见，编码对应仍需人工核；保留原串。"
+  },
+  "corrections": [
+    {
+      "page": 493,
+      "row": 12,
+      "column": 3,
+      "new": "ndŋɒ¹³",
+      "reason": "二读放大可见nd后另有鼻音样字母，初录省略；组合及旧字形仍需人工复核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 494,
+      "row": 4,
+      "column": 4,
+      "code": "SOURCE_TONE_MISSING",
+      "message": "原印tε后无可见调值；照录不补33。"
+    },
+    {
+      "page": 496,
+      "row": 24,
+      "column": 3,
+      "code": "SOURCE_TONE_MISSING",
+      "message": "原印k‘ᴀ后无可见调值；照录不补。"
+    },
+    {
+      "page": 493,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_PRINT_OR_GLYPH_CHECK",
+      "message": "nd后鼻音样字母及小型D形元音暂录ndŋɒ，字形组合仍待核。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      494,
+      4,
+      4
+    ],
+    [
+      496,
+      24,
+      3
+    ]
+  ]
+}

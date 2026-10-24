@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 577,
+    "printed_page": 554,
+    "words": [
+      "节约",
+      "节省",
+      "浪费"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 578,
+    "printed_page": 555,
+    "words": [
+      "给（给钱和物）",
+      "送（行）",
+      "送（鬼）",
+      "送（祝米）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 579,
+    "printed_page": 556,
+    "words": [
+      "送葬",
+      "赠送",
+      "嫁"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 580,
+    "printed_page": 557,
+    "words": [
+      "做（媒）",
+      "招赘（招姑爷）",
+      "入赘（上门）",
+      "回门"
+    ],
+    "has_dialect_labels": false
+  }
+]

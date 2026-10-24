@@ -1,0 +1,131 @@
+{
+  "pdf_page": 716,
+  "printed_page": 693,
+  "words": [
+    "熟（熟肉）",
+    "快（刀快）",
+    "钝（刀钝）",
+    "早（早起）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        121.0
+      ],
+      [
+        872.0,
+        133.0
+      ],
+      [
+        863.0,
+        1379.0
+      ],
+      [
+        26.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2188410502783074,
+        0.021607174138696828,
+        -61.11883848414107
+      ],
+      [
+        -0.01670211275672561,
+        1.146878409295156,
+        -137.97058611239103
+      ],
+      [
+        4.450775303212411e-06,
+        1.2848310947434396e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8200574871208176,
+        -0.015986660047233637,
+        47.91527224635148
+      ],
+      [
+        0.011485746151952613,
+        0.8703624690888272,
+        120.78641545434434
+      ],
+      [
+        -3.7974640489153496e-06,
+        -1.1111534608110928e-05,
+        0.9982348384656557
+      ]
+    ],
+    "xs": [
+      1,
+      263,
+      534,
+      767,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      276,
+      323,
+      369,
+      416,
+      462,
+      508,
+      554,
+      601,
+      647,
+      693,
+      740,
+      786,
+      832,
+      879,
+      925,
+      972,
+      1019,
+      1065,
+      1112,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "02c0d9a3e9c76080cd734f6db324fd76c221191e743b19044570ed6e2c9833d8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC15",
+    "date": "2026-10-24T10:28:37.058578+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0716/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 716,
+    "printed_page": 693,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

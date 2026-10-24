@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 633,
+    "printed_page": 610,
+    "words": [
+      "冲（被水冲）",
+      "淹（水淹）",
+      "结（结冰）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 634,
+    "printed_page": 611,
+    "words": [
+      "结果",
+      "结束",
+      "凝结（血）",
+      "浮（浮在水上面）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 635,
+    "printed_page": 612,
+    "words": [
+      "沉（沉入水底）",
+      "裂开（墙开裂）",
+      "裂（脚开裂）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 636,
+    "printed_page": 613,
+    "words": [
+      "皱（人老皮肤皱）",
+      "倒塌（房子）",
+      "倒塌（墙）",
+      "陷落（地面陷落）"
+    ],
+    "has_dialect_labels": false
+  }
+]

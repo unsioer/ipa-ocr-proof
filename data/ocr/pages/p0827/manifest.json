@@ -1,0 +1,130 @@
+{
+  "pdf_page": 827,
+  "printed_page": 804,
+  "words": [
+    "被（被他打）",
+    "从（从昆明到北京）",
+    "在（在这里玩）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        84.0,
+        131.0
+      ],
+      [
+        999.0,
+        129.0
+      ],
+      [
+        997.0,
+        1369.0
+      ],
+      [
+        54.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0973528375116122,
+        0.026591748889619012,
+        -95.66115745551548
+      ],
+      [
+        0.0025544591236157715,
+        1.1686650490542039,
+        -153.30969599248445
+      ],
+      [
+        1.8259178867873341e-06,
+        2.4849616658628117e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9111970364146117,
+        -0.02251337935574556,
+        83.7146438286644
+      ],
+      [
+        -0.0022027662724445154,
+        0.8529512669195044,
+        130.55498025660762
+      ],
+      [
+        -1.6090330697182477e-06,
+        -2.115440442938319e-05,
+        0.9966029027221956
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      500,
+      752,
+      998
+    ],
+    "ys": [
+      0,
+      88,
+      135,
+      182,
+      229,
+      276,
+      323,
+      370,
+      416,
+      463,
+      510,
+      556,
+      603,
+      649,
+      696,
+      742,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "eb5b10e7c7b1ae7dad49f78e5bc2c547117a4bc89f5fbb8b66934156269b5147",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB19",
+    "date": "2026-10-24T11:37:56.319066+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0827/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 827,
+    "printed_page": 804,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 15,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 69,
+    "diacritic_needs_review": 12,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "reviewer": "agent:Codex-LA14",
+  "review_date": "2026-10-24T10:53:17.259561+08:00",
+  "scope": "Actual source pages, overlays, all 16 seven-row sheets read initially; independent TSV saved, then all 16 sheets viewed again and all four enlarged headers checked. Every cell tones, marks, blanks and edges inspected.",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂʐɣωεɑɤɬɦɖʈøᴇ",
+    "legacy_glyph_message": "旧式字形及Unicode对应仍待符号册或人工确认；保持来源候选，不凭音系推改。",
+    "combining_message": "附标已目视检查，微小下标形状及编码仍待人工裁定。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 774,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原印32，不改成33或23。"
+    },
+    {
+      "page": 774,
+      "row": 9,
+      "column": 1,
+      "code": "STACKED_MARK_SHAPE",
+      "message": "元音上方鼻化形与下横线并见，上标形状及附着仍需人工确认。"
+    },
+    {
+      "page": 775,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，照录保留。"
+    },
+    {
+      "page": 775,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，照录保留。"
+    },
+    {
+      "page": 776,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，照录保留。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      774,
+      1,
+      2
+    ]
+  ]
+}

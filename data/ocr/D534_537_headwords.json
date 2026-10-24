@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 557,
+    "printed_page": 534,
+    "words": [
+      "盖（被子）",
+      "放（置）",
+      "挂（挂在墙上，自动）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 558,
+    "printed_page": 535,
+    "words": [
+      "挂（挂在墙上，使动）",
+      "吊（吊在树上，自动）",
+      "吊（吊在树上，使动）",
+      "解（解绳结）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 559,
+    "printed_page": 536,
+    "words": [
+      "放（把鸡放走，使动）",
+      "放（鸟放跑了，自动）",
+      "放（牛羊）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 560,
+    "printed_page": 537,
+    "words": [
+      "放（债）",
+      "包（东西）",
+      "捆",
+      "绑"
+    ],
+    "has_dialect_labels": false
+  }
+]

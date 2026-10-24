@@ -1,0 +1,131 @@
+{
+  "pdf_page": 458,
+  "printed_page": 435,
+  "words": [
+    "抱（小孩）",
+    "抱（柴火）",
+    "搂（肩）",
+    "围拢"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        125.0
+      ],
+      [
+        926.0,
+        125.0
+      ],
+      [
+        938.0,
+        1367.0
+      ],
+      [
+        36.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1361848032262822,
+        0.007324317829017128,
+        -50.907671070583554
+      ],
+      [
+        -1.2877640200342966e-16,
+        1.1555513464690794,
+        -144.4439183086349
+      ],
+      [
+        8.954237136697014e-07,
+        1.831161761026338e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8801039144670014,
+        -0.006274061614499323,
+        43.89779054231102
+      ],
+      [
+        -9.828327372257574e-05,
+        0.8634121606183915,
+        124.70963222247448
+      ],
+      [
+        -7.862661897813908e-07,
+        -1.5804855381744643e-05,
+        0.9976770577797961
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      506,
+      749,
+      997
+    ],
+    "ys": [
+      3,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1068,
+      1115,
+      1161,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "cab4b5c052321012b356873e189339dd13b45b11bbde329557134209d09accfe",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC3",
+    "date": "2026-10-24T08:54:37.455759+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0458/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 458,
+    "printed_page": 435,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 6,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 106,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

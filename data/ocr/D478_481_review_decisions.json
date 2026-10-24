@@ -1,0 +1,49 @@
+{
+  "reviewer": "agent:Codex-LA5",
+  "review_date": "2026-10-24",
+  "scope": "Actual source, overlay, headers and all 16 seven-row sheets inspected; TSV saved before second inspection of all sheets; grapheme/diacritic, tones, multi-readings and blanks checked, unresolved encodings retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 504,
+      "row": 9,
+      "column": 4,
+      "new": "næ̠³³",
+      "reason": "Second image inspection confirms no initial whitespace; preserves vowel underline."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 503,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图上标213清楚，照录三位调值不截短。"
+    },
+    {
+      "page": 504,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "原图h后元音上方见鼻化形，未见数字调值；保留原貌待核。"
+    },
+    {
+      "page": 503,
+      "row": 4,
+      "column": 1,
+      "code": "LEGACY_CONSONANT_SHAPE",
+      "message": "原图dz后类z旧式符号暂录z，精确符号待符号册。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      504,
+      9,
+      3
+    ]
+  ]
+}

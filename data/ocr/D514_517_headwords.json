@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 537,
+    "printed_page": 514,
+    "words": [
+      "磨（磨刀）",
+      "磨（面）",
+      "磨（墨）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 538,
+    "printed_page": 515,
+    "words": [
+      "簸（米）",
+      "筛（米）",
+      "舂（米）",
+      "碾（米）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 539,
+    "printed_page": 516,
+    "words": [
+      "舀（水）",
+      "端（水）",
+      "穿（穿衣，自动）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 540,
+    "printed_page": 517,
+    "words": [
+      "穿（穿衣，使动）",
+      "穿（穿鞋，自动）",
+      "穿（穿鞋，使动）",
+      "穿（针）"
+    ],
+    "has_dialect_labels": false
+  }
+]

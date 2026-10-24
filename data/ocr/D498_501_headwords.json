@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 521,
+    "printed_page": 498,
+    "words": [
+      "烧（烧火）",
+      "燃（燃着）",
+      "冒（烟）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 522,
+    "printed_page": 499,
+    "words": [
+      "捂（火）",
+      "烙（饼）",
+      "烧（废纸）",
+      "烧（野火烧山，自动）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 523,
+    "printed_page": 500,
+    "words": [
+      "烧（野火烧山，使动）",
+      "烧（火焰烧着）",
+      "吹（吹火）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 524,
+    "printed_page": 501,
+    "words": [
+      "熄（灯）",
+      "灭（火）",
+      "灌（灌小孩药）",
+      "噎（食物塞在嗓子里）"
+    ],
+    "has_dialect_labels": false
+  }
+]

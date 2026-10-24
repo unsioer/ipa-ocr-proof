@@ -1,0 +1,131 @@
+{
+  "pdf_page": 612,
+  "printed_page": 589,
+  "words": [
+    "恨",
+    "发怒",
+    "憎恶（讨厌）",
+    "怕"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        50.0,
+        118.0
+      ],
+      [
+        904.0,
+        126.0
+      ],
+      [
+        908.0,
+        1371.0
+      ],
+      [
+        35.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1748856202732731,
+        0.014189439858372862,
+        -60.41863491695165
+      ],
+      [
+        -0.010809459503927966,
+        1.1539098020443366,
+        -135.62088366603535
+      ],
+      [
+        2.4397584932404235e-06,
+        1.7974316348338886e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8509396651471496,
+        -0.01124096677762583,
+        49.888103117236575
+      ],
+      [
+        0.007711035913199461,
+        0.8646900825523535,
+        117.73592335667836
+      ],
+      [
+        -2.2146878741551705e-06,
+        -1.5514787842899325e-05,
+        0.9977620623447315
+      ]
+    ],
+    "xs": [
+      1,
+      256,
+      518,
+      753,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      230,
+      276,
+      322,
+      369,
+      415,
+      461,
+      507,
+      554,
+      600,
+      646,
+      692,
+      739,
+      785,
+      832,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "9651d950da6105edc64e53c3243c3943fa3fdcbf4d097febc52405fbf3b0a9bf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB10",
+    "date": "2026-10-24T09:50:08.686635+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0612/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 612,
+    "printed_page": 589,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 16,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 96,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 70,
+    "human_verified": 0
+  }
+}

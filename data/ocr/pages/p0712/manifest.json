@@ -1,0 +1,131 @@
+{
+  "pdf_page": 712,
+  "printed_page": 689,
+  "words": [
+    "老（菜老）",
+    "年轻",
+    "嫩（菜）",
+    "好（好人）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        43.0,
+        117.0
+      ],
+      [
+        859.0,
+        131.0
+      ],
+      [
+        851.0,
+        1375.0
+      ],
+      [
+        23.0,
+        1357.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.229517463758504,
+        0.01983092683481458,
+        -55.18946938128897
+      ],
+      [
+        -0.019667044354205434,
+        1.1463077280736857,
+        -133.27232127739038
+      ],
+      [
+        3.4946357014933215e-06,
+        1.195847165571325e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8129730409266369,
+        -0.014512183134260028,
+        42.93347841692858
+      ],
+      [
+        0.01359885388234138,
+        0.870912165189654,
+        116.81899941350335
+      ],
+      [
+        -3.003666121875982e-06,
+        -1.0364063648748738e-05,
+        0.9984529864401998
+      ]
+    ],
+    "xs": [
+      1,
+      261,
+      539,
+      772,
+      995
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      183,
+      230,
+      276,
+      322,
+      369,
+      415,
+      462,
+      508,
+      554,
+      600,
+      646,
+      693,
+      739,
+      785,
+      832,
+      878,
+      925,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "e196c7acad7c8a4257bcbae6276e8151342e1ce9342017195326dcc39aa700fa",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0712/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 712,
+    "printed_page": 689,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

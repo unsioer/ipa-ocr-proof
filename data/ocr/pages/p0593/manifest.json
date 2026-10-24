@@ -1,0 +1,130 @@
+{
+  "pdf_page": 593,
+  "printed_page": 570,
+  "has_dialect_labels": true,
+  "words": [
+    "见面",
+    "分别（离开）",
+    "离开"
+  ],
+  "layout": {
+    "quad": [
+      [
+        81.0,
+        120.0
+      ],
+      [
+        989.0,
+        125.0
+      ],
+      [
+        986.0,
+        1366.0
+      ],
+      [
+        54.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0980518998871727,
+        0.023794062036078395,
+        -91.79749133519041
+      ],
+      [
+        -0.006359128478787938,
+        1.1548177317478938,
+        -138.06303840296545
+      ],
+      [
+        -4.545481400134305e-06,
+        2.1149798048939775e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9109210782926297,
+        -0.020249028526883,
+        80.8246273884802
+      ],
+      [
+        0.005497207447729037,
+        0.863631282129328,
+        119.74018872367435
+      ],
+      [
+        4.0243099910168366e-06,
+        -1.8357668788321954e-05,
+        0.9978349060306194
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      506,
+      770,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      560,
+      606,
+      653,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "eaa5f16e92875c6f73cef0af3a8faf37989fae570edb0967f74b0a047f7be488",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB9",
+    "date": "2026-10-24T09:45:29.711905+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0593/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 593,
+    "printed_page": 570,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 12,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 72,
+    "diacritic_needs_review": 15,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

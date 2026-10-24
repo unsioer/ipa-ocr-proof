@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex-LA3",
+  "review_date": "2026-10-24T08:56:34.328361+08:00",
+  "scope": "Actual all four source pages and overlays, all 16 seven-row sheets initial read; TSV saved, then all 16 sheets actually viewed again for each cell tone, marks and blanks.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬʐɴɷṣẓω",
+    "legacy_glyph_message": "旧式IPA字形暂编码，精确Unicode对应仍待符号册或人工裁决，不按音系补字。",
+    "combining_message": "细下横、下点、鼻化、成音节附标已对图，精确编码及附着仍需复核。"
+  },
+  "corrections": [
+    {
+      "page": 462,
+      "row": 24,
+      "column": 2,
+      "new": "dɣ̱³³",
+      "reason": "二读可见元音下横，补初读漏附标。"
+    },
+    {
+      "page": 463,
+      "row": 2,
+      "column": 1,
+      "new": "ɦɣ̱⁵⁵",
+      "reason": "二读可见元音下横，补初读漏附标。"
+    },
+    {
+      "page": 463,
+      "row": 15,
+      "column": 3,
+      "new": "z̪i²¹z̪e̱²¹gə²¹",
+      "reason": "二读中音节e下横可见，保留初稿并补附标。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 464,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原格tsɪ后未见调值；保留无调原串，不从相邻格补33。"
+    },
+    {
+      "page": 462,
+      "row": 2,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "问号形声母暂ʔ，精确原书字形编码待符号册。"
+    },
+    {
+      "page": 463,
+      "row": 7,
+      "column": 3,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "长串首问号形声母暂ʔ，保留字形对应疑点。"
+    },
+    {
+      "page": 464,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印三位调值213照录。"
+    },
+    {
+      "page": 464,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印三位调值213照录。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      464,
+      4,
+      3
+    ]
+  ]
+}

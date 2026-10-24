@@ -1,0 +1,131 @@
+{
+  "pdf_page": 572,
+  "printed_page": 549,
+  "has_dialect_labels": false,
+  "words": [
+    "对（说得对）",
+    "差（差很多钱）",
+    "算了（算了吧）",
+    "完（事做完了）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        122.0
+      ],
+      [
+        912.0,
+        127.0
+      ],
+      [
+        916.0,
+        1373.0
+      ],
+      [
+        38.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1702021461108896,
+        0.014144264457424126,
+        -63.74631400768289
+      ],
+      [
+        -0.006722554460343314,
+        1.1549348562869477,
+        -140.5457570806094
+      ],
+      [
+        4.393358034173249e-06,
+        1.7904747636632955e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8542898960079428,
+        -0.01128199176423569,
+        52.87219589063137
+      ],
+      [
+        0.004506033087541158,
+        0.8639077331865427,
+        121.70580940862314
+      ],
+      [
+        -3.833880763414267e-06,
+        -1.54184841148818e-05,
+        0.9975886017100258
+      ]
+    ],
+    "xs": [
+      1,
+      252,
+      512,
+      750,
+      997
+    ],
+    "ys": [
+      3,
+      91,
+      137,
+      184,
+      231,
+      277,
+      323,
+      370,
+      416,
+      462,
+      509,
+      555,
+      601,
+      648,
+      694,
+      740,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1020,
+      1067,
+      1114,
+      1160,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6f159ba5c0154fd994ce513a595daec7bfe4021efe72ae15fdbcdcddbd5e6024",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB8",
+    "date": "2026-10-24T09:36:18.733715+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0572/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 572,
+    "printed_page": 549,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 66,
+    "human_verified": 0
+  }
+}

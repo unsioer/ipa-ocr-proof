@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 737,
+    "printed_page": 714,
+    "words": [
+      "痒",
+      "痛",
+      "辣疼（针刺）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 738,
+    "printed_page": 715,
+    "words": [
+      "辣疼（水人伤口时）",
+      "厉害（病得厉害）",
+      "嘴甜（会说话）",
+      "口钝（口才差）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 739,
+    "printed_page": 716,
+    "words": [
+      "瞎",
+      "聋",
+      "耳笨（耳有点聋）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 740,
+    "printed_page": 717,
+    "words": [
+      "笨（手脚笨）",
+      "哑",
+      "懒",
+      "瘦（身体）"
+    ],
+    "has_dialect_labels": false
+  }
+]

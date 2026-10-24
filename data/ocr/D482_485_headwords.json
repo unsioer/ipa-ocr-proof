@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 505,
+    "printed_page": 482,
+    "words": [
+      "挤（牛奶）",
+      "圈（牲口）",
+      "下（牲畜下儿）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 506,
+    "printed_page": 483,
+    "words": [
+      "喂（鸡）",
+      "阉（牛）",
+      "阉（阉鸡）",
+      "阉（猪）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 507,
+    "printed_page": 484,
+    "words": [
+      "牵（牛）",
+      "织（布）",
+      "纺（线）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 508,
+    "printed_page": 485,
+    "words": [
+      "量（布）",
+      "量（米）",
+      "买",
+      "赶（街子）"
+    ],
+    "has_dialect_labels": false
+  }
+]

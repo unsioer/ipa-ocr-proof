@@ -1,0 +1,42 @@
+{
+  "reviewer": "agent:Codex-LB14",
+  "review_date": "2026-10-24",
+  "scope": "Actual four source pages, enlarged headers, four overlays and all sixteen seven-row sheets inspected; initial TSV saved before full second visual reading of sixteen sheets; tones, marks, blanks and boundaries checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇǫω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已对图；细微附标形状、编码及附着仍待复核。"
+  },
+  "corrections": [
+    {
+      "page": 698,
+      "row": 1,
+      "column": 4,
+      "new": "tɕ‘u³³ɣǫ³¹lo⁵⁵ɣǫ³³",
+      "reason": "二读中间词组首个元音后调值为31，非初读33。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 699,
+      "row": 15,
+      "column": 1,
+      "code": "SOURCE_TONE_12",
+      "message": "可见原印12照录，不能按邻格改21。"
+    },
+    {
+      "page": 700,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "213为原印，照录并保留鼻化及下横编码疑点。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      699,
+      15,
+      1
+    ]
+  ]
+}

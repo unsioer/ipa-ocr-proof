@@ -1,0 +1,131 @@
+{
+  "pdf_page": 654,
+  "printed_page": 631,
+  "words": [
+    "反刍（牛羊反刍）",
+    "驮（马驮物）",
+    "拱（猪拱土）",
+    "做（不好做人）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        34.0,
+        121.0
+      ],
+      [
+        867.0,
+        120.0
+      ],
+      [
+        880.0,
+        1366.0
+      ],
+      [
+        36.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.208801082633661,
+        -0.0019528288895535753,
+        -40.86294451390849
+      ],
+      [
+        0.00137649681509518,
+        1.1466218469743725,
+        -138.7880443756123
+      ],
+      [
+        7.693726454458548e-06,
+        1.0589458521434625e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8270486545111655,
+        0.001095040684589174,
+        33.94762183471829
+      ],
+      [
+        -0.001760791758377186,
+        0.8710083568994581,
+        120.81359535296802
+      ],
+      [
+        -6.344440281046683e-06,
+        -9.23193181069347e-06,
+        0.9984594657270086
+      ]
+    ],
+    "xs": [
+      2,
+      257,
+      528,
+      762,
+      996
+    ],
+    "ys": [
+      1,
+      88,
+      134,
+      180,
+      226,
+      273,
+      319,
+      365,
+      411,
+      457,
+      503,
+      550,
+      596,
+      642,
+      688,
+      735,
+      781,
+      828,
+      874,
+      921,
+      968,
+      1015,
+      1062,
+      1109,
+      1157,
+      1204,
+      1252,
+      1300,
+      1348,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "91227b4ec625976e80d1c72c598997fd4690c91dfc4004800ca40432e4d5e84f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0654/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 654,
+    "printed_page": 631,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

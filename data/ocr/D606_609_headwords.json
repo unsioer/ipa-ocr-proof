@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 629,
+    "printed_page": 606,
+    "words": [
+      "潲（雨潲进来）",
+      "刮风",
+      "刮（刮泥巴）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 630,
+    "printed_page": 607,
+    "words": [
+      "刮（猪毛）",
+      "打闪",
+      "打雷",
+      "雷劈"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 631,
+    "printed_page": 608,
+    "words": [
+      "地震",
+      "刺（阳光刺眼）",
+      "刺（被刺刺脚）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 632,
+    "printed_page": 609,
+    "words": [
+      "流（水）",
+      "涨（河水涨）",
+      "涨（开水开了）",
+      "溅（水溅在身上）"
+    ],
+    "has_dialect_labels": false
+  }
+]

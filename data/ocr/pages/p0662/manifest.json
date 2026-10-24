@@ -1,0 +1,131 @@
+{
+  "pdf_page": 662,
+  "printed_page": 639,
+  "words": [
+    "抽筋",
+    "抽风（手脚痉挛）",
+    "传染",
+    "呻吟"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        123.0
+      ],
+      [
+        886.0,
+        137.0
+      ],
+      [
+        872.0,
+        1384.0
+      ],
+      [
+        31.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.210212012956173,
+        0.023423458315280758,
+        -69.44274608536904
+      ],
+      [
+        -0.019261847772527114,
+        1.1433282499264303,
+        -139.56997311346194
+      ],
+      [
+        6.39092152519628e-06,
+        9.918071853906797e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8257346761364641,
+        -0.017393255053477105,
+        54.91370730865954
+      ],
+      [
+        0.013251044259757788,
+        0.8733026634748958,
+        122.80701816300227
+      ],
+      [
+        -5.4086303249290855e-06,
+        -8.55031963843771e-06,
+        0.9984310419756282
+      ]
+    ],
+    "xs": [
+      1,
+      259,
+      530,
+      763,
+      996
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      182,
+      228,
+      274,
+      320,
+      366,
+      413,
+      459,
+      505,
+      551,
+      597,
+      643,
+      689,
+      736,
+      782,
+      828,
+      875,
+      922,
+      969,
+      1015,
+      1062,
+      1110,
+      1157,
+      1205,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "35e986115c2a89d0a5d3247675f8d428039b801a66e2103033067c5164dc6846",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0662/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 662,
+    "printed_page": 639,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 80,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "reviewer": "agent:Codex-LB11",
+  "review_date": "2026-10-24T09:57:34.270585+08:00",
+  "scope": "Actual four source pages, heading enlargements, overlays and all 16 seven-row sheets initial read; independent TSV saved before actual all 16 sheet second reading, checking every tone, mark, blank and long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 634,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213调照录。"
+    },
+    {
+      "page": 634,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213调照录。"
+    },
+    {
+      "page": 635,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213调照录。"
+    },
+    {
+      "page": 635,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "go后下附标呈小点或小圈形，暂记ọ，精确字形及附着待核。"
+    },
+    {
+      "page": 636,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音为f样带钩字形，暂记ɦ，非普通f，待符号册确认。"
+    },
+    {
+      "page": 636,
+      "row": 2,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音为f样带钩字形，暂记ɦ，待符号册确认。"
+    },
+    {
+      "page": 636,
+      "row": 3,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音为f样带钩字形，暂记ɦ，待符号册确认。"
+    },
+    {
+      "page": 636,
+      "row": 5,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音为f样带钩字形，暂记ɦ，待符号册确认。"
+    }
+  ],
+  "tone_needs_review": []
+}

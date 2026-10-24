@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 713,
+      "printed_page": 690,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 15,
+      "unresolved_cells": 51,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 714,
+      "printed_page": 691,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 8,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 104,
+      "diacritic_needs_review": 32,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 715,
+      "printed_page": 692,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 83,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 716,
+      "printed_page": 693,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 72,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 14,
+  "unresolved_cells": 251,
+  "warning_count": 548,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 145,
+    "DIACRITIC_ENCODING_CHECK": 103,
+    "UNRESOLVED_SYLLABLE": 119,
+    "RHYME_NOT_IN_DIALECT": 69,
+    "NO_LOCAL_ANALYSIS": 69,
+    "DIACRITIC_REFERENCE_MISMATCH": 38,
+    "SOURCE_THREE_DIGIT_TONE": 2,
+    "SOURCE_SINGLE_TONE": 1,
+    "TONE_LENGTH": 1,
+    "LEGACY_SEQUENCE_CHECK": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "0db769d0ab89cd0b84e8d4e6ee895fca26e813f7d4c631a9ebeb5b9281223e13",
+  "decisions_sha256": "028e3da8e89b95b239926c34da395aaa5beb609d06fcd985fab48f7988c75905"
+}

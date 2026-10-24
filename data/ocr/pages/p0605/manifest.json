@@ -1,0 +1,130 @@
+{
+  "pdf_page": 605,
+  "printed_page": 582,
+  "words": [
+    "疼痛",
+    "心疼（心疼自己的东西）",
+    "喜欢"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        120.0
+      ],
+      [
+        1003.0,
+        136.0
+      ],
+      [
+        979.0,
+        1377.0
+      ],
+      [
+        45.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1017248247690212,
+        0.046052806180055535,
+        -112.39364474420171
+      ],
+      [
+        -0.02051145854476295,
+        1.1614613400972005,
+        -137.38574933282203
+      ],
+      [
+        -3.450003724667132e-06,
+        2.4704333169341538e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9072625670696653,
+        -0.03803141823851068,
+        96.74557176005271
+      ],
+      [
+        0.01634477950231239,
+        0.857790525189053,
+        119.68524341449817
+      ],
+      [
+        2.7262723572368593e-06,
+        -2.132235145835205e-05,
+        0.9973770284541517
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      506,
+      768,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      329,
+      376,
+      422,
+      469,
+      515,
+      562,
+      608,
+      655,
+      701,
+      747,
+      794,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1071,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "aac2a26a9d6672274340712643dbba29ae189bf008b147f112594e6e7796c9a0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC10",
+    "date": "2026-10-24T09:49:20.084707+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0605/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 605,
+    "printed_page": 582,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 40,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 655,
+  "printed_page": 632,
+  "words": [
+    "做（鸟做窝）",
+    "蜇（蜂蜇人）",
+    "抵（牛抵人）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        77.0,
+        122.0
+      ],
+      [
+        991.0,
+        121.0
+      ],
+      [
+        994.0,
+        1361.0
+      ],
+      [
+        56.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0921370488689495,
+        0.01843639712720895,
+        -86.34379321242862
+      ],
+      [
+        0.0012656805109098202,
+        1.1568319869712207,
+        -141.230959809829
+      ],
+      [
+        -3.3905587352910157e-06,
+        2.1107966909551123e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9158930374380448,
+        -0.015998285811713798,
+        76.82222576875338
+      ],
+      [
+        -0.0006213508779976118,
+        0.8622187492968718,
+        121.71833173750531
+      ],
+      [
+        3.1185045924497787e-06,
+        -1.8253927956661513e-05,
+        0.9976912437500437
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      501,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      280,
+      327,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1165,
+      1212,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "57fd6719df213e8115fcc7902d2dde20f9635794e28bd7acb83b3588d6d7cacf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0655/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 655,
+    "printed_page": 632,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

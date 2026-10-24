@@ -1,0 +1,131 @@
+{
+  "pdf_page": 698,
+  "printed_page": 675,
+  "words": [
+    "亮（房子亮）",
+    "亮（玻璃亮）",
+    "响亮（鞭炮）",
+    "洪亮（声音）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        30.0,
+        126.0
+      ],
+      [
+        846.0,
+        125.0
+      ],
+      [
+        845.0,
+        1371.0
+      ],
+      [
+        22.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2314539717988158,
+        0.007944864334185897,
+        -37.94467206007188
+      ],
+      [
+        0.0013959809554215546,
+        1.1391204596239872,
+        -143.57105734128504
+      ],
+      [
+        5.9022820436973965e-06,
+        6.968239000122402e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8119112058000556,
+        -0.005846046543194987,
+        29.968381362507774
+      ],
+      [
+        -0.0015975705760929093,
+        0.8771114690253365,
+        125.8672017225327
+      ],
+      [
+        -4.780996677476591e-06,
+        -6.077417330378483e-06,
+        0.9989460454169261
+      ]
+    ],
+    "xs": [
+      1,
+      253,
+      533,
+      768,
+      994
+    ],
+    "ys": [
+      2,
+      89,
+      135,
+      182,
+      228,
+      274,
+      320,
+      366,
+      412,
+      458,
+      504,
+      550,
+      596,
+      642,
+      688,
+      735,
+      781,
+      828,
+      874,
+      921,
+      968,
+      1015,
+      1062,
+      1110,
+      1157,
+      1205,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0682957790dd7d626805ae0dad3f510cae97df02221a630ce3c6ac7d39e5d499",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB14",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0698/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 698,
+    "printed_page": 675,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

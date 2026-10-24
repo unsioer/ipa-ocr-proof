@@ -1,0 +1,131 @@
+{
+  "pdf_page": 584,
+  "printed_page": 561,
+  "words": [
+    "扫墓（上坟）",
+    "过年",
+    "告诉",
+    "吩咐"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        122.0
+      ],
+      [
+        908.0,
+        126.0
+      ],
+      [
+        924.0,
+        1373.0
+      ],
+      [
+        40.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1704561670425213,
+        0.007545245234762438,
+        -57.102415936682064
+      ],
+      [
+        -0.005405206866244299,
+        1.1621194762425164,
+        -141.51912617200728
+      ],
+      [
+        5.278467546553096e-06,
+        2.251798587293388e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8541220361292216,
+        -0.0064728198820832115,
+        47.85640395415539
+      ],
+      [
+        0.0034142731002900733,
+        0.8581176746845857,
+        121.63502671681155
+      ],
+      [
+        -4.585338001942618e-06,
+        -1.9288915106180112e-05,
+        0.9970084157115702
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      515,
+      753,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      745,
+      791,
+      837,
+      884,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "caa213c895e9a1c9f50782ca5fcfa5b20ce04a97ac490e9b03b8eb32c98e447f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB9",
+    "date": "2026-10-24T09:41:32.950049+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0584/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 584,
+    "printed_page": 561,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 42,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

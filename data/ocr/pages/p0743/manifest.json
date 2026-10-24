@@ -1,0 +1,128 @@
+{
+  "pdf_page": 743,
+  "printed_page": 720,
+  "words": [
+    "唠叨",
+    "饶舌"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        98.0,
+        122.0
+      ],
+      [
+        996.0,
+        134.0
+      ],
+      [
+        982.0,
+        1374.0
+      ],
+      [
+        56.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1130423271939696,
+        0.03763911251380573,
+        -113.67011979169331
+      ],
+      [
+        -0.01555790693427422,
+        1.1642500355815217,
+        -140.5138294613868
+      ],
+      [
+        -2.4044150271006396e-06,
+        2.507045657579714e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8982142265115237,
+        -0.031142773238120234,
+        97.72412839843216
+      ],
+      [
+        0.012226520815388556,
+        0.8559070547112232,
+        121.65656800621149
+      ],
+      [
+        1.8531553246046064e-06,
+        -2.1532860800015465e-05,
+        0.9971849836574711
+      ]
+    ],
+    "xs": [
+      2,
+      252,
+      624,
+      998
+    ],
+    "ys": [
+      0,
+      90,
+      137,
+      184,
+      231,
+      278,
+      325,
+      372,
+      418,
+      465,
+      512,
+      558,
+      605,
+      651,
+      697,
+      744,
+      790,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 56,
+  "source_image_sha256": "76670098589b91f0c9131970d11d8a5fbb1efa60ee16e7089b1a79dd0a7b32d2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC16",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0743/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 743,
+    "printed_page": 720,
+    "words": 2,
+    "cells": 56,
+    "source_blank": 5,
+    "agent_visual_checked": 56,
+    "layout_verified": 56,
+    "tone_verified": 50,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 39,
+    "human_verified": 0
+  }
+}

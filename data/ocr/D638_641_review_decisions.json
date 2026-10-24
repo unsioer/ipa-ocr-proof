@@ -1,0 +1,80 @@
+{
+  "reviewer": "agent:Codex-LB12",
+  "review_date": "2026-10-24",
+  "scope": "Actual four source pages, four enlarged headers, four overlays and all 16 seven-row sheets inspected; independent TSV preserved before second actual inspection of all 16 sheets. Every cell tone/blank/mark checked; encoding doubts retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩɤɬᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 662,
+      "row": 23,
+      "column": 2,
+      "new": "lɪ̠³³si³³tɕ‘i³³",
+      "reason": "Second actual sheet inspection reveals lower mark omitted in initial reading; exact encoding remains open."
+    },
+    {
+      "page": 663,
+      "row": 9,
+      "column": 2,
+      "new": "nᴀ³³du̠³³gᴀ̠⁵⁵",
+      "reason": "Second actual sheet inspection reveals lower mark omitted in initial reading; exact encoding remains open."
+    },
+    {
+      "page": 664,
+      "row": 9,
+      "column": 4,
+      "new": "ɕiə⁵⁵n̠ɪ³³mu̠²¹³",
+      "reason": "Second actual sheet inspection reveals lower mark omitted in initial reading; exact encoding remains open."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 661,
+      "row": 20,
+      "column": 1,
+      "code": "SOURCE_NO_TONE_VISIBLE",
+      "message": "原印xun未见上标调值，照录无调串，不补数字。"
+    },
+    {
+      "page": 662,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_OLD_ONSET_ENCODING",
+      "message": "mi后旧式ɦ形声母带撇号，暂记ɦ‘，不得依词义换字，编码待核。"
+    },
+    {
+      "page": 663,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_LOWER_MARK_ENCODING",
+      "message": "首音节n/ɪ附近下勾形/下附标细小，暂录nɪ，基字与附标关联仍需核。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      661,
+      20,
+      1
+    ]
+  ],
+  "headword_observations": [
+    {
+      "page": 554,
+      "column": 1,
+      "provisional": "蘸（辣子）",
+      "source_reading": "醮（辣子）",
+      "reason": "实际页头额外8倍局部可见左酉右焦，按原印录醮，不以词义纠正。",
+      "evidence": "derived/ocr/p0554/headword-first-LA6.png"
+    }
+  ],
+  "layout_detection_note": "PDF577 at threshold0.35H returned xs[4,260,516];0.18H returned[4,259,514,784]. Lowering actual vertical-line peak threshold to0.05H recovered[4,259,513,783,998], 30 observed horizontal peaks unchanged. Overlay checked actual borders; no equal bins or fabricated edge.",
+  "header_observations": [
+    "554 节约、节省、浪费",
+    "555 给（给钱和物）、送（行）、送（鬼）、送（祝米）",
+    "556 送葬、赠送、嫁",
+    "557 做（媒）、招赘（招姑爷）、入赘（上门）、回门；按原印招姑爷保留"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "reviewer": "agent:Codex-LC1",
+  "review_date": "2026-10-24T08:41:04.450733+08:00",
+  "scope": "Actual four original pages, four overlays and all 16 seven-row sheets first read; initial TSV saved before actual second viewing of all 16 sheets, checking each tone, fine marks, alternatives and blanks.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬʐɴɷ",
+    "legacy_glyph_message": "旧式字形暂编码，对应待符号册或人工裁决，不据音系补写。",
+    "combining_message": "下横、下点等实际二读，编码及附着仍保留人工核查。"
+  },
+  "corrections": [
+    {
+      "page": 418,
+      "row": 6,
+      "column": 4,
+      "new": "lɣ³³ti¹³lo³³t‘ɑ²¹ 或 gɣ⁵⁵gɣ³³lie¹³i³³dɣ⁵⁵",
+      "reason": "二读并单格三倍原图确认第一读第二音节为13，初录33误。"
+    },
+    {
+      "page": 417,
+      "row": 1,
+      "column": 2,
+      "new": "kǫ³³",
+      "reason": "二读可见o底逗钩形；改为显式组合候选以保留附标待核状态，非Unicode最终裁决。"
+    },
+    {
+      "page": 417,
+      "row": 1,
+      "column": 3,
+      "new": "kǫ³³;t‘ɯ̠⁵⁵",
+      "reason": "二读可见o底逗钩形；改为显式组合候选以保留附标待核状态，非Unicode最终裁决。"
+    },
+    {
+      "page": 417,
+      "row": 2,
+      "column": 3,
+      "new": "kǫ³³",
+      "reason": "二读可见o底逗钩形；改为显式组合候选以保留附标待核状态，非Unicode最终裁决。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 417,
+      "row": 20,
+      "column": 1,
+      "code": "SOURCE_UNTONED_SEGMENT",
+      "message": "原印首sa无可见数字，括注内三音节另有调值，照录。"
+    },
+    {
+      "page": 418,
+      "row": 20,
+      "column": 1,
+      "code": "SOURCE_TONE_MISSING",
+      "message": "原书此格k‘u下波形清楚但未见调数字，禁止从邻列补55。"
+    },
+    {
+      "page": 418,
+      "row": 6,
+      "column": 4,
+      "code": "LONG_READING_CHECK",
+      "message": "两长串独立读、或字均保留；二读另用原图三倍单格核13调。"
+    },
+    {
+      "page": 418,
+      "row": 24,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节长串逐节二读，保留原串。"
+    },
+    {
+      "page": 417,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 420,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 420,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 418,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 16,
+      "column": 4,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 17,
+      "column": 4,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 19,
+      "column": 1,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 19,
+      "column": 2,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 19,
+      "column": 3,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 19,
+      "column": 4,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 20,
+      "column": 1,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 20,
+      "column": 2,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 20,
+      "column": 3,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 20,
+      "column": 4,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 28,
+      "column": 1,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 28,
+      "column": 2,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 28,
+      "column": 3,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    },
+    {
+      "page": 418,
+      "row": 28,
+      "column": 4,
+      "code": "SOURCE_UNDER_MARK",
+      "message": "元音下短波/弧形可见，暂以U+0330保存，确切符号待人工或符号册。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      417,
+      20,
+      1
+    ],
+    [
+      418,
+      20,
+      1
+    ]
+  ]
+}

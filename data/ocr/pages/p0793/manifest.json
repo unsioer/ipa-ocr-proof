@@ -1,0 +1,130 @@
+{
+  "pdf_page": 793,
+  "printed_page": 770,
+  "words": [
+    "只（一只鞋）",
+    "庹（一庹）",
+    "拃（张开的大拇指与中指两端的距离）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        75.0,
+        126.0
+      ],
+      [
+        995.0,
+        115.0
+      ],
+      [
+        1006.0,
+        1357.0
+      ],
+      [
+        55.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0920209573651212,
+        0.01761324124782453,
+        -84.12084019960997
+      ],
+      [
+        0.013996991376233342,
+        1.1706574605577265,
+        -148.552614383491
+      ],
+      [
+        2.3442075665593323e-06,
+        2.729147477901858e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.91577185521882,
+        -0.015520508789185448,
+        74.72988573496725
+      ],
+      [
+        -0.011183133433167486,
+        0.8514622454821243,
+        125.54620803474496
+      ],
+      [
+        -1.8415551082043453e-06,
+        -2.320127710372146e-05,
+        0.9963984764662301
+      ]
+    ],
+    "xs": [
+      2,
+      247,
+      500,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      281,
+      328,
+      374,
+      421,
+      468,
+      515,
+      561,
+      608,
+      655,
+      701,
+      748,
+      794,
+      840,
+      887,
+      933,
+      980,
+      1026,
+      1073,
+      1119,
+      1166,
+      1212,
+      1259,
+      1305,
+      1352,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d2527108c49dd5baf6db44d61dceb712593d39f0f3a9e1e1a7762999306549a6",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA15",
+    "date": "2026-10-24T11:01:25+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0793/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 793,
+    "printed_page": 770,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

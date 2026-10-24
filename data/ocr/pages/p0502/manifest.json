@@ -1,0 +1,131 @@
+{
+  "pdf_page": 502,
+  "printed_page": 479,
+  "words": [
+    "破（篾）",
+    "编（竹器）",
+    "拔（草）",
+    "拔（秧）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        128.0
+      ],
+      [
+        929.0,
+        126.0
+      ],
+      [
+        943.0,
+        1372.0
+      ],
+      [
+        43.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1426820871189387,
+        0.005524651509035958,
+        -56.698577661984594
+      ],
+      [
+        0.002626910915873187,
+        1.1558408029841798,
+        -148.0763414168528
+      ],
+      [
+        4.570572512884386e-06,
+        1.8330803494311852e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8749499527706527,
+        -0.004957170731243678,
+        48.87437814185533
+      ],
+      [
+        -0.0024949836275256422,
+        0.8631581908493416,
+        127.67184494198948
+      ],
+      [
+        -3.95328714968534e-06,
+        -1.579972607267911e-05,
+        0.9974362886092927
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      509,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      648,
+      694,
+      741,
+      787,
+      834,
+      881,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7c4c1bbb7354b7c75fc36b12505663b8761fef98e65584d8793a5f3c5afa5b8c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA5",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0502/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 502,
+    "printed_page": 479,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 45,
+    "unresolved_cells": 83,
+    "human_verified": 0
+  }
+}

@@ -24,6 +24,11 @@ __pycache__/
 /data/ocr/runs/*/queue.lock
 /data/ocr/runs/*/*.coordinator.tmp
 
+# Independent local OCR backup exports; keep snapshot index and hash manifests.
+# Canonical per-page OCR and all revision records remain version controlled.
+/data/ocr/snapshots/*/ocr.jsonl
+/data/ocr/snapshots/*/ocr.csv
+
 # Generated logs, parser diagnostics, HTML previews and UI screenshots.
 /reports/ocr/*-warnings.log
 /reports/ocr/*.png

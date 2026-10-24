@@ -1,0 +1,130 @@
+{
+  "pdf_page": 407,
+  "printed_page": 384,
+  "words": [
+    "喝（喝水，使动）",
+    "倒（倒茶水）",
+    "倒（倒水）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        102.0,
+        117.0
+      ],
+      [
+        1001.0,
+        136.0
+      ],
+      [
+        979.0,
+        1378.0
+      ],
+      [
+        56.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.109686881117272,
+        0.04100047914168237,
+        -117.98511793353862
+      ],
+      [
+        -0.02441418364042185,
+        1.155176373302067,
+        -132.66538894501883
+      ],
+      [
+        -3.506858453059227e-06,
+        2.1303437071780392e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9007321055688612,
+        -0.03384658001405535,
+        101.78271400004328
+      ],
+      [
+        0.019352024310341186,
+        0.8628287318665402,
+        116.75076017652023
+      ],
+      [
+        2.746475366249079e-06,
+        -1.849991275827235e-05,
+        0.9978697450984633
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      759,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "cedc74088d1476fb5853c5400cbfcbdc2f0af52858d8a7dc5847de71caaa731e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB1",
+    "date": "2026-10-24T08:37:35.239974+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0407/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 407,
+    "printed_page": 384,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

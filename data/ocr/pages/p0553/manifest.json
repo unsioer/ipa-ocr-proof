@@ -1,0 +1,130 @@
+{
+  "pdf_page": 553,
+  "printed_page": 530,
+  "words": [
+    "泼（水）",
+    "拂（轻轻地拂）",
+    "涂（涂上颜色）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        121.0
+      ],
+      [
+        992.0,
+        124.0
+      ],
+      [
+        992.0,
+        1365.0
+      ],
+      [
+        65.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1046338136967724,
+        0.022145826256952134,
+        -102.09668820980072
+      ],
+      [
+        -0.0038429528058432218,
+        1.1554478102902046,
+        -139.4633192925889
+      ],
+      [
+        -5.348034549269607e-06,
+        2.2167994251203344e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.905645768351048,
+        -0.019080923863567436,
+        89.80234466268006
+      ],
+      [
+        0.0035871321580046808,
+        0.8630801968350879,
+        120.73426337982545
+      ],
+      [
+        4.76390533348427e-06,
+        -1.9234802281822017e-05,
+        0.9978038295853341
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      505,
+      772,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      234,
+      280,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      607,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1256,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6f33a7a1e71089b3a33728035f7f79af680053e0481686b4c5243f83430222b1",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA6",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0553/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 553,
+    "printed_page": 530,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 8,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 76,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "pdf_page": 817,
+      "printed_page": 794,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 9,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 74,
+      "diacritic_needs_review": 16,
+      "unresolved_cells": 55,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 818,
+      "printed_page": 795,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 10,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 68,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 819,
+      "printed_page": 796,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 15,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 69,
+      "diacritic_needs_review": 20,
+      "unresolved_cells": 52,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 820,
+      "printed_page": 797,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 19,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 91,
+      "diacritic_needs_review": 22,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 53,
+  "unresolved_cells": 242,
+  "warning_count": 642,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 187,
+    "DIACRITIC_ENCODING_CHECK": 90,
+    "UNRESOLVED_SYLLABLE": 180,
+    "DIACRITIC_REFERENCE_MISMATCH": 64,
+    "RHYME_NOT_IN_DIALECT": 54,
+    "NO_LOCAL_ANALYSIS": 56,
+    "SOURCE_THREE_DIGIT_TONE": 3,
+    "SOURCE_MISSING_TONE": 1,
+    "MISSING_TONE": 1,
+    "ONSET_NOT_IN_DIALECT": 3,
+    "SOURCE_UNUSUAL_SYLLABLE": 1,
+    "UNENCODED_DIACRITIC": 1,
+    "SOURCE_TONE_333": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "6c28256ad1c8aa2e62f4612c4a1f405c9aeecfddf8489950752e67cf7c89a339",
+  "decisions_sha256": "907c9f9c80a816623d1fa21181dd296525261648d8e95c8e87deedc6cf5b2f0e"
+}

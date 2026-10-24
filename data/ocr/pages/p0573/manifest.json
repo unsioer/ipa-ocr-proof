@@ -1,0 +1,130 @@
+{
+  "pdf_page": 573,
+  "printed_page": 550,
+  "has_dialect_labels": true,
+  "words": [
+    "同（同去）",
+    "靠（靠在他身上）",
+    "依靠（没有依靠）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        101.0,
+        119.0
+      ],
+      [
+        1000.0,
+        135.0
+      ],
+      [
+        981.0,
+        1374.0
+      ],
+      [
+        62.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1077070841006698,
+        0.034727151350422925,
+        -116.01094650486797
+      ],
+      [
+        -0.020479817423264622,
+        1.150709741469681,
+        -134.86599767514232
+      ],
+      [
+        -5.005320929119936e-06,
+        1.7681523273641403e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9026890751998061,
+        -0.028791625359808018,
+        100.838802734694
+      ],
+      [
+        0.016560886873685298,
+        0.866703486149066,
+        118.81007450919394
+      ],
+      [
+        4.2254268138963e-06,
+        -1.5468749186687675e-05,
+        0.9984039874722179
+      ]
+    ],
+    "xs": [
+      4,
+      257,
+      509,
+      776,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      372,
+      418,
+      465,
+      512,
+      558,
+      604,
+      651,
+      697,
+      743,
+      790,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "52c632c84624e493f2b5798c3eb90290ef6ba89416a8ece69e6d9df82a692f30",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA7",
+    "date": "2026-10-24T09:37:32.078216+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0573/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 573,
+    "printed_page": 550,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 659,
+  "printed_page": 636,
+  "words": [
+    "发抖",
+    "肿",
+    "浮肿"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        88.0,
+        124.0
+      ],
+      [
+        999.0,
+        134.0
+      ],
+      [
+        978.0,
+        1375.0
+      ],
+      [
+        38.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0992792458422953,
+        0.04429005825311423,
+        -102.22854085750815
+      ],
+      [
+        -0.012802753795194145,
+        1.166330870742185,
+        -143.49838563805386
+      ],
+      [
+        -5.557818008510005e-07,
+        2.5704542885372477e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9093066480277072,
+        -0.03646320977964444,
+        87.72468008134355
+      ],
+      [
+        0.01001192756265079,
+        0.854285181777821,
+        123.61204920552954
+      ],
+      [
+        2.4802406496722596e-07,
+        -2.197927567974236e-05,
+        0.9968713645607223
+      ]
+    ],
+    "xs": [
+      4,
+      253,
+      502,
+      759,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      562,
+      608,
+      655,
+      701,
+      747,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1026,
+      1072,
+      1119,
+      1165,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "95f82fd9993e65b9ea5d88648fb7f2cf373d6eec0375c0c653d243e6ffeba96b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC12",
+    "date": "2026-10-24T10:05:05.539525+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0659/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 659,
+    "printed_page": 636,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

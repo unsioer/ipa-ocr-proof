@@ -1,0 +1,260 @@
+{
+  "reviewer": "agent:Codex-LC11",
+  "review_date": "2026-10-24T09:56:59.972914+08:00",
+  "scope": "Actual four original embedded images, enlarged headings, four overlays and all sixteen seven-row sheets initial reading; independent TSV saved before actual second inspection of all sixteen sheets, checking every tone/diacritic/blank/long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等对图，细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 630,
+      "row": 6,
+      "column": 2,
+      "new": "mi³³dɛ¹³",
+      "reason": "二读末元音为开口ɛ形，初读dɐ误读；保留原始候选。"
+    },
+    {
+      "page": 631,
+      "row": 16,
+      "column": 1,
+      "new": "mi⁵⁵ʔʅ̠³³",
+      "reason": "二读末字形为下弯长钩，初读n误读；暂记ʅ并保留字形编码疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 629,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 629,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 630,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 630,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 631,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 629,
+      "row": 1,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 2,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 3,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 4,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 5,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 6,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 7,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 8,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 9,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 10,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 11,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 12,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 13,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 14,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 15,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 16,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 17,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 18,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 19,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 20,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 21,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 22,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 23,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 24,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 25,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 26,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 27,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    },
+    {
+      "page": 629,
+      "row": 28,
+      "column": 1,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词原字及括注同字暂读潲（右部似禾+肖），与初读渗不同，保留原值及独立头词修订，待人工确认。"
+    }
+  ],
+  "tone_needs_review": []
+}

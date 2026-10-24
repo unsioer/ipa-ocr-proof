@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 609,
+    "printed_page": 586,
+    "words": [
+      "记得",
+      "记住",
+      "忘记"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 610,
+    "printed_page": 587,
+    "words": [
+      "想（思考）",
+      "想（想念）",
+      "生气",
+      "气（气坏了）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 611,
+    "printed_page": 588,
+    "words": [
+      "吓（把鸟吓飞了）",
+      "恐吓",
+      "着急"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 612,
+    "printed_page": 589,
+    "words": [
+      "恨",
+      "发怒",
+      "憎恶（讨厌）",
+      "怕"
+    ],
+    "has_dialect_labels": false
+  }
+]

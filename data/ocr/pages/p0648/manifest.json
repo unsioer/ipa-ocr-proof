@@ -1,0 +1,131 @@
+{
+  "pdf_page": 648,
+  "printed_page": 625,
+  "words": [
+    "破坏",
+    "坏（东西坏了）",
+    "浸（种）",
+    "泡（饭）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        38.0,
+        120.0
+      ],
+      [
+        873.0,
+        129.0
+      ],
+      [
+        873.0,
+        1375.0
+      ],
+      [
+        24.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2030194152179239,
+        0.013571532484327908,
+        -47.34332167640046
+      ],
+      [
+        -0.012375174387503199,
+        1.1481411792850174,
+        -137.30668488747693
+      ],
+      [
+        4.463372661145852e-06,
+        1.3585117601929837e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8309953868608498,
+        -0.010271548575842946,
+        37.931729628148375
+      ],
+      [
+        0.008499461956616706,
+        0.8694552394764523,
+        119.78440935204749
+      ],
+      [
+        -3.824508281486805e-06,
+        -1.1765805928800626e-05,
+        0.9982034112670626
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      525,
+      760,
+      996
+    ],
+    "ys": [
+      2,
+      89,
+      135,
+      182,
+      228,
+      274,
+      320,
+      367,
+      413,
+      459,
+      505,
+      552,
+      597,
+      644,
+      690,
+      736,
+      783,
+      829,
+      875,
+      922,
+      969,
+      1015,
+      1063,
+      1110,
+      1157,
+      1204,
+      1252,
+      1300,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "aeadaeec425c0314541bb2871161f908f7e52f1fe60e1630d32b042a741222b5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB11",
+    "date": "2026-10-24T10:00:36.456121+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0648/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 648,
+    "printed_page": 625,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 45,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

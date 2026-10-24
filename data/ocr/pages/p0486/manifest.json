@@ -1,0 +1,131 @@
+{
+  "pdf_page": 486,
+  "printed_page": 463,
+  "words": [
+    "打（用拳头打）",
+    "打（打墙脚）",
+    "打赌",
+    "打（场）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        54.0,
+        124.0
+      ],
+      [
+        933.0,
+        124.0
+      ],
+      [
+        948.0,
+        1372.0
+      ],
+      [
+        48.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1449380180472153,
+        0.005531101536459976,
+        -62.51250956507067
+      ],
+      [
+        3.5976847380258237e-16,
+        1.1563148778502428,
+        -143.3830448534301
+      ],
+      [
+        5.381883835720488e-06,
+        1.924700137551987e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8731565713639498,
+        -0.00507308234294293,
+        53.8558145260699
+      ],
+      [
+        -0.0005813167904193535,
+        0.8627606362252294,
+        123.66890743023454
+      ],
+      [
+        -4.6880386324119505e-06,
+        -1.6578252412312625e-05,
+        0.9973298986309239
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      509,
+      750,
+      998
+    ],
+    "ys": [
+      3,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      787,
+      834,
+      880,
+      926,
+      973,
+      1020,
+      1067,
+      1113,
+      1160,
+      1207,
+      1255,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "60d4ca0a1480eba16e8ab7dbdc47858dc51a56576b4bf2bd32c534c366928067",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:04:07.144554+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0486/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 486,
+    "printed_page": 463,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 12,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 68,
+    "human_verified": 0
+  }
+}

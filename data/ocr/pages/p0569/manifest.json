@@ -1,0 +1,130 @@
+{
+  "pdf_page": 569,
+  "printed_page": 546,
+  "has_dialect_labels": true,
+  "words": [
+    "跳（单脚跳）",
+    "翻筋斗",
+    "逗（逗小孩）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        99.0,
+        119.0
+      ],
+      [
+        993.0,
+        129.0
+      ],
+      [
+        984.0,
+        1368.0
+      ],
+      [
+        68.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1126624129499467,
+        0.02768261220019933,
+        -113.44780973386845
+      ],
+      [
+        -0.012885533151581557,
+        1.151966663751393,
+        -135.8083652044092
+      ],
+      [
+        -6.577836883954622e-06,
+        1.9572157684782236e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8990598342662919,
+        -0.02328428721267305,
+        98.83416803590254
+      ],
+      [
+        0.010729042855294031,
+        0.8658044004841813,
+        118.80066662901417
+      ],
+      [
+        5.703878420148345e-06,
+        -1.709882049369886e-05,
+        0.9983249296555812
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      479,
+      776,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      232,
+      278,
+      325,
+      372,
+      418,
+      465,
+      512,
+      558,
+      604,
+      651,
+      697,
+      743,
+      790,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "ffe66d7787d135f9753c8f112aa126d25eb14f68e2cd66ff0c404bd158bde56b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB8",
+    "date": "2026-10-24T09:36:18.733715+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0569/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 569,
+    "printed_page": 546,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 9,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

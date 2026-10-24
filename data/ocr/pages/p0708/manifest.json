@@ -1,0 +1,131 @@
+{
+  "pdf_page": 708,
+  "printed_page": 685,
+  "words": [
+    "漂亮",
+    "俊（男子貌美）",
+    "丑（相貌丑）",
+    "难看"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        38.0,
+        122.0
+      ],
+      [
+        860.0,
+        125.0
+      ],
+      [
+        866.0,
+        1370.0
+      ],
+      [
+        30.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2223373767711607,
+        0.007886047592072,
+        -47.41091812353688
+      ],
+      [
+        -0.004195310718519528,
+        1.1495151368742904,
+        -140.0814248913597
+      ],
+      [
+        4.732320724387996e-06,
+        1.3767814386542868e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8179370749143812,
+        -0.006065597903354976,
+        37.92947009185097
+      ],
+      [
+        0.00250926831472722,
+        0.8684562942843221,
+        121.77356187383735
+      ],
+      [
+        -3.90528771126582e-06,
+        -1.1928040707867544e-05,
+        0.9981439497855521
+      ]
+    ],
+    "xs": [
+      1,
+      260,
+      532,
+      766,
+      995
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      229,
+      276,
+      322,
+      368,
+      415,
+      461,
+      508,
+      554,
+      600,
+      646,
+      692,
+      739,
+      785,
+      832,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "a68a8168ae54e189ed5959edf6cc57be9758e49c3f1600926e488f6b958e83d0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB14",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0708/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 708,
+    "printed_page": 685,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 74,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 789,
+    "printed_page": 766,
+    "words": [
+      "件（一件衣服）",
+      "件（一件事）",
+      "套（一套衣服）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 790,
+    "printed_page": 767,
+    "words": [
+      "床（一床被）",
+      "床（一床毡子）",
+      "块（一块布）",
+      "块（一块地）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 791,
+    "printed_page": 768,
+    "words": [
+      "顶（一顶帽）",
+      "匹（布匹）",
+      "对（一对手镯）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 792,
+    "printed_page": 769,
+    "words": [
+      "个（一个戒指）",
+      "段（路）",
+      "盏（灯）",
+      "双（筷）"
+    ],
+    "has_dialect_labels": false
+  }
+]

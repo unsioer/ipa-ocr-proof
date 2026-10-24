@@ -1,0 +1,131 @@
+{
+  "pdf_page": 456,
+  "printed_page": 433,
+  "words": [
+    "仰（头）",
+    "点（头）",
+    "回（回头）",
+    "回来"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        51.0,
+        118.0
+      ],
+      [
+        932.0,
+        125.0
+      ],
+      [
+        941.0,
+        1370.0
+      ],
+      [
+        37.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.139306304243447,
+        0.012842422109024363,
+        -59.620027325280674
+      ],
+      [
+        -0.009206467672412838,
+        1.1586997170565092,
+        -136.25703676137505
+      ],
+      [
+        2.3479209627132767e-06,
+        2.108249784447156e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8775361808822824,
+        -0.010651682200400827,
+        50.86736442997362
+      ],
+      [
+        0.006713543419328929,
+        0.8608205406963803,
+        117.6931177007233
+      ],
+      [
+        -2.201923859299629e-06,
+        -1.8123237885781802e-05,
+        0.9973993025485024
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      558,
+      604,
+      650,
+      697,
+      743,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6320270ff1b0a32d3b08ca5374d2074248dce3a435687068f743ee1833a2350a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB3",
+    "date": "2026-10-24T08:53:54.250364+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0456/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 456,
+    "printed_page": 433,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 71,
+    "human_verified": 0
+  }
+}

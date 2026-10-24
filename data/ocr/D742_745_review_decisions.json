@@ -1,0 +1,19 @@
+{
+ "reviewer":"agent:Codex-LB17",
+ "review_date":"2026-10-24T10:49:30+08:00",
+ "scope":"实际原图、4张overlay及16张七行review初读，独立TSV保存后再实际查看全部16张review，放大4页页头；核查调值、附标、空白与边缘。",
+ "policies":{"legacy_glyphs":"ᴀʌɪɿʅʑʂʐɣɯɔəεɬ","legacy_glyph_message":"旧式字形与Unicode对应仍需符号册或人工裁定，未按音系推改。","combining_message":"实际对图核查附标，编码与附着仍留人工复核。"},
+ "corrections":[
+ {"page":767,"row":9,"column":3,"new":"pæ̠r²¹","reason":"二读下横位于æ下，修正附标附着而保留初稿。"},
+ {"page":766,"row":12,"column":3,"new":"ʐᴀ̠²¹","reason":"二读确认A形元音下短横，补记初读遗漏。"},
+ {"page":768,"row":28,"column":2,"new":"ts̠a²¹","reason":"二读见s形下附短横，不改为卷舌声母。"}
+ ],
+ "specific_issues":[
+ {"page":765,"row":6,"column":2,"code":"SOURCE_PREFIX_NO_TONE","message":"括注t‘ɑ后未见调值，保留与邻格有别的原印形式。"},
+ {"page":765,"row":3,"column":2,"code":"NASAL_ONSET_GLYPH","message":"初读h形上鼻化及送气，基字旧式形状仍待人工裁定。"},
+ {"page":765,"row":3,"column":3,"code":"NASAL_ONSET_GLYPH","message":"初读h形上鼻化及送气，基字旧式形状仍待人工裁定。"},
+ {"page":768,"row":27,"column":3,"code":"LATERAL_ONSET_CHECK","message":"可见带横划侧音，暂用ɬ保留，原字形对应待人工。"}
+ ],
+ "tone_needs_review":[]
+}
+

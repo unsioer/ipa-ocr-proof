@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "pdf_page": 709,
+      "printed_page": 686,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 15,
+      "unresolved_cells": 38,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 710,
+      "printed_page": 687,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 28,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 711,
+      "printed_page": 688,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 5,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 77,
+      "diacritic_needs_review": 29,
+      "unresolved_cells": 48,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 712,
+      "printed_page": 689,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 109,
+      "diacritic_needs_review": 39,
+      "unresolved_cells": 65,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 10,
+  "unresolved_cells": 228,
+  "warning_count": 506,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 110,
+    "LEGACY_GLYPH_CHECK": 70,
+    "UNRESOLVED_SYLLABLE": 119,
+    "DIACRITIC_REFERENCE_MISMATCH": 69,
+    "RHYME_NOT_IN_DIALECT": 64,
+    "NO_LOCAL_ANALYSIS": 65,
+    "ONSET_NOT_IN_DIALECT": 2,
+    "UNRESOLVED_DIACRITIC": 1,
+    "REFERENCE_EXTENSION": 2,
+    "SOURCE_TONE_ABSENT": 1,
+    "MISSING_TONE": 1,
+    "NO_SYLLABLE": 1,
+    "SOURCE_TONE_34": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "6eda4cbaf0ab4443a490a5018ed5e0c88e3ede8347f755f63b8ff798036504cc",
+  "decisions_sha256": "456355e3b5cae3b16fe0067e675de6329e2056f1ad940121d463cc976494879e"
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 450,
+  "printed_page": 427,
+  "words": [
+    "勒（用绳子勒）",
+    "弹（三弦）",
+    "弹（用手指弹）",
+    "戳（用尖物戳）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        35.0,
+        129.0
+      ],
+      [
+        918.0,
+        124.0
+      ],
+      [
+        945.0,
+        1371.0
+      ],
+      [
+        41.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1388749689288868,
+        -0.005501811444100903,
+        -39.15089023622204
+      ],
+      [
+        0.0065461553658551636,
+        1.1560510376100275,
+        -149.35969928949842
+      ],
+      [
+        4.679167523842168e-06,
+        1.907493227362524e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8778953841243652,
+        0.003602038018510271,
+        34.90838513801304
+      ],
+      [
+        -0.0054882922817668925,
+        0.8628646544962615,
+        128.6623337943908
+      ],
+      [
+        -4.003130767153111e-06,
+        -1.6475939385137085e-05,
+        0.9973824325146579
+      ]
+    ],
+    "xs": [
+      1,
+      244,
+      507,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "c575e6d8944603f517c13af16c0af0b7cc7bcf6fd55d0979e6fb07a0a36af80a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA3",
+    "date": "2026-10-24T08:53:21.297687+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0450/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 450,
+    "printed_page": 427,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 75,
+    "human_verified": 0
+  }
+}

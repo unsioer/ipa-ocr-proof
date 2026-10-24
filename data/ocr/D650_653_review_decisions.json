@@ -1,0 +1,63 @@
+{
+  "reviewer": "agent:Codex-LA11",
+  "review_date": "2026-10-24T10:17:01.736005+08:00",
+  "scope": "实际检查4页原图、页头放大、整页overlay；全部16张七行review初读独立TSV落盘后再逐格二读，核查28行/全部列、调值、附标、原书空白及长串。",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɿʅɷʑʐʂɕʔɤɒ",
+    "legacy_glyph_message": "原印旧式字形对图暂录，Unicode对应待符号册核定。",
+    "combining_message": "可见附标已二读，细形与Unicode对应仍待人工/符号册核定。"
+  },
+  "corrections": [
+    {
+      "page": 673,
+      "row": 1,
+      "column": 1,
+      "new": "ŋə²¹ 或 tɕ‘e³³dʑ̠e³³",
+      "reason": "二读补记z系辅音下折尾/横形，暂录附标并待符号册。"
+    },
+    {
+      "page": 674,
+      "row": 7,
+      "column": 2,
+      "new": "dʑə̠³³do⁵¹",
+      "reason": "二读见首音节元音下短线，补记。"
+    },
+    {
+      "page": 674,
+      "row": 7,
+      "column": 3,
+      "new": "dʑə̠³³do⁵¹",
+      "reason": "二读见首音节元音下短线，补记。"
+    },
+    {
+      "page": 675,
+      "row": 7,
+      "column": 3,
+      "new": "dɯ⁵⁵",
+      "reason": "二读是连写旧式ɯ，不是u加ɪ；原字形仍待符号册。"
+    },
+    {
+      "page": 676,
+      "row": 24,
+      "column": 1,
+      "new": "mu⁵⁵z̠ɤ³³",
+      "reason": "二读下横/折尾附着z系辅音，不是元音，调整附着对象仍待符号册。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 676,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_TONE_GLYPH_UNRESOLVED",
+      "message": "原印t‘ɤ后为下形图号/汉字形，暂保留“下”；未见阿拉伯调值，需人工判定图号含义，不凭邻点补数字。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      676,
+      6,
+      1
+    ]
+  ]
+}

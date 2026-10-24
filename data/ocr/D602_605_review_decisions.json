@@ -1,0 +1,105 @@
+{
+  "reviewer": "agent:Codex-LA9",
+  "review_date": "2026-10-24T09:55:48.601638+08:00",
+  "scope": "Actually viewed 4 original embedded images, 4 overlays, all 16 review sheets for initial reading; independent TSV preserved before a second viewing of all 16 sheets; enlarged headers checked, 28 source rows. Human 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀᴅɪɿʅωʑɭʈᴇ",
+    "legacy_glyph_message": "原书旧式/衬线/卷舌字形暂按可见形编码，待符号册及人工核定，不凭音系统一。",
+    "combining_message": "实际二读可见下横/下圈/齿化等，Unicode附着与形类仍待人工核定。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 625,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213实际二读照录。"
+    },
+    {
+      "page": 626,
+      "row": 8,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213实际二读照录。"
+    },
+    {
+      "page": 626,
+      "row": 8,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213实际二读照录。"
+    },
+    {
+      "page": 627,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213实际二读照录。"
+    },
+    {
+      "page": 628,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213实际二读照录。"
+    },
+    {
+      "page": 627,
+      "row": 1,
+      "column": 1,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 627,
+      "row": 2,
+      "column": 1,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 627,
+      "row": 3,
+      "column": 1,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 627,
+      "row": 4,
+      "column": 1,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 627,
+      "row": 8,
+      "column": 1,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 626,
+      "row": 4,
+      "column": 4,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 626,
+      "row": 5,
+      "column": 4,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    },
+    {
+      "page": 628,
+      "row": 7,
+      "column": 4,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "可见卷钩/下伸或衬线形已对图；Unicode字形对应仍需符号册或人工裁决。"
+    }
+  ],
+  "tone_needs_review": []
+}

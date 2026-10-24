@@ -1,0 +1,130 @@
+{
+  "pdf_page": 779,
+  "printed_page": 756,
+  "words": [
+    "条（裤子）",
+    "条（裙子）",
+    "条（板凳）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        103.0,
+        116.0
+      ],
+      [
+        1011.0,
+        132.0
+      ],
+      [
+        991.0,
+        1372.0
+      ],
+      [
+        48.0,
+        1354.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.104609313305638,
+        0.04907391941180137,
+        -119.46733392224968
+      ],
+      [
+        -0.02074100451186067,
+        1.1770520060480942,
+        -134.4017092368573
+      ],
+      [
+        6.367162972962821e-07,
+        3.1299198711728536e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9044789968607312,
+        -0.0404385484644824,
+        102.62068431093846
+      ],
+      [
+        0.0158156735045387,
+        0.8458475253995059,
+        115.57280951523165
+      ],
+      [
+        -1.070914425641797e-06,
+        -2.6448601894456647e-05,
+        0.9963173234071695
+      ]
+    ],
+    "xs": [
+      2,
+      250,
+      507,
+      772,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      139,
+      186,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      515,
+      562,
+      609,
+      655,
+      702,
+      748,
+      795,
+      841,
+      887,
+      934,
+      980,
+      1026,
+      1073,
+      1119,
+      1166,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "46469a36090fff0f8dd9c9d2767736b33fa6a3438635d418b9e89d6a71aa07ff",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB17",
+    "date": "2026-10-24T10:53:23.957570+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0779/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 779,
+    "printed_page": 756,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 64,
+    "human_verified": 0
+  }
+}

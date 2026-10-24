@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 585,
+      "printed_page": 562,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 11,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 72,
+      "diacritic_needs_review": 24,
+      "unresolved_cells": 40,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 586,
+      "printed_page": 563,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 107,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 66,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 587,
+      "printed_page": 564,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 3,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 22,
+      "unresolved_cells": 49,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 588,
+      "printed_page": 565,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 11,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 101,
+      "diacritic_needs_review": 11,
+      "unresolved_cells": 34,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 28,
+  "unresolved_cells": 189,
+  "warning_count": 405,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 90,
+    "LEGACY_GLYPH_CHECK": 100,
+    "UNRESOLVED_SYLLABLE": 87,
+    "SOURCE_READING_CHECK": 4,
+    "RHYME_NOT_IN_DIALECT": 40,
+    "NO_LOCAL_ANALYSIS": 42,
+    "DIACRITIC_REFERENCE_MISMATCH": 35,
+    "SOURCE_THREE_DIGIT_TONE": 4,
+    "ONSET_NOT_IN_DIALECT": 2,
+    "MISSING_TONE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "8f7bacb77216bd192672db3dc439e8a84f6550871f21b44d14fd4c6fe89608b1",
+  "decisions_sha256": "e5348840545665141fe2f25a13f17a7ffa44260ce6490897375908bf530a4938"
+}

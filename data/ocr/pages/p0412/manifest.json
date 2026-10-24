@@ -1,0 +1,131 @@
+{
+  "pdf_page": 412,
+  "printed_page": 389,
+  "words": [
+    "留（留饭）",
+    "凝结（猪油凝结了）",
+    "溶化",
+    "炼（铁）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        29.0,
+        132.0
+      ],
+      [
+        917.0,
+        124.0
+      ],
+      [
+        953.0,
+        1369.0
+      ],
+      [
+        44.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.131537081111003,
+        -0.013676918788610028,
+        -31.009222072122565
+      ],
+      [
+        0.01042083570829616,
+        1.156712763620858,
+        -152.9882890334939
+      ],
+      [
+        3.893811862163675e-06,
+        1.894869486222435e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8835622443745327,
+        0.009973374578026854,
+        28.92438736293538
+      ],
+      [
+        -0.008394018282637477,
+        0.8622628891735865,
+        131.6558321347404
+      ],
+      [
+        -3.2813694569998845e-06,
+        -1.6377590822207984e-05,
+        0.997392667687427
+      ]
+    ],
+    "xs": [
+      1,
+      241,
+      506,
+      750,
+      998
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      230,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      555,
+      602,
+      648,
+      694,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1160,
+      1208,
+      1254,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d4c08ac55281ed31c5ddd5df4929dfcb87f5b52f2e57bb496d332fd51ea78d88",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC1",
+    "date": "2026-10-24T08:37:43.176130+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0412/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 412,
+    "printed_page": 389,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 6,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

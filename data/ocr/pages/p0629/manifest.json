@@ -1,0 +1,137 @@
+{
+  "pdf_page": 629,
+  "printed_page": 606,
+  "words": [
+    "潲（雨潲进来）",
+    "刮风",
+    "刮（刮泥巴）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        121.0
+      ],
+      [
+        1007.0,
+        137.0
+      ],
+      [
+        984.0,
+        1378.0
+      ],
+      [
+        42.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0873587864383536,
+        0.041922266465093144,
+        -102.93488502172809
+      ],
+      [
+        -0.02017101214429427,
+        1.1560511335198635,
+        -138.06679606291698
+      ],
+      [
+        -4.168142277888709e-06,
+        2.1714308337329575e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9193541284170381,
+        -0.03502553094386757,
+        89.79774866503651
+      ],
+      [
+        0.016456053608832222,
+        0.8621492330128852,
+        120.72808431632683
+      ],
+      [
+        3.4746669889287742e-06,
+        -1.886696567476662e-05,
+        0.99775276294485
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      506,
+      769,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      234,
+      281,
+      327,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      977,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "68fcee7400a646e1292e874ffddf559949eaf1ded17e233eb243b74b50951d67",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC11",
+    "date": "2026-10-24T09:56:59.972914+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0629/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 629,
+    "printed_page": 606,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 9,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  },
+  "headword_review": {
+    "status": "needs_review",
+    "reason": "页头放大右部似禾+肖，暂记潲，不支持初读渗；放大不增加原有像素，仍待人工确认。",
+    "evidence": "derived/ocr/p0629/header-detail.png",
+    "reviewer": "agent:Codex-LC11; agent:Codex-coordinator",
+    "review_date": "2026-10-24T10:00:13.254624+08:00"
+  }
+}

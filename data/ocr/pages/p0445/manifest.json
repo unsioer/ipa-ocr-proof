@@ -1,0 +1,130 @@
+{
+  "pdf_page": 445,
+  "printed_page": 422,
+  "words": [
+    "卷（卷席子）",
+    "卷（卷袖子）",
+    "拄（拄拐杖）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        104.0,
+        120.0
+      ],
+      [
+        998.0,
+        132.0
+      ],
+      [
+        980.0,
+        1374.0
+      ],
+      [
+        62.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1165403895755237,
+        0.03766642278086104,
+        -120.64017124955775
+      ],
+      [
+        -0.015514958295562752,
+        1.1558643930194243,
+        -137.0901714995924
+      ],
+      [
+        -3.2003505062562958e-06,
+        2.145980229719758e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8954888341065971,
+        -0.031108049850944404,
+        103.76731840960282
+      ],
+      [
+        0.012328510280491489,
+        0.8625287017801317,
+        119.73152124184946
+      ],
+      [
+        2.601310750341592e-06,
+        -1.860925207894923e-05,
+        0.9977626770154121
+      ]
+    ],
+    "xs": [
+      2,
+      256,
+      502,
+      764,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      372,
+      419,
+      466,
+      512,
+      558,
+      605,
+      651,
+      697,
+      743,
+      790,
+      836,
+      883,
+      929,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "bf6cfba351b7b37eeaac1b1446b686a6741c66f9cd01462adaa37e1992521c01",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC2",
+    "date": "2026-10-24T08:50:55.711957+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0445/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 445,
+    "printed_page": 422,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

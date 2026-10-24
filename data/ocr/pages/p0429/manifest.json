@@ -1,0 +1,130 @@
+{
+  "pdf_page": 429,
+  "printed_page": 406,
+  "words": [
+    "硌（石头硌脚）",
+    "通（路不通）",
+    "躲（躲起来）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        86.0,
+        123.0
+      ],
+      [
+        983.0,
+        128.0
+      ],
+      [
+        977.0,
+        1370.0
+      ],
+      [
+        54.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1118079652807105,
+        0.02853075772973758,
+        -99.12476821489884
+      ],
+      [
+        -0.006449528693582068,
+        1.1570454476286196,
+        -141.76193059067214
+      ],
+      [
+        -4.61009913765692e-06,
+        2.3160616634685115e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8996529784864403,
+        -0.023901154192642937,
+        85.78961920461735
+      ],
+      [
+        0.005507313210971807,
+        0.8616784131137504,
+        122.69910653683644
+      ],
+      [
+        4.019936650344363e-06,
+        -2.006719007884391e-05,
+        0.9975537116815971
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      500,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      654,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1163,
+      1210,
+      1257,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "ae9b482d10d87c8eef163bef6374e37daa1b0f5801003d649b74447685b58e80",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC2",
+    "date": "2026-10-24T08:46:39.601570+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0429/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 429,
+    "printed_page": 406,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 47,
+    "human_verified": 0
+  }
+}

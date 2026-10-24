@@ -1,0 +1,130 @@
+{
+  "pdf_page": 521,
+  "printed_page": 498,
+  "words": [
+    "烧（烧火）",
+    "燃（燃着）",
+    "冒（烟）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        126.0
+      ],
+      [
+        992.0,
+        125.0
+      ],
+      [
+        998.0,
+        1366.0
+      ],
+      [
+        77.0,
+        1372.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.113320040003984,
+        0.01697679033713938,
+        -109.01779942286198
+      ],
+      [
+        0.0012912389058219141,
+        1.1569500596165883,
+        -145.899666446649
+      ],
+      [
+        -4.318596343136629e-06,
+        2.2402743367779377e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.89860325329147,
+        -0.015040317035238733,
+        95.76937198936756
+      ],
+      [
+        -0.0005120741474470042,
+        0.8619151023126222,
+        125.69730073604497
+      ],
+      [
+        3.892176589305751e-06,
+        -1.9374215900070982e-05,
+        0.9975976248892457
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      505,
+      770,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "3a1d394311ae04d911385234937930197000a31a2fb74bd5bea2e6544f87db19",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC6",
+    "date": "2026-10-24T09:21:04.151088+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0521/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 521,
+    "printed_page": 498,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

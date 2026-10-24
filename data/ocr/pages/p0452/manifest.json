@@ -1,0 +1,131 @@
+{
+  "pdf_page": 452,
+  "printed_page": 429,
+  "words": [
+    "擤（擤鼻涕）",
+    "抠（用手抠）",
+    "掏",
+    "抽（烟）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        126.0
+      ],
+      [
+        926.0,
+        126.0
+      ],
+      [
+        944.0,
+        1373.0
+      ],
+      [
+        41.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1419945966903922,
+        0.00459370312425741,
+        -53.11055804141447
+      ],
+      [
+        2.1828113704494604e-16,
+        1.1580979972577754,
+        -145.92034765447974
+      ],
+      [
+        3.5736728321786057e-06,
+        2.1047501993980937e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8755173409995741,
+        -0.004306485923255346,
+        45.87081063233221
+      ],
+      [
+        -0.0003931876516366148,
+        0.861202826793747,
+        125.64613347117088
+      ],
+      [
+        -3.1205369177496004e-06,
+        -1.8110778242417312e-05,
+        0.9971915354854829
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      186,
+      232,
+      279,
+      326,
+      372,
+      419,
+      465,
+      511,
+      558,
+      604,
+      650,
+      697,
+      743,
+      789,
+      836,
+      882,
+      928,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "19e6f075c5ef1de607724ff486b9d394d78974bf32f34b5146ef27e11b0a2d72",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA3",
+    "date": "2026-10-24T08:53:21.297687+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0452/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 452,
+    "printed_page": 429,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 68,
+    "human_verified": 0
+  }
+}

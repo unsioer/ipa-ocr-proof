@@ -1,0 +1,130 @@
+{
+  "pdf_page": 819,
+  "printed_page": 796,
+  "words": [
+    "极（好极了）",
+    "太（多了）",
+    "非常（好）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        76.0,
+        135.0
+      ],
+      [
+        996.0,
+        120.0
+      ],
+      [
+        1011.0,
+        1360.0
+      ],
+      [
+        59.0,
+        1374.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0916854725236846,
+        0.014978735296935124,
+        -84.99022517688627
+      ],
+      [
+        0.01912912767766833,
+        1.1732531642303181,
+        -159.84299087459576
+      ],
+      [
+        1.7551144896071391e-06,
+        2.8191589545535957e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9161298668146426,
+        -0.013515088719993771,
+        75.70179146890797
+      ],
+      [
+        -0.015097972387796052,
+        0.8492925889826701,
+        134.4702874776655
+      ],
+      [
+        -1.1822769630816562e-06,
+        -2.3919187544624215e-05,
+        0.996076203538263
+      ]
+    ],
+    "xs": [
+      2,
+      253,
+      499,
+      753,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      139,
+      187,
+      234,
+      281,
+      329,
+      376,
+      422,
+      469,
+      516,
+      563,
+      609,
+      656,
+      702,
+      749,
+      795,
+      842,
+      888,
+      934,
+      981,
+      1027,
+      1074,
+      1120,
+      1167,
+      1213,
+      1260,
+      1306,
+      1353,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f6c14f79237e18f948a730567416e7b2731b402da3e8db49b4e5f839cadf3ec0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC20",
+    "date": "2026-10-24T11:14:27.997885+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0819/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 819,
+    "printed_page": 796,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 15,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 69,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 52,
+    "human_verified": 0
+  }
+}

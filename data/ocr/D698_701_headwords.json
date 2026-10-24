@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 721,
+    "printed_page": 698,
+    "words": [
+      "耐用",
+      "牢固",
+      "结实（绳子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 722,
+    "printed_page": 699,
+    "words": [
+      "足够",
+      "久（好久不见）",
+      "急（水流急）",
+      "稳（桌子）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 723,
+    "printed_page": 700,
+    "words": [
+      "静悄悄",
+      "平安",
+      "费力"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 724,
+    "printed_page": 701,
+    "words": [
+      "难（难办）",
+      "困难",
+      "拥挤",
+      "空心（树）"
+    ],
+    "has_dialect_labels": false
+  }
+]

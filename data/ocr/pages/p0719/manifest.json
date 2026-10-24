@@ -1,0 +1,130 @@
+{
+  "pdf_page": 719,
+  "printed_page": 696,
+  "words": [
+    "麻木（手脚）",
+    "真",
+    "确实"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        106.0,
+        115.0
+      ],
+      [
+        1015.0,
+        144.0
+      ],
+      [
+        976.0,
+        1384.0
+      ],
+      [
+        37.0,
+        1355.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0993998240153255,
+        0.06117628052988508,
+        -123.57165360656131
+      ],
+      [
+        -0.03722168828218579,
+        1.1667074016726506,
+        -130.22585223444312
+      ],
+      [
+        -1.6706912975682295e-06,
+        2.657246191095544e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9080542798060074,
+        -0.05002109270944335,
+        105.69572949235811
+      ],
+      [
+        0.029052991800312213,
+        0.8529778616078179,
+        114.6698952039734
+      ],
+      [
+        7.450688649783857e-07,
+        -2.274929154274648e-05,
+        0.9971295235128121
+      ]
+    ],
+    "xs": [
+      4,
+      254,
+      501,
+      760,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      514,
+      560,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "7525dc86a01da129bf65683d085adb2b01180a16282bd25b21ae31b6acb822a8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB15",
+    "date": "2026-10-24T10:30:34.613089+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0719/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 719,
+    "printed_page": 696,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

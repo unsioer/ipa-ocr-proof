@@ -1,0 +1,130 @@
+{
+  "pdf_page": 433,
+  "printed_page": 410,
+  "words": [
+    "摘（摘果子）",
+    "摘（摘花）",
+    "搓（搓绳子）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        88.0,
+        120.0
+      ],
+      [
+        986.0,
+        126.0
+      ],
+      [
+        978.0,
+        1367.0
+      ],
+      [
+        54.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1113601248756555,
+        0.03035039698455607,
+        -101.44173862720444
+      ],
+      [
+        -0.007742640687974458,
+        1.158815222966841,
+        -138.37647437547915
+      ],
+      [
+        -3.7917009615135e-06,
+        2.318487575790486e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8999214039547417,
+        -0.025326089027585062,
+        87.78505693564708
+      ],
+      [
+        0.006402573664387042,
+        0.8603876356473361,
+        119.70689582133686
+      ],
+      [
+        3.2637899777221265e-06,
+        -2.0044009392238272e-05,
+        0.9975574651778073
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      500,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1023,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "68e36a12e197a54ad143bbd725435a3a206065cc55409d46075d730b26f63da0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA2",
+    "date": "2026-10-24T08:46:10.439018+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0433/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 433,
+    "printed_page": 410,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

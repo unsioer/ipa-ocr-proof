@@ -1,0 +1,130 @@
+{
+  "pdf_page": 667,
+  "printed_page": 644,
+  "words": [
+    "大便（自动）",
+    "小便（自动）",
+    "把（小孩大便）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        83.0,
+        127.0
+      ],
+      [
+        994.0,
+        125.0
+      ],
+      [
+        992.0,
+        1366.0
+      ],
+      [
+        55.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.098033556489583,
+        0.02473446466750469,
+        -94.27806220140849
+      ],
+      [
+        0.002548631453124992,
+        1.160901626898428,
+        -147.64604302670975
+      ],
+      [
+        -1.6225291406238992e-06,
+        2.2985242878794456e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9108901360161406,
+        -0.021046449684043577,
+        82.76953188636936
+      ],
+      [
+        -0.0018065093886415371,
+        0.8589303690344785,
+        126.64735601890254
+      ],
+      [
+        1.5194688466538039e-06,
+        -1.977687162614908e-05,
+        0.99722327573939
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      502,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      886,
+      932,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "007d4179f0dbcbb3e8a4bfa2b0ba9e9c54fe512aff20130705c8f1571f220d0f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC12",
+    "date": "2026-10-24T10:08:05.481732+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0667/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 667,
+    "printed_page": 644,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 39,
+    "human_verified": 0
+  }
+}

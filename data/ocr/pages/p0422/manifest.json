@@ -1,0 +1,131 @@
+{
+  "pdf_page": 422,
+  "printed_page": 399,
+  "words": [
+    "抓（抓脸）",
+    "抓（抓豆子）",
+    "抓住",
+    "抓（抓人）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        120.0
+      ],
+      [
+        949.0,
+        129.0
+      ],
+      [
+        949.0,
+        1376.0
+      ],
+      [
+        34.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1242766413224106,
+        0.0190095084281567,
+        -64.11635628411139
+      ],
+      [
+        -0.011633151517522967,
+        1.1555597174072805,
+        -138.02734275540988
+      ],
+      [
+        4.0316146819700135e-06,
+        1.9028536965121718e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8891033758465131,
+        -0.015529593238304872,
+        54.862560330425644
+      ],
+      [
+        0.008503220306135791,
+        0.8632705212506807,
+        119.70013163001956
+      ],
+      [
+        -3.746326065769785e-06,
+        -1.63641656884139e-05,
+        0.9975010969168298
+      ]
+    ],
+    "xs": [
+      1,
+      244,
+      506,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "44a6d798452d32dbf90d1b8b33e7958fc1e5185a3aee4294ef5f80209b9a3d2b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA1",
+    "date": "2026-10-24T08:42:19.777564+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0422/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 422,
+    "printed_page": 399,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 640,
+  "printed_page": 617,
+  "words": [
+    "滚（石头）",
+    "打滚（水牛在水塘中打滚）",
+    "打滚",
+    "绊住（绳子绊住脚）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        35.0,
+        118.0
+      ],
+      [
+        872.0,
+        123.0
+      ],
+      [
+        878.0,
+        1368.0
+      ],
+      [
+        26.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2003794893893667,
+        0.008712431777826045,
+        -43.04134907841131
+      ],
+      [
+        -0.006872821751198338,
+        1.150510361150569,
+        -135.51967385447517
+      ],
+      [
+        4.56961714667548e-06,
+        1.4489882826241896e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8328982610471957,
+        -0.006747239290970947,
+        34.93468113240362
+      ],
+      [
+        0.004519468330373895,
+        0.867661902844764,
+        117.7797821035322
+      ],
+      [
+        -3.871512741661485e-06,
+        -1.2541487004657968e-05,
+        0.9981337466401033
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      525,
+      759,
+      996
+    ],
+    "ys": [
+      1,
+      89,
+      135,
+      182,
+      228,
+      274,
+      320,
+      367,
+      413,
+      459,
+      505,
+      551,
+      598,
+      644,
+      690,
+      736,
+      783,
+      829,
+      876,
+      922,
+      969,
+      1016,
+      1063,
+      1110,
+      1157,
+      1205,
+      1252,
+      1300,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "65e0190a592a6a97381cce45ef3fb5bbc2576cd107ab2b74624282fef8272abd",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA10",
+    "date": "2026-10-24T10:00:35.356089+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0640/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 640,
+    "printed_page": 617,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 80,
+    "human_verified": 0
+  }
+}

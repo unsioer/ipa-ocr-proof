@@ -1,0 +1,131 @@
+{
+  "pdf_page": 550,
+  "printed_page": 527,
+  "words": [
+    "剖（肚子）",
+    "剔（牙）",
+    "染（衣服）",
+    "补（衣服）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        128.0
+      ],
+      [
+        917.0,
+        125.0
+      ],
+      [
+        938.0,
+        1371.0
+      ],
+      [
+        48.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1573169916959116,
+        -8.547789790631947e-19,
+        -55.55121560140375
+      ],
+      [
+        0.003996250743886849,
+        1.1575806321459023,
+        -148.36214095038204
+      ],
+      [
+        4.672209022557698e-06,
+        1.9446122328211e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8638770204388208,
+        -0.0008041668999475418,
+        47.87011069253756
+      ],
+      [
+        -0.0034909179440657037,
+        0.8617262627097582,
+        127.65362851343349
+      ],
+      [
+        -3.96832919189647e-06,
+        -1.675347708224047e-05,
+        0.9972939727611994
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      510,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "a494c2b4f8933031a5b2fe00037fb0f6f8ee365913bc84d0339adc03570dca2e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC7",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0550/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 550,
+    "printed_page": 527,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 61,
+    "human_verified": 0
+  }
+}

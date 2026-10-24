@@ -1,0 +1,94 @@
+{
+  "reviewer": "agent:Codex-LC18",
+  "review_date": "2026-10-24T10:57:56+08:00",
+  "scope": "实际查看4页原图与overlay、全部16张七行review初读，独立TSV落盘后全16片二读及4页页头放大；逐格核对调值、附标、空白及边缘。",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂʐɣɯɔəεʊɒɬ",
+    "legacy_glyph_message": "旧式字形Unicode对应仍需符号册裁定，不凭音系推补。",
+    "combining_message": "已对原图检查附标，编码和附着仍保留人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 786,
+      "row": 28,
+      "column": 1,
+      "new": "sε̠²¹",
+      "reason": "二读可见ε下横，补记初读遗漏。"
+    },
+    {
+      "page": 786,
+      "row": 9,
+      "column": 2,
+      "new": "tɕ‘ær̠⁴⁴",
+      "reason": "二读下横在r脚下，补记附标。"
+    },
+    {
+      "page": 786,
+      "row": 9,
+      "column": 4,
+      "new": "tɕ‘ær̠⁴⁴",
+      "reason": "二读下横在r脚下，补记附标。"
+    },
+    {
+      "page": 788,
+      "row": 28,
+      "column": 4,
+      "new": "k‘ɑ²¹p‘y⁵⁵",
+      "reason": "二读末元音为y，初稿ɣ误读，保留初稿。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 787,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_TONE_MISSING",
+      "message": "首变体ŋA未见调值，原样保留不补21。"
+    },
+    {
+      "page": 787,
+      "row": 25,
+      "column": 1,
+      "code": "SOURCE_TONE_POSITION",
+      "message": "中间变体tu上标33后仍有ε而无末调，原印次序保留。"
+    },
+    {
+      "page": 786,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_CONSONANT_TONE",
+      "message": "原印末段孤立ɒ形字母带44，暂录完整候选，待人工。"
+    },
+    {
+      "page": 788,
+      "row": 23,
+      "column": 4,
+      "code": "LATERAL_GLYPH_CHECK",
+      "message": "第二音节带横侧音暂录ɬ，Unicode对应待人工。"
+    },
+    {
+      "page": 788,
+      "row": 24,
+      "column": 4,
+      "code": "LATERAL_GLYPH_CHECK",
+      "message": "带横侧音暂录ɬ，Unicode对应待人工。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      787,
+      1,
+      3
+    ],
+    [
+      787,
+      25,
+      1
+    ],
+    [
+      786,
+      13,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 704,
+  "printed_page": 681,
+  "has_dialect_labels": false,
+  "words": [
+    "稠（粥稠）",
+    "蜜（菜种的蜜）",
+    "密（筛子眼密）",
+    "焦（糊）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        35.0,
+        125.0
+      ],
+      [
+        855.0,
+        128.0
+      ],
+      [
+        854.0,
+        1373.0
+      ],
+      [
+        24.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.224788304626184,
+        0.010865057541038727,
+        -44.22572285454628
+      ],
+      [
+        -0.004183745478787802,
+        1.1435570975353282,
+        -142.79820610015844
+      ],
+      [
+        4.792754573240973e-06,
+        9.895032619596112e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8163033330780435,
+        -0.008058209835074583,
+        34.95090706512463
+      ],
+      [
+        0.0024948512196075598,
+        0.8733606317410927,
+        124.82466808973082
+      ],
+      [
+        -3.9370281669606985e-06,
+        -8.603310917709991e-06,
+        0.9985973447178467
+      ]
+    ],
+    "xs": [
+      1,
+      258,
+      534,
+      767,
+      995
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      182,
+      228,
+      274,
+      320,
+      367,
+      413,
+      459,
+      505,
+      551,
+      598,
+      644,
+      690,
+      736,
+      783,
+      829,
+      876,
+      922,
+      969,
+      1016,
+      1063,
+      1111,
+      1158,
+      1206,
+      1254,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0c16f9f19d7f008470335692acdc6f682ca35fb42a7da2337d0121cf924771a7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC14",
+    "date": "2026-10-24T10:24:36.453886+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0704/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 704,
+    "printed_page": 681,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 15,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 97,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 61,
+    "human_verified": 0
+  }
+}

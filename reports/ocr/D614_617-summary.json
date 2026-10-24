@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "pdf_page": 637,
+      "printed_page": 614,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 41,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 638,
+      "printed_page": 615,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 0,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 111,
+      "diacritic_needs_review": 43,
+      "unresolved_cells": 87,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 639,
+      "printed_page": 616,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 21,
+      "unresolved_cells": 45,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 640,
+      "printed_page": 617,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 47,
+      "unresolved_cells": 80,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 10,
+  "unresolved_cells": 279,
+  "warning_count": 554,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 189,
+    "DIACRITIC_ENCODING_CHECK": 152,
+    "UNRESOLVED_SYLLABLE": 60,
+    "SOURCE_THREE_DIGIT_TONE": 4,
+    "RHYME_NOT_IN_DIALECT": 42,
+    "NO_LOCAL_ANALYSIS": 50,
+    "DIACRITIC_REFERENCE_MISMATCH": 45,
+    "ONSET_NOT_IN_DIALECT": 8,
+    "SOURCE_TONE_ABSENT": 1,
+    "MISSING_TONE": 1,
+    "NO_SYLLABLE": 1,
+    "REFERENCE_EXTENSION": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "5e1b6bb6b8fabf25a1f5d6f7a2e2e6a4a2d52b6ca4703e2dc43fde4f5aa4264d",
+  "decisions_sha256": "539577495e29b9124234972a559fe1eb06f32f83786ff6661bafdf13e646da42"
+}

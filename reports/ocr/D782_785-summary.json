@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "pdf_page": 805,
+      "printed_page": 782,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 81,
+      "diacritic_needs_review": 7,
+      "unresolved_cells": 68,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 806,
+      "printed_page": 783,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 0,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 112,
+      "diacritic_needs_review": 11,
+      "unresolved_cells": 74,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 807,
+      "printed_page": 784,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 19,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 808,
+      "printed_page": 785,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 1,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 111,
+      "diacritic_needs_review": 20,
+      "unresolved_cells": 91,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 5,
+  "unresolved_cells": 302,
+  "warning_count": 579,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 252,
+    "RHYME_NOT_IN_DIALECT": 77,
+    "NO_LOCAL_ANALYSIS": 85,
+    "UNRESOLVED_SYLLABLE": 75,
+    "DIACRITIC_ENCODING_CHECK": 57,
+    "SOURCE_UNTONED_SEGMENT": 1,
+    "MISSING_TONE": 1,
+    "ONSET_NOT_IN_DIALECT": 12,
+    "DIACRITIC_REFERENCE_MISMATCH": 14,
+    "SMALL_PRINT_LONG_READING": 3,
+    "SOURCE_ASPIRATION_ABSENCE": 1,
+    "SOURCE_CONSONANT_TONE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "49e0cfa2c7f3cc3115637d0d4fd59bb830154652456547385014f96daa36898d",
+  "decisions_sha256": "c39cd21a9e7f2113535b4075c77f8edc1d6249517593785aac7ff6bf19c9bf22"
+}

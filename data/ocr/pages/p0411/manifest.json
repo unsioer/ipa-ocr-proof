@@ -1,0 +1,130 @@
+{
+  "pdf_page": 411,
+  "printed_page": 388,
+  "words": [
+    "啃（啃骨头）",
+    "卡（骨头卡在喉头里）",
+    "剩（剩饭）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        125.0
+      ],
+      [
+        990.0,
+        136.0
+      ],
+      [
+        976.0,
+        1378.0
+      ],
+      [
+        61.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1168690210633663,
+        0.03226908889107643,
+        -112.36993115453113
+      ],
+      [
+        -0.0141948524188772,
+        1.1523639281870273,
+        -142.6685903387473
+      ],
+      [
+        -3.995216343641084e-06,
+        1.9654247655100842e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8953667625905354,
+        -0.026723497786306068,
+        96.79969771226096
+      ],
+      [
+        0.011444180555543639,
+        0.8653334025443565,
+        124.74187849518158
+      ],
+      [
+        3.3522571646063686e-06,
+        -1.7114243152952958e-05,
+        0.9979350279614527
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      502,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d10138585fa3af046d3ab24cfddc738b50277372ccfdebef6f1be9376c9bf3cd",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC1",
+    "date": "2026-10-24T08:37:43.176130+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0411/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 411,
+    "printed_page": 388,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

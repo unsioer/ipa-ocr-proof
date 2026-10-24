@@ -61,6 +61,10 @@
 
 ## 页码、编号和定位规范（后续必须遵守）
 
+2026-10-24裁边补充：PDF764正文741页左外框局部超出扫描图，3格保留`polygon_image_unclipped`逻辑四角，并以`polygon_image`保存与真实扫描域求交后的可见多边形（可为5顶点），`source_polygon_clipped=true`。不得为维持四角格式把裁出边界伪造成图内实线。改前整份格子文件及逐条定位修订在本页`layout_history/`、`layout_revisions.jsonl`；IPA和裁片不改。重建该批后最后运行`scripts/clip_p0764_source_polygons.py`重现定位裁剪；这不是新增OCR或目视校验。
+
+PDF824/830（正文801/807）的最右外框超出扫描域，但28行和词列归属仍可辨；右列保留`layout_status/status=needs_review`、`layout_geometry_status=visible_scan_edge; printed_boundary_unavailable`及页质量说明，仅用可见扫描域定位，不推断原边界。此类可交付带疑点候选；行列/调查点归属本身不能确定时仍须停止自动拼接。页计划另列`layout_needs_review_cells`，不能把来源覆盖计成布局全部已定。
+
 1. 建立 `pages.csv`，每个 PDF 物理页一行：`source_id, pdf_page, page_label_raw, printed_page, page_series, section, page_type, width, height, rotation, quality_flags, mapping_status, notes`。
 2. `pdf_page` 始终为 1-based；代码调用 0-based 页下标只能在内部转换。`page_series` 区分 `front`、`body`、`appendix`、`unpaged`；看不清的印刷页为 null，推算值另存 `printed_page_inferred`。
 3. 暂定来源标识 `yndy2016`。物理页位置记录编号：`yndy2016-p0025-t01-r07-c03`，表示 PDF 25、第 1 表、第 7 个数据行、第 3 个词目列（不含语言点标签列）。所有数字补零；此例可直接定位昆明“天神”。
@@ -127,6 +131,12 @@
 
 ## 当前完成与下一步
 
+- **2026-10-24 正文378–808（PDF401–831）431页已全部首轮交付。** D系列108批、三lane原子领取、每worker最多两批后轮换；每页实际原图/覆盖图/全部七行片初读，初稿落盘后全部二读。1504词目、42112格，2304原书空白、27261格开放问题、11932格附标待核、56格布局待核、235条格内二读修订，人工审定0。另有3条定位修订及独立头词更正历史。全部ID/页序/坐标/裁片/摘要和BOM检查通过；3批可再生状态CSV同步到逐页canonical，来源格/原串不改。交付与重现见`data/ocr/runs/body378-808/DELIVERY.md`、`README.md`。原PDF、XLSX、人工工作CSV的SHA-256均未变；本轮未stage/reset/commit，保留既有暂存。附录不在此次范围。
+
+- **统一校对台现整合正文2–808的806个词表页（跳过正文377分隔页），78876格、2815普通词目位置及2个独立说明栏。** 672格来自最新人工CSV，78204格来自逐页OCR；人工表的复核仍暂缓。全部运行目录的附标状态提示按候选SHA导入，原36764格指纹不变，网页修订文件保持独立。越线长串增加完整上下文切片入口，裁边页保留布局待核提示，5顶点可见域多边形和定位修订均接入。23项测试通过；浏览器实查807页边界待核/高亮、787页上下文入口及808页语法括注。入口`http://127.0.0.1:8765/proof/`，截图`reports/ocr/proof-lower-integrated.png`。
+
+- 页计划已同步839物理页：799个正式流程词表页均有首轮产物，另7页试验成果；正文待执行0，附录5页未执行。`execution_quality_flags/notes`及`layout_needs_review_cells`保留执行中发现的质量限制。以下较早的数量和“下一待执行”条目保留为历史，以本段和实际PROGRESS.md为准；覆盖齐全不等于人工校勘或全部IPA编码确定。
+
 - **2026-10-24 全书执行计划已同步现有产物。** `data/ocr_page_plan.csv`仍839行、UTF-8 BOM；PDF32–399共368页为首轮交付（含GLM的PDF36），PDF25–31另7页为试验完成/人工复核暂缓。剩余正文词表431页；下一待执行为PDF401/正文378，PDF400是下部分隔页，不能当漏页。原有batch_id保留最初规划，新增execution_batch_id记录B001、B002分工及C系列实际批次，agent_reviewer保留GLM/Codex署名。PDF399标为词表与来源说明混排，56说明格不套调查点。此次只是同步状态，没有执行下部OCR；详见reports/ocr-page-plan-summary.json。
 - Git范围见 `reports/version-control.md`：保留逐页OCR/初稿/核查/修订、人工工作CSV及历史、批次视觉原稿和决策、代码/测试/网页源/报告；网页语料、跨页重复汇总、批次导出、缓存/日志/派生图仅本地保留，重建不覆盖来源。`data/proof/reviews.jsonl`不可被忽略，`metadata-status-overrides.jsonl`须保留以供网页导入。用户本次已授权git add；不进行commit。
 
@@ -174,3 +184,8 @@
 - 下一步先建立音系/声调原图符号册并收敛 387 格疑点，再扩大中后部和附录试验。全书 OCR、音系表逐格校验、完整 24 词金标准及人工审定尚未完成。
 - 可再生图片在 `derived/`，旧检查材料在 `tmp/inspection/`；忽略规则仅排除派生图片、临时与 Python 缓存，不忽略或删除原 PDF/XLSX。本目录尚未初始化 Git。
 - 重现顺序见报告。脚本重跑只重现图像/OCR/已保存决策，不能替代新的视觉审查。人工意见另存决策文件再合并，避免在可再生表中直接修改后被覆盖。
+# OCR独立保存（2026-10-24）
+
+- 用户要求OCR值不受网页人工修改影响。`scripts/freeze_ocr_results.py` 从 `data/cells.jsonl` 与逐页 `data/ocr/pages/p*/cells.jsonl` 保存独立OCR快照，不读取人工工作CSV或网页reviews。包含初读、复核候选、疑点和来源路径；不把agent复核标成人工审定。
+- 输出 `data/ocr/snapshots/<内容SHA256>/ocr.jsonl`、UTF-8 BOM `ocr.csv` 和带来源/输出哈希的 `manifest.json`。已有快照只能核验，不允许覆盖；以后新增OCR或修订候选另建快照，`current.json` 指向最新一份。新增OCR后运行该脚本再更新网页。
+- 网页“OCR独立原值”下载上述快照；普通导出包含当前校订值。人工修改仍只追加 `data/proof/reviews.jsonl`，不得回写OCR页文件、快照或人工工作CSV。快照是额外备份，不能替代逐页完整来源和修订记录。

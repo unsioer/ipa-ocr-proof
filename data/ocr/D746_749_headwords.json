@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 769,
+    "printed_page": 746,
+    "words": [
+      "只（一只豹）",
+      "只（一只狼）",
+      "年（一年）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 770,
+    "printed_page": 747,
+    "words": [
+      "月（一月）",
+      "天（一天）",
+      "时（一时）",
+      "起（一起走）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 771,
+    "printed_page": 748,
+    "words": [
+      "丝（一丝）",
+      "抱（一抱柴）",
+      "背（一背柴）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 772,
+    "printed_page": 749,
+    "words": [
+      "把（一把刀）",
+      "把（一把锄头）",
+      "把（一把斧）",
+      "把（一把菜）"
+    ],
+    "has_dialect_labels": false
+  }
+]

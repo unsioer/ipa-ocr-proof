@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 465,
+    "printed_page": 442,
+    "words": [
+      "走（轻轻地走）",
+      "绕（绕路）",
+      "跑"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 466,
+    "printed_page": 443,
+    "words": [
+      "坐",
+      "背（背小孩，自动）",
+      "背（背小孩，使动）",
+      "背（背柴，自动）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 467,
+    "printed_page": 444,
+    "words": [
+      "背（背柴，使动）",
+      "钻（钻洞）",
+      "钻（孔）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 468,
+    "printed_page": 445,
+    "words": [
+      "镶（牙）",
+      "跌（倒）",
+      "打滚（自动）",
+      "打滚（小孩打滚，使动）"
+    ],
+    "has_dialect_labels": false
+  }
+]

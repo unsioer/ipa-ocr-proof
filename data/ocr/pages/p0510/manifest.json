@@ -1,0 +1,131 @@
+{
+  "pdf_page": 510,
+  "printed_page": 487,
+  "words": [
+    "交换（物资）",
+    "换（相互换工）",
+    "雇（工）",
+    "数（数数目）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        50.0,
+        127.0
+      ],
+      [
+        922.0,
+        126.0
+      ],
+      [
+        941.0,
+        1374.0
+      ],
+      [
+        47.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1553088615995342,
+        0.002792849786300241,
+        -58.12013500283683
+      ],
+      [
+        0.0013290956695928076,
+        1.1589714238853508,
+        -147.25582561691917
+      ],
+      [
+        6.373679707830055e-06,
+        2.0305053522400314e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8652977591003599,
+        -0.0029586287860611884,
+        49.85554725197969
+      ],
+      [
+        -0.0016886951112909917,
+        0.8606195148948611,
+        126.63309002002839
+      ],
+      [
+        -5.480841723791004e-06,
+        -1.745606796010563e-05,
+        0.9971109450395937
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      510,
+      750,
+      997
+    ],
+    "ys": [
+      3,
+      92,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      464,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "06ff0749ce8f8b9f5a6e9c5bdd290cc04c687835185c59b9f35d36e619ea0443",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB5",
+    "date": "2026-10-24T09:12:21.694608+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0510/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 510,
+    "printed_page": 487,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 60,
+    "human_verified": 0
+  }
+}

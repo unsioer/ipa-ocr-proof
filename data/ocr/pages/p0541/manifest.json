@@ -1,0 +1,130 @@
+{
+  "pdf_page": 541,
+  "printed_page": 518,
+  "words": [
+    "戴（戴帽，自动）",
+    "戴（戴帽，使动）",
+    "戴（头巾）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        93.0,
+        128.0
+      ],
+      [
+        990.0,
+        129.0
+      ],
+      [
+        991.0,
+        1369.0
+      ],
+      [
+        69.0,
+        1374.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1110687268471415,
+        0.021401002764310912,
+        -106.06871995061593
+      ],
+      [
+        -0.0012896295219713434,
+        1.15679768120838,
+        -147.95016764912927
+      ],
+      [
+        -5.2848976355139855e-06,
+        2.232360729062169e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9004542372294246,
+        -0.018449050469013795,
+        92.7804882071755
+      ],
+      [
+        0.001607894262955969,
+        0.8619613683594015,
+        127.697876242134
+      ],
+      [
+        4.722914469131264e-06,
+        -1.9339588430143355e-05,
+        0.9976396581416723
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      507,
+      774,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      233,
+      281,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "9b0d9ee0cc10255183652de90557b2c4a06c2bb1c217e0f3fb9f9d6bef5e1d60",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA6",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0541/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 541,
+    "printed_page": 518,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 45,
+    "human_verified": 0
+  }
+}

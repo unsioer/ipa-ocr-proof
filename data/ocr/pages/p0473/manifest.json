@@ -1,0 +1,130 @@
+{
+  "pdf_page": 473,
+  "printed_page": 450,
+  "words": [
+    "打瞌睡",
+    "伸懒腰",
+    "打呵欠"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        102.0,
+        116.0
+      ],
+      [
+        997.0,
+        139.0
+      ],
+      [
+        971.0,
+        1377.0
+      ],
+      [
+        55.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1110756860817308,
+        0.04197793990823259,
+        -118.19916100969154
+      ],
+      [
+        -0.029590042198862708,
+        1.1514385986079176,
+        -130.54869313423444
+      ],
+      [
+        -6.219944420891719e-06,
+        1.853158888442463e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8996816705797498,
+        -0.03443878416997782,
+        101.84568037180155
+      ],
+      [
+        0.023704969042695256,
+        0.8657504650585948,
+        115.82449924636254
+      ],
+      [
+        5.156679246683814e-06,
+        -1.625793901842566e-05,
+        0.9984870624686425
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      503,
+      766,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      230,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "9938fc79475be5440ae2ec64dbfb50f984cf2731407fd2144906c3a6d9f442a7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA4",
+    "date": "2026-10-24T09:03:50.696108+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0473/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 473,
+    "printed_page": 450,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 71,
+    "human_verified": 0
+  }
+}

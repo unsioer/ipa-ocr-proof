@@ -1,0 +1,2 @@
+{"pdf_page": 480, "word_column": 2, "old_value": "抿（石灰）", "new_value": "抵（石灰）", "reason": "LB4及主代理分别对页头放大核查，忠实层照原印；春疑为舂的原书排印问题另留意见，不据语义改字。", "reviewer": "agent:Codex-LB4", "review_date": "2026-10-24T09:04:07.144554+08:00", "evidence": "derived/ocr/p0480/header-LB4.png"}
+{"pdf_page": 480, "word_column": 3, "old_value": "舂（舂墙）", "new_value": "春（春墙）", "reason": "LB4及主代理分别对页头放大核查，忠实层照原印；春疑为舂的原书排印问题另留意见，不据语义改字。", "reviewer": "agent:Codex-LB4", "review_date": "2026-10-24T09:04:07.144554+08:00", "evidence": "derived/ocr/p0480/header-LB4.png"}

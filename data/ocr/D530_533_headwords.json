@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 553,
+    "printed_page": 530,
+    "words": [
+      "泼（水）",
+      "拂（轻轻地拂）",
+      "涂（涂上颜色）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 554,
+    "printed_page": 531,
+    "words": [
+      "醮（辣子）",
+      "开（门）",
+      "开（花开）",
+      "关（门）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 555,
+    "printed_page": 532,
+    "words": [
+      "闩（闩门）",
+      "敲（门）",
+      "敲（锣）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 556,
+    "printed_page": 533,
+    "words": [
+      "锁（门）",
+      "敞开",
+      "揭（揭开盖子）",
+      "盖（盖锅盖）"
+    ],
+    "has_dialect_labels": false
+  }
+]

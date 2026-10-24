@@ -1,0 +1,131 @@
+{
+  "pdf_page": 504,
+  "printed_page": 481,
+  "words": [
+    "拴（马拴在树桩上）",
+    "搅（面糊）",
+    "拌（猪食）",
+    "调（鸡蛋）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        124.0
+      ],
+      [
+        929.0,
+        129.0
+      ],
+      [
+        933.0,
+        1375.0
+      ],
+      [
+        38.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1455620195544158,
+        0.013824159528009854,
+        -62.428982817857275
+      ],
+      [
+        -0.00657804022761281,
+        1.1524726478777088,
+        -142.5579722047724
+      ],
+      [
+        2.50494150667779e-06,
+        1.7511203903628573e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8727536147597451,
+        -0.01127232431718431,
+        52.87816072336662
+      ],
+      [
+        0.004700860858929369,
+        0.8657633817257703,
+        123.71494206976337
+      ],
+      [
+        -2.2685144877380627e-06,
+        -1.5132322596636136e-05,
+        0.9977011457238982
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      508,
+      748,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      277,
+      323,
+      370,
+      416,
+      462,
+      508,
+      555,
+      601,
+      647,
+      694,
+      740,
+      787,
+      833,
+      879,
+      926,
+      972,
+      1019,
+      1066,
+      1113,
+      1160,
+      1207,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5e7fa2a278f12e2769ebf9fd0e317cf45225b3581146195cbced9ff9f297d41a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA5",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0504/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 504,
+    "printed_page": 481,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 92,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "reviewer": "agent:Codex-LA6",
+  "review_date": "2026-10-24",
+  "scope": "Actual source, overlay, headers and all 16 seven-row sheets inspected; TSV saved before second inspection of all sheets; grapheme/diacritic, tones, multi-readings and blanks checked, unresolved encodings retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩɤɬᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 556,
+      "row": 8,
+      "column": 1,
+      "new": "dʐi̠³³",
+      "reason": "Second image inspection: short lower mark under i is visible; initial omitted lower line, precise encoding remains open."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 553,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "长串末尾旧式辅音与元音小下形精确编码未定。"
+    },
+    {
+      "page": 553,
+      "row": 15,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "s/ɪ下细形位置暂以候选表示，附着及卷舌字形待核。"
+    },
+    {
+      "page": 555,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "首字母下端卷曲和后元音旧式字形暂记tɔ；精确Unicode待符号册。"
+    },
+    {
+      "page": 555,
+      "row": 2,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "首字母下端卷曲和后元音旧式字形暂记tɔ；精确Unicode待符号册。"
+    },
+    {
+      "page": 555,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "首字母卷曲及其后l形字母精确编码待核，保留候选。"
+    },
+    {
+      "page": 555,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "首字母下端卷曲与元音字形待符号册，不按邻点改读音。"
+    },
+    {
+      "page": 556,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "首辅音卷曲形精确编码待符号册；保留候选及送气位置。"
+    },
+    {
+      "page": 554,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调213照录；鼻化与下横同时保留。"
+    }
+  ],
+  "tone_needs_review": [],
+  "headword_observations": [
+    {
+      "page": 554,
+      "column": 1,
+      "provisional": "蘸（辣子）",
+      "source_reading": "醮（辣子）",
+      "reason": "实际页头额外8倍局部可见左酉右焦，按原印录醮，不以词义纠正。",
+      "evidence": "derived/ocr/p0554/headword-first-LA6.png"
+    }
+  ]
+}

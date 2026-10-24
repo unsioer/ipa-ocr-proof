@@ -1,0 +1,130 @@
+{
+  "pdf_page": 479,
+  "printed_page": 456,
+  "words": [
+    "填（填平）",
+    "埋（埋东西）",
+    "炸（石头）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        121.0
+      ],
+      [
+        986.0,
+        126.0
+      ],
+      [
+        980.0,
+        1366.0
+      ],
+      [
+        61.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.112631399449897,
+        0.025916715328551825,
+        -103.27274850524553
+      ],
+      [
+        -0.006443882794276679,
+        1.1547437967343754,
+        -139.1440499533745
+      ],
+      [
+        -4.6060634698189625e-06,
+        2.0531281173323984e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8990159544737364,
+        -0.021774128034298536,
+        89.81410820967385
+      ],
+      [
+        0.005502189995300639,
+        0.863722542012302,
+        120.75007881522812
+      ],
+      [
+        4.0279575368233376e-06,
+        -1.7833623381518657e-05,
+        0.9979345356630425
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      503,
+      766,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      559,
+      606,
+      652,
+      699,
+      745,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f4c59b0cca8daef86cb498784f9420737519af4adefa1b931dc7e737311a7fda",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:00:53.375734+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0479/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 479,
+    "printed_page": 456,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 8,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 76,
+    "diacritic_needs_review": 16,
+    "unresolved_cells": 38,
+    "human_verified": 0
+  }
+}

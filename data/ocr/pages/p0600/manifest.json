@@ -1,0 +1,131 @@
+{
+  "pdf_page": 600,
+  "printed_page": 577,
+  "words": [
+    "翻脸",
+    "争夺",
+    "偷",
+    "骗（钱）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        50.0,
+        125.0
+      ],
+      [
+        911.0,
+        131.0
+      ],
+      [
+        917.0,
+        1377.0
+      ],
+      [
+        39.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1662830705592795,
+        0.01032939917564579,
+        -59.605328424919705
+      ],
+      [
+        -0.008021196408746746,
+        1.151041684655166,
+        -143.4791507614584
+      ],
+      [
+        3.4557208482832597e-06,
+        1.5944850312146573e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8572192846487204,
+        -0.008383779498914442,
+        49.891939430986135
+      ],
+      [
+        0.005593279969411351,
+        0.8670002479644701,
+        124.72984857746533
+      ],
+      [
+        -3.0514945653772367e-06,
+        -1.3795217172785629e-05,
+        0.9978387886197226
+      ]
+    ],
+    "xs": [
+      1,
+      256,
+      517,
+      752,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      182,
+      229,
+      275,
+      322,
+      368,
+      414,
+      460,
+      507,
+      553,
+      599,
+      645,
+      692,
+      738,
+      784,
+      831,
+      877,
+      924,
+      971,
+      1017,
+      1065,
+      1112,
+      1159,
+      1206,
+      1253,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "4207fc634ef8949fd1280c7904e82d73d8a45d9f85b4a8dd1b8662f598e33fc1",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA8",
+    "date": "2026-10-24T09:44:41.534703+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0600/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 600,
+    "printed_page": 577,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 60,
+    "human_verified": 0
+  }
+}

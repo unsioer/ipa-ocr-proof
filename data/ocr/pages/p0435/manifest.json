@@ -1,0 +1,130 @@
+{
+  "pdf_page": 435,
+  "printed_page": 412,
+  "words": [
+    "划破（手）",
+    "扎破（手）",
+    "拧（拧毛巾）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        103.0,
+        113.0
+      ],
+      [
+        1000.0,
+        138.0
+      ],
+      [
+        969.0,
+        1379.0
+      ],
+      [
+        46.0,
+        1357.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1115082208114495,
+        0.05092923519795227,
+        -120.24035032094793
+      ],
+      [
+        -0.03227856253270532,
+        1.1581548236734664,
+        -127.54680313423306
+      ],
+      [
+        -3.891007420507419e-06,
+        2.308991136720773e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8988308899121564,
+        -0.041574571151233176,
+        102.77303744031057
+      ],
+      [
+        0.025371672744236108,
+        0.8600788159770205,
+        112.7510022403407
+      ],
+      [
+        2.911527987527276e-06,
+        -2.002091059457623e-05,
+        0.997796480003015
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "505544578f7c0f50a70d934b712d513d4def35067c25edec3c62a85eeb4da76c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA2",
+    "date": "2026-10-24T08:46:10.439018+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0435/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 435,
+    "printed_page": 412,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 51,
+    "unresolved_cells": 73,
+    "human_verified": 0
+  }
+}

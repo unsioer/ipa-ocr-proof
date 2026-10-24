@@ -1,0 +1,73 @@
+{
+  "reviewer": "agent:Codex-LB12",
+  "review_date": "2026-10-24",
+  "scope": "Actual four source pages, four enlarged headers, four overlays and all 16 seven-row sheets inspected; independent TSV preserved before second actual inspection of all 16 sheets. Every cell tone/blank/mark checked; encoding doubts retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩɤɬᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 656,
+      "row": 18,
+      "column": 1,
+      "new": "do̠³³",
+      "reason": "Second visual reading reveals lower horizontal mark omitted initially; exact mark encoding remains for review."
+    },
+    {
+      "page": 656,
+      "row": 18,
+      "column": 3,
+      "new": "do̠³³",
+      "reason": "Second visual reading reveals lower horizontal mark omitted initially; exact mark encoding remains for review."
+    },
+    {
+      "page": 656,
+      "row": 18,
+      "column": 4,
+      "new": "xo̠³³",
+      "reason": "Second visual reading reveals lower horizontal mark omitted initially; exact mark encoding remains for review."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 653,
+      "row": 28,
+      "column": 1,
+      "code": "SOURCE_NO_TONE_VISIBLE",
+      "message": "原图lᴇ后未见调值，保留无调串，不补邻点调值。"
+    },
+    {
+      "page": 655,
+      "row": 19,
+      "column": 3,
+      "code": "SOURCE_LOWER_MARK_ENCODING",
+      "message": "u下可见小弯形附标，暂记U+0330，实际形状和编码仍需人工确认。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      653,
+      28,
+      1
+    ]
+  ],
+  "headword_observations": [
+    {
+      "page": 554,
+      "column": 1,
+      "provisional": "蘸（辣子）",
+      "source_reading": "醮（辣子）",
+      "reason": "实际页头额外8倍局部可见左酉右焦，按原印录醮，不以词义纠正。",
+      "evidence": "derived/ocr/p0554/headword-first-LA6.png"
+    }
+  ],
+  "layout_detection_note": "PDF577 at threshold0.35H returned xs[4,260,516];0.18H returned[4,259,514,784]. Lowering actual vertical-line peak threshold to0.05H recovered[4,259,513,783,998], 30 observed horizontal peaks unchanged. Overlay checked actual borders; no equal bins or fabricated edge.",
+  "header_observations": [
+    "554 节约、节省、浪费",
+    "555 给（给钱和物）、送（行）、送（鬼）、送（祝米）",
+    "556 送葬、赠送、嫁",
+    "557 做（媒）、招赘（招姑爷）、入赘（上门）、回门；按原印招姑爷保留"
+  ]
+}

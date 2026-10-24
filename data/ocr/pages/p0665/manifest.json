@@ -1,0 +1,130 @@
+{
+  "pdf_page": 665,
+  "printed_page": 642,
+  "words": [
+    "泻（腹泻）",
+    "喘（气）",
+    "疼（头疼）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        98.0,
+        108.0
+      ],
+      [
+        1009.0,
+        132.0
+      ],
+      [
+        972.0,
+        1373.0
+      ],
+      [
+        34.0,
+        1352.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0943173893073592,
+        0.05629928690970337,
+        -113.32342713836917
+      ],
+      [
+        -0.030526597020841293,
+        1.1587387452494338,
+        -122.1521779788964
+      ],
+      [
+        -3.80508944080253e-06,
+        2.35828287026504e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9128589255847966,
+        -0.046342983192301075,
+        97.7874056101397
+      ],
+      [
+        0.02435459703881982,
+        0.8596307297949299,
+        107.76571230505192
+      ],
+      [
+        2.8991595685964882e-06,
+        -2.0448863444288495e-05,
+        0.9978306694912215
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      501,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      469,
+      516,
+      562,
+      609,
+      655,
+      701,
+      748,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1212,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "25fbbe063bb92e2fe1bbe888ec1e339790871a98781455d5241005f46eb078f7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC12",
+    "date": "2026-10-24T10:08:05.481732+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0665/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 665,
+    "printed_page": 642,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 43,
+    "human_verified": 0
+  }
+}

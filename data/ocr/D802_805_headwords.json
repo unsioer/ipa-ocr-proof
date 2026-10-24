@@ -1,0 +1,43 @@
+[
+  {
+    "pdf_page": 825,
+    "printed_page": 802,
+    "words": [
+      "继续",
+      "连续",
+      "忽然"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 826,
+    "printed_page": 803,
+    "words": [
+      "一会儿",
+      "慢慢地",
+      "快快地",
+      "和"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 827,
+    "printed_page": 804,
+    "words": [
+      "被（被他打）",
+      "从（从昆明到北京）",
+      "在（在这里玩）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 828,
+    "printed_page": 805,
+    "words": [
+      "在（在他家吃饭）",
+      "向（向东边走）",
+      "用（用粮食来换）"
+    ],
+    "has_dialect_labels": false
+  }
+]

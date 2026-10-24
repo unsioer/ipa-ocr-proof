@@ -1,0 +1,130 @@
+{
+  "pdf_page": 547,
+  "printed_page": 524,
+  "words": [
+    "晾（晾衣服）",
+    "晒（衣）",
+    "洗（手）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        99.0,
+        121.0
+      ],
+      [
+        992.0,
+        130.0
+      ],
+      [
+        988.0,
+        1370.0
+      ],
+      [
+        70.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1153636457344849,
+        0.025959507003451093,
+        -113.56210127513157
+      ],
+      [
+        -0.011654661654435981,
+        1.1564014286012612,
+        -138.77076135696345
+      ],
+      [
+        -5.702519633485294e-06,
+        2.236554847822502e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8968433191364341,
+        -0.022043441955485493,
+        98.7884266126061
+      ],
+      [
+        0.009626620868878414,
+        0.8622002923402109,
+        120.7414103042964
+      ],
+      [
+        4.898961979811239e-06,
+        -1.940928559681552e-05,
+        0.9978628950768295
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      508,
+      776,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      232,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      837,
+      884,
+      930,
+      976,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "98e874b6f4085b9ca4e94543c1023f3d042b631b8a4644e46c527cc570f21aa3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:28:52.697618+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0547/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 547,
+    "printed_page": 524,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

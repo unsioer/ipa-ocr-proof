@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 585,
+    "printed_page": 562,
+    "has_dialect_labels": true,
+    "words": [
+      "夸口（吹牛）",
+      "告密",
+      "告状"
+    ]
+  },
+  {
+    "pdf_page": 586,
+    "printed_page": 563,
+    "has_dialect_labels": false,
+    "words": [
+      "商量",
+      "帮助",
+      "请（客）",
+      "讨（饭）"
+    ]
+  },
+  {
+    "pdf_page": 587,
+    "printed_page": 564,
+    "has_dialect_labels": true,
+    "words": [
+      "乞讨",
+      "医治",
+      "敷（药）"
+    ]
+  },
+  {
+    "pdf_page": 588,
+    "printed_page": 565,
+    "has_dialect_labels": false,
+    "words": [
+      "分配",
+      "分（工）",
+      "分（家）",
+      "分（头发）"
+    ]
+  }
+]

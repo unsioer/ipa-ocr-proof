@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 525,
+    "printed_page": 502,
+    "words": [
+      "打嗝",
+      "打饱嗝",
+      "熏（用烟熏老鼠）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 526,
+    "printed_page": 503,
+    "words": [
+      "熏（用烟熏肉）",
+      "熏（烟子熏眼）",
+      "烫（火烫着）",
+      "烫（用火烫）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 527,
+    "printed_page": 504,
+    "words": [
+      "烫（水烫着）",
+      "照（照镜子）",
+      "照（用灯照）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 528,
+    "printed_page": 505,
+    "words": [
+      "掺（往酒里掺水）",
+      "杀（猪）",
+      "杀（人）",
+      "杀（鸡）"
+    ],
+    "has_dialect_labels": false
+  }
+]

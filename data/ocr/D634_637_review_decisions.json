@@ -1,0 +1,109 @@
+{
+  "reviewer": "agent:Codex-LC12",
+  "review_date": "2026-10-24T10:05:05.539525+08:00",
+  "scope": "Actual four source pages, enlarged headers, overlays and all 16 seven-row sheets first inspected; independent TSV saved, then all 16 sheets viewed again cell by cell for tones, marks and blank evidence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 660,
+      "row": 8,
+      "column": 3,
+      "new": "dze³³",
+      "reason": "二读辨明普通z形，初读dʑ保留。"
+    },
+    {
+      "page": 658,
+      "row": 28,
+      "column": 1,
+      "new": "ʑᴇ²¹",
+      "reason": "二读辨明小型大写E原字形，初读ε保留。"
+    },
+    {
+      "page": 658,
+      "row": 28,
+      "column": 2,
+      "new": "ʑᴇ²¹",
+      "reason": "二读辨明小型大写E原字形，初读ε保留。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 657,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印213及鼻化下横照录。"
+    },
+    {
+      "page": 657,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印213及鼻化下横照录。"
+    },
+    {
+      "page": 657,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印213及鼻化下横照录。"
+    },
+    {
+      "page": 658,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 658,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "两处213照录。"
+    },
+    {
+      "page": 660,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印51照录，保留疑调。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      657,
+      9,
+      1
+    ],
+    [
+      657,
+      9,
+      2
+    ],
+    [
+      657,
+      9,
+      3
+    ],
+    [
+      658,
+      9,
+      3
+    ],
+    [
+      658,
+      9,
+      4
+    ],
+    [
+      660,
+      7,
+      2
+    ]
+  ]
+}

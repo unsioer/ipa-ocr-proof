@@ -1,0 +1,130 @@
+{
+  "pdf_page": 695,
+  "printed_page": 672,
+  "has_dialect_labels": true,
+  "words": [
+    "歪（帽子戴歪）",
+    "歪（嘴歪）",
+    "歪（线画歪）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        147.0,
+        131.0
+      ],
+      [
+        1054.0,
+        125.0
+      ],
+      [
+        1047.0,
+        1369.0
+      ],
+      [
+        108.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1120883858825352,
+        0.03503347903830279,
+        -168.0663784787503
+      ],
+      [
+        0.0077767273529332215,
+        1.1755819515184125,
+        -155.14441456979318
+      ],
+      [
+        5.5587758062423155e-06,
+        2.8835830799999333e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8986900661079114,
+        -0.030371102336089296,
+        146.3276778938135
+      ],
+      [
+        -0.006579274038676414,
+        0.8476399935859323,
+        130.40085581013312
+      ],
+      [
+        -4.805897763824863e-06,
+        -2.4273577285481702e-05,
+        0.995426380230024
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      503,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      470,
+      516,
+      563,
+      610,
+      656,
+      703,
+      749,
+      795,
+      842,
+      888,
+      934,
+      980,
+      1027,
+      1073,
+      1120,
+      1166,
+      1213,
+      1259,
+      1306,
+      1352,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "099b1dfcc820a11c302cd710190e3618305db09ce48bf973a25fbd82ffc7102c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC14",
+    "date": "2026-10-24T10:21:17.717924+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0695/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 695,
+    "printed_page": 672,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 62,
+    "human_verified": 0
+  }
+}

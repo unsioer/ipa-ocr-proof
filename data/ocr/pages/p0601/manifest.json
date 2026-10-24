@@ -1,0 +1,130 @@
+{
+  "pdf_page": 601,
+  "printed_page": 578,
+  "words": [
+    "唆（唆使狗咬人）",
+    "哄（小孩）",
+    "劝（劝架）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        83.0,
+        129.0
+      ],
+      [
+        999.0,
+        124.0
+      ],
+      [
+        1010.0,
+        1365.0
+      ],
+      [
+        68.0,
+        1374.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0903151350754918,
+        0.013136326928620377,
+        -92.19074238505783
+      ],
+      [
+        0.006325384241817413,
+        1.1588103931010187,
+        -150.01154760210224
+      ],
+      [
+        -3.174132993489032e-06,
+        2.2851641933403022e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9174768178835618,
+        -0.01203292958224651,
+        82.77779057294615
+      ],
+      [
+        -0.00461740960060361,
+        0.8604692294870286,
+        128.65463836036207
+      ],
+      [
+        3.0177088292583926e-06,
+        -1.970132884574411e-05,
+        0.9973227779873032
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      504,
+      760,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      141,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "a897ea8289c42ca214814e8489806b534ca151607d3b13d59c6eca8bc7cfccb9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA8",
+    "date": "2026-10-24T09:47:47.462692+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0601/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 601,
+    "printed_page": 578,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

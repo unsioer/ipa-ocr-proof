@@ -1,0 +1,130 @@
+{
+  "pdf_page": 561,
+  "printed_page": 538,
+  "has_dialect_labels": true,
+  "words": [
+    "装（装进袋里）",
+    "塞（塞住洞口）",
+    "埋（埋于地下）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        84.0,
+        123.0
+      ],
+      [
+        994.0,
+        124.0
+      ],
+      [
+        990.0,
+        1368.0
+      ],
+      [
+        57.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0986079314624166,
+        0.02380611087438624,
+        -95.21121788039251
+      ],
+      [
+        -0.0012679531474747634,
+        1.1538373642020343,
+        -141.81548773246234
+      ],
+      [
+        -1.768568756943085e-06,
+        2.028821667417748e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9103543671417965,
+        -0.020256075677719504,
+        83.80332274652298
+      ],
+      [
+        0.0011952932278977968,
+        0.8644909307419241,
+        122.71200830740862
+      ],
+      [
+        1.5857739234769086e-06,
+        -1.7574803578335405e-05,
+        0.9976586041252734
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      504,
+      770,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      327,
+      374,
+      420,
+      466,
+      513,
+      559,
+      605,
+      652,
+      698,
+      745,
+      791,
+      837,
+      883,
+      929,
+      976,
+      1023,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "55c6354fb24e6d833e205ca068cbb411437f04c73422d45948d732261e89fa65",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB8",
+    "date": "2026-10-24T09:33:06.463693+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0561/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 561,
+    "printed_page": 538,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 15,
+    "unresolved_cells": 41,
+    "human_verified": 0
+  }
+}

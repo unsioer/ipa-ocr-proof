@@ -1,0 +1,131 @@
+{
+  "pdf_page": 738,
+  "printed_page": 715,
+  "words": [
+    "辣疼（水人伤口时）",
+    "厉害（病得厉害）",
+    "嘴甜（会说话）",
+    "口钝（口才差）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        121.0
+      ],
+      [
+        855.0,
+        130.0
+      ],
+      [
+        850.0,
+        1375.0
+      ],
+      [
+        30.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2413970507192051,
+        0.016018026460892967,
+        -59.042445534851474
+      ],
+      [
+        -0.012740242232197812,
+        1.1452062184275607,
+        -137.98390128705375
+      ],
+      [
+        4.680365337902694e-06,
+        1.1062336324339303e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.805250737640238,
+        -0.01170671745114858,
+        45.92863427384801
+      ],
+      [
+        0.00849286575755005,
+        0.8719193791849025,
+        120.81227711164371
+      ],
+      [
+        -3.862818578139429e-06,
+        -9.590673705673544e-06,
+        0.9984485711706091
+      ]
+    ],
+    "xs": [
+      1,
+      274,
+      534,
+      762,
+      991
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      277,
+      323,
+      369,
+      416,
+      462,
+      508,
+      554,
+      600,
+      647,
+      693,
+      739,
+      785,
+      832,
+      878,
+      925,
+      972,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "c1125d5c606ae363d141ce6736af71464ba747b0f6e73d33bc2cee7d6af31a91",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB16",
+    "date": "2026-10-24T10:39:50.574812+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0738/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 738,
+    "printed_page": 715,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 74,
+    "human_verified": 0
+  }
+}

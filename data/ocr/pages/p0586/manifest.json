@@ -1,0 +1,131 @@
+{
+  "pdf_page": 586,
+  "printed_page": 563,
+  "has_dialect_labels": false,
+  "words": [
+    "商量",
+    "帮助",
+    "请（客）",
+    "讨（饭）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        50.0,
+        121.0
+      ],
+      [
+        909.0,
+        132.0
+      ],
+      [
+        913.0,
+        1378.0
+      ],
+      [
+        35.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1699298587573201,
+        0.014140973312941018,
+        -60.20755070873187
+      ],
+      [
+        -0.014787731260151406,
+        1.1547873774972899,
+        -138.9898861141645
+      ],
+      [
+        4.145709069149384e-06,
+        1.790137322676888e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8544333144107231,
+        -0.011236239959065631,
+        49.881613392351504
+      ],
+      [
+        0.010492571520119174,
+        0.8639605062989579,
+        120.71350440949064
+      ],
+      [
+        -3.730063379426122e-06,
+        -1.5419497294544417e-05,
+        0.9976322678470301
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      515,
+      752,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      229,
+      276,
+      322,
+      368,
+      415,
+      461,
+      507,
+      554,
+      600,
+      646,
+      692,
+      739,
+      785,
+      832,
+      878,
+      925,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1253,
+      1301,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b630dc7d82dd15dc4b8a37f592e4ce6008434262682c2cba8314cd9d3ba8357d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA7",
+    "date": "2026-10-24T09:40:41.407612+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0586/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 586,
+    "printed_page": 563,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 66,
+    "human_verified": 0
+  }
+}

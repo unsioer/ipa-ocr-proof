@@ -1,0 +1,131 @@
+{
+  "pdf_page": 522,
+  "printed_page": 499,
+  "words": [
+    "捂（火）",
+    "烙（饼）",
+    "烧（废纸）",
+    "烧（野火烧山，自动）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        127.0
+      ],
+      [
+        929.0,
+        128.0
+      ],
+      [
+        944.0,
+        1375.0
+      ],
+      [
+        49.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1515540506508377,
+        0.005567545772687381,
+        -64.04255109892739
+      ],
+      [
+        -0.0013243540445339098,
+        1.1574854349227146,
+        -146.92781076273536
+      ],
+      [
+        5.372847451949644e-06,
+        1.9374248522167897e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8681299492705797,
+        -0.005093807666640747,
+        54.84883462776438
+      ],
+      [
+        0.00040022306118526547,
+        0.8618199199322026,
+        126.65094541320133
+      ],
+      [
+        -4.672083806951315e-06,
+        -1.66697450585789e-05,
+        0.9972515386866249
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "29848ffcd5f9ab54b8ce9648d33628e60d7343b5d58de9fe2017d2c2959e33dc",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC6",
+    "date": "2026-10-24T09:21:04.151088+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0522/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 522,
+    "printed_page": 499,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 36,
+    "unresolved_cells": 81,
+    "human_verified": 0
+  }
+}

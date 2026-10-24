@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 469,
+      "printed_page": 446,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 52,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 470,
+      "printed_page": 447,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 80,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 471,
+      "printed_page": 448,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 6,
+      "unresolved_cells": 47,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 472,
+      "printed_page": 449,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 6,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 106,
+      "diacritic_needs_review": 31,
+      "unresolved_cells": 95,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 14,
+  "unresolved_cells": 274,
+  "warning_count": 486,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 83,
+    "LEGACY_GLYPH_CHECK": 226,
+    "RHYME_NOT_IN_DIALECT": 34,
+    "NO_LOCAL_ANALYSIS": 40,
+    "DIACRITIC_REFERENCE_MISMATCH": 14,
+    "ONSET_NOT_IN_DIALECT": 6,
+    "UNRESOLVED_SYLLABLE": 79,
+    "SOURCE_THREE_DIGIT_TONE": 2,
+    "DENSE_EDGE_READING": 1,
+    "LOWER_MARK_SHAPE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "3d2b89e0cc2fa3e76df314e35454cd41b30b35d82cb821bb54e2a92bd32fb433",
+  "decisions_sha256": "e0a57e732e624f6c39b9bd12b5e7f447020c9c8705808e2fffc5d8ce5bb6be9c"
+}

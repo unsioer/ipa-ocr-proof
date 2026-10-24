@@ -1,0 +1,131 @@
+{
+  "pdf_page": 406,
+  "printed_page": 383,
+  "words": [
+    "吃（自动）",
+    "喂（使动）",
+    "呛（水呛着）",
+    "喝（喝水，自动）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        126.0
+      ],
+      [
+        937.0,
+        125.0
+      ],
+      [
+        958.0,
+        1371.0
+      ],
+      [
+        45.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1258977388487634,
+        -0.0009072503939151985,
+        -49.42518695971228
+      ],
+      [
+        0.001293727231879039,
+        1.155298418068244,
+        -145.6245246748014
+      ],
+      [
+        4.463816507933398e-06,
+        1.8011407971764547e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8880060984194342,
+        1.3062696149253936e-05,
+        43.89176968466291
+      ],
+      [
+        -0.001490669661595124,
+        0.8636165140515942,
+        125.69006773335285
+      ],
+      [
+        -3.937047221844079e-06,
+        -1.5555007675215104e-05,
+        0.9975402201059751
+      ]
+    ],
+    "xs": [
+      1,
+      244,
+      507,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      276,
+      323,
+      370,
+      416,
+      463,
+      509,
+      555,
+      602,
+      648,
+      694,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1113,
+      1160,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "1c851c1cb5cfedf759fced886775d9501a36605df81a293f7d1dfd5a857a0d6a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB1",
+    "date": "2026-10-24T08:37:35.239974+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0406/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 406,
+    "printed_page": 383,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 16,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 463,
+  "printed_page": 440,
+  "words": [
+    "站（使动）",
+    "跨（沟）",
+    "涉水"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        93.0,
+        117.0
+      ],
+      [
+        992.0,
+        137.0
+      ],
+      [
+        964.0,
+        1377.0
+      ],
+      [
+        40.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.106707134359998,
+        0.04707502256908498,
+        -108.43154113606272
+      ],
+      [
+        -0.025696100343214855,
+        1.1550397104275099,
+        -132.7499087880997
+      ],
+      [
+        -6.190947939312274e-06,
+        2.1967172840442908e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9032049383965187,
+        -0.03857639974239565,
+        92.8148898848608
+      ],
+      [
+        0.02068398521675136,
+        0.8627073584019326,
+        116.76711953256687
+      ],
+      [
+        5.1373260738570525e-06,
+        -1.919006613522845e-05,
+        0.9980095686544176
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "73382b7c891e30147d1f30c2dfd4fe8b2fa766231bf1cebe9341e93f0ba8c019",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA3",
+    "date": "2026-10-24T08:56:34.328361+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0463/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 463,
+    "printed_page": 440,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

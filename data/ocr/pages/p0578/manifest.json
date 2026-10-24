@@ -1,0 +1,131 @@
+{
+  "pdf_page": 578,
+  "printed_page": 555,
+  "words": [
+    "给（给钱和物）",
+    "送（行）",
+    "送（鬼）",
+    "送（祝米）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        50.0,
+        123.0
+      ],
+      [
+        905.0,
+        131.0
+      ],
+      [
+        905.0,
+        1378.0
+      ],
+      [
+        32.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1764106624431223,
+        0.017063168351310394,
+        -60.91930282936728
+      ],
+      [
+        -0.010794035625743801,
+        1.1536125575013665,
+        -141.35464279138088
+      ],
+      [
+        5.234346702125665e-06,
+        1.7080248599910306e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8496992593398471,
+        -0.01330651345336245,
+        49.88214903761448
+      ],
+      [
+        0.007389959564020193,
+        0.864916022803668,
+        122.71008663253164
+      ],
+      [
+        -4.573842862420899e-06,
+        -1.4703329782720942e-05,
+        0.9976429807522899
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      513,
+      751,
+      997
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      183,
+      229,
+      276,
+      322,
+      368,
+      415,
+      461,
+      507,
+      554,
+      600,
+      646,
+      692,
+      739,
+      785,
+      831,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "56b687ff8d526d1d79e326bf20a0bf91c2c863aa7589f0ddcd8976acb646e879",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC9",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0578/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 578,
+    "printed_page": 555,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 11,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

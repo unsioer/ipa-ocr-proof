@@ -1,0 +1,131 @@
+{
+  "pdf_page": 588,
+  "printed_page": 565,
+  "has_dialect_labels": false,
+  "words": [
+    "分配",
+    "分（工）",
+    "分（家）",
+    "分（头发）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        128.0
+      ],
+      [
+        896.0,
+        123.0
+      ],
+      [
+        919.0,
+        1369.0
+      ],
+      [
+        44.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1751977631881145,
+        -0.002838641940067909,
+        -47.81976212238399
+      ],
+      [
+        0.006757894429505281,
+        1.1555999474453729,
+        -148.19386694461744
+      ],
+      [
+        3.907983651625592e-06,
+        1.8801150231803707e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8507764288217121,
+        0.0014245206759427253,
+        40.89503167309615
+      ],
+      [
+        -0.005388682529962587,
+        0.8632609578124971,
+        127.67229400381237
+      ],
+      [
+        -3.223506945226333e-06,
+        -1.623586596059651e-05,
+        0.9974397969047843
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      518,
+      754,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      230,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      555,
+      601,
+      648,
+      694,
+      741,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1020,
+      1066,
+      1113,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "213c9ae82ff079310f4da6a87b2f3b18991021753cac8acff9697713a15aa166",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA7",
+    "date": "2026-10-24T09:40:41.407612+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0588/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 588,
+    "printed_page": 565,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 11,
+    "unresolved_cells": 34,
+    "human_verified": 0
+  }
+}

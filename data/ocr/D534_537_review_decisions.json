@@ -1,0 +1,170 @@
+{
+  "reviewer": "agent:Codex-LC8",
+  "review_date": "2026-10-24T09:32:35.014914+08:00",
+  "scope": "Actual source images, overlays, enlarged headers, and all 16 seven-row sheets inspected; initial TSV preserved before independent second visual reading of all sheets. Tone strings, blanks, marks and row association checked; unresolved encoding retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；细微附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 560,
+      "row": 1,
+      "column": 4,
+      "new": "k‘ǫ²¹ 或 nɪ̠⁵⁵",
+      "reason": "二读辨末尾元音为衬线ɪ形而非带点i；下附标保留，编码仍待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 557,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印213照录，待人工或声调原表复核。"
+    },
+    {
+      "page": 557,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印12照录，待人工或声调原表复核。"
+    },
+    {
+      "page": 558,
+      "row": 8,
+      "column": 3,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印555照录，疑排印但不改，待人工或声调原表复核。"
+    },
+    {
+      "page": 558,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印213照录，待人工或声调原表复核。"
+    },
+    {
+      "page": 558,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印213照录，待人工或声调原表复核。"
+    },
+    {
+      "page": 558,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印213照录，待人工或声调原表复核。"
+    },
+    {
+      "page": 558,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_TONE_ANOMALY",
+      "message": "原印213照录，待人工或声调原表复核。"
+    },
+    {
+      "page": 557,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 559,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 559,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 559,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 560,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 560,
+      "row": 2,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 560,
+      "row": 2,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 557,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    },
+    {
+      "page": 560,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "清楚原印的卷曲/横笔或旧式字形暂按可见形转写，Unicode对应仍待符号册核定。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      557,
+      9,
+      3
+    ],
+    [
+      557,
+      16,
+      1
+    ],
+    [
+      558,
+      8,
+      3
+    ],
+    [
+      558,
+      9,
+      1
+    ],
+    [
+      558,
+      9,
+      2
+    ],
+    [
+      558,
+      9,
+      3
+    ],
+    [
+      558,
+      9,
+      4
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 513,
+    "printed_page": 490,
+    "words": [
+      "擦（把字擦掉）",
+      "粘（粘贴）",
+      "摊（摊开）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 514,
+    "printed_page": 491,
+    "words": [
+      "铺（床）",
+      "叠（被）",
+      "收拾（东西）",
+      "拾起"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 515,
+    "printed_page": 492,
+    "words": [
+      "整理",
+      "煮（饭）",
+      "焖（饭）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 516,
+    "printed_page": 493,
+    "words": [
+      "热（冷饭）",
+      "盛（饭）",
+      "淘（米）",
+      "煎（鱼）"
+    ],
+    "has_dialect_labels": false
+  }
+]

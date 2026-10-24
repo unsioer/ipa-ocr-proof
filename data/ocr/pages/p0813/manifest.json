@@ -1,0 +1,130 @@
+{
+  "pdf_page": 813,
+  "printed_page": 790,
+  "words": [
+    "哪（去哪儿）",
+    "哪样",
+    "哪里"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        78.0,
+        124.0
+      ],
+      [
+        1005.0,
+        122.0
+      ],
+      [
+        1015.0,
+        1362.0
+      ],
+      [
+        60.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0791897764588536,
+        0.01564043154288192,
+        -86.11621607510791
+      ],
+      [
+        0.0025110078865887026,
+        1.1638521554338757,
+        -144.5135258889545
+      ],
+      [
+        -1.5874925170078625e-06,
+        2.4380745203273574e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9267682592502545,
+        -0.01408362371788887,
+        77.77450154438112
+      ],
+      [
+        -0.0018113354775115293,
+        0.8566499216701409,
+        123.64151527568286
+      ],
+      [
+        1.5153993853150405e-06,
+        -2.0908121115908474e-05,
+        0.9971089941587327
+      ]
+    ],
+    "xs": [
+      2,
+      245,
+      496,
+      758,
+      998
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      231,
+      278,
+      325,
+      372,
+      419,
+      466,
+      513,
+      559,
+      606,
+      653,
+      699,
+      746,
+      792,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "cd9fdae2a954ff502ed062a1a34dd111180ea43dd3878a2f942b1ccd80956e6b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB19",
+    "date": "2026-10-24T11:15:14.022789+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0813/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 813,
+    "printed_page": 790,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 62,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 492,
+  "printed_page": 469,
+  "words": [
+    "挖（田）",
+    "掘（挖掘）",
+    "培（土）",
+    "壅（土）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        51.0,
+        132.0
+      ],
+      [
+        930.0,
+        126.0
+      ],
+      [
+        954.0,
+        1374.0
+      ],
+      [
+        54.0,
+        1374.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1452083918341027,
+        -0.002766203845009913,
+        -58.040489075997925
+      ],
+      [
+        0.007893507795313242,
+        1.156398892013342,
+        -153.04722264332207
+      ],
+      [
+        5.642250032389533e-06,
+        1.916780596194718e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8729443759614912,
+        0.0012451853080969492,
+        50.85669067002726
+      ],
+      [
+        -0.006593800906923147,
+        0.8625559280572535,
+        131.6290817341882
+      ],
+      [
+        -4.798981737207369e-06,
+        -1.6540330307173646e-05,
+        0.9971900131377895
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      510,
+      750,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      555,
+      602,
+      648,
+      694,
+      741,
+      787,
+      834,
+      880,
+      926,
+      973,
+      1020,
+      1067,
+      1113,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "76823c64f522e2f59499d79fb8882068536344a9dcb89e00ea686a160a84a701",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC4",
+    "date": "2026-10-24T09:04:19.470602+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0492/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 492,
+    "printed_page": 469,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 61,
+    "human_verified": 0
+  }
+}

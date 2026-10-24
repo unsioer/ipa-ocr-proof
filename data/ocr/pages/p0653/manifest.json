@@ -1,0 +1,130 @@
+{
+  "pdf_page": 653,
+  "printed_page": 630,
+  "words": [
+    "蜕（蛇蜕皮）",
+    "啄（鸡啄米）",
+    "啄（啄木鸟啄树）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        84.0,
+        121.0
+      ],
+      [
+        995.0,
+        124.0
+      ],
+      [
+        1003.0,
+        1364.0
+      ],
+      [
+        66.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0948141312887099,
+        0.015828638042728337,
+        -93.87965223142174
+      ],
+      [
+        -0.0038151290128131477,
+        1.1585275102242072,
+        -139.86135790005278
+      ],
+      [
+        -4.44564752258446e-06,
+        2.2943551485593127e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9136880437054221,
+        -0.014143018543750751,
+        83.7986540127385
+      ],
+      [
+        0.003489557024187209,
+        0.8607264315670147,
+        120.70996589930193
+      ],
+      [
+        3.981872156667699e-06,
+        -1.9810996073019542e-05,
+        0.9976030239611727
+      ]
+    ],
+    "xs": [
+      2,
+      253,
+      501,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      701,
+      747,
+      793,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d4d06c5492b5a6c76294f3cfc7833d9596ccbcf4cceaf6f955cb3667b160bdd2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0653/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 653,
+    "printed_page": 630,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 46,
+    "human_verified": 0
+  }
+}

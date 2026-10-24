@@ -1,0 +1,130 @@
+{
+  "pdf_page": 643,
+  "printed_page": 620,
+  "words": [
+    "撞（用肩膀相互撞）",
+    "撞（车子撞树）",
+    "碾（车子碾压）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        109.0,
+        113.0
+      ],
+      [
+        1019.0,
+        135.0
+      ],
+      [
+        995.0,
+        1375.0
+      ],
+      [
+        58.0,
+        1357.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0951090087215274,
+        0.04489594810675071,
+        -124.4401240867093
+      ],
+      [
+        -0.028025121398423142,
+        1.1592209305711383,
+        -127.93722692211048
+      ],
+      [
+        -4.568557837193509e-06,
+        2.3635590187243403e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9126435417706719,
+        -0.03756375471198722,
+        108.76367297424228
+      ],
+      [
+        0.02246547006432549,
+        0.8594792710905935,
+        112.75500042283831
+      ],
+      [
+        3.6384801615162627e-06,
+        -2.048591201191181e-05,
+        0.9978318621490118
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      503,
+      763,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      329,
+      376,
+      422,
+      469,
+      516,
+      562,
+      609,
+      655,
+      702,
+      748,
+      794,
+      840,
+      887,
+      933,
+      980,
+      1026,
+      1072,
+      1119,
+      1166,
+      1212,
+      1259,
+      1306,
+      1353,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d703e4c7d8450e0b13c6288875765f384112ee70b9f801a94930d2e4b7ba4482",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC11",
+    "date": "2026-10-24T10:00:13.254624+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0643/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 643,
+    "printed_page": 620,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 44,
+    "human_verified": 0
+  }
+}

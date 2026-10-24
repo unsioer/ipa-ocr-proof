@@ -1,0 +1,130 @@
+{
+  "pdf_page": 543,
+  "printed_page": 520,
+  "words": [
+    "带（干粮）",
+    "带（带小孩）",
+    "带（头）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        123.0
+      ],
+      [
+        987.0,
+        134.0
+      ],
+      [
+        973.0,
+        1372.0
+      ],
+      [
+        56.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1104668606254748,
+        0.03208411475322398,
+        -106.10929729219023
+      ],
+      [
+        -0.014156531541452948,
+        1.151826884509123,
+        -140.37230589280844
+      ],
+      [
+        -7.489176615854622e-06,
+        1.9461185249535e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9008018935182093,
+        -0.026643598780829628,
+        91.84343252254367
+      ],
+      [
+        0.011865329295836797,
+        0.8657808501700129,
+        122.79067608992247
+      ],
+      [
+        6.5153511049811225e-06,
+        -1.7048660127610127e-05,
+        0.9982981795928659
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      506,
+      773,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      185,
+      231,
+      278,
+      325,
+      372,
+      418,
+      465,
+      511,
+      558,
+      605,
+      651,
+      697,
+      744,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "c1dc7f82fcb9478e57d817a5bbc10afc6505357bdf9e5c4553b99c6308d23ed4",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA6",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0543/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 543,
+    "printed_page": 520,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "reviewer": "agent:Codex-LA8",
+  "review_date": "2026-10-24T09:44:41.534703+08:00",
+  "scope": "Actual original embedded images, 4 overlays and all 16 seven-row review sheets inspected; independent TSV saved before full second viewing; headers enlarged and checked. Human verification 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀᴅɪɿʅωʑɭʈ",
+    "legacy_glyph_message": "原书旧式/衬线/卷舌字形暂按可见形编码，待符号册及人工核定，不凭音系统一。",
+    "combining_message": "实际二读可见下横/齿化/鼻化等，Unicode附着与形类仍待人工核定。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 597,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213按图保留，不按常见调值改写。"
+    },
+    {
+      "page": 598,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213按图保留，不按常见调值改写。"
+    },
+    {
+      "page": 599,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213按图保留，不按常见调值改写。"
+    },
+    {
+      "page": 600,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位213按图保留，不按常见调值改写。"
+    },
+    {
+      "page": 600,
+      "row": 3,
+      "column": 1,
+      "code": "SOURCE_TONE_12",
+      "message": "原图nᴀ后上标12按印刷次序照录，疑似原印调值待人工，不交换数字。"
+    },
+    {
+      "page": 597,
+      "row": 1,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "已二读长串与上下标，旧式基字/附标编码仍需符号册核查。"
+    },
+    {
+      "page": 597,
+      "row": 10,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "已二读长串与上下标，旧式基字/附标编码仍需符号册核查。"
+    },
+    {
+      "page": 597,
+      "row": 25,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "已二读长串与上下标，旧式基字/附标编码仍需符号册核查。"
+    },
+    {
+      "page": 597,
+      "row": 28,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "已二读长串与上下标，旧式基字/附标编码仍需符号册核查。"
+    },
+    {
+      "page": 600,
+      "row": 9,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "已二读长串与上下标，旧式基字/附标编码仍需符号册核查。"
+    },
+    {
+      "page": 600,
+      "row": 11,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "已二读长串与上下标，旧式基字/附标编码仍需符号册核查。"
+    },
+    {
+      "page": 597,
+      "row": 1,
+      "column": 2,
+      "code": "UNCERTAIN_CLUSTER",
+      "message": "原印细长l及带下标的辅音簇暂记s̪l/ɬ，确切字形编码待核，保留上下文切片。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      600,
+      3,
+      1
+    ]
+  ]
+}

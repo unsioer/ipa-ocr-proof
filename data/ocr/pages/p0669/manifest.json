@@ -1,0 +1,130 @@
+{
+  "pdf_page": 669,
+  "printed_page": 646,
+  "words": [
+    "飞",
+    "吠（狗见怪物时吠）",
+    "吠（狗见人时吠）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        73.0,
+        134.0
+      ],
+      [
+        985.0,
+        124.0
+      ],
+      [
+        992.0,
+        1365.0
+      ],
+      [
+        55.0,
+        1378.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0962982856461463,
+        0.015862836930571254,
+        -82.15539500086524
+      ],
+      [
+        0.012706907810409073,
+        1.1588699923093035,
+        -156.21618323960655
+      ],
+      [
+        -2.103467761873175e-06,
+        2.2080564190637665e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9124610244737417,
+        -0.01387696002214602,
+        72.79579015890617
+      ],
+      [
+        -0.009717404689479599,
+        0.8604965471040916,
+        133.62514905881403
+      ],
+      [
+        2.1338981269587432e-06,
+        -1.902943898219335e-05,
+        0.9972026049165227
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      501,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      701,
+      747,
+      793,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "78d7f2cd2a8d96ed6ecc6e72b4eb74084bcbeb893671627fc974f9b3fb430b3e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA11",
+    "date": "2026-10-24T10:08:07.350794+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0669/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 669,
+    "printed_page": 646,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 33,
+    "human_verified": 0
+  }
+}

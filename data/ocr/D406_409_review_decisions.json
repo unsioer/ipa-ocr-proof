@@ -1,0 +1,50 @@
+{
+  "reviewer": "agent:Codex-LC2",
+  "review_date": "2026-10-24T08:46:39.601570+08:00",
+  "scope": "实际逐页原嵌图、overlay与全部4张七行review初读；独立TSV落盘后全部16张review二读，逐格检查空白、调值、附标及长串；人工审定0。",
+  "policies": {
+    "legacy_glyphs": "ɬɣεᴀɿɪɑɒʐʂʑʔçɭ",
+    "legacy_glyph_message": "原书旧式/衬线字形暂用候选编码，保留待符号册及人工裁决，不据音系替换。",
+    "combining_message": "可见下附标/鼻化已对图，组合附着与字形编码仍保留人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 432,
+      "row": 21,
+      "column": 2,
+      "new": "ts‘[?]²¹",
+      "reason": "二读末字为钩形旧式元音，不能确定编码，保留局部疑问。"
+    },
+    {
+      "page": 431,
+      "row": 9,
+      "column": 2,
+      "new": "ʐə̠³³",
+      "reason": "二读确认元音下短横，补回初读遗漏。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 432,
+      "row": 6,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长串紧邻右格线；原页与裁片完整对照，右格切片所见5为本格末调溢出，非独立第四列读音。"
+    },
+    {
+      "page": 432,
+      "row": 6,
+      "column": 4,
+      "code": "NEIGHBOR_OVERFLOW",
+      "message": "右格左沿微小5来自第三列末调；原页确认本格无独立读音，保留空白。"
+    },
+    {
+      "page": 429,
+      "row": 9,
+      "column": 1,
+      "code": "STACKED_MARK_CHECK",
+      "message": "ᴀ上鼻化及下横同时可见，编码层待符号册裁决。"
+    }
+  ],
+  "tone_needs_review": []
+}

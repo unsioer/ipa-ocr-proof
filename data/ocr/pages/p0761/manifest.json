@@ -1,0 +1,130 @@
+{
+  "pdf_page": 761,
+  "printed_page": 738,
+  "words": [
+    "块（石头）",
+    "个（一个碗）",
+    "个（一个水杯）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        103.0,
+        127.0
+      ],
+      [
+        988.0,
+        127.0
+      ],
+      [
+        985.0,
+        1368.0
+      ],
+      [
+        73.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1293715639556383,
+        0.02723564864844787,
+        -119.7841984657836
+      ],
+      [
+        0.0,
+        1.1621914565450653,
+        -147.5983149812233
+      ],
+      [
+        -2.6519951132748043e-06,
+        2.452361890617647e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8856893634398243,
+        -0.022923159692984744,
+        102.70817074457942
+      ],
+      [
+        0.0002973769901754066,
+        0.8577642004007183,
+        126.6401716947727
+      ],
+      [
+        2.3415511037433586e-06,
+        -2.1096274469475013e-05,
+        0.9971667062580527
+      ]
+    ],
+    "xs": [
+      2,
+      251,
+      498,
+      751,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "5404193a15cd273d221f3f39f154745d3383177f3577a2fa1e1dc45fc01a9373",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC17",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0761/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 761,
+    "printed_page": 738,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 16,
+    "unresolved_cells": 46,
+    "human_verified": 0
+  }
+}

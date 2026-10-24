@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 545,
+    "printed_page": 522,
+    "words": [
+      "挣脱",
+      "领（在家领小孩子）",
+      "打赤脚"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 546,
+    "printed_page": 523,
+    "words": [
+      "打扮",
+      "洗（衣）",
+      "涮（衣服）",
+      "涮（碗）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 547,
+    "printed_page": 524,
+    "words": [
+      "晾（晾衣服）",
+      "晒（衣）",
+      "洗（手）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 548,
+    "printed_page": 525,
+    "words": [
+      "洗（澡）",
+      "剃（头）",
+      "削（果皮）",
+      "削（树皮）"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,274 @@
+{
+  "reviewer": "agent:Codex-LB11",
+  "review_date": "2026-10-24T10:00:36.456121+08:00",
+  "scope": "Actual four source pages, heading enlargements, overlays and all 16 seven-row sheets initial read; independent TSV saved before actual all 16 sheet second reading, checking every tone, mark, blank and long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 645,
+      "row": 1,
+      "column": 2,
+      "new": "ɖɯ³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 1,
+      "column": 3,
+      "new": "ʈɯ³³; t‘ɯ³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 2,
+      "column": 2,
+      "new": "ɖɯ³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 4,
+      "column": 2,
+      "new": "ɖɯ³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 4,
+      "column": 3,
+      "new": "ɖɯ³³ts‘i³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 5,
+      "column": 2,
+      "new": "ɖɯ³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 6,
+      "column": 2,
+      "new": "ɖu³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 8,
+      "column": 2,
+      "new": "ɖi²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 8,
+      "column": 3,
+      "new": "li⁵⁵ɖi²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 10,
+      "column": 2,
+      "new": "ɖi²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 645,
+      "row": 10,
+      "column": 3,
+      "new": "li̠⁵⁵ɖi²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 647,
+      "row": 1,
+      "column": 3,
+      "new": "ɖa̠²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 647,
+      "row": 6,
+      "column": 3,
+      "new": "bu³³ 或 ɖɑ³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 648,
+      "row": 1,
+      "column": 2,
+      "new": "ɖa̠²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 648,
+      "row": 2,
+      "column": 2,
+      "new": "ɖᴀ̠²¹",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 648,
+      "row": 4,
+      "column": 1,
+      "new": "ŋg‘ɯ²¹ɖɑ̠³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    },
+    {
+      "page": 648,
+      "row": 4,
+      "column": 2,
+      "new": "ɖɑ̠³³",
+      "reason": "二读带下钩d/t为单个卷舌字形，初读误分成辅音加ɭ；暂记ɖ/ʈ，原图编码仍需符号册裁决。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 645,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 5,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 8,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 8,
+      "column": 3,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 10,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 10,
+      "column": 3,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 647,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 647,
+      "row": 6,
+      "column": 3,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 648,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 648,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 648,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 648,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_RETROFLEX_GLYPH",
+      "message": "带下钩d/t字形暂编码ɖ/ʈ，精确Unicode对应待核。"
+    },
+    {
+      "page": 645,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印333照录，未按常见调类修改。"
+    },
+    {
+      "page": 647,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音f样带钩字形暂记ɦ，待符号册核对。"
+    },
+    {
+      "page": 647,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音f样带钩字形暂记ɦ，待符号册核对。"
+    }
+  ],
+  "tone_needs_review": []
+}

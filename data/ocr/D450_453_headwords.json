@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 473,
+    "printed_page": 450,
+    "words": [
+      "打瞌睡",
+      "伸懒腰",
+      "打呵欠"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 474,
+    "printed_page": 451,
+    "words": [
+      "打鼾",
+      "咬牙",
+      "蜷缩",
+      "翻身"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 475,
+    "printed_page": 452,
+    "words": [
+      "做梦",
+      "说梦话",
+      "起床"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 476,
+    "printed_page": 453,
+    "words": [
+      "醒（睡醒）",
+      "醒（酒醒）",
+      "做（工）",
+      "修理（房屋）"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 793,
+    "printed_page": 770,
+    "words": [
+      "只（一只鞋）",
+      "庹（一庹）",
+      "拃（张开的大拇指与中指两端的距离）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 794,
+    "printed_page": 771,
+    "words": [
+      "拃（张开的大拇指与食指两端的距离）",
+      "趟（去一趟）",
+      "觉（睡一觉）",
+      "步（走一步）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 795,
+    "printed_page": 772,
+    "words": [
+      "脚（踢一脚）",
+      "拳（一拳）",
+      "下（打一下）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 796,
+    "printed_page": 773,
+    "words": [
+      "（一）边",
+      "（一）回",
+      "（一）次",
+      "（一）升"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 693,
+  "printed_page": 670,
+  "has_dialect_labels": true,
+  "words": [
+    "崎岖",
+    "滑（路滑）",
+    "滑（鱼很滑）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        79.0,
+        127.0
+      ],
+      [
+        991.0,
+        126.0
+      ],
+      [
+        991.0,
+        1367.0
+      ],
+      [
+        54.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0938416851488233,
+        0.021947064308764527,
+        -89.20077029397015
+      ],
+      [
+        0.0012680134660416436,
+        1.1564282810299698,
+        -146.96656475462345
+      ],
+      [
+        -4.246082925999916e-06,
+        2.1969033342106622e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9145368468220024,
+        -0.01885348471391897,
+        78.80655931668271
+      ],
+      [
+        -0.0005078610139285304,
+        0.8623344196837354,
+        126.68902573694561
+      ],
+      [
+        3.894356506036858e-06,
+        -1.9024707077617515e-05,
+        0.9975513837554773
+      ]
+    ],
+    "xs": [
+      2,
+      252,
+      500,
+      759,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      374,
+      422,
+      468,
+      514,
+      561,
+      607,
+      654,
+      700,
+      747,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "14356920a7c7c23e550c565dc788428471e5b056c7a028c971a1e327617acbb6",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC14",
+    "date": "2026-10-24T10:21:17.717924+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0693/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 693,
+    "printed_page": 670,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 10,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 74,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 61,
+    "human_verified": 0
+  }
+}

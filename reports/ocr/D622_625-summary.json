@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 645,
+      "printed_page": 622,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 27,
+      "unresolved_cells": 62,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 646,
+      "printed_page": 623,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 4,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 108,
+      "diacritic_needs_review": 49,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 647,
+      "printed_page": 624,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 16,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 68,
+      "diacritic_needs_review": 34,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 648,
+      "printed_page": 625,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 11,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 101,
+      "diacritic_needs_review": 45,
+      "unresolved_cells": 63,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 17,
+  "source_blank": 31,
+  "unresolved_cells": 258,
+  "warning_count": 524,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 102,
+    "DIACRITIC_ENCODING_CHECK": 155,
+    "SOURCE_RETROFLEX_GLYPH": 17,
+    "ONSET_NOT_IN_DIALECT": 10,
+    "NO_LOCAL_ANALYSIS": 38,
+    "RHYME_NOT_IN_DIALECT": 28,
+    "UNRESOLVED_SYLLABLE": 127,
+    "DIACRITIC_REFERENCE_MISMATCH": 44,
+    "SOURCE_THREE_DIGIT_TONE": 1,
+    "SOURCE_GLYPH_CHECK": 2
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "b7210a17f34cfc1a35a3602e841f933fd9bffb0532e0e1d2300b0bf12a4c1b06",
+  "decisions_sha256": "5577ce577180e282dd398b8e62684e0d2522fcf225610115d7959a5942411bf3"
+}

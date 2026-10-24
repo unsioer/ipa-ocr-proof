@@ -1,0 +1,130 @@
+{
+  "pdf_page": 647,
+  "printed_page": 624,
+  "words": [
+    "破（衣服破）",
+    "破（脚划破）",
+    "破（房子破了）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        120.0
+      ],
+      [
+        1006.0,
+        123.0
+      ],
+      [
+        1007.0,
+        1365.0
+      ],
+      [
+        70.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.09624350554266,
+        0.021149392389890543,
+        -105.5848166077969
+      ],
+      [
+        -0.003809901637425139,
+        1.1582100977772114,
+        -138.6270809793474
+      ],
+      [
+        -1.8632942630294124e-06,
+        2.205559044129114e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9123013642818889,
+        -0.018444610080373333,
+        93.76824978350173
+      ],
+      [
+        0.0031960150115207166,
+        0.8610633446051242,
+        119.70414865978945
+      ],
+      [
+        1.6293959000820302e-06,
+        -1.9025628208765533e-05,
+        0.9975345721649121
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      503,
+      762,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      141,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      469,
+      516,
+      562,
+      609,
+      655,
+      701,
+      748,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1026,
+      1072,
+      1119,
+      1165,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "0633d6e1978ea30e62366da57623da7597f35b2625aea3b215e25e38ecd9d30a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB11",
+    "date": "2026-10-24T10:00:36.456121+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0647/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 647,
+    "printed_page": 624,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 16,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 68,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "reviewer": "agent:Codex-LC16",
+  "review_date": "2026-10-24",
+  "scope": "Actual source pages and enlarged headers, four overlays and all sixteen seven-row sheets inspected; independent initial TSV then full second visual reading; all cells tones, marks, blanks and boundaries checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇɤʐ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已对图，细微附标形状、编码及附着仍待复核。"
+  },
+  "corrections": [
+    {
+      "page": 743,
+      "row": 1,
+      "column": 1,
+      "new": "po̠²¹ti̠; dɔ⁵⁵ŋo³³",
+      "reason": "二读确认ti的i下横，原印ti不带调值，保留分号。"
+    },
+    {
+      "page": 742,
+      "row": 12,
+      "column": 4,
+      "new": "ndy⁵⁵",
+      "reason": "二读末字形为y，初读ɣ误识。"
+    },
+    {
+      "page": 744,
+      "row": 16,
+      "column": 1,
+      "new": "[?]⁵⁵hi̠²¹",
+      "reason": "二读首符号形如问号并独立带55，不能确认其是喉塞还是原书疑号，保留局部疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 743,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "ti未见印刷调值，不依邻词补调。"
+    },
+    {
+      "page": 744,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_GLYPH_UNCERTAIN",
+      "message": "首符形如问号，保留[?]及55；需人工查符号或原排。"
+    },
+    {
+      "page": 741,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    },
+    {
+      "page": 741,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    },
+    {
+      "page": 741,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    },
+    {
+      "page": 742,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    },
+    {
+      "page": 742,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    },
+    {
+      "page": 744,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    },
+    {
+      "page": 744,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位调值照录。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      743,
+      1,
+      1
+    ],
+    [
+      744,
+      16,
+      1
+    ]
+  ]
+}

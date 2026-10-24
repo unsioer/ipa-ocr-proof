@@ -1,0 +1,130 @@
+{
+  "pdf_page": 763,
+  "printed_page": 740,
+  "words": [
+    "蔸（一蔸草）",
+    "列（队伍）",
+    "行（一行包谷）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        93.0,
+        122.0
+      ],
+      [
+        978.0,
+        132.0
+      ],
+      [
+        965.0,
+        1371.0
+      ],
+      [
+        51.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1277514727559472,
+        0.03810584220092501,
+        -109.52979971481594
+      ],
+      [
+        -0.013165643246589935,
+        1.1651594273232084,
+        -140.92504531149856
+      ],
+      [
+        -4.115815783290107e-06,
+        2.6256213632148044e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8866957093265408,
+        -0.03108866136634698,
+        92.7384324387964
+      ],
+      [
+        0.010427447511677727,
+        0.8551691564597111,
+        121.65686836057161
+      ],
+      [
+        3.3756909059171724e-06,
+        -2.2581459266762983e-05,
+        0.9971874455784558
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      498,
+      751,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      514,
+      560,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d14f7a16117b5dccd3064ea8185f7233ea3902579cec15d52b5aa2bd98c03e34",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC17",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0763/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 763,
+    "printed_page": 740,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 12,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

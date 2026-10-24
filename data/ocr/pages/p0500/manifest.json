@@ -1,0 +1,131 @@
+{
+  "pdf_page": 500,
+  "printed_page": 477,
+  "words": [
+    "扇（用风箱扇谷子）",
+    "扬（谷子）",
+    "搅（谷子）",
+    "选（种）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        51.0,
+        125.0
+      ],
+      [
+        930.0,
+        125.0
+      ],
+      [
+        947.0,
+        1371.0
+      ],
+      [
+        48.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1429177426691095,
+        0.00276067087601234,
+        -58.63388873562612
+      ],
+      [
+        4.0516692429826197e-16,
+        1.154817929154599,
+        -144.35224114432492
+      ],
+      [
+        3.5912611214936217e-06,
+        1.8323626314323935e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8747937496200631,
+        -0.0028984800027483885,
+        50.87415729753521
+      ],
+      [
+        -0.0003918041885997906,
+        0.8639598112111913,
+        124.6915620037628
+      ],
+      [
+        -3.1344335087958688e-06,
+        -1.5820467532682427e-05,
+        0.9975324960301023
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      508,
+      749,
+      998
+    ],
+    "ys": [
+      3,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7fe4a8950dd150e488a5123b7c1cbdcaf10eb2ec4a4900fd237d815a96a805c9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC5",
+    "date": "2026-10-24T09:08:09.357495+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0500/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 500,
+    "printed_page": 477,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 64,
+    "human_verified": 0
+  }
+}

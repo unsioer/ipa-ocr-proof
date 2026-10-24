@@ -1,0 +1,131 @@
+{
+  "pdf_page": 536,
+  "printed_page": 513,
+  "words": [
+    "磕（烟杆）",
+    "扇（扇扇子）",
+    "插（把刀插入鞘）",
+    "套"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        124.0
+      ],
+      [
+        930.0,
+        131.0
+      ],
+      [
+        938.0,
+        1377.0
+      ],
+      [
+        43.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1479060769693135,
+        0.011090879970718006,
+        -64.51010334968126
+      ],
+      [
+        -0.009239052565011894,
+        1.15488157062651,
+        -142.69716686661158
+      ],
+      [
+        3.3149704556060865e-06,
+        1.845825907399207e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8709185973289919,
+        -0.009240735684450867,
+        54.86442192091835
+      ],
+      [
+        0.006595579925605647,
+        0.8638493266698567,
+        123.69433305807048
+      ],
+      [
+        -3.0088123423935514e-06,
+        -1.59145219067838e-05,
+        0.9975349440166976
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      788,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "8e54cae9fdea07575d1cb875ad5837d3564bf43cd9e93008f1c2876b346d5ea5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:24:35.351856+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0536/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 536,
+    "printed_page": 513,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

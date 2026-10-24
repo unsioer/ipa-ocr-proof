@@ -1,0 +1,131 @@
+{
+  "pdf_page": 432,
+  "printed_page": 409,
+  "words": [
+    "脱（锄头脱落）",
+    "脱（脱衣服）",
+    "握（握刀把）",
+    "握（握手）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        39.0,
+        127.0
+      ],
+      [
+        930.0,
+        121.0
+      ],
+      [
+        960.0,
+        1367.0
+      ],
+      [
+        47.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1287399890620504,
+        -0.007276325473405634,
+        -43.096766238297455
+      ],
+      [
+        0.007798392272065302,
+        1.1580612524017138,
+        -147.37791635362814
+      ],
+      [
+        4.6892996377833755e-06,
+        1.9807415619354283e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8857481851423709,
+        0.00490007048910127,
+        38.89504465974663
+      ],
+      [
+        -0.006476897879742556,
+        0.8613051320580803,
+        126.65822235353382
+      ],
+      [
+        -4.025248035527227e-06,
+        -1.708320662452688e-05,
+        0.9973088374294006
+      ]
+    ],
+    "xs": [
+      1,
+      246,
+      509,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "a1e615b8fa50d410d11d11eeb1fa37cf1f3e4437732b3bb9c793226fe6ef7cdf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC2",
+    "date": "2026-10-24T08:46:39.601570+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0432/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 432,
+    "printed_page": 409,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 59,
+    "unresolved_cells": 92,
+    "human_verified": 0
+  }
+}

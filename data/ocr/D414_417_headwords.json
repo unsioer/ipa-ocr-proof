@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 437,
+    "printed_page": 414,
+    "words": [
+      "撒（撒种）",
+      "撒（撒网）",
+      "撒（撒粮喂鸡）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 438,
+    "printed_page": 415,
+    "words": [
+      "挪（石头）",
+      "掷（小石子）",
+      "伸（自动）",
+      "伸（使动）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 439,
+    "printed_page": 416,
+    "words": [
+      "招（招手）",
+      "举（手）",
+      "摆（摆手）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 440,
+    "printed_page": 417,
+    "words": [
+      "弯（弯腰）",
+      "握（弯）",
+      "挺（挺胸）",
+      "缩（脚缩回去）"
+    ],
+    "has_dialect_labels": false
+  }
+]

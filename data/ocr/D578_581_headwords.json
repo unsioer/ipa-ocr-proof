@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 601,
+    "printed_page": 578,
+    "words": [
+      "唆（唆使狗咬人）",
+      "哄（小孩）",
+      "劝（劝架）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 602,
+    "printed_page": 579,
+    "words": [
+      "笑",
+      "微笑",
+      "大笑",
+      "傻笑"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 603,
+    "printed_page": 580,
+    "words": [
+      "哭",
+      "哭诉",
+      "哭泣"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 604,
+    "printed_page": 581,
+    "words": [
+      "哭哭啼啼",
+      "爱（爱小孩）",
+      "爱（看戏）",
+      "好（喝酒）"
+    ],
+    "has_dialect_labels": false
+  }
+]

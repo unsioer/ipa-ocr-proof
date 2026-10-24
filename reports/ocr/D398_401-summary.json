@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 421,
+      "printed_page": 398,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 36,
+      "unresolved_cells": 54,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 422,
+      "printed_page": 399,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 0,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 112,
+      "diacritic_needs_review": 34,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 423,
+      "printed_page": 400,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 21,
+      "unresolved_cells": 57,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 424,
+      "printed_page": 401,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 8,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 104,
+      "diacritic_needs_review": 32,
+      "unresolved_cells": 73,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 11,
+  "unresolved_cells": 261,
+  "warning_count": 465,
+  "warning_codes": {
+    "SOURCE_GLYPH_OR_TONE_CHECK": 5,
+    "DIACRITIC_ENCODING_CHECK": 123,
+    "TONE_LENGTH": 1,
+    "UNRESOLVED_SYLLABLE": 56,
+    "DIACRITIC_REFERENCE_MISMATCH": 29,
+    "LEGACY_GLYPH_CHECK": 169,
+    "RHYME_NOT_IN_DIALECT": 37,
+    "NO_LOCAL_ANALYSIS": 40,
+    "REFERENCE_EXTENSION": 2,
+    "ONSET_NOT_IN_DIALECT": 3
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "57a555b23c48034423046a77f5f4a043f493309de93080d877f99e17d20d16bf",
+  "decisions_sha256": "4ef453b16d238cc02ed70843dadc6635c05ae8f9fabdde7eb4f52dfcf1b1f813"
+}

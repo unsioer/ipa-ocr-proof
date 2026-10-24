@@ -1,0 +1,130 @@
+{
+  "pdf_page": 737,
+  "printed_page": 714,
+  "words": [
+    "痒",
+    "痛",
+    "辣疼（针刺）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        121.0
+      ],
+      [
+        1001.0,
+        125.0
+      ],
+      [
+        994.0,
+        1368.0
+      ],
+      [
+        53.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0996449366350698,
+        0.03441906302469321,
+        -105.3320407964143
+      ],
+      [
+        -0.005130066458689386,
+        1.1658076027371647,
+        -140.5907538169975
+      ],
+      [
+        -2.811398614250165e-06,
+        2.823879444427431e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9094832844532346,
+        -0.02907285241975229,
+        91.71035618438168
+      ],
+      [
+        0.004295849493163415,
+        0.8547259443445538,
+        120.61905541641502
+      ],
+      [
+        2.4356104347945304e-06,
+        -2.4218165625539292e-05,
+        0.9968516976563225
+      ]
+    ],
+    "xs": [
+      2,
+      249,
+      502,
+      763,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      516,
+      562,
+      609,
+      655,
+      702,
+      748,
+      795,
+      841,
+      887,
+      933,
+      979,
+      1026,
+      1072,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "eb170debc542c752939a5c7e5d3a2e2693e2f06abb1358d8f3517421eb3b0710",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB16",
+    "date": "2026-10-24T10:39:50.574812+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0737/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 737,
+    "printed_page": 714,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

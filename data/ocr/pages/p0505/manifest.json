@@ -1,0 +1,130 @@
+{
+  "pdf_page": 505,
+  "printed_page": 482,
+  "words": [
+    "挤（牛奶）",
+    "圈（牲口）",
+    "下（牲畜下儿）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        123.0
+      ],
+      [
+        983.0,
+        130.0
+      ],
+      [
+        980.0,
+        1368.0
+      ],
+      [
+        63.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1162683534306361,
+        0.025980563603120736,
+        -105.89229783880236
+      ],
+      [
+        -0.009096421473187259,
+        1.1578445046585508,
+        -141.57800329746854
+      ],
+      [
+        -7.379233274345045e-06,
+        2.328096846300932e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8962698588265511,
+        -0.021956986483646572,
+        91.79944853001832
+      ],
+      [
+        0.007827833208911289,
+        0.8610303953965482,
+        122.73187140426366
+      ],
+      [
+        6.431544826975063e-06,
+        -2.0207647206183955e-05,
+        0.9978200927175905
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      505,
+      771,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      421,
+      467,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "15b722cb95d9377c231ee440a26e9174c6b73ea4ea0c809bc589b5274afd33cd",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC5",
+    "date": "2026-10-24T09:11:06.755369+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0505/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 505,
+    "printed_page": 482,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 45,
+    "human_verified": 0
+  }
+}

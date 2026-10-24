@@ -1,0 +1,1 @@
+{"record_id": "yndy2016-p0639-t01-r11-c01", "old_value": "ᴀ²¹dʐu²²", "new_value": "ᴀ²¹dʐu̠²²", "reason": "二读原片发现末元音下横，补首读遗漏，原始TSV保留。", "reviewer": "agent:Codex-LA10", "review_date": "2026-10-24T10:00:35.356089+08:00", "crop_path": "derived/ocr/p0639/crops/yndy2016-p0639-t01-r11-c01.png", "layer": "agent_candidate", "source": "D614_617 second multimodal inspection"}

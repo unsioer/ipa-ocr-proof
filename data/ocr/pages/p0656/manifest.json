@@ -1,0 +1,131 @@
+{
+  "pdf_page": 656,
+  "printed_page": 633,
+  "words": [
+    "生（生孩子）",
+    "生（生小牛）",
+    "生（生虫）",
+    "生（生蛆）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        126.0
+      ],
+      [
+        875.0,
+        131.0
+      ],
+      [
+        877.0,
+        1375.0
+      ],
+      [
+        35.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2119104569637646,
+        0.010759495582406306,
+        -57.10357746371638
+      ],
+      [
+        -0.00692914971845291,
+        1.1488530233195073,
+        -144.43674005120906
+      ],
+      [
+        4.649002076008509e-06,
+        1.271315102264095e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8249202523587149,
+        -0.008233839014887227,
+        45.91662866653758
+      ],
+      [
+        0.00448607029717143,
+        0.8689995657330796,
+        125.77163504312459
+      ],
+      [
+        -3.892088054943253e-06,
+        -1.1009443583100313e-05,
+        0.9981875797073383
+      ]
+    ],
+    "xs": [
+      1,
+      256,
+      526,
+      761,
+      995
+    ],
+    "ys": [
+      1,
+      88,
+      135,
+      181,
+      227,
+      274,
+      320,
+      366,
+      412,
+      459,
+      505,
+      551,
+      597,
+      643,
+      690,
+      736,
+      783,
+      829,
+      876,
+      923,
+      969,
+      1016,
+      1063,
+      1111,
+      1158,
+      1205,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0fb15e9213458bb60e99382702b661cfba1162203a135543d55c9db1fe65d11f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0656/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 656,
+    "printed_page": 633,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 6,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 106,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 58,
+    "human_verified": 0
+  }
+}

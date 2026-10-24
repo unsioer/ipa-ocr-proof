@@ -1,0 +1,130 @@
+{
+  "pdf_page": 735,
+  "printed_page": 712,
+  "words": [
+    "饱",
+    "饿",
+    "渴"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        89.0,
+        127.0
+      ],
+      [
+        989.0,
+        125.0
+      ],
+      [
+        993.0,
+        1367.0
+      ],
+      [
+        63.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1129594626228494,
+        0.023279924399190712,
+        -102.0099425721308
+      ],
+      [
+        0.0025932715672890927,
+        1.1669722052800178,
+        -148.43627124005096
+      ],
+      [
+        -7.50383483837676e-07,
+        2.689364282695553e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8986116602281701,
+        -0.019970618942991656,
+        88.70295964426913
+      ],
+      [
+        -0.0019046295342535994,
+        0.8540394036802885,
+        126.57613342496828
+      ],
+      [
+        7.255257746310592e-07,
+        -2.2983216305340606e-05,
+        0.9966624679131364
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      501,
+      758,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      515,
+      561,
+      607,
+      654,
+      700,
+      746,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "7afae307f61eb6f9640e97234330a6c5cbddc18eceb9550541ff80869922d8d2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC16",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0735/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 735,
+    "printed_page": 712,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 457,
+  "printed_page": 434,
+  "words": [
+    "侧（侧头）",
+    "枕（头）",
+    "蒙（蒙头睡觉）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        104.0,
+        115.0
+      ],
+      [
+        998.0,
+        132.0
+      ],
+      [
+        973.0,
+        1372.0
+      ],
+      [
+        52.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1152021044545792,
+        0.046616165137972766,
+        -121.34187785414312
+      ],
+      [
+        -0.022061998615607897,
+        1.1602015742560878,
+        -131.1287331834269
+      ],
+      [
+        -4.403795560527482e-06,
+        2.40676219490438e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.896353125121476,
+        -0.03816734163417281,
+        103.76033626520149
+      ],
+      [
+        0.017443436471170047,
+        0.8588382206144957,
+        114.73498721632856
+      ],
+      [
+        3.5275338785946086e-06,
+        -2.0838274778784866e-05,
+        0.9976955410115527
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      503,
+      765,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "8a91d0d79c1c07d94cfa12504ea4e7d4e6de9c1a5f87ef8cfdcefdc7c97ff888",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC3",
+    "date": "2026-10-24T08:54:37.455759+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0457/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 457,
+    "printed_page": 434,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 12,
+    "unresolved_cells": 58,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 499,
+  "printed_page": 476,
+  "words": [
+    "补（苗）",
+    "移植",
+    "车（用车床车零件）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        86.0,
+        120.0
+      ],
+      [
+        989.0,
+        129.0
+      ],
+      [
+        974.0,
+        1372.0
+      ],
+      [
+        46.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1057955101873809,
+        0.03549905329654512,
+        -99.35830027170014
+      ],
+      [
+        -0.011523822407520097,
+        1.1562235148878448,
+        -137.7557730594946
+      ],
+      [
+        -3.0368149819264905e-06,
+        2.2140309192773345e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9042555019988191,
+        -0.0294058456661496,
+        85.79446468772701
+      ],
+      [
+        0.009315114380045742,
+        0.8623063118964459,
+        119.71320654101439
+      ],
+      [
+        2.5398171434192117e-06,
+        -1.918102847694254e-05,
+        0.9976100545084537
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      503,
+      766,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      374,
+      421,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "e7a5466dc2df1178fdbfac82f99ba36e8c5673fa063dc1918d77c8fc8948fca4",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC5",
+    "date": "2026-10-24T09:08:09.357495+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0499/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 499,
+    "printed_page": 476,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 21,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 63,
+    "diacritic_needs_review": 19,
+    "unresolved_cells": 45,
+    "human_verified": 0
+  }
+}

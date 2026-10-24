@@ -1,0 +1,130 @@
+{
+  "pdf_page": 485,
+  "printed_page": 462,
+  "words": [
+    "打（打记号）",
+    "打（用鞭子打）",
+    "打（用棍棒打）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        124.0
+      ],
+      [
+        984.0,
+        129.0
+      ],
+      [
+        984.0,
+        1368.0
+      ],
+      [
+        67.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1160273595604424,
+        0.022392202238371645,
+        -105.4511501571188
+      ],
+      [
+        -0.006483525774392349,
+        1.1566609981515947,
+        -142.82947939955366
+      ],
+      [
+        -6.388734618402451e-06,
+        2.241461685522686e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8964497297522893,
+        -0.01913362585701383,
+        91.7988092402341
+      ],
+      [
+        0.0057163372182071305,
+        0.8620491794047092,
+        123.72882984553293
+      ],
+      [
+        5.599049913564586e-06,
+        -1.9444741724607537e-05,
+        0.997813143915588
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      503,
+      766,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "5b38fe94dce13a5d7775b2703b1b0e4eeefff24a1b22f16c7afb03462fde7844",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:04:07.144554+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0485/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 485,
+    "printed_page": 462,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 68,
+    "human_verified": 0
+  }
+}

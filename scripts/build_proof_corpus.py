@@ -82,12 +82,21 @@ def main():
             r['base_fingerprint'] = fingerprint(r); records.append(r)
     manual_count = len(records)
     imported_pages=[]
-    status_overrides={r['record_id']:r for r in read_jsonl(ROOT/'data/ocr/runs/body021-376/metadata-status-overrides.jsonl')}
+    status_overrides={}
+    for path in sorted((ROOT/'data/ocr/runs').glob('body*/metadata-status-overrides.jsonl')):
+        for override in read_jsonl(path):
+            previous=status_overrides.get(override['record_id'])
+            assert previous is None or previous==override, 'Conflicting status override sources'
+            status_overrides[override['record_id']]=override
     for page_dir in sorted((ROOT/'data/ocr/pages').glob('p[0-9][0-9][0-9][0-9]')):
         page_manifest=json.loads((page_dir/'manifest.json').read_text(encoding='utf-8-sig'))
         if page_manifest.get('stage')!='agent_reviewed_with_open_issues': continue
         page=page_manifest['pdf_page']; imported_pages.append(page)
         page_history=collections.defaultdict(list)
+        layout_history=collections.defaultdict(list)
+        layout_path=page_dir/'layout_revisions.jsonl'
+        if layout_path.exists():
+            for event in read_jsonl(layout_path): layout_history[event['record_id']].append(event)
         for e in read_jsonl(ROOT/f'data/ocr/pages/p{page:04}/revisions.jsonl'):
             page_history[e['record_id']].append(dict(old_value=e['old_value'],new_value=e['new_value'],
                 reason=e['reason'],reviewer=e['reviewer'],date=e['review_date'],layer='本批agent视觉候选修订；非人工审定'))
@@ -99,8 +108,11 @@ def main():
                          issues=ref['issues']+[dict(code=override['code'],message=override['reason'],origin='pipeline_metadata_status_check')],
                          pipeline_metadata_override=override)
             r = {k:ref[k] for k in ['record_id','book_entry_id','headword_raw','dialect_id','dialect_name','pdf_page','printed_page','page_series','word_column','bbox_image','polygon_image','image_size','bbox_pdf','crop_path','page_image','layout_status','text_status','diacritic_status','tone_status','blank_status','issues']}
-            for key in ['record_type','source_row_number','dialect_association_status','source_annotations','source_review_status','pipeline_metadata_override','ocr_evidence']:
+            for key in ['record_type','source_row_number','dialect_association_status','source_annotations','source_review_status','pipeline_metadata_override','ocr_evidence','context_crop_path','layout_geometry_status','source_polygon_clipped','polygon_image_unclipped']:
                 if key in ref: r[key]=ref[key]
+            if page_manifest.get('quality_flags') or page_manifest.get('quality_notes'):
+                r['page_quality']={k:page_manifest[k] for k in ['quality_flags','quality_notes'] if k in page_manifest}
+            if layout_history[ref['record_id']]: r['historical_layout_revisions']=layout_history[ref['record_id']]
             if 'labeling' in page_manifest: r['page_labeling']=page_manifest['labeling']
             windows_run=ref.get('ocr_evidence',{}).get('status')!='not_run'
             r.update(base_value=ref['agent_candidate'],base_provenance='agent_multimodal_ocr_reviewed_with_open_issues',
@@ -114,6 +126,7 @@ def main():
     assert len(records) == len({(r['book_entry_id'],r['dialect_id'],r.get('source_row_number') if r['dialect_id'] is None else None) for r in records})
     for r in records:
         for pathkey in ['page_image','crop_path']: assert (ROOT/r[pathkey]).is_file(), (r['record_id'],pathkey)
+        if r.get('context_crop_path'): assert (ROOT/r['context_crop_path']).is_file()
         w,h = r['image_size']; x0,y0,x1,y1 = r['bbox_image']
         assert 0 <= x0 < x1 <= w and 0 <= y0 < y1 <= h
     out = ROOT/'data/proof'; out.mkdir(exist_ok=True,parents=True)
@@ -132,6 +145,8 @@ def main():
     payload = json.dumps(dict(manifest=manifest,records=records),ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')
     (proof/'corpus.js').write_text('window.PROOF_DATA = '+payload+';\n',encoding='utf-8')
     assert working.read_bytes() == before, '人工工作CSV在导入中变化，请重跑以取得最新快照'
+    from freeze_ocr_results import freeze
+    freeze(ROOT)
     print(json.dumps(manifest,ensure_ascii=False))
 
 

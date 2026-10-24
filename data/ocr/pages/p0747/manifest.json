@@ -1,0 +1,130 @@
+{
+  "pdf_page": 747,
+  "printed_page": 724,
+  "words": [
+    "懒",
+    "高兴",
+    "穷"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        134.0,
+        121.0
+      ],
+      [
+        1026.0,
+        125.0
+      ],
+      [
+        1022.0,
+        1365.0
+      ],
+      [
+        99.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1234638617374835,
+        0.031710673516783805,
+        -154.3811489683536
+      ],
+      [
+        -0.005252104087719473,
+        1.1712192115614466,
+        -141.01374265118065
+      ],
+      [
+        -2.4792563907115117e-07,
+        2.8113911494565593e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8900061217326308,
+        -0.027302583259562738,
+        133.55012821247556
+      ],
+      [
+        0.004004072203589915,
+        0.8508079919544121,
+        120.59377249036973
+      ],
+      [
+        1.080852049582222e-07,
+        -2.392630959507834e-05,
+        0.9966427478542952
+      ]
+    ],
+    "xs": [
+      2,
+      251,
+      498,
+      753,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      515,
+      562,
+      608,
+      655,
+      701,
+      748,
+      794,
+      841,
+      887,
+      933,
+      980,
+      1026,
+      1073,
+      1119,
+      1166,
+      1213,
+      1259,
+      1306,
+      1353,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "8063c12c73df3e7f5b9ea5af805ee6a05fdfb492cf63b52febe5da562648a16d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA13",
+    "date": "2026-10-24T10:40:07.685277+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0747/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 747,
+    "printed_page": 724,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 36,
+    "unresolved_cells": 64,
+    "human_verified": 0
+  }
+}

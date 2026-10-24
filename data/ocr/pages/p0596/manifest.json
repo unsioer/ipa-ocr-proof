@@ -1,0 +1,131 @@
+{
+  "pdf_page": 596,
+  "printed_page": 573,
+  "has_dialect_labels": false,
+  "words": [
+    "打架（鸡打架）",
+    "打滚（马打滚）",
+    "吵架",
+    "挑唆"
+  ],
+  "layout": {
+    "quad": [
+      [
+        58.0,
+        122.0
+      ],
+      [
+        920.0,
+        131.0
+      ],
+      [
+        920.0,
+        1376.0
+      ],
+      [
+        41.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1647566049587428,
+        0.015955569930941674,
+        -69.50246261918197
+      ],
+      [
+        -0.012026247931520828,
+        1.1518473018856643,
+        -139.82784845002286
+      ],
+      [
+        3.3442289494512106e-06,
+        1.5971541472414086e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8582512589612623,
+        -0.012691141358601738,
+        57.876001053272624
+      ],
+      [
+        0.00859576912567605,
+        0.8663635237887217,
+        121.7391746292976
+      ],
+      [
+        -3.007476389199233e-06,
+        -1.3794718868045364e-05,
+        0.9978620871253899
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      515,
+      751,
+      996
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      182,
+      229,
+      275,
+      322,
+      368,
+      414,
+      460,
+      507,
+      553,
+      599,
+      645,
+      692,
+      738,
+      785,
+      831,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "68f03c2297711e0093ffc1663cb261d57f726815fe894cdad815ee145b466484",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB9",
+    "date": "2026-10-24T09:45:29.711905+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0596/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 596,
+    "printed_page": 573,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 42,
+    "unresolved_cells": 81,
+    "human_verified": 0
+  }
+}

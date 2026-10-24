@@ -1,0 +1,130 @@
+{
+  "pdf_page": 663,
+  "printed_page": 640,
+  "words": [
+    "受伤",
+    "眼花",
+    "疯了"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        117.0
+      ],
+      [
+        1009.0,
+        144.0
+      ],
+      [
+        968.0,
+        1388.0
+      ],
+      [
+        29.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0958348669950606,
+        0.059900941282688185,
+        -113.30439222859538
+      ],
+      [
+        -0.03431389357154914,
+        1.159047071750104,
+        -132.2800597183219
+      ],
+      [
+        -1.3885213140360181e-06,
+        2.37622421170084e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9111322485484111,
+        -0.049071807849070885,
+        96.74406398889012
+      ],
+      [
+        0.02704535123940931,
+        0.8589876420867129,
+        116.69129367732107
+      ],
+      [
+        6.224683627246543e-07,
+        -2.0479609577899342e-05,
+        0.9973614844215477
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      501,
+      760,
+      998
+    ],
+    "ys": [
+      3,
+      94,
+      141,
+      188,
+      236,
+      283,
+      329,
+      376,
+      423,
+      469,
+      516,
+      562,
+      609,
+      655,
+      702,
+      748,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1211,
+      1258,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "0ebfb9be2782b913a549078985dbc4d40856a09d96e45428e24f0083161ace61",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0663/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 663,
+    "printed_page": 640,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 11,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 73,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

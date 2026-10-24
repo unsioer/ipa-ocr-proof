@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 445,
+    "printed_page": 422,
+    "words": [
+      "卷（卷席子）",
+      "卷（卷袖子）",
+      "拄（拄拐杖）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 446,
+    "printed_page": 423,
+    "words": [
+      "拔（拔刀）",
+      "拔（鸡毛）",
+      "撸（撸叶子）",
+      "撸（包谷）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 447,
+    "printed_page": 424,
+    "words": [
+      "抖（抖灰尘）",
+      "抖（怕而发抖）",
+      "折（折纸）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 448,
+    "printed_page": 425,
+    "words": [
+      "掴（用手掌打人）",
+      "摸（摸鱼）",
+      "摸（摸黑）",
+      "扣（扣扳机）"
+    ],
+    "has_dialect_labels": false
+  }
+]

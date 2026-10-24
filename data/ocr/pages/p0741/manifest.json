@@ -1,0 +1,130 @@
+{
+  "pdf_page": 741,
+  "printed_page": 718,
+  "words": [
+    "聪明",
+    "能干",
+    "老实"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        122.0
+      ],
+      [
+        996.0,
+        128.0
+      ],
+      [
+        989.0,
+        1369.0
+      ],
+      [
+        54.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1045639527405913,
+        0.03371359855754417,
+        -105.7329426761548
+      ],
+      [
+        -0.007735312011790803,
+        1.165453676443153,
+        -141.47369982097993
+      ],
+      [
+        -3.8060220450623928e-06,
+        2.7489223815731045e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.905452111927839,
+        -0.028355896989822715,
+        91.72450258757671
+      ],
+      [
+        0.006406588293831759,
+        0.8549806726979449,
+        121.63466647482998
+      ],
+      [
+        3.270058559241273e-06,
+        -2.361067823896888e-05,
+        0.9970054629084423
+      ]
+    ],
+    "xs": [
+      2,
+      252,
+      500,
+      757,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6ddf88f59079f1a2bb78bece646879433009083833f7dc02deb7c6e77f652ef0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC16",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0741/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 741,
+    "printed_page": 718,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 14,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 70,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

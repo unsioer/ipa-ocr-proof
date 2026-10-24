@@ -1,0 +1,130 @@
+{
+  "pdf_page": 627,
+  "printed_page": 604,
+  "words": [
+    "落（太阳落）",
+    "落（树叶落）",
+    "破晓"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        114.0
+      ],
+      [
+        1009.0,
+        133.0
+      ],
+      [
+        977.0,
+        1375.0
+      ],
+      [
+        32.0,
+        1357.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0923665912947471,
+        0.05448650736948858,
+        -108.89392142182791
+      ],
+      [
+        -0.024179286740116667,
+        1.1644235456424599,
+        -130.47143124966945
+      ],
+      [
+        -1.930746133494736e-06,
+        2.6318419175276213e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9146150687621275,
+        -0.04491592285528351,
+        93.73577668817427
+      ],
+      [
+        0.019133448262762844,
+        0.8553293367116545,
+        113.6795589622539
+      ],
+      [
+        1.2623273960006463e-06,
+        -2.259763726087348e-05,
+        0.9971891137039817
+      ]
+    ],
+    "xs": [
+      5,
+      256,
+      506,
+      768,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      469,
+      516,
+      562,
+      609,
+      655,
+      702,
+      748,
+      794,
+      840,
+      887,
+      933,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1211,
+      1258,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6405f3347512948bf53665ffa8ead8d9828b0dee4d8106695df9e8c1d33eec82",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA9",
+    "date": "2026-10-24T09:55:48.601638+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0627/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 627,
+    "printed_page": 604,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 52,
+    "human_verified": 0
+  }
+}

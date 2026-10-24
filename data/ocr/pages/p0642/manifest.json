@@ -1,0 +1,131 @@
+{
+  "pdf_page": 642,
+  "printed_page": 619,
+  "words": [
+    "震动（机器）",
+    "摇动（牙齿）",
+    "颠倒（筷子）",
+    "颠簸（车子颠簸）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        27.0,
+        125.0
+      ],
+      [
+        861.0,
+        123.0
+      ],
+      [
+        873.0,
+        1370.0
+      ],
+      [
+        26.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2076284929649161,
+        0.0009746799781799185,
+        -32.72780430732522
+      ],
+      [
+        0.0027546025193673166,
+        1.14866925057615,
+        -143.65803059004165
+      ],
+      [
+        7.696466031632927e-06,
+        1.2534348794329244e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8278997345608881,
+        -0.000996601243828098,
+        26.952170726823308
+      ],
+      [
+        -0.0027779167317335215,
+        0.8692133866936896,
+        124.77856817973756
+      ],
+      [
+        -6.337082807408641e-06,
+        -1.0887353457898681e-05,
+        0.9982285454379005
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      524,
+      760,
+      996
+    ],
+    "ys": [
+      1,
+      89,
+      135,
+      181,
+      227,
+      273,
+      320,
+      366,
+      412,
+      458,
+      504,
+      550,
+      597,
+      643,
+      689,
+      735,
+      782,
+      828,
+      875,
+      921,
+      968,
+      1015,
+      1062,
+      1109,
+      1157,
+      1204,
+      1252,
+      1300,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3a6519a14870c0db8c0e24e31d99184cd798f56038e2e0fc5deba486a82b54f2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC11",
+    "date": "2026-10-24T10:00:13.254624+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0642/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 642,
+    "printed_page": 619,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

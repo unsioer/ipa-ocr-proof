@@ -1,0 +1,56 @@
+{
+  "reviewer": "agent:Codex-LB15",
+  "review_date": "2026-10-24T10:30:34.613089+08:00",
+  "scope": "Actual source + overlay + all 16 seven-row sheets initial reading; independent TSV saved, then all 16 sheets viewed again for tones, marks, blanks, long readings and edges; header enlarged separately.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɿʅʑʂɭɣɒɷ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+    "combining_message": "已对图查看附标，附着/编码及微弱下标仍待人工或符号册裁定。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 717,
+      "row": 21,
+      "column": 3,
+      "code": "LEGACY_CLUSTER_CHECK",
+      "message": "k后卷曲形暂记ʕ，原图可见但准确Unicode仍需符号册核对。"
+    },
+    {
+      "page": 719,
+      "row": 18,
+      "column": 1,
+      "code": "SOURCE_CLUSTER_CHECK",
+      "message": "原印kn串照录，不按音系补元音。"
+    },
+    {
+      "page": 720,
+      "row": 19,
+      "column": 4,
+      "code": "LONG_READING_CHECK",
+      "message": "长串及成音节鼻音附标清晰度有限，暂留原貌待人工。"
+    },
+    {
+      "page": 718,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "213按可见原印保留，不改为两位。"
+    },
+    {
+      "page": 719,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "213按可见原印保留，不改为两位。"
+    },
+    {
+      "page": 719,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "213按可见原印保留，不改为两位。"
+    }
+  ],
+  "tone_needs_review": []
+}

@@ -1,0 +1,428 @@
+{
+  "reviewer": "agent:Codex-LC2",
+  "review_date": "2026-10-24T08:50:55.711957+08:00",
+  "scope": "实际逐页原嵌图、overlay与全部4张七行review初读；独立TSV落盘后全部16张review二读，逐格检查空白、调值、附标及长串；人工审定0。",
+  "policies": {
+    "legacy_glyphs": "ɬɣεᴀɿɪɑɒʐʂʑʔçɭ",
+    "legacy_glyph_message": "原书旧式/衬线字形暂用候选编码，保留待符号册及人工裁决，不据音系替换。",
+    "combining_message": "可见下附标/鼻化已对图，组合附着与字形编码仍保留人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 447,
+      "row": 21,
+      "column": 2,
+      "new": "gɣ⁵³tʂ‘[?]²¹",
+      "reason": "二读钩形尾音编码不定，不把初读ʔ候选当定论。"
+    },
+    {
+      "page": 448,
+      "row": 25,
+      "column": 1,
+      "new": "sᴀ̠³³ 或 ɬɣ̠²¹ 或 dzᴀ̠²¹",
+      "reason": "二读确认末一变体ᴀ下短横，补回遗漏附标。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 447,
+      "row": 18,
+      "column": 2,
+      "code": "SOURCE_TONE_12",
+      "message": "原页与二读片调值均见12，按原印保留，不按常见调值纠成13。"
+    },
+    {
+      "page": 446,
+      "row": 1,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 1,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 2,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 2,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 3,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 3,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 4,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 4,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 5,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 5,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 6,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 6,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 7,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 7,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 8,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 8,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 9,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 9,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 10,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 10,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 11,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 11,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 12,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 12,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 13,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 13,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 14,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 14,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 15,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 15,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 16,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 16,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 17,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 17,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 18,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 18,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 19,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 19,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 20,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 20,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 21,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 21,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 22,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 22,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 23,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 23,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 24,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 24,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 25,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 25,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 26,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 26,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 27,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 27,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 28,
+      "column": 3,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    },
+    {
+      "page": 446,
+      "row": 28,
+      "column": 4,
+      "code": "HEADWORD_GLYPH_CHECK",
+      "message": "头词暂记撸，额外header-detail保留原字裁片供人工确认；不改变来源列关联。"
+    }
+  ],
+  "tone_needs_review": []
+}

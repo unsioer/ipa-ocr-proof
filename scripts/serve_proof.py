@@ -104,6 +104,18 @@ def make_server(root=ROOT, port=8765, reviews=None):
                 return self.respond(200, {'records': records, 'manifest': manifest, 'reviews': store.latest})
             if parsed.path == '/api/reviews':
                 return self.respond(200, {'events': store.events})
+            if parsed.path == '/api/ocr-export':
+                fmt = parse_qs(parsed.query).get('format', ['csv'])[0]
+                if fmt not in ('csv', 'jsonl'):
+                    return self.respond(400, {'error': '未知导出格式'})
+                folder = root / 'data/ocr/snapshots'
+                if not (folder / 'current.json').exists():
+                    return self.respond(404, {'error': '尚未保存独立OCR快照'})
+                sid = json.loads((folder / 'current.json').read_text(encoding='utf-8'))['snapshot_id']
+                if len(sid) != 64 or any(c not in '0123456789abcdef' for c in sid):
+                    return self.respond(500, {'error': 'OCR快照索引异常'})
+                return self.respond(200, (folder / sid / f'ocr.{fmt}').read_bytes(),
+                                    'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson', f'ocr-source.{fmt}')
             if parsed.path == '/api/export':
                 fmt = parse_qs(parsed.query).get('format', ['csv'])[0]
                 if fmt == 'history':

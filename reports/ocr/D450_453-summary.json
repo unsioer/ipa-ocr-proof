@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 473,
+      "printed_page": 450,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 6,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 78,
+      "diacritic_needs_review": 35,
+      "unresolved_cells": 71,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 474,
+      "printed_page": 451,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 6,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 106,
+      "diacritic_needs_review": 43,
+      "unresolved_cells": 97,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 475,
+      "printed_page": 452,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 81,
+      "diacritic_needs_review": 49,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 476,
+      "printed_page": 453,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 1,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 111,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 3,
+  "source_blank": 14,
+  "unresolved_cells": 314,
+  "warning_count": 795,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 239,
+    "DIACRITIC_ENCODING_CHECK": 150,
+    "UNRESOLVED_SYLLABLE": 182,
+    "DIACRITIC_REFERENCE_MISMATCH": 61,
+    "RHYME_NOT_IN_DIALECT": 71,
+    "NO_LOCAL_ANALYSIS": 80,
+    "ONSET_NOT_IN_DIALECT": 9,
+    "LONG_READING_CHECK": 1,
+    "SOURCE_TONE_12": 1,
+    "SOURCE_THREE_DIGIT_TONE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "3ea4e0791fe8189391dcce1711e5f9368ccec97ee5f7f9715c986866875ff817",
+  "decisions_sha256": "dbbb7c356813ee0e81738b5573f5419ee7bfb874a68a578cbd851289053686f5"
+}

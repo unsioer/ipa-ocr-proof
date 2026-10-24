@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 713,
+    "printed_page": 690,
+    "words": [
+      "坏（坏人）",
+      "快（走得快）",
+      "慢（走得慢）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 714,
+    "printed_page": 691,
+    "words": [
+      "干（衣服干）",
+      "干（柴干）",
+      "湿（衣服湿）",
+      "潮湿（房子）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 715,
+    "printed_page": 692,
+    "words": [
+      "新",
+      "旧",
+      "生（肉）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 716,
+    "printed_page": 693,
+    "words": [
+      "熟（熟肉）",
+      "快（刀快）",
+      "钝（刀钝）",
+      "早（早起）"
+    ],
+    "has_dialect_labels": false
+  }
+]

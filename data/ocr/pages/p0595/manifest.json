@@ -1,0 +1,130 @@
+{
+  "pdf_page": 595,
+  "printed_page": 572,
+  "has_dialect_labels": true,
+  "words": [
+    "咒骂",
+    "打架（小孩打架）",
+    "（牛）打架"
+  ],
+  "layout": {
+    "quad": [
+      [
+        100.0,
+        119.0
+      ],
+      [
+        1002.0,
+        133.0
+      ],
+      [
+        981.0,
+        1372.0
+      ],
+      [
+        54.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1074892859092875,
+        0.041051174175525555,
+        -115.63401831781626
+      ],
+      [
+        -0.018014233547708317,
+        1.160631332859491,
+        -136.31370525550858
+      ],
+      [
+        -2.4253279175780435e-06,
+        2.2261364548566382e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9026113283743498,
+        -0.033838520214327934,
+        99.75992080832954
+      ],
+      [
+        0.014229393526447172,
+        0.8588197613056425,
+        118.71430576191217
+      ],
+      [
+        1.872362736831262e-06,
+        -1.920056929570301e-05,
+        0.9975992080832958
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      509,
+      774,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      325,
+      372,
+      419,
+      466,
+      512,
+      558,
+      605,
+      651,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "e03e14b17e91883b1fc93992e7e1d6bc2de648a91796afb057ed8773c618d7e3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB9",
+    "date": "2026-10-24T09:45:29.711905+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0595/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 595,
+    "printed_page": 572,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 70,
+    "human_verified": 0
+  }
+}

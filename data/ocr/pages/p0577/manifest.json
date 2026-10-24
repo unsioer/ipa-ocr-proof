@@ -1,0 +1,135 @@
+{
+  "pdf_page": 577,
+  "printed_page": 554,
+  "words": [
+    "节约",
+    "节省",
+    "浪费"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        118.0,
+        110.0
+      ],
+      [
+        993.0,
+        147.0
+      ],
+      [
+        961.0,
+        1387.0
+      ],
+      [
+        46.0,
+        1352.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1396177243703776,
+        0.06606479561567406,
+        -141.7420189934287
+      ],
+      [
+        -0.049853173277850486,
+        1.1789601788680857,
+        -123.80294522870305
+      ],
+      [
+        -4.798593377848283e-06,
+        3.656816328464003e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8756762373726558,
+        -0.05271726176134081,
+        117.59356559932269
+      ],
+      [
+        0.03732651483241532,
+        0.8427132707293761,
+        109.62112047394486
+      ],
+      [
+        2.837052104557226e-06,
+        -3.1069445189351147e-05,
+        0.9965556406722261
+      ]
+    ],
+    "xs": [
+      4,
+      259,
+      513,
+      783,
+      998
+    ],
+    "ys": [
+      2,
+      94,
+      142,
+      189,
+      237,
+      284,
+      332,
+      379,
+      426,
+      473,
+      520,
+      566,
+      613,
+      659,
+      705,
+      752,
+      798,
+      844,
+      890,
+      937,
+      983,
+      1029,
+      1075,
+      1121,
+      1167,
+      1213,
+      1260,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "c25e2c3d2765a902bf5c2ddeb371b4d33f924ee0a92d37aeaa6c01bc64d1bea5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC9",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0577/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 577,
+    "printed_page": 554,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 8,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 76,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 60,
+    "human_verified": 0
+  },
+  "quality_flags": [
+    "perspective",
+    "source_outer_border_clipped_or_uncertain"
+  ],
+  "quality_notes": "右上外框贴扫描边缘，局部原边线未完整显现；采用可见实际线峰近似范围，overlay未见文字截断。外框几何仍有不确定性，不以阈值恢复当作原边界完全清楚。"
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 523,
+  "printed_page": 500,
+  "words": [
+    "烧（野火烧山，使动）",
+    "烧（火焰烧着）",
+    "吹（吹火）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        119.0
+      ],
+      [
+        998.0,
+        129.0
+      ],
+      [
+        983.0,
+        1371.0
+      ],
+      [
+        54.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1044499111904442,
+        0.03548433449607856,
+        -108.04092745693512
+      ],
+      [
+        -0.012798852853363824,
+        1.1570162979440861,
+        -136.48184728713002
+      ],
+      [
+        -3.083660505040457e-06,
+        2.2130492911272572e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9053474005259209,
+        -0.02955969794292678,
+        93.78021064304558
+      ],
+      [
+        0.010317290749013804,
+        0.8617048252435113,
+        118.72175602683427
+      ],
+      [
+        2.563457292558238e-06,
+        -1.9161104599748427e-05,
+        0.9976618153515486
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      504,
+      769,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      141,
+      188,
+      235,
+      282,
+      328,
+      375,
+      421,
+      468,
+      514,
+      561,
+      607,
+      654,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f55d18e14a87726fa1e5a39907752f79cdf1789cf773c09cb39ecb758a2e5776",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC6",
+    "date": "2026-10-24T09:21:04.151088+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0523/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 523,
+    "printed_page": 500,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

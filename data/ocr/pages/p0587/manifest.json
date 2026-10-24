@@ -1,0 +1,130 @@
+{
+  "pdf_page": 587,
+  "printed_page": 564,
+  "has_dialect_labels": true,
+  "words": [
+    "乞讨",
+    "医治",
+    "敷（药）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        104.0,
+        114.0
+      ],
+      [
+        1011.0,
+        135.0
+      ],
+      [
+        984.0,
+        1376.0
+      ],
+      [
+        50.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0988046223646564,
+        0.04765899566882848,
+        -119.7088062321707
+      ],
+      [
+        -0.026821546251927404,
+        1.158435354785627,
+        -129.27218963536103
+      ],
+      [
+        -4.5314213034666425e-06,
+        2.3677878357287132e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.909542667598748,
+        -0.03954032906404849,
+        103.76880203845792
+      ],
+      [
+        0.021462091556983975,
+        0.8600254271185427,
+        113.74657146523272
+      ],
+      [
+        3.6133442271896196e-06,
+        -2.054275133695368e-05,
+        0.9977769426774801
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      505,
+      767,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "beb9e3d416885dce90ae0d0cf0768cabae5e23a482eca0ca94afb062631e6b51",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA7",
+    "date": "2026-10-24T09:40:41.407612+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0587/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 587,
+    "printed_page": 564,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

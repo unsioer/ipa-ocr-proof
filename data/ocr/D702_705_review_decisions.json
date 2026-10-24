@@ -1,0 +1,66 @@
+{
+  "reviewer": "agent:Codex-LA12",
+  "review_date": "2026-10-24",
+  "scope": "Actual four source pages, enlarged headers, four overlays and all sixteen seven-row sheets inspected; initial TSV saved before full second visual reading of sixteen sheets; tones, marks, blanks and boundaries checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇǫω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已对图；细微附标形状、编码及附着仍待复核。"
+  },
+  "corrections": [
+    {
+      "page": 726,
+      "row": 2,
+      "column": 2,
+      "new": "nʌ̠²¹vi̠⁵⁵",
+      "reason": "二读见i下横，初读遗漏。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 726,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_TONE_51",
+      "message": "原印ne51照录，未改成邻格33。"
+    },
+    {
+      "page": 727,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "分号前nɔ未印调值，照原貌保留。"
+    },
+    {
+      "page": 728,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印333（三个3）照录，不删数字。"
+    },
+    {
+      "page": 728,
+      "row": 11,
+      "column": 3,
+      "code": "LEGACY_GLYPH_LOCAL",
+      "message": "后两音节起首衬线竖形暂记ɪ，可能旧式l/I字形，待符号册核定。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      726,
+      7,
+      2
+    ],
+    [
+      727,
+      1,
+      2
+    ],
+    [
+      728,
+      12,
+      3
+    ]
+  ]
+}

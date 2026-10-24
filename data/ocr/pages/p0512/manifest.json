@@ -1,0 +1,131 @@
+{
+  "pdf_page": 512,
+  "printed_page": 489,
+  "words": [
+    "学",
+    "学习（文化）",
+    "写（字）",
+    "擦（窗子）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        125.0
+      ],
+      [
+        917.0,
+        119.0
+      ],
+      [
+        943.0,
+        1366.0
+      ],
+      [
+        47.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1531728860382826,
+        -0.002787686267618736,
+        -50.39114620223209
+      ],
+      [
+        0.007973756735447833,
+        1.160181605007642,
+        -145.37354592231495
+      ],
+      [
+        5.6996116765171255e-06,
+        2.1158454804113468e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8669469453127817,
+        0.0012829819110055458,
+        43.87296190059196
+      ],
+      [
+        -0.006560157805564837,
+        0.8596451946378979,
+        124.63909630849989
+      ],
+      [
+        -4.802458129988689e-06,
+        -1.819607649700002e-05,
+        0.9971127704679992
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      510,
+      750,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      419,
+      465,
+      511,
+      558,
+      604,
+      651,
+      697,
+      743,
+      790,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "c350a866a5a53153ea3dcf3a17eb2f6f6833d2a76ace87cdde3260c9f9cb2258",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB5",
+    "date": "2026-10-24T09:12:21.694608+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0512/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 512,
+    "printed_page": 489,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

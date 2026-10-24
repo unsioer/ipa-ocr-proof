@@ -1,0 +1,131 @@
+{
+  "pdf_page": 494,
+  "printed_page": 471,
+  "words": [
+    "种（菜）",
+    "种（地）",
+    "栽（秧）",
+    "插（秧）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        68.0,
+        120.0
+      ],
+      [
+        949.0,
+        131.0
+      ],
+      [
+        946.0,
+        1378.0
+      ],
+      [
+        44.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1408362614935939,
+        0.022045145149634682,
+        -80.22228319952056
+      ],
+      [
+        -0.014433385004814777,
+        1.1559829262947097,
+        -137.73648097503775
+      ],
+      [
+        3.997266259623528e-06,
+        1.9329487485957215e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8760866120745334,
+        -0.017841495685703566,
+        67.82424347007161
+      ],
+      [
+        0.010497215049290139,
+        0.8628631283299736,
+        119.68984141777342
+      ],
+      [
+        -3.704857241886075e-06,
+        -1.660738483242244e-05,
+        0.9974153451481117
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      510,
+      750,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      880,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "48138dc0154381a407a5b4345cde3a2ac296fb186657dddcdd489d157449da5a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB5",
+    "date": "2026-10-24T09:08:39.160591+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0494/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 494,
+    "printed_page": 471,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 19,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

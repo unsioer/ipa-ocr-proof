@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 541,
+    "printed_page": 518,
+    "words": [
+      "戴（戴帽，自动）",
+      "戴（戴帽，使动）",
+      "戴（头巾）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 542,
+    "printed_page": 519,
+    "words": [
+      "戴（戴耳环，自动）",
+      "戴（戴耳环，使动）",
+      "戴（戴项圈，自动）",
+      "戴（戴项圈，使动）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 543,
+    "printed_page": 520,
+    "words": [
+      "带（干粮）",
+      "带（带小孩）",
+      "带（头）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 544,
+    "printed_page": 521,
+    "words": [
+      "带（路）",
+      "脱（衣）",
+      "脱（鞋）",
+      "换（衣）"
+    ],
+    "has_dialect_labels": false
+  }
+]

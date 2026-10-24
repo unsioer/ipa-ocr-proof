@@ -1,0 +1,130 @@
+{
+  "pdf_page": 437,
+  "printed_page": 414,
+  "words": [
+    "撒（撒种）",
+    "撒（撒网）",
+    "撒（撒粮喂鸡）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        86.0,
+        128.0
+      ],
+      [
+        987.0,
+        127.0
+      ],
+      [
+        989.0,
+        1368.0
+      ],
+      [
+        65.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1079101831607765,
+        0.01868764164367571,
+        -97.67229388221723
+      ],
+      [
+        0.001282011026791014,
+        1.155091935139177,
+        -147.96202064611867
+      ],
+      [
+        -3.4405292885649103e-06,
+        2.0499192039454117e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9028853532864992,
+        -0.01613000081348297,
+        85.80025605476203
+      ],
+      [
+        -0.0006025940355392894,
+        0.8634753896302628,
+        127.70270668615744
+      ],
+      [
+        3.118756193054827e-06,
+        -1.7756043573596592e-05,
+        0.9976773959856052
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      762,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      372,
+      418,
+      465,
+      511,
+      558,
+      604,
+      651,
+      697,
+      743,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "b94e67af476700570391c73e464d892f2fb2b18c848f869c907a0cc7fbe80961",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB2",
+    "date": "2026-10-24T08:48:23.983385+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0437/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 437,
+    "printed_page": 414,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 9,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

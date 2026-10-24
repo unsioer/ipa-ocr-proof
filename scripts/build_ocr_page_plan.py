@@ -27,8 +27,7 @@ def main():
                 completed[n]=m;actual_cells[n]=cell_rows
     actual_batches={**{n:'B001' for n in range(32,36)},36:'B002-p0036',
                     **{n:'B002A' for n in range(37,40)},**{n:'B002B' for n in range(40,42)},**{n:'B002C' for n in range(42,44)}}
-    queue=ROOT/'data/ocr/runs/body021-376/queue.json'
-    if queue.exists():
+    for queue in sorted((ROOT/'data/ocr/runs').glob('body*/queue.json')):
         for chunk in json.loads(queue.read_text(encoding='utf-8'))['chunks']:
             for n in range(chunk['pdf_first'],chunk['pdf_last']+1):actual_batches[n]=chunk['batch']
     pilot={n:[] for n in range(25,32)}
@@ -62,14 +61,17 @@ def main():
                         open_issue_count=m['summary']['unresolved_cells'] if m else '',
                         result_manifest=f'data/ocr/pages/p{n:04}/manifest.json' if m else '')
         rows[-1].update(execution_batch_id=actual_batches.get(n,'') if m else '',agent_reviewer='',
-                        diacritic_needs_review='',human_verified=0 if m or n in pilot else '',
-                        source_statement_cells='',result_records=f'data/ocr/pages/p{n:04}/cells.jsonl' if m else '')
+                        diacritic_needs_review='',layout_needs_review_cells='',human_verified=0 if m or n in pilot else '',
+                        source_statement_cells='',result_records=f'data/ocr/pages/p{n:04}/cells.jsonl' if m else '',
+                        execution_quality_flags=json.dumps(m.get('quality_flags',[]),ensure_ascii=False) if m else '',
+                        execution_quality_notes=m.get('quality_notes','') if m else '')
         if m:
             cells=actual_cells[n]
             rows[-1].update(planning_status='first_round_delivered_open_issues',priority='review_pending',
                             headword_columns=len(m['words']),action='首轮OCR和agent对图已交付；保留疑点，人工审定未完成。',
                             agent_reviewer='; '.join(sorted({r['reviewer'] for r in cells})),
                             diacritic_needs_review=sum(r['diacritic_status']=='needs_review' for r in cells),
+                            layout_needs_review_cells=sum(r['layout_status']=='needs_review' for r in cells),
                             source_statement_cells=sum(r.get('dialect_association_status')=='not_asserted_source_position_only' for r in cells))
             if rows[-1]['source_statement_cells']:
                 rows[-1].update(route='vocabulary_with_source_notes',action='普通调查点读音与来源说明分层交付；说明格只保留来源行，不断言调查点关联；疑点待核。')

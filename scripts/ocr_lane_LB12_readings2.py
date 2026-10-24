@@ -1,0 +1,118 @@
+# -*- coding:utf-8 -*-
+import csv
+from pathlib import Path
+raw={661:'''mɔ²¹；ŋə²¹|mə⁵⁵|tɕo⁵⁵do̠²¹
+ŋə²¹|mə⁵⁵|tɕo⁵⁵du̠²¹
+ŋɣ²¹|mɣ⁵⁵|tʂɔ⁵⁵du̠²¹
+ŋɛ̠²¹|ŋɛ̠²¹t‘ɯ²¹t‘ɯ²¹|tɕɛ⁵⁵du̠³³
+ŋə²¹|ma²¹nu̠⁵⁵|tʂə⁵⁵ʑi²¹do³³
+ŋe¹³||tɕe⁵⁵die⁵⁵
+ni³³||kə²¹do⁵¹
+xo³³|mɑ³³tɕ‘ɛ²¹|tɕɛ⁵⁵do³³
+ŋæ⁵⁵|xuə̃³³|tɕæ⁵⁵du³³
+nɛ̠³³|ᴀ²¹nu̠²¹|tʂᴀ⁵⁵du³³
+ŋɛ̠²¹|ᴀ²¹nɯ²¹|kɛ⁵⁵du²²
+vᴀ¹³|mi⁵⁵ʑi̠³³|tɕ‘i̠³³du⁵⁵
+|mb³³tɕ‘ɪ³³|ʔo⁵⁵ʑi²¹do²¹
+vɛ¹³||a⁴⁴lie²¹
+xue³³|mᴀ²¹nu³³|tʂɛ̠²¹du̠³³
+mu̠³³|mu³³|ce²¹do³³
+vᴀ³³||kɛ²¹du⁵⁵
+vu⁵⁵mi³³|xo⁵⁵nə²¹tɕ‘i²¹|kɛ⁵⁵ʑi³³do³³
+mu̠³³||gua²¹do³³
+xun|xoŋ²¹ŋtɕ‘i²¹|kuɑ²¹do³³
+zɣ⁵⁵ 或 zɪ⁵³|mi⁵³ʂʅ⁵³|tɕʌ⁵⁵dω³³
+ŋui²¹|ts‘o⁴⁴a²¹si³³|ku²¹dɔ³³
+o³³mo²¹|no²¹|ku²¹du̠³³
+ɣu³³tᴀ²¹|ma²¹mu³³|tɕᴀ²¹du³³
+nie̠³³yɪ⁵⁵|mᴀ²¹nu̠³³|tsa²¹du̠³³
+vɛ⁵⁵|mᴀ²¹nu²¹|tsɛ²¹du̠³³
+xui³³|xui³³xo²¹|dzɛr̠²¹t‘u³³
+mu̠³³||dʑᴇ²¹ɣu̠⁵⁵do³³''',662:'''ɣɔ³³be³³p‘o̠²¹|t‘ɔ̠²¹ 或 dʑu³³ʂə²¹|tɕo⁵⁵|ndz‘ɪ⁵⁵
+vᴀ³³be³³p‘u̠²¹|t‘o̠²¹|tɕo⁵⁵|dzə⁵⁵
+dʑu̠³³pu̠²¹||tʂɔ⁵⁵|ndz‘ə⁵⁵
+dʑu³³ŋg‘o²¹|mi³³ɦ‘ɪ³³ŋg‘o²¹|dʑɛ̠²¹tɕɛ⁵⁵|ndʑɛ̠⁵⁵
+ŋg‘o²¹|ŋg‘o²¹|tʂə⁵⁵|ndzə⁵⁵
+dʑu³³tʂo¹³||tɕe⁵⁵|hi³³
+gu̠²¹tʂɔ³³po⁵¹|m̥²¹ʂʅ⁵¹tʂʅ⁵¹|nɔ³³kə²¹|nɔ³³ʔi³³
+gu²¹|tʂ‘i²¹ʑɔ⁵⁵|tɕɛ⁵⁵|nɔ²¹ʂo³³
+vᴀ⁵⁵tæ̠²¹de³³|mei⁴⁴hei⁴⁴go̠²¹³|tɕæ⁵⁵ku̠⁵⁵|dzæ²¹
+dʑi̠²¹tʂo³³pu̠³³|dʑi̠²¹tʂo³³pu̠³³|tʂᴀ⁵⁵|no²²dzɛ²¹
+gɯ²¹tʂo²²xo⁵⁵|mu²¹ɬi²²|tɕi³³kɛ⁵⁵|no²²dzɛ²¹
+gɔ³³||bo̠³³|dʑᴀ¹³
+ʔɔ³³dzɪ⁴⁴pu³³|tɕi⁴⁴tɕ‘i̠⁴⁴|tsɪ⁵⁵lɪ²¹|dzɪ⁴⁴
+ku²¹da⁴⁴|da⁴⁴||kia³³
+dʑu̠³³pie³³|mie³³xie³³gᴀ²¹|tʂɛ̠²¹|no²¹lu³³
+tɕ‘i̠²¹de²¹||ce²¹|nɑ⁵⁵ʔe²¹
+gu̠²¹tʂo³³ɣᴀ³³||kɛ²¹|no³³ʔə̃³³
+tɕ‘ɪ³³dʑu̠²¹le²¹dʑu²¹gɑ³³|tɕ‘ɪ³³dʑu̠²¹le²¹dʑu³³ga³³|kɛ⁵⁵|no³³lu̠²¹
+dʑu̠²¹tʂʅ³³||kuɑ²¹|
+dʑy²¹gɑ⁵⁵|ŋ²¹mi⁵⁵gɑ⁵⁵|kuɑ²¹|nu⁵⁵tɕi²¹
+dʑɪ̠³³fæ³³|dʑɪ̠³³fæ³³|dʑi²¹le³³tɕʌ³³|se⁵⁵sɪ⁵³
+dzɪ³³lɪ̠³³|sɛ³³k‘ue³³|dzɪ³³ku³³|na³³lɪ³³
+ɕɪ³³li³³a¹³bɪ³³zɣ³³tɕɪ̠³³|lɪ³³si³³tɕ‘i³³|ku²¹|na¹³lɪ³³
+dʑu³³pe²¹|mu³³xe³³gᴀ²¹|tɕᴀ̠²¹ku̠²¹|lu̠⁵⁵
+dʑu³³pie³³|mie³³xie³³gᴀ²¹|tsa²¹t‘ɣ²¹|no²¹lu̠³³
+dʑu³³pie²¹|ve²¹t‘ɛ²¹|tsɛ²¹no²¹|no²¹lu³³
+dʑu³³bie³³|mi³³xɪ³³gɔ²¹|tsɛr̠²¹|no²¹lɣ³³
+|ko⁵⁵||nɑ⁵⁵ʔᴇ²¹''',663:'''mb‘ə̠²¹zɔ²¹ 或 te̠⁵⁵zɔ²¹|na̠²¹vi̠⁵⁵|ɣu³³
+no²¹zɔ²¹|vi̠⁵⁵|t‘ɔ̠²¹
+|vi̠⁵⁵|
+nu²¹zo²¹|nɑ̠³³sɛ³³dzɪ⁵⁵|ɣɯ³³lu̠⁵⁵
+nu²¹|na̠³³go̠³³|ɣɯ³³
+|nɑ³³du³³vo¹³|ɣu³³dɣ²¹
+ti̠³³mə³³|ne⁵¹xua³³|vu̠²¹kɔ³³
+nɔ²¹|ne³³tɕe̠²¹|u̠²¹
+zo̠²¹xu̠²¹³|nᴀ³³du̠³³gᴀ⁵⁵|ŋæ⁵⁵xu̠²¹³
+ʂᴀ³³tɛ³³|ti⁵⁵vi²¹mo³³|ɣo²¹xuᴀ²²
+ʂᴀ³³tɕ‘ɛ⁵⁵|nɪ³³du²¹xui²²|ŋɛ²¹mᴀ²²
+|ndʑe⁵⁵|no³³
+nɔ²¹ɕi³³|na²¹ɕi⁵⁵xua⁴⁴|ɣɯ⁴⁴lɪ²¹
+|k‘i¹³pɔ⁴⁴|ʂø⁴⁴
+no²¹so³³ɣo̠²¹|n̠e³³xuᴀ³³|vu³³
+|ʔmi̠³³p‘e⁵⁵ba²¹|t‘e³³ta²¹
+|mei⁵⁵gᴀ⁵⁵|t‘ɛ⁵⁵xo¹³lᴀ²¹
+no³³də²¹|me³³tɕ‘e²¹|t‘ɛ³³ɑ̠³³
+|miᴀ³³bo³³|xu²¹ŋ²¹ts‘ɪ²¹ᴀ⁵⁵
+|mia³³du̠²¹xua³³|feŋ³³ʑɑ¹³
+t‘i³³ɣɑ⁵⁵|me³³dɣ³³dæ³³|nɣ⁵³
+du³³zo⁴⁴|n̠ɛ³³sɪ²¹ʂʅ³³|vu³³
+du³³zo³³|ʂʅ³³lɪ̠³³bu̠³³dzi²¹|vu³³
+gu²¹no²¹|ne³³vi³³|n̠e²¹
+no²¹zᴀ²¹|nie̠³³xᴀ³³|vu³³ɣᴀ³³
+no²¹ɣo²¹||vu³³
+no²¹so³³ŋo̠²¹|nᴀ³³ʑe³³|vu³³xo²¹
+|mi³³ɕᴇ²¹ɣɯ⁵⁵|t‘ᴇ³³xɑ⁵⁵''',664:'''nu³³ɣo̠²¹(zɔ²¹)|tso̠³³|ts‘i²¹；tɕ‘e²¹；ɑ⁵⁵t‘i²¹|ʂe⁵⁵
+nu³³|tʂo̠³³|ti⁵⁵tʂᴀ̠²¹|gᴀ²¹
+nu³³ɣo³³|fᴀ̠²¹||
+|lɛ⁵⁵|tɕi⁵⁵|ʑi³³ŋɯ³³ʂɔ⁵⁵
+nu̠³³|nd‘ə²¹ni²¹|ki⁵⁵|ɕa⁵⁵
+lɪ⁵⁵|hu²¹hɑ³³|tɕi⁵⁵|ho⁵⁵ʂɣ¹³ŋo⁵⁵
+m̩²¹ʂʅ⁵¹mɔ³³ʔə²¹|nɔ³³pə⁵¹fə⁵¹|ʔa⁵⁵t‘ie̠²¹m̩⁵¹|ʔa̠³³xɔ³³m̩⁵¹
+le⁵⁵nɔ̠²¹|t‘ɔ⁵⁵|t‘ɪ⁵⁵|ɕe⁵⁵
+nei⁴⁴pᴀo⁴⁴|dæ³³xu³³|ᴀ⁴⁴t‘ɪ²¹mu̠²¹³|ɕiə⁵⁵nɪ³³mu̠²¹³
+no³³do̠²¹|fᴀ̠³³xo²²|t‘ɪ⁵⁵dᴀ²¹|xᴀ⁵⁵
+no³³pᴀ³³tʂɛ⁵⁵|ɬɪ³³|ᴀ³³t‘ɪ⁵⁵mu̠⁴⁴|xᴀ⁵⁵du²¹mo²²
+nɣ̠³³du⁵⁵no³³||ts‘ɛ¹³ʑe̠³³tsɣ³³|ʑe̠³³ŋo¹³
+ʔɔ⁵⁵ni²¹də⁴⁴ɕi³³|fa²¹lɪ³³|ʔa⁵⁵k‘i²¹|sa⁵⁵li⁵⁵
+||a⁵³tɕ‘o¹³le²¹|ʑe¹³goŋ⁴⁴mɛ¹³
+tʂ‘ᴀ²¹nu⁵⁵no²¹tʂo²¹|her⁵⁵no³³fᴀ²¹|ᴀ⁵⁵t‘i²¹t‘i²¹|ᴀ⁵⁵xᴀ²¹mu²¹
+hi³³|p‘ɣ³³||xɑ⁵⁵mu²¹ʂa²¹
+|||
+le̠³³dzi²¹ɑo³³|tɕɛ̠³³|tɕ‘i⁵⁵|ʑe̠³³mi²¹tsi̠⁵⁵ŋa̠⁵⁵
+gua²¹li²¹mɑ³³ᴀ⁵⁵||ɑ⁵⁵tɕ‘i²¹hi⁵⁵|
+mia³³ku̠⁵⁵le²¹|fa¹³ʑan³³|ɑ⁵⁵t‘i²¹hi⁵⁵|tu⁵⁵ʔɯ⁵⁵
+dɣ⁵⁵nɑ²¹fv̠³³nɑ²¹|pɑ³³sa³³|e³³t‘ɪ²¹|tɕ‘ɪ⁵³xɑ³³
+na³³di⁵⁵|dz‘ɪ³³ni³³|ha⁴⁴ts‘ɪ̠³³|ha⁵⁵
+a²¹bo²¹|dʑi³³mi̥³³|ha³³ts‘ɪ̠¹³mu³³|ha⁵⁵ʂɣ³³mu³³
+ts‘a³³dzo³³|mo²¹pu³³|ᴀ³³t‘i²¹t‘i²¹|ᴀ⁵⁵xa³³mu²¹
+nu̠⁵⁵ɣᴀ³³|so̠²¹|ᴀ⁵⁵t‘i²¹t‘i²¹|ᴀ⁵⁵xᴀ²¹mu²¹
+ts‘ɛ³³|nɛ⁵⁵no²¹|ᴀ⁵⁵t‘i²¹|ᴀ⁵⁵xᴀ²¹mu²¹
+ts‘ᴀ²¹nɣ⁵⁵ter̠²¹|n̠i⁵⁵no²¹xᴀ²¹|ᴀ⁵⁵t‘i²¹t‘i²¹|ᴀ⁵⁵xᴀ²¹mu²¹
+ta⁵⁵na²¹feŋ³³hi³³|fa³³|tɕ‘i̠³³|pa²¹'''}
+with Path('data/ocr/D638_641_visual_readings.tsv').open('w',encoding='utf8',newline='') as f:
+ w=csv.writer(f,delimiter='\t');w.writerow(['pdf_page','dialect_id','c1','c2','c3','c4'])
+ for n,txt in raw.items():
+  rows=txt.splitlines(); assert len(rows)==28
+  for i,line in enumerate(rows,1):
+   v=line.split('|');w.writerow([n,f'{i:02}']+v+['']*(4-len(v)))

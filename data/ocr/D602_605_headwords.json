@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 625,
+    "printed_page": 602,
+    "words": [
+      "进来",
+      "进去",
+      "退（后退）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 626,
+    "printed_page": 603,
+    "words": [
+      "在（人在家里）",
+      "在（东西在碗里）",
+      "在（东西在桌子上）",
+      "晒（晒太阳）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 627,
+    "printed_page": 604,
+    "words": [
+      "落（太阳落）",
+      "落（树叶落）",
+      "破晓"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 628,
+    "printed_page": 605,
+    "words": [
+      "天亮",
+      "下（雨）",
+      "下（雪）",
+      "淋（淋雨）"
+    ],
+    "has_dialect_labels": false
+  }
+]

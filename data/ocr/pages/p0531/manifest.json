@@ -1,0 +1,130 @@
+{
+  "pdf_page": 531,
+  "printed_page": 508,
+  "words": [
+    "炖（炖肉）",
+    "剁（剁肉）",
+    "剔（剔骨头）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        116.0
+      ],
+      [
+        992.0,
+        128.0
+      ],
+      [
+        983.0,
+        1367.0
+      ],
+      [
+        58.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1063531087032858,
+        0.030213659193503398,
+        -105.2892704671487
+      ],
+      [
+        -0.01542375130204207,
+        1.1567813476531559,
+        -132.76765120797822
+      ],
+      [
+        -5.805126932162785e-06,
+        2.215722733724359e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9039986235020532,
+        -0.025369901646787367,
+        91.81305331881643
+      ],
+      [
+        0.012623523187341414,
+        0.8619205207825529,
+        115.76428461937724
+      ],
+      [
+        4.9681244828709654e-06,
+        -1.92450444249305e-05,
+        0.9979679708567003
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      504,
+      769,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "dc4fc9838954922f0fee5b56d72dd8541ed1ae77c0c2db2cc7dc89233a637478",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA5",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0531/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 531,
+    "printed_page": 508,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 14,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 70,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 43,
+    "human_verified": 0
+  }
+}

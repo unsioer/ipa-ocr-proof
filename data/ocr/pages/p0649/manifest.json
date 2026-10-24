@@ -1,0 +1,130 @@
+{
+  "pdf_page": 649,
+  "printed_page": 626,
+  "words": [
+    "泡（豆子）",
+    "渗透",
+    "膨胀"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        123.0
+      ],
+      [
+        1001.0,
+        128.0
+      ],
+      [
+        996.0,
+        1369.0
+      ],
+      [
+        57.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0948939506317612,
+        0.028997993877085144,
+        -102.10720880373995
+      ],
+      [
+        -0.0063673704435711605,
+        1.1601348948186738,
+        -142.12352872277552
+      ],
+      [
+        -4.551372725926666e-06,
+        2.4592930191704808e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9135597477766292,
+        -0.024737632056423188,
+        89.76523636081576
+      ],
+      [
+        0.005506832312568473,
+        0.8592304890008379,
+        122.67915635978164
+      ],
+      [
+        4.022521776894574e-06,
+        -2.12435856184276e-05,
+        0.9973915151201755
+      ]
+    ],
+    "xs": [
+      2,
+      254,
+      502,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      234,
+      282,
+      328,
+      375,
+      422,
+      469,
+      515,
+      562,
+      608,
+      655,
+      701,
+      747,
+      793,
+      840,
+      886,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "daf8499f88c9fda8c55b7c7fbcd2538959f5a33948b8e81ad7fb7c0f5c854ff1",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA10",
+    "date": "2026-10-24T10:04:07.468072+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0649/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 649,
+    "printed_page": 626,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 15,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 69,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

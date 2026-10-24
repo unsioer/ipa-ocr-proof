@@ -1,0 +1,131 @@
+{
+  "pdf_page": 520,
+  "printed_page": 497,
+  "words": [
+    "烤（粑粑）",
+    "炕（粑粑）",
+    "烤（烤火）",
+    "点（点火烧草堆）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        124.0
+      ],
+      [
+        921.0,
+        126.0
+      ],
+      [
+        932.0,
+        1372.0
+      ],
+      [
+        39.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1531085057584962,
+        0.009291768781293298,
+        -57.654496111046704
+      ],
+      [
+        -0.002654639512443339,
+        1.157422827425264,
+        -143.39035326462303
+      ],
+      [
+        4.4351571868060745e-06,
+        1.945203592236626e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8670151894075743,
+        -0.007781732484233282,
+        48.871498495992405
+      ],
+      [
+        0.0015085404955777998,
+        0.8618978582907659,
+        123.67481252047054
+      ],
+      [
+        -3.874692832281357e-06,
+        -1.6731154894129274e-05,
+        0.9973775203263754
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      509,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5c07729114a5039d6c1722e7dfd57072713887dd0c5b4cb17e411e3fd5c2b230",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB6",
+    "date": "2026-10-24T09:16:32.936856+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0520/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 520,
+    "printed_page": 497,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

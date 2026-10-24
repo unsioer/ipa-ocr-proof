@@ -1,0 +1,131 @@
+{
+  "pdf_page": 772,
+  "printed_page": 749,
+  "words": [
+    "把（一把刀）",
+    "把（一把锄头）",
+    "把（一把斧）",
+    "把（一把菜）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        125.0
+      ],
+      [
+        876.0,
+        132.0
+      ],
+      [
+        895.0,
+        1374.0
+      ],
+      [
+        51.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2101950819231344,
+        -0.003907005914198987,
+        -56.39079311111243
+      ],
+      [
+        -0.009725489309053153,
+        1.1517758053150313,
+        -143.5148776668534
+      ],
+      [
+        2.6300600933779364e-06,
+        1.4580832072388024e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8262288654772505,
+        0.002208861390134654,
+        46.90870548774499
+      ],
+      [
+        0.00669367306384712,
+        0.8666678739883744,
+        124.75719544613032
+      ],
+      [
+        -2.270630889980066e-06,
+        -1.264254817135203e-05,
+        0.9980575635690426
+      ]
+    ],
+    "xs": [
+      1,
+      269,
+      514,
+      753,
+      990
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "567565c1003ce99b03c032af6f1dd7cf5b327cc8fde71c65e95a5dd9f40b2645",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA14",
+    "date": "2026-10-24T10:49:25.869158+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0772/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 772,
+    "printed_page": 749,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 64,
+    "human_verified": 0
+  }
+}

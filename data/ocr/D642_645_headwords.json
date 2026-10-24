@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 665,
+    "printed_page": 642,
+    "words": [
+      "泻（腹泻）",
+      "喘（气）",
+      "疼（头疼）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 666,
+    "printed_page": 643,
+    "words": [
+      "起（起老茧）",
+      "淌（口水）",
+      "流（鼻涕）",
+      "流（泪）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 667,
+    "printed_page": 644,
+    "words": [
+      "大便（自动）",
+      "小便（自动）",
+      "把（小孩大便）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 668,
+    "printed_page": 645,
+    "words": [
+      "喷（用嘴喷水）",
+      "死了",
+      "死（打死掉）",
+      "夭折"
+    ],
+    "has_dialect_labels": false
+  }
+]

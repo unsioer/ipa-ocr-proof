@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 489,
+    "printed_page": 466,
+    "words": [
+      "挑（挑担子，使动）",
+      "挑（挑担子，自动）",
+      "挑（挑刺）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 490,
+    "printed_page": 467,
+    "words": [
+      "扛（用肩扛，使动）",
+      "扛（用肩扛，自动）",
+      "犁（地）",
+      "犁（犁生地）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 491,
+    "printed_page": 468,
+    "words": [
+      "犁（犁地）",
+      "耙（地）",
+      "挖（洞）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 492,
+    "printed_page": 469,
+    "words": [
+      "挖（田）",
+      "掘（挖掘）",
+      "培（土）",
+      "壅（土）"
+    ],
+    "has_dialect_labels": false
+  }
+]

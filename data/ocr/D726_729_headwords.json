@@ -1,0 +1,62 @@
+[
+  {
+    "pdf_page": 749,
+    "printed_page": 726,
+    "words": [
+      "三",
+      "四",
+      "五"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 750,
+    "printed_page": 727,
+    "words": [
+      "六",
+      "七",
+      "八",
+      "九"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 751,
+    "printed_page": 728,
+    "words": [
+      "十",
+      "十一",
+      "十二"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 752,
+    "printed_page": 729,
+    "words": [
+      "十三",
+      "二十",
+      "二十一",
+      "二十五"
+    ],
+    "has_dialect_labels": false,
+    "manual_quad": [
+      [
+        30,
+        110
+      ],
+      [
+        794,
+        133
+      ],
+      [
+        779,
+        1371
+      ],
+      [
+        7,
+        1348
+      ]
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 697,
+    "printed_page": 674,
+    "words": [
+      "硬",
+      "软",
+      "脆"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 698,
+    "printed_page": 675,
+    "words": [
+      "亮（房子亮）",
+      "亮（玻璃亮）",
+      "响亮（鞭炮）",
+      "洪亮（声音）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 699,
+    "printed_page": 676,
+    "words": [
+      "暗（光线暗）",
+      "暗（暗淡无光）",
+      "晴（天晴）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 700,
+    "printed_page": 677,
+    "words": [
+      "阴（天阴）",
+      "旱（天旱）",
+      "涝",
+      "红"
+    ],
+    "has_dialect_labels": false
+  }
+]

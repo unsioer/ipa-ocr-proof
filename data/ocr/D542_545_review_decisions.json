@@ -1,0 +1,91 @@
+{
+  "reviewer": "agent:Codex-LC8",
+  "review_date": "2026-10-24T09:35:57.628352+08:00",
+  "scope": "Actual source images, overlays, enlarged headers, and all 16 seven-row sheets inspected; initial TSV preserved before independent second visual reading of all sheets. Tone strings, blanks, marks and row association checked; unresolved encoding retained.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；细微附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 568,
+      "row": 27,
+      "column": 3,
+      "new": "ʑi²¹ȵi⁵⁵nɤ³³",
+      "reason": "二读看出n形声母有下弯钩，暂以ȵ保留，原ni初读不覆盖。"
+    },
+    {
+      "page": 565,
+      "row": 26,
+      "column": 1,
+      "new": "ɣɯ³³ȵi²¹",
+      "reason": "二读看出末音节n形下弯钩，暂以ȵ保留字形差异，编码仍待符号册。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 565,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，不改成双数字调；待人工复核。"
+    },
+    {
+      "page": 565,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    },
+    {
+      "page": 566,
+      "row": 11,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    },
+    {
+      "page": 568,
+      "row": 4,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    },
+    {
+      "page": 568,
+      "row": 22,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    },
+    {
+      "page": 568,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    },
+    {
+      "page": 568,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    },
+    {
+      "page": 565,
+      "row": 26,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "原印横杠元音、卷曲辅音或n形下钩暂记可见候选，Unicode对应仍需符号册或人工核定。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      565,
+      9,
+      2
+    ]
+  ]
+}

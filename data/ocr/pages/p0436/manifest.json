@@ -1,0 +1,131 @@
+{
+  "pdf_page": 436,
+  "printed_page": 413,
+  "words": [
+    "拾（拾得东西）",
+    "掰（开）",
+    "捉（捉鸡）",
+    "扔（丢掉）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        127.0
+      ],
+      [
+        936.0,
+        130.0
+      ],
+      [
+        952.0,
+        1376.0
+      ],
+      [
+        44.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1298579488717457,
+        0.002729125480366536,
+        -53.449922532978604
+      ],
+      [
+        -0.003891260256977744,
+        1.1531101228178133,
+        -146.26209636578432
+      ],
+      [
+        3.4401232447162226e-06,
+        1.7210814828103512e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8849146220415574,
+        -0.0027942317424353223,
+        46.88992780404087
+      ],
+      [
+        0.002594417323624227,
+        0.8653226134080654,
+        126.70257087474873
+      ],
+      [
+        -3.088867397018153e-06,
+        -1.4883294764368541e-05,
+        0.9976580383838484
+      ]
+    ],
+    "xs": [
+      1,
+      246,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      555,
+      601,
+      648,
+      694,
+      740,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1020,
+      1067,
+      1113,
+      1160,
+      1207,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "08497b6ec2be0e55b3d9eee4824e2ff76006e18fd1e03ba2be4e093569748b01",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA2",
+    "date": "2026-10-24T08:46:10.439018+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0436/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 436,
+    "printed_page": 413,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

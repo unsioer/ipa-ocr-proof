@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 813,
+    "printed_page": 790,
+    "words": [
+      "哪（去哪儿）",
+      "哪样",
+      "哪里"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 814,
+    "printed_page": 791,
+    "words": [
+      "多少",
+      "刚才",
+      "刚刚",
+      "先（去）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 815,
+    "printed_page": 792,
+    "words": [
+      "前面",
+      "后（去）",
+      "后面"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 816,
+    "printed_page": 793,
+    "words": [
+      "左边",
+      "右边",
+      "立刻",
+      "马上"
+    ],
+    "has_dialect_labels": false
+  }
+]

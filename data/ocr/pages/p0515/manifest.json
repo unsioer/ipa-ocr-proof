@@ -1,0 +1,130 @@
+{
+  "pdf_page": 515,
+  "printed_page": 492,
+  "words": [
+    "整理",
+    "煮（饭）",
+    "焖（饭）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        102.0,
+        124.0
+      ],
+      [
+        995.0,
+        127.0
+      ],
+      [
+        998.0,
+        1368.0
+      ],
+      [
+        82.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1165355321567485,
+        0.017921918654201417,
+        -116.1089421931093
+      ],
+      [
+        -0.0038770961271774257,
+        1.1540822805231157,
+        -142.71073897989424
+      ],
+      [
+        -4.527406172865649e-06,
+        2.065262384272616e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8959856553173855,
+        -0.015735391897118374,
+        101.78633725332547
+      ],
+      [
+        0.003502699697102959,
+        0.8642205853353391,
+        123.74025313149372
+      ],
+      [
+        3.984151047404706e-06,
+        -1.7919663176478856e-05,
+        0.9979052671894656
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      507,
+      772,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      185,
+      232,
+      279,
+      325,
+      372,
+      419,
+      465,
+      511,
+      558,
+      604,
+      650,
+      697,
+      743,
+      789,
+      836,
+      882,
+      928,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "2836dfed079b342fc7ba5b3ef53b0119734749b859cc0d8ea02ed40f445a9e71",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC6",
+    "date": "2026-10-24T09:16:29.720264+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0515/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 515,
+    "printed_page": 492,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 16,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 68,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

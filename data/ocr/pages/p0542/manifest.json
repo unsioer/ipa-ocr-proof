@@ -1,0 +1,131 @@
+{
+  "pdf_page": 542,
+  "printed_page": 519,
+  "words": [
+    "戴（戴耳环，自动）",
+    "戴（戴耳环，使动）",
+    "戴（戴项圈，自动）",
+    "戴（戴项圈，使动）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        57.0,
+        126.0
+      ],
+      [
+        927.0,
+        130.0
+      ],
+      [
+        938.0,
+        1376.0
+      ],
+      [
+        47.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1557809610914054,
+        0.009313303473742193,
+        -67.05299101990163
+      ],
+      [
+        -0.005322076816157565,
+        1.1575517075143016,
+        -145.54815676828105
+      ],
+      [
+        4.356564478214178e-06,
+        1.949790272876178e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8649651151624153,
+        -0.007916764985488723,
+        56.84622754830804
+      ],
+      [
+        0.0034944687090547114,
+        0.8617475490919969,
+        125.66008194889147
+      ],
+      [
+        -3.836411106588864e-06,
+        -1.676777999182647e-05,
+        0.9973022376896147
+      ]
+    ],
+    "xs": [
+      1,
+      252,
+      509,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "ca81c00ec4a3f09f17434b05eef9fa2565bb66458cd838573f1e95ae2d0b6a0e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA6",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0542/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 542,
+    "printed_page": 519,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 54,
+    "unresolved_cells": 66,
+    "human_verified": 0
+  }
+}

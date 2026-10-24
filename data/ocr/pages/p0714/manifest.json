@@ -1,0 +1,131 @@
+{
+  "pdf_page": 714,
+  "printed_page": 691,
+  "words": [
+    "干（衣服干）",
+    "干（柴干）",
+    "湿（衣服湿）",
+    "潮湿（房子）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        30.0,
+        121.0
+      ],
+      [
+        841.0,
+        125.0
+      ],
+      [
+        849.0,
+        1370.0
+      ],
+      [
+        23.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2379756265695998,
+        0.0069829406816979975,
+        -37.98420461957346
+      ],
+      [
+        -0.005673507625621959,
+        1.1503036710948638,
+        -139.01653897370986
+      ],
+      [
+        3.763524857905573e-06,
+        1.4928573610242004e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8076550683505699,
+        -0.005291478142284586,
+        29.942532400868195
+      ],
+      [
+        0.003609644391392177,
+        0.8677464238156705,
+        120.76821401683505
+      ],
+      [
+        -3.0935167683544896e-06,
+        -1.293430175343294e-05,
+        0.9980844133622729
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      536,
+      771,
+      994
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      186,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      557,
+      603,
+      650,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "ea87eaeb2ac5303e8d15ebf406ea2ae07aed60d1ffd1e484e42bcad4933da507",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC15",
+    "date": "2026-10-24T10:28:37.058578+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0714/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 714,
+    "printed_page": 691,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

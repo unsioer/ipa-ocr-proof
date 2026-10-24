@@ -1,0 +1,131 @@
+{
+  "pdf_page": 544,
+  "printed_page": 521,
+  "words": [
+    "带（路）",
+    "脱（衣）",
+    "脱（鞋）",
+    "换（衣）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        52.0,
+        121.0
+      ],
+      [
+        918.0,
+        123.0
+      ],
+      [
+        933.0,
+        1370.0
+      ],
+      [
+        45.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.161185095008263,
+        0.00654452146945077,
+        -61.17351203823323
+      ],
+      [
+        -0.0026745064796184956,
+        1.1580613056747626,
+        -139.98634364970616
+      ],
+      [
+        4.452113598155223e-06,
+        2.047924409996263e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8609769916033606,
+        -0.005782703784797388,
+        51.85948680124691
+      ],
+      [
+        0.001521280626375416,
+        0.8613695548633694,
+        120.67303659520915
+      ],
+      [
+        -3.864322049308183e-06,
+        -1.7614452120168697e-05,
+        0.9972978231009019
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      509,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      557,
+      604,
+      650,
+      697,
+      743,
+      789,
+      836,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0c0acbf3a73e0aa1f857fb2456efc9c4599d4b85565dd3610cf9f4142e67fb6d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA6",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0544/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 544,
+    "printed_page": 521,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 45,
+    "unresolved_cells": 96,
+    "human_verified": 0
+  }
+}

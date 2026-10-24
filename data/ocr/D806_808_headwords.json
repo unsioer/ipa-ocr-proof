@@ -1,0 +1,33 @@
+[
+  {
+    "pdf_page": 829,
+    "printed_page": 806,
+    "has_dialect_labels": true,
+    "words": [
+      "沿（沿着河边走）",
+      "跟（跟他去）",
+      "跟（跟他借书）"
+    ]
+  },
+  {
+    "pdf_page": 830,
+    "printed_page": 807,
+    "has_dialect_labels": false,
+    "words": [
+      "比（你比他高）",
+      "连（连饭都不吃）",
+      "过（你高过他）",
+      "地（快快地）"
+    ]
+  },
+  {
+    "pdf_page": 831,
+    "printed_page": 808,
+    "has_dialect_labels": true,
+    "words": [
+      "着（进行时）",
+      "了（完成时）",
+      "过（过去完成时）"
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 709,
+  "printed_page": 686,
+  "words": [
+    "胖",
+    "肥（肉肥）",
+    "肥（地肥）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        121.0
+      ],
+      [
+        1001.0,
+        128.0
+      ],
+      [
+        989.0,
+        1370.0
+      ],
+      [
+        51.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.099067257019866,
+        0.036194182761296774,
+        -105.49368375994457
+      ],
+      [
+        -0.008952010209269135,
+        1.1624824686036654,
+        -139.83679376179077
+      ],
+      [
+        -2.9644669768029087e-06,
+        2.5572134030305828e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9098626961722217,
+        -0.030346912504785755,
+        91.74115258972404
+      ],
+      [
+        0.00730861858134227,
+        0.8573462181290898,
+        120.65955938431098
+      ],
+      [
+        2.510360942288941e-06,
+        -2.2014134820341265e-05,
+        0.9971864411926528
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      502,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      515,
+      562,
+      608,
+      655,
+      701,
+      747,
+      794,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "134ec8c87899e80ba9fd0025778d55dd78e6e99a7a437d17805323a0cc462abf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0709/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 709,
+    "printed_page": 686,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 15,
+    "unresolved_cells": 38,
+    "human_verified": 0
+  }
+}

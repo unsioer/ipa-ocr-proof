@@ -1,0 +1,130 @@
+{
+  "pdf_page": 729,
+  "printed_page": 706,
+  "words": [
+    "紧（衣服）",
+    "紧（工作）",
+    "冷（天）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        82.0,
+        125.0
+      ],
+      [
+        988.0,
+        132.0
+      ],
+      [
+        983.0,
+        1374.0
+      ],
+      [
+        51.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.10163797097283,
+        0.027408328330784673,
+        -93.76035466112012
+      ],
+      [
+        -0.008944921890284022,
+        1.157728461799613,
+        -143.98257412994832
+      ],
+      [
+        -3.804014968442448e-06,
+        2.2981075179207446e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9078339614547218,
+        -0.023115823046700054,
+        81.79055849400811
+      ],
+      [
+        0.007422444602154559,
+        0.8611097497211534,
+        124.68072941159774
+      ],
+      [
+        3.28283822081855e-06,
+        -1.987716083276785e-05,
+        0.9974458352927821
+      ]
+    ],
+    "xs": [
+      3,
+      251,
+      499,
+      757,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      514,
+      560,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "1c8233def50abfcf38b25df73cdd645e82e2308d581591aa4e2c0f5bfe59b151",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB15",
+    "date": "2026-10-24T10:33:44.036587+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0729/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 729,
+    "printed_page": 706,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

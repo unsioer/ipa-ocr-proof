@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 665,
+      "printed_page": 642,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 20,
+      "unresolved_cells": 43,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 666,
+      "printed_page": 643,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 106,
+      "diacritic_needs_review": 41,
+      "unresolved_cells": 80,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 667,
+      "printed_page": 644,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 79,
+      "diacritic_needs_review": 14,
+      "unresolved_cells": 39,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 668,
+      "printed_page": 645,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 9,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 41,
+      "unresolved_cells": 76,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 18,
+  "unresolved_cells": 238,
+  "warning_count": 507,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 133,
+    "DIACRITIC_ENCODING_CHECK": 116,
+    "UNRESOLVED_SYLLABLE": 110,
+    "RHYME_NOT_IN_DIALECT": 39,
+    "NO_LOCAL_ANALYSIS": 44,
+    "DIACRITIC_REFERENCE_MISMATCH": 51,
+    "SOURCE_TONE_CHECK": 7,
+    "ONSET_NOT_IN_DIALECT": 5,
+    "SOURCE_UNTONED_PARENTHESES": 1,
+    "MISSING_TONE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "5db842781c19fa2b45a1c7744906dd8392c84b5cc36304c0d9a43b3af08fbcb4",
+  "decisions_sha256": "211c96241d9072f6f864dba14e6bad70d14e3fc0d0ccd72a2d0874ec6103c29a"
+}

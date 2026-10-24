@@ -1,0 +1,131 @@
+{
+  "pdf_page": 434,
+  "printed_page": 411,
+  "words": [
+    "搓（搓手）",
+    "捻（捻麻）",
+    "捻（捻毛线）",
+    "撕（撕纸）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        126.0
+      ],
+      [
+        939.0,
+        121.0
+      ],
+      [
+        960.0,
+        1368.0
+      ],
+      [
+        50.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1307453562276537,
+        -0.000911156612592801,
+        -55.29171672196834
+      ],
+      [
+        0.006491282422677358,
+        1.1554482712366076,
+        -145.90455501452374
+      ],
+      [
+        5.527696198933049e-06,
+        1.805612721488134e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8841338656324083,
+        -6.657072075262607e-05,
+        48.87556627145752
+      ],
+      [
+        -0.005571476494262491,
+        0.8634965785864546,
+        125.6800275551765
+      ],
+      [
+        -4.78662412004912e-06,
+        -1.5591036089851736e-05,
+        0.9974605361521943
+      ]
+    ],
+    "xs": [
+      1,
+      246,
+      508,
+      750,
+      997
+    ],
+    "ys": [
+      3,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      602,
+      648,
+      695,
+      741,
+      788,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "2c41a2e0d8e7471c42c4f6fb470fdb2f649ade5698ec64f0944197c02452c420",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA2",
+    "date": "2026-10-24T08:46:10.439018+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0434/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 434,
+    "printed_page": 411,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 76,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "reviewer": "agent:Codex-LB9",
+  "review_date": "2026-10-24T09:41:32.950049+08:00",
+  "scope": "Actual four source pages, enlarged headers and four overlays checked; all 16 seven-row review sheets first read, independent TSV saved, then all 16 review sheets independently viewed again for every tone, mark, source blank and long string.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 581,
+      "row": 1,
+      "column": 3,
+      "new": "ʔᴀ⁵⁵ŋg‘o̠³³ko̠³³",
+      "reason": "二读补记o下方短横，原始初读保留。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 582,
+      "row": 7,
+      "column": 1,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印51照录，未按预期调值替换。"
+    },
+    {
+      "page": 583,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "两个213原印照录，鼻化及下横线附着待人工。"
+    },
+    {
+      "page": 584,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未改成两位调值。"
+    },
+    {
+      "page": 584,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未改成两位调值。"
+    },
+    {
+      "page": 584,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未改成两位调值。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      582,
+      7,
+      1
+    ]
+  ]
+}

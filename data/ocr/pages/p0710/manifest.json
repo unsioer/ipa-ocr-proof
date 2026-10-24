@@ -1,0 +1,131 @@
+{
+  "pdf_page": 710,
+  "printed_page": 687,
+  "words": [
+    "瘦（肉瘦）",
+    "瘦（人瘦）",
+    "瘦（地瘦）",
+    "干净"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        117.0
+      ],
+      [
+        865.0,
+        131.0
+      ],
+      [
+        852.0,
+        1376.0
+      ],
+      [
+        22.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.225406158200505,
+        0.024665985471024655,
+        -60.48000973553361
+      ],
+      [
+        -0.019584710882993062,
+        1.1443066787348795,
+        -132.96340000048022
+      ],
+      [
+        2.510123022701596e-06,
+        1.1908672385248721e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8156710247113527,
+        -0.01807049895515947,
+        46.929076534752156
+      ],
+      [
+        0.0137032751894319,
+        0.8723804567613747,
+        116.82344584182981
+      ],
+      [
+        -2.21062243291442e-06,
+        -1.0343533879405796e-05,
+        0.9984909901011096
+      ]
+    ],
+    "xs": [
+      1,
+      263,
+      538,
+      770,
+      994
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      230,
+      276,
+      322,
+      368,
+      415,
+      461,
+      507,
+      553,
+      600,
+      646,
+      692,
+      738,
+      784,
+      831,
+      877,
+      924,
+      971,
+      1017,
+      1064,
+      1111,
+      1158,
+      1205,
+      1253,
+      1300,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "de725abd4e027fab4d63f8973a4dda560ef05976b2025242cc6941538660f53d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0710/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 710,
+    "printed_page": 687,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

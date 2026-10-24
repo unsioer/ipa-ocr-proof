@@ -1,0 +1,130 @@
+{
+  "pdf_page": 611,
+  "printed_page": 588,
+  "words": [
+    "吓（把鸟吓飞了）",
+    "恐吓",
+    "着急"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        102.0,
+        118.0
+      ],
+      [
+        1008.0,
+        135.0
+      ],
+      [
+        989.0,
+        1375.0
+      ],
+      [
+        57.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0995610190489267,
+        0.039743169363214224,
+        -116.84491792784979
+      ],
+      [
+        -0.021720195583110075,
+        1.1575586587233948,
+        -134.37646177988336
+      ],
+      [
+        -5.166118374920025e-06,
+        2.2838816684088605e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9092756957581432,
+        -0.03322684111367404,
+        101.77933869967087
+      ],
+      [
+        0.017560213456724875,
+        0.8609610785237793,
+        117.74472516236433
+      ],
+      [
+        4.296371383652727e-06,
+        -1.9834986038957712e-05,
+        0.9978366539183419
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      507,
+      771,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      886,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "62a59ac4bc65a0db68d978d8bb291297acbccaf70e34d854d4fcc151cbf95b8a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB10",
+    "date": "2026-10-24T09:50:08.686635+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0611/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 611,
+    "printed_page": 588,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 16,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 68,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 45,
+    "human_verified": 0
+  }
+}

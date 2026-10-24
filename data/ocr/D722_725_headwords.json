@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 745,
+    "printed_page": 722,
+    "words": [
+      "心软",
+      "节俭",
+      "勤（快）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 746,
+    "printed_page": 723,
+    "words": [
+      "巧（手巧）",
+      "乖",
+      "知事",
+      "调皮"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 747,
+    "printed_page": 724,
+    "words": [
+      "懒",
+      "高兴",
+      "穷"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 748,
+    "printed_page": 725,
+    "words": [
+      "富",
+      "胆怯",
+      "一",
+      "二"
+    ],
+    "has_dialect_labels": false
+  }
+]

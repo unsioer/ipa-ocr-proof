@@ -1,0 +1,130 @@
+{
+  "pdf_page": 453,
+  "printed_page": 430,
+  "words": [
+    "抽（水）",
+    "掐（用指甲掐）",
+    "折（折树枝）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        123.0
+      ],
+      [
+        988.0,
+        128.0
+      ],
+      [
+        985.0,
+        1370.0
+      ],
+      [
+        64.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1138854099492548,
+        0.025031132807848407,
+        -105.55628705069678
+      ],
+      [
+        -0.006455018827153044,
+        1.1567393738258218,
+        -141.68508124847799
+      ],
+      [
+        -3.740539112167608e-06,
+        2.235391617203422e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8979437372178407,
+        -0.02120458142890197,
+        91.77923403854791
+      ],
+      [
+        0.005407448096367586,
+        0.8620106950455567,
+        122.7048455080586
+      ],
+      [
+        3.237916028138459e-06,
+        -1.9348631382637282e-05,
+        0.9976003699842164
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      503,
+      765,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      374,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      699,
+      745,
+      791,
+      837,
+      884,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "7bdfb4f540b81c4584b70811126429662484e3cdb2e18f11376b2b1cece93947",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB3",
+    "date": "2026-10-24T08:53:54.250364+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0453/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 453,
+    "printed_page": 430,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 641,
+    "printed_page": 618,
+    "words": [
+      "旋转",
+      "盘旋",
+      "转动"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 642,
+    "printed_page": 619,
+    "words": [
+      "震动（机器）",
+      "摇动（牙齿）",
+      "颠倒（筷子）",
+      "颠簸（车子颠簸）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 643,
+    "printed_page": 620,
+    "words": [
+      "撞（用肩膀相互撞）",
+      "撞（车子撞树）",
+      "碾（车子碾压）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 644,
+    "printed_page": 621,
+    "words": [
+      "掉（东西）",
+      "掉（桶底掉）",
+      "掉（牙齿掉）",
+      "断（绳子断）"
+    ],
+    "has_dialect_labels": false
+  }
+]

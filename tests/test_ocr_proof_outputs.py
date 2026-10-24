@@ -82,7 +82,7 @@ class OutputEvidenceTest(unittest.TestCase):
 
     def test_integrated_pages_labels_and_diacritic_warnings(self):
         corpus=jl('data/proof/corpus.jsonl'); by_id={r['record_id']:r for r in corpus}
-        self.assertEqual({r['pdf_page'] for r in corpus},set(range(25,400)))
+        self.assertEqual({r['pdf_page'] for r in corpus},set(range(25,400))|set(range(401,832)))
         expected=set()
         for folder in (ROOT/'data/ocr/pages').glob('p[0-9][0-9][0-9][0-9]'):
             manifest=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
@@ -100,10 +100,21 @@ class OutputEvidenceTest(unittest.TestCase):
         self.assertEqual(sum(bool(r['base_value']) for r in notes),10)
         self.assertTrue(all(r['dialect_id'] is None and r['dialect_name'] is None for r in notes))
         self.assertEqual({r['source_row_number'] for r in notes},set(range(1,29)))
-        for override in jl('data/ocr/runs/body021-376/metadata-status-overrides.jsonl'):
-            r=by_id[override['record_id']]
-            self.assertEqual(r['diacritic_status'],'needs_review')
-            self.assertIn(override['code'],[i['code'] for i in r['issues']])
+        for path in (ROOT/'data/ocr/runs').glob('body*/metadata-status-overrides.jsonl'):
+            for override in jl(path):
+                r=by_id[override['record_id']]
+                self.assertEqual(r['diacritic_status'],'needs_review')
+                self.assertIn(override['code'],[i['code'] for i in r['issues']])
+        for page in [824,830]:
+            pending=[r for r in corpus if r['pdf_page']==page and r['layout_status']=='needs_review']
+            self.assertEqual(len(pending),28)
+            self.assertTrue(all(r['layout_geometry_status']=='visible_scan_edge; printed_boundary_unavailable' for r in pending))
+        context=by_id['yndy2016-p0810-t01-r01-c03']
+        self.assertTrue((ROOT/context['context_crop_path']).is_file())
+        clipped=by_id['yndy2016-p0764-t01-r26-c01']
+        self.assertEqual(len(clipped['polygon_image']),5)
+        self.assertEqual(len(clipped['polygon_image_unclipped']),4)
+        self.assertTrue(clipped['historical_layout_revisions'])
 
 
 if __name__=='__main__': unittest.main()

@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 617,
+      "printed_page": 594,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 10,
+      "unresolved_cells": 43,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 618,
+      "printed_page": 595,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 28,
+      "unresolved_cells": 72,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 619,
+      "printed_page": 596,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 38,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 620,
+      "printed_page": 597,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 12,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 100,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 14,
+  "unresolved_cells": 245,
+  "warning_count": 428,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 108,
+    "UNRESOLVED_SYLLABLE": 133,
+    "DIACRITIC_ENCODING_CHECK": 99,
+    "RHYME_NOT_IN_DIALECT": 31,
+    "NO_LOCAL_ANALYSIS": 32,
+    "DIACRITIC_REFERENCE_MISMATCH": 21,
+    "SOURCE_GLYPH_QUERY": 1,
+    "SOURCE_IDENTICAL_READING": 1,
+    "ONSET_NOT_IN_DIALECT": 1,
+    "LONG_READING_CHECK": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "00e6daadc9898abcdffdad193ff3c94fa96aa087ea4c925ec7cb032a0ecb732c",
+  "decisions_sha256": "6826c5a5795a363fae82cf684bd39785e10cfe788ccc219c3873578a15dbded0"
+}

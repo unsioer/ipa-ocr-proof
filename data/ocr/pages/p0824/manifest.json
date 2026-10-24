@@ -1,0 +1,156 @@
+{
+  "pdf_page": 824,
+  "printed_page": 801,
+  "words": [
+    "不要",
+    "没有",
+    "别（别打）",
+    "还（还是要去）"
+  ],
+  "has_dialect_labels": false,
+  "manual_quad": [
+    [
+      69,
+      123
+    ],
+    [
+      844,
+      148
+    ],
+    [
+      844,
+      1386
+    ],
+    [
+      70,
+      1366
+    ]
+  ],
+  "layout_caveat": "Right table frame lies beyond the scan. Column4 right boundary is visible image-domain clipping edge, not an observed rule; unknown original right extent.",
+  "layout": {
+    "quad": [
+      [
+        69.0,
+        123.0
+      ],
+      [
+        844.0,
+        148.0
+      ],
+      [
+        844.0,
+        1386.0
+      ],
+      [
+        70.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2832896273277408,
+        -0.001032413215871074,
+        -88.41999746006199
+      ],
+      [
+        -0.03624319736587409,
+        1.1235391183420966,
+        -135.69453093783258
+      ],
+      [
+        -5.127819757492872e-06,
+        -1.0334466625336113e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7795451872799399,
+        0.0007798169818465374,
+        69.03320037886486
+      ],
+      [
+        0.025632597044955078,
+        0.8901814117607583,
+        123.05918328406344
+      ],
+      [
+        4.0238571350607346e-06,
+        9.239537699603551e-07,
+        1.0004811649110847
+      ]
+    ],
+    "xs": [
+      1,
+      277,
+      532,
+      776,
+      998
+    ],
+    "ys": [
+      5,
+      94,
+      141,
+      188,
+      235,
+      282,
+      328,
+      375,
+      421,
+      467,
+      514,
+      560,
+      606,
+      652,
+      699,
+      745,
+      791,
+      837,
+      883,
+      929,
+      975,
+      1022,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ],
+    "right_boundary_type": "visible_scan_edge; printed_boundary_unavailable"
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "43e592c149d458a1cdd99b93bd2ba224b58095107b123a0be00569c7d92545e5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC20",
+    "date": "2026-10-24T11:18:45.628925+08:00",
+    "result": "28 rows and 4 columns checked; first three columns verified; fourth column visible-domain only, printed right frame unavailable and needs_review.",
+    "evidence": "derived/ocr/p0824/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 824,
+    "printed_page": 801,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 84,
+    "tone_verified": 103,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 94,
+    "human_verified": 0,
+    "layout_needs_review": 28
+  },
+  "quality_flags": [
+    "source_outer_border_clipped_or_uncertain"
+  ],
+  "notes": "第四列右外框超出扫描域；polygon/bbox仅定位可见域，扫描边缘不代表原书实线。真实右外框位置未知，28格layout_status needs_review；可见读音和调值已核看，未见现存文字被截断，但不能推断扫描域外内容。"
+}

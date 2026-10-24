@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 485,
+    "printed_page": 462,
+    "words": [
+      "打（打记号）",
+      "打（用鞭子打）",
+      "打（用棍棒打）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 486,
+    "printed_page": 463,
+    "words": [
+      "打（用拳头打）",
+      "打（打墙脚）",
+      "打赌",
+      "打（场）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 487,
+    "printed_page": 464,
+    "words": [
+      "打（算盘）",
+      "打（拳）",
+      "搬（椅子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 488,
+    "printed_page": 465,
+    "words": [
+      "搬（家）",
+      "挪动",
+      "抬（菜）",
+      "抬（两人出力抬）"
+    ],
+    "has_dialect_labels": false
+  }
+]

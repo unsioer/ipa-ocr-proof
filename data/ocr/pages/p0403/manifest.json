@@ -1,0 +1,130 @@
+{
+  "pdf_page": 403,
+  "printed_page": 380,
+  "words": [
+    "闭（嘴）",
+    "张（张嘴）",
+    "张（张大口袋）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        115.0
+      ],
+      [
+        994.0,
+        132.0
+      ],
+      [
+        977.0,
+        1372.0
+      ],
+      [
+        51.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.10952697641928,
+        0.04010338468985348,
+        -111.12647897558402
+      ],
+      [
+        -0.02197063714983137,
+        1.1605665976793307,
+        -131.35597756673926
+      ],
+      [
+        -5.276141265845708e-06,
+        2.4844710605099304e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9010832530077204,
+        -0.033187227084981515,
+        95.77486851413617
+      ],
+      [
+        0.017547124265151523,
+        0.8585856783552743,
+        114.73031124089233
+      ],
+      [
+        4.318289310837116e-06,
+        -2.150641320674173e-05,
+        0.9976548803555854
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      500,
+      757,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      515,
+      562,
+      608,
+      654,
+      701,
+      747,
+      793,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1071,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "01e30be469df4d69fe89b491d436e10d19b0dfb9fdf55b2eac6cb5301736aec0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA1",
+    "date": "2026-10-24T08:38:03.880914+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0403/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 403,
+    "printed_page": 380,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 630,
+  "printed_page": 607,
+  "words": [
+    "刮（猪毛）",
+    "打闪",
+    "打雷",
+    "雷劈"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        118.0
+      ],
+      [
+        898.0,
+        126.0
+      ],
+      [
+        897.0,
+        1372.0
+      ],
+      [
+        31.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1830132839355796,
+        0.016218730505568428,
+        -58.698447828564895
+      ],
+      [
+        -0.010839411954095544,
+        1.1516875201226495,
+        -135.37883560067604
+      ],
+      [
+        5.313303213417721e-06,
+        1.5288830496558182e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8449690501784097,
+        -0.012535241472178502,
+        47.9013653141726
+      ],
+      [
+        0.007411588136314566,
+        0.8666234557558526,
+        117.75752306400763
+      ],
+      [
+        -4.602891284277881e-06,
+        -1.318305558059763e-05,
+        0.9979451107119292
+      ]
+    ],
+    "xs": [
+      1,
+      260,
+      521,
+      755,
+      997
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      182,
+      228,
+      275,
+      321,
+      367,
+      413,
+      459,
+      506,
+      552,
+      598,
+      645,
+      691,
+      737,
+      783,
+      830,
+      877,
+      923,
+      970,
+      1017,
+      1064,
+      1111,
+      1158,
+      1206,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d8342dd211343a1d4d9fcb31063f20af98c2b366508a36dda50fafd03bf028c0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC11",
+    "date": "2026-10-24T09:56:59.972914+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0630/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 630,
+    "printed_page": 607,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 48,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

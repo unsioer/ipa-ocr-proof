@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 565,
+    "printed_page": 542,
+    "words": [
+      "将要（他将要说话）",
+      "得到",
+      "收（收庄稼）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 566,
+    "printed_page": 543,
+    "words": [
+      "收到",
+      "遗失（丢失）",
+      "丢掉",
+      "寻找"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 567,
+    "printed_page": 544,
+    "words": [
+      "用（自动）",
+      "用（使动）",
+      "用力"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 568,
+    "printed_page": 545,
+    "words": [
+      "玩耍",
+      "游泳",
+      "潜水",
+      "踩水"
+    ],
+    "has_dialect_labels": false
+  }
+]

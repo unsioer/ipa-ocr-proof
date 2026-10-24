@@ -1,0 +1,130 @@
+{
+  "pdf_page": 443,
+  "printed_page": 420,
+  "words": [
+    "钩（钩住了）",
+    "推（推车）",
+    "推（将人推开）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        124.0
+      ],
+      [
+        988.0,
+        128.0
+      ],
+      [
+        985.0,
+        1368.0
+      ],
+      [
+        65.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1082467736293096,
+        0.022218259294893943,
+        -102.49727377920472
+      ],
+      [
+        -0.0051286779153636,
+        1.1513881919991271,
+        -142.31055479550903
+      ],
+      [
+        -6.285959805341897e-06,
+        1.9541365707032824e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9027479700167141,
+        -0.018944914458560926,
+        89.83314454927317
+      ],
+      [
+        0.004711150401019857,
+        0.8663252727288908,
+        123.77011026788746
+      ],
+      [
+        5.582575140991893e-06,
+        -1.704826594644236e-05,
+        0.9981460505474796
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      764,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      372,
+      419,
+      466,
+      512,
+      558,
+      605,
+      651,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "590c321f1fa0e5e8f42d04d2001680a419954d304b6e9d01721fc1b17b115056",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA2",
+    "date": "2026-10-24T08:49:32.264644+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0443/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 443,
+    "printed_page": 420,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 19,
+    "unresolved_cells": 38,
+    "human_verified": 0
+  }
+}

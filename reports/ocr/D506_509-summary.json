@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 529,
+      "printed_page": 506,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 27,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 530,
+      "printed_page": 507,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 4,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 108,
+      "diacritic_needs_review": 45,
+      "unresolved_cells": 75,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 531,
+      "printed_page": 508,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 14,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 70,
+      "diacritic_needs_review": 30,
+      "unresolved_cells": 43,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 532,
+      "printed_page": 509,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 8,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 104,
+      "diacritic_needs_review": 45,
+      "unresolved_cells": 74,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 4,
+  "source_blank": 27,
+  "unresolved_cells": 253,
+  "warning_count": 576,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 147,
+    "LEGACY_GLYPH_CHECK": 157,
+    "UNRESOLVED_SYLLABLE": 129,
+    "DIACRITIC_REFERENCE_MISMATCH": 71,
+    "SOURCE_CHI_SHAPE": 1,
+    "SOURCE_TONE_12": 1,
+    "RHYME_NOT_IN_DIALECT": 30,
+    "NO_LOCAL_ANALYSIS": 31,
+    "SOURCE_THREE_DIGIT_TONE": 8,
+    "ONSET_NOT_IN_DIALECT": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "ad896b5326c0f70905fe0e426a8d99a484aaf5db2ce33e735732d4a77803b1f9",
+  "decisions_sha256": "6da792dbd3a9987fbf35d98b1a30f2f283c0df992393518d83ca6257a6422bbc"
+}

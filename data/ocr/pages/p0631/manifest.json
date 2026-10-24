@@ -1,0 +1,130 @@
+{
+  "pdf_page": 631,
+  "printed_page": 608,
+  "words": [
+    "地震",
+    "刺（阳光刺眼）",
+    "刺（被刺刺脚）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        87.0,
+        120.0
+      ],
+      [
+        1003.0,
+        124.0
+      ],
+      [
+        994.0,
+        1366.0
+      ],
+      [
+        50.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0907544017469464,
+        0.03241599426878474,
+        -98.78555226423848
+      ],
+      [
+        -0.005069837581746318,
+        1.1609928062199073,
+        -138.87806087677694
+      ],
+      [
+        -2.7707687421967485e-06,
+        2.4516435343835803e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9168895647305297,
+        -0.027432617355015385,
+        86.76565331418345
+      ],
+      [
+        0.004295181771966078,
+        0.8586846657829419,
+        119.67676319197722
+      ],
+      [
+        2.435186399799306e-06,
+        -2.1127896528094672e-05,
+        0.9973063599331435
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      504,
+      764,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      141,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      469,
+      516,
+      562,
+      609,
+      655,
+      701,
+      748,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "4e9ba37b427b6b80fd916ddb5a71a19936309fbb2596117e77b3850983d33313",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC11",
+    "date": "2026-10-24T09:56:59.972914+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0631/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 631,
+    "printed_page": 608,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 58,
+    "human_verified": 0
+  }
+}

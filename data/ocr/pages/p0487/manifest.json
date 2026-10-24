@@ -1,0 +1,130 @@
+{
+  "pdf_page": 487,
+  "printed_page": 464,
+  "words": [
+    "打（算盘）",
+    "打（拳）",
+    "搬（椅子）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        93.0,
+        123.0
+      ],
+      [
+        988.0,
+        128.0
+      ],
+      [
+        981.0,
+        1369.0
+      ],
+      [
+        63.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1139031989014676,
+        0.026819499170982357,
+        -106.8917958958673
+      ],
+      [
+        -0.0064462012636621255,
+        1.1538700261955246,
+        -141.32651650452897
+      ],
+      [
+        -4.607720703118205e-06,
+        2.0530969557794637e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8979976277481329,
+        -0.022523534728600116,
+        92.80540643766459
+      ],
+      [
+        0.005509681716633101,
+        0.8643366975182055,
+        122.74263432078224
+      ],
+      [
+        4.024603153128775e-06,
+        -1.7849452581707396e-05,
+        0.9979075961039205
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      504,
+      768,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      325,
+      371,
+      418,
+      465,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      836,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "352208e615902edb074d2416fcb9eb4792cc476088f06e922822a6013b9c0d61",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:04:07.144554+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0487/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 487,
+    "printed_page": 464,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

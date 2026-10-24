@@ -1,0 +1,131 @@
+{
+  "pdf_page": 508,
+  "printed_page": 485,
+  "words": [
+    "量（布）",
+    "量（米）",
+    "买",
+    "赶（街子）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        52.0,
+        125.0
+      ],
+      [
+        931.0,
+        129.0
+      ],
+      [
+        945.0,
+        1375.0
+      ],
+      [
+        45.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1429263482350747,
+        0.006441613878941629,
+        -60.23737184309158
+      ],
+      [
+        -0.0052615053656525695,
+        1.1562158041021438,
+        -144.253377233754
+      ],
+      [
+        3.4141562746426886e-06,
+        1.926442443952388e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8747656698114346,
+        -0.005737743155172125,
+        51.86589610016901
+      ],
+      [
+        0.0035994632442235695,
+        0.8627930592475236,
+        124.6776348561755
+      ],
+      [
+        -3.055928288119912e-06,
+        -1.6601622145024045e-05,
+        0.9974210788494041
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "ba06569fd08c8677064698c3464ea08f9eb8fa35d21a92b13509c7c1b958ed70",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC5",
+    "date": "2026-10-24T09:11:06.755369+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0508/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 508,
+    "printed_page": 485,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 27,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

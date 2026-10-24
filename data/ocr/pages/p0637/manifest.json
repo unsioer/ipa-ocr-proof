@@ -1,0 +1,130 @@
+{
+  "pdf_page": 637,
+  "printed_page": 614,
+  "words": [
+    "干涸（水源干涸）",
+    "干涸（池塘水干涸）",
+    "垮（田埂垮）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        123.0
+      ],
+      [
+        1009.0,
+        130.0
+      ],
+      [
+        998.0,
+        1371.0
+      ],
+      [
+        56.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0923950609056678,
+        0.03506886230836815,
+        -109.1833959108734
+      ],
+      [
+        -0.008903042048819835,
+        1.1612110557960749,
+        -141.97426782623052
+      ],
+      [
+        -4.655455567173636e-06,
+        2.5370216028675664e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9155853656464156,
+        -0.02974272709178202,
+        95.74401756556325
+      ],
+      [
+        0.00751764947464057,
+        0.8582627110717622,
+        122.67202250587792
+      ],
+      [
+        4.071742596521824e-06,
+        -2.1912776333669818e-05,
+        0.9973335163079505
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      504,
+      763,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      701,
+      747,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d20c0f8948299965478c49fddbfb59496f6e7deb12bf6a9687131f159e03fb87",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA10",
+    "date": "2026-10-24T10:00:35.356089+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0637/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 637,
+    "printed_page": 614,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 558,
+  "printed_page": 535,
+  "words": [
+    "挂（挂在墙上，使动）",
+    "吊（吊在树上，自动）",
+    "吊（吊在树上，使动）",
+    "解（解绳结）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        57.0,
+        126.0
+      ],
+      [
+        926.0,
+        124.0
+      ],
+      [
+        946.0,
+        1371.0
+      ],
+      [
+        56.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1582639018650518,
+        0.0009333311054512893,
+        -66.13864212559483
+      ],
+      [
+        0.0026642750778165347,
+        1.1576275213112117,
+        -146.01293136464824
+      ],
+      [
+        5.535995814302576e-06,
+        1.944087851237676e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8630932156776019,
+        -0.001650467133085914,
+        56.84282376850685
+      ],
+      [
+        -0.0025827373745164564,
+        0.8617276248824693,
+        125.6525578040678
+      ],
+      [
+        -4.727869745816805e-06,
+        -1.6743605086958653e-05,
+        0.997242522254506
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      510,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      464,
+      510,
+      556,
+      602,
+      648,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "f1f7fb753dd40a1a1307bba3c311b168d4c0ce7a4a17f9136cedefa0d1952ce3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC8",
+    "date": "2026-10-24T09:32:35.014914+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0558/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 558,
+    "printed_page": 535,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 48,
+    "unresolved_cells": 83,
+    "human_verified": 0
+  }
+}

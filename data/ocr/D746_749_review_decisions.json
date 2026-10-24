@@ -1,0 +1,41 @@
+{
+  "reviewer": "agent:Codex-LA14",
+  "review_date": "2026-10-24T10:49:25.869158+08:00",
+  "scope": "Actual source pages, overlays, all 16 seven-row sheets read initially; independent TSV saved, then all 16 sheets viewed again and all four enlarged headers checked. Every cell tones, marks, blanks and edges inspected.",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂʐɣωεɑɤɬɦ",
+    "legacy_glyph_message": "旧式字形及Unicode对应仍待符号册或人工确认；保持来源候选，不凭音系推改。",
+    "combining_message": "附标已目视检查，微小下标形状及编码仍待人工裁定。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 771,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原格可见213，照录不缩为21或13。"
+    },
+    {
+      "page": 772,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原格第一音节上标12，照录不倒换为21。"
+    },
+    {
+      "page": 772,
+      "row": 14,
+      "column": 1,
+      "code": "SOURCE_MISSING_VOWEL",
+      "message": "原格第二音节tɕ后未见明确元音，暂保留原貌并交人工复核。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      772,
+      14,
+      3
+    ]
+  ]
+}

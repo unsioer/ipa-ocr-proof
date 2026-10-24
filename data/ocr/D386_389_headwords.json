@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 409,
+    "printed_page": 386,
+    "words": [
+      "咬（被狗咬）",
+      "咬（被蛇咬）",
+      "咬（咬牙）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 410,
+    "printed_page": 387,
+    "words": [
+      "蛀（木头被虫蛀）",
+      "嚼",
+      "舔",
+      "含（含在嘴里）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 411,
+    "printed_page": 388,
+    "words": [
+      "啃（啃骨头）",
+      "卡（骨头卡在喉头里）",
+      "剩（剩饭）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 412,
+    "printed_page": 389,
+    "words": [
+      "留（留饭）",
+      "凝结（猪油凝结了）",
+      "溶化",
+      "炼（铁）"
+    ],
+    "has_dialect_labels": false
+  }
+]

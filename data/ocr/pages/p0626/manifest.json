@@ -1,0 +1,131 @@
+{
+  "pdf_page": 626,
+  "printed_page": 603,
+  "words": [
+    "在（人在家里）",
+    "在（东西在碗里）",
+    "在（东西在桌子上）",
+    "晒（晒太阳）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        43.0,
+        124.0
+      ],
+      [
+        899.0,
+        120.0
+      ],
+      [
+        917.0,
+        1367.0
+      ],
+      [
+        43.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1754049332620222,
+        2.0482267374912773e-18,
+        -50.54241213026697
+      ],
+      [
+        0.005390656369388655,
+        1.15360046304918,
+        -143.278255641982
+      ],
+      [
+        5.701477629505567e-06,
+        1.6901235500121336e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8505654254537004,
+        -0.0006285155514380387,
+        42.899575665182894
+      ],
+      [
+        -0.00456732720701739,
+        0.865038783606589,
+        123.71040424378319
+      ],
+      [
+        -4.772286272923246e-06,
+        -1.4616640731117143e-05,
+        0.9976645503530904
+      ]
+    ],
+    "xs": [
+      2,
+      262,
+      522,
+      755,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      182,
+      229,
+      275,
+      321,
+      367,
+      413,
+      460,
+      506,
+      552,
+      598,
+      644,
+      690,
+      737,
+      783,
+      829,
+      876,
+      922,
+      969,
+      1016,
+      1063,
+      1110,
+      1158,
+      1205,
+      1253,
+      1300,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "57315ff63f19f7b39c5489facabf5f71d28face050be7d8a3eed94462d385be2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA9",
+    "date": "2026-10-24T09:55:48.601638+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0626/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 626,
+    "printed_page": 603,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 50,
+    "unresolved_cells": 83,
+    "human_verified": 0
+  }
+}

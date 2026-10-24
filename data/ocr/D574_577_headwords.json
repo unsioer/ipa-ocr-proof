@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 597,
+    "printed_page": 574,
+    "words": [
+      "唆使",
+      "挑拨离间",
+      "打（人）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 598,
+    "printed_page": 575,
+    "words": [
+      "逃",
+      "追",
+      "捉（鼠）",
+      "赶（街）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 599,
+    "printed_page": 576,
+    "words": [
+      "抢（劫）",
+      "错",
+      "认错"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 600,
+    "printed_page": 577,
+    "words": [
+      "翻脸",
+      "争夺",
+      "偷",
+      "骗（钱）"
+    ],
+    "has_dialect_labels": false
+  }
+]

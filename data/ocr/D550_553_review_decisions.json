@@ -1,0 +1,119 @@
+{
+  "reviewer": "agent:Codex-LA7",
+  "review_date": "2026-10-24T09:37:32.078216+08:00",
+  "scope": "Actual four source pages and overlays, enlarged headers, all 16 seven-row sheets first read; independent TSV saved then all 16 sheets read again for tones, marks, blanks and long strings.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 574,
+      "row": 8,
+      "column": 2,
+      "new": "gu³³bu³³",
+      "reason": "二读辨谢谢格首声母为g形，感谢格为q形，保留原书差异。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 573,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 573,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 573,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_READING_CHECK",
+      "message": "k‘ᴀ后未见调值，保留原印空缺，不补调。"
+    },
+    {
+      "page": 574,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印起首单独n及或字保留；n未见调值。"
+    },
+    {
+      "page": 574,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 574,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 575,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_READING_CHECK",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 576,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_READING_CHECK",
+      "message": "kŋ原印未见元音，照录待核。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      573,
+      9,
+      2
+    ],
+    [
+      573,
+      9,
+      3
+    ],
+    [
+      573,
+      25,
+      3
+    ],
+    [
+      574,
+      6,
+      1
+    ],
+    [
+      574,
+      9,
+      1
+    ],
+    [
+      574,
+      9,
+      3
+    ],
+    [
+      575,
+      9,
+      1
+    ],
+    [
+      576,
+      14,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 661,
+    "printed_page": 638,
+    "words": [
+      "昏（头昏）",
+      "昏迷",
+      "出汗"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 662,
+    "printed_page": 639,
+    "words": [
+      "抽筋",
+      "抽风（手脚痉挛）",
+      "传染",
+      "呻吟"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 663,
+    "printed_page": 640,
+    "words": [
+      "受伤",
+      "眼花",
+      "疯了"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 664,
+    "printed_page": 641,
+    "words": [
+      "得麻风病",
+      "发炎",
+      "打喷嚏",
+      "打哈欠"
+    ],
+    "has_dialect_labels": false
+  }
+]

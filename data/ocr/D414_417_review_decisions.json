@@ -1,0 +1,105 @@
+{
+  "reviewer": "agent:Codex-LB2",
+  "review_date": "2026-10-24T08:48:23.983385+08:00",
+  "scope": "Actual all four source pages and overlays, all 16 seven-row sheets initial read; TSV saved, then all 16 sheets actually viewed again for each cell tone, marks and blanks.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬʐɴɷṣẓω",
+    "legacy_glyph_message": "旧式IPA字形暂编码，精确Unicode对应仍待符号册或人工裁决，不按音系补字。",
+    "combining_message": "细下横、下点、鼻化、成音节附标已对图，精确编码及附着仍需复核。"
+  },
+  "corrections": [
+    {
+      "page": 439,
+      "row": 1,
+      "column": 1,
+      "new": "fə̠³³",
+      "reason": "二读schwa下横可见，补初稿漏附标。"
+    },
+    {
+      "page": 439,
+      "row": 1,
+      "column": 3,
+      "new": "fə̠³³",
+      "reason": "二读schwa下横可见，补初稿漏附标。"
+    },
+    {
+      "page": 438,
+      "row": 10,
+      "column": 1,
+      "new": "dẓi̠³³",
+      "reason": "二读元音下横可见，补初稿漏附标。"
+    },
+    {
+      "page": 438,
+      "row": 10,
+      "column": 3,
+      "new": "dẓi̠²¹",
+      "reason": "二读元音下横可见，补初稿漏附标。"
+    },
+    {
+      "page": 438,
+      "row": 16,
+      "column": 4,
+      "new": "dẓi̠³³to³³",
+      "reason": "二读首元音下横可见，补初稿漏附标。"
+    },
+    {
+      "page": 437,
+      "row": 26,
+      "column": 2,
+      "new": "dẓi̠²¹",
+      "reason": "二读元音下短横可见，补初稿漏附标。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 438,
+      "row": 27,
+      "column": 4,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印调值仅1，未从左格补21；原稿疑漏调值。"
+    },
+    {
+      "page": 440,
+      "row": 19,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "小型大写A上波纹可见，候选ᴀ̃，精确编码待核。"
+    },
+    {
+      "page": 439,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "末元音圆环带下伸形暂q候选，非确定拉丁q，待符号册裁决。"
+    },
+    {
+      "page": 439,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首音节元音圆环带下伸形暂q候选，非确定拉丁q，待符号册裁决。"
+    },
+    {
+      "page": 440,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "或读末元音圆环下伸形暂q候选，需人工/符号册。"
+    },
+    {
+      "page": 440,
+      "row": 24,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "起首交叉l形暂ɬ编码，精确旧式字形待核。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      438,
+      27,
+      4
+    ]
+  ]
+}

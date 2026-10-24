@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 569,
+    "printed_page": 546,
+    "has_dialect_labels": true,
+    "words": [
+      "跳（单脚跳）",
+      "翻筋斗",
+      "逗（逗小孩）"
+    ]
+  },
+  {
+    "pdf_page": 570,
+    "printed_page": 547,
+    "has_dialect_labels": false,
+    "words": [
+      "打猎",
+      "围拢",
+      "合并",
+      "隔开"
+    ]
+  },
+  {
+    "pdf_page": 571,
+    "printed_page": 548,
+    "has_dialect_labels": true,
+    "words": [
+      "合拢（伤口合拢）",
+      "射（箭）",
+      "中（射中）"
+    ]
+  },
+  {
+    "pdf_page": 572,
+    "printed_page": 549,
+    "has_dialect_labels": false,
+    "words": [
+      "对（说得对）",
+      "差（差很多钱）",
+      "算了（算了吧）",
+      "完（事做完了）"
+    ]
+  }
+]

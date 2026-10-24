@@ -1,0 +1,73 @@
+{
+  "reviewer": "agent:Codex-LC18",
+  "review_date": "2026-10-24T10:54:17+08:00",
+  "scope": "实际查看4页原图与overlay、全部16张七行review初读，独立TSV落盘后全16片二读及4页页头放大；逐格核对调值、附标、空白及边缘。",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂʐɣɯɔəεʊɒɬ",
+    "legacy_glyph_message": "旧式字形Unicode对应仍需符号册裁定，不凭音系推补。",
+    "combining_message": "已对原图检查附标，编码和附着仍保留人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 784,
+      "row": 9,
+      "column": 2,
+      "new": "pær̠²¹",
+      "reason": "二读下横在r脚下，修正初读附着。"
+    },
+    {
+      "page": 784,
+      "row": 21,
+      "column": 2,
+      "new": "tɕ‘i³³tsʅ̠⁵³",
+      "reason": "二读见末尾舌尖元音下短横，补记附标。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 781,
+      "row": 18,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印可见三个上标3，保留333，不自动归并33。"
+    },
+    {
+      "page": 781,
+      "row": 21,
+      "column": 1,
+      "code": "SOURCE_CONSONANT_TONE",
+      "message": "首音节送气后紧接53，未见元音，原貌保留。"
+    },
+    {
+      "page": 781,
+      "row": 21,
+      "column": 3,
+      "code": "SOURCE_CONSONANT_TONE",
+      "message": "首音节送气后紧接53，原貌保留待人工。"
+    },
+    {
+      "page": 783,
+      "row": 16,
+      "column": 3,
+      "code": "COMPLEX_READING_CHECK",
+      "message": "dz组及末段ku长串保留，字形对应待符号册。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      781,
+      18,
+      3
+    ],
+    [
+      781,
+      21,
+      1
+    ],
+    [
+      781,
+      21,
+      3
+    ]
+  ]
+}

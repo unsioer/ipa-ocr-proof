@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 453,
+    "printed_page": 430,
+    "words": [
+      "抽（水）",
+      "掐（用指甲掐）",
+      "折（折树枝）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 454,
+    "printed_page": 431,
+    "words": [
+      "端（碗）",
+      "递（过去）",
+      "摇（头）",
+      "摇动（树桩）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 455,
+    "printed_page": 432,
+    "words": [
+      "抬（头）",
+      "抬（死人）",
+      "低（低头）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 456,
+    "printed_page": 433,
+    "words": [
+      "仰（头）",
+      "点（头）",
+      "回（回头）",
+      "回来"
+    ],
+    "has_dialect_labels": false
+  }
+]

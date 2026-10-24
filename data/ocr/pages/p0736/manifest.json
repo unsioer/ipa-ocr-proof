@@ -1,0 +1,131 @@
+{
+  "pdf_page": 736,
+  "printed_page": 713,
+  "words": [
+    "醉",
+    "累",
+    "疲倦",
+    "痒"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        17.0,
+        125.0
+      ],
+      [
+        807.0,
+        123.0
+      ],
+      [
+        830.0,
+        1366.0
+      ],
+      [
+        21.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2696983284883556,
+        -0.004092500655885111,
+        -21.073309002316407
+      ],
+      [
+        0.0029296296852813672,
+        1.1572037256861734,
+        -144.70026941542145
+      ],
+      [
+        2.094088409779352e-06,
+        1.9382187795660077e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7875549158561371,
+        0.0025011843579863676,
+        16.95831014858794
+      ],
+      [
+        -0.0021947129717356764,
+        0.862055802269584,
+        124.69345697491133
+      ],
+      [
+        -1.6066712823833373e-06,
+        -1.671376515110227e-05,
+        0.9975476557992907
+      ]
+    ],
+    "xs": [
+      0,
+      251,
+      537,
+      774,
+      995
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      372,
+      418,
+      465,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3e4daa75ed8584cdc03175e182d8df6ae99590270393e024a96c2922fefacfb2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC16",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0736/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 736,
+    "printed_page": 713,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

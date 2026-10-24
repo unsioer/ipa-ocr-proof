@@ -1,0 +1,155 @@
+{
+  "pdf_page": 762,
+  "printed_page": 739,
+  "words": [
+    "棵（树）",
+    "筒（一筒）",
+    "丛（一丛草）",
+    "把（一把秧苗）"
+  ],
+  "has_dialect_labels": false,
+  "manual_quad": [
+    [
+      28,
+      118
+    ],
+    [
+      793,
+      136
+    ],
+    [
+      789,
+      1377
+    ],
+    [
+      0,
+      1358
+    ]
+  ],
+  "layout": {
+    "quad": [
+      [
+        28.0,
+        118.0
+      ],
+      [
+        793.0,
+        136.0
+      ],
+      [
+        789.0,
+        1377.0
+      ],
+      [
+        0.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.309536634726908,
+        0.029570182074478552,
+        -40.156307257141876
+      ],
+      [
+        -0.027446648820040224,
+        1.166482574851709,
+        -136.87643766554052
+      ],
+      [
+        -1.510291174468007e-07,
+        2.537416215826375e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7632138742036236,
+        -0.019954633122712406,
+        27.91653173867466
+      ],
+      [
+        0.017918149029977588,
+        0.8542647382925781,
+        117.6482408987004
+      ],
+      [
+        -3.393905012184608e-07,
+        -2.1679265726152122e-05,
+        0.9970189906669527
+      ]
+    ],
+    "xs": [
+      2,
+      262,
+      548,
+      779,
+      992
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      515,
+      562,
+      608,
+      655,
+      701,
+      747,
+      793,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "4c1167f1f7afd5fc43b9ab967e1fd27e693930242a6949ffa019aee8e1f7a7e7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC17",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0762/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 762,
+    "printed_page": 739,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 66,
+    "human_verified": 0
+  },
+  "quality_flags": [
+    "perspective",
+    "cropped_outer_border",
+    "faint_diacritic"
+  ],
+  "notes": "扫描左外框弯曲贴裁边，页底局部外框裁出；保留来源图，内部行列线真实检测。手选四角仅设检测范围，外框定位近似，不能视作缺失框线恢复。逐格文字未见截断，overlay及全部切片已实际核过。"
+}

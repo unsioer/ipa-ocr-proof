@@ -1,0 +1,131 @@
+{
+  "pdf_page": 528,
+  "printed_page": 505,
+  "words": [
+    "掺（往酒里掺水）",
+    "杀（猪）",
+    "杀（人）",
+    "杀（鸡）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        123.0
+      ],
+      [
+        929.0,
+        119.0
+      ],
+      [
+        954.0,
+        1365.0
+      ],
+      [
+        57.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1508775194882643,
+        -0.0018547582908755307,
+        -63.07012830207685
+      ],
+      [
+        0.0053096223676388,
+        1.1601524873291438,
+        -142.9907851717048
+      ],
+      [
+        4.6962001930278456e-06,
+        2.1163717133630288e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8686766117498219,
+        0.0003883126761796389,
+        54.84307049053372
+      ],
+      [
+        -0.004466788030864419,
+        0.8597111296238109,
+        122.64904855155719
+      ],
+      [
+        -3.984945433397189e-06,
+        -1.8196506758056924e-05,
+        0.997146736191522
+      ]
+    ],
+    "xs": [
+      1,
+      253,
+      510,
+      750,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1161,
+      1209,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7cc17c47310456cc8cf86acc8be6576894efd83a56f75c6b533f15277f3cb6b3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB6",
+    "date": "2026-10-24T09:19:38.221069+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0528/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 528,
+    "printed_page": 505,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 71,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 446,
+  "printed_page": 423,
+  "words": [
+    "拔（拔刀）",
+    "拔（鸡毛）",
+    "撸（撸叶子）",
+    "撸（包谷）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        121.0
+      ],
+      [
+        938.0,
+        127.0
+      ],
+      [
+        942.0,
+        1374.0
+      ],
+      [
+        38.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1375958947364466,
+        0.013761240662134435,
+        -61.95769254114993
+      ],
+      [
+        -0.007831323895049435,
+        1.155120274519758,
+        -139.3544930504531
+      ],
+      [
+        6.025511352991403e-06,
+        1.7408404989802087e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8786891782667035,
+        -0.01126485812084263,
+        52.8717453535688
+      ],
+      [
+        0.005307330218938357,
+        0.8638283535271188,
+        120.70719222229859
+      ],
+      [
+        -5.3869437732626026e-06,
+        -1.4969997289377045e-05,
+        0.997580101010732
+      ]
+    ],
+    "xs": [
+      1,
+      246,
+      509,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      231,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      555,
+      601,
+      648,
+      694,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "79662f0f1fda2b2a2f4b2c20a126c1a377e8c9689a49fa5883193270dc2547bc",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC2",
+    "date": "2026-10-24T08:50:55.711957+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0446/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 446,
+    "printed_page": 423,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 105,
+    "human_verified": 0
+  }
+}

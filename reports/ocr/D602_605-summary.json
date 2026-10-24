@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 625,
+      "printed_page": 602,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 27,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 626,
+      "printed_page": 603,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 4,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 108,
+      "diacritic_needs_review": 50,
+      "unresolved_cells": 83,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 627,
+      "printed_page": 604,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 3,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 81,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 52,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 628,
+      "printed_page": 605,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 0,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 112,
+      "diacritic_needs_review": 41,
+      "unresolved_cells": 79,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 11,
+  "unresolved_cells": 270,
+  "warning_count": 577,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 141,
+    "UNRESOLVED_SYLLABLE": 164,
+    "DIACRITIC_REFERENCE_MISMATCH": 41,
+    "LEGACY_GLYPH_CHECK": 91,
+    "SOURCE_THREE_DIGIT_TONE": 5,
+    "RHYME_NOT_IN_DIALECT": 53,
+    "NO_LOCAL_ANALYSIS": 61,
+    "GLYPH_ENCODING_OPEN": 8,
+    "ONSET_NOT_IN_DIALECT": 9,
+    "REFERENCE_EXTENSION": 4
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "67467ef6115f882c1ffc6a13b09a0ccc08478b1130531dbbd66637b15b690fd7",
+  "decisions_sha256": "21fa717ff5ba1bd84c8b567158437e53a606dd15ef260f8f6a5cb7daf7ad8fef"
+}

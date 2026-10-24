@@ -1,0 +1,131 @@
+{
+  "pdf_page": 604,
+  "printed_page": 581,
+  "words": [
+    "哭哭啼啼",
+    "爱（爱小孩）",
+    "爱（看戏）",
+    "好（喝酒）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        120.0
+      ],
+      [
+        903.0,
+        133.0
+      ],
+      [
+        893.0,
+        1379.0
+      ],
+      [
+        26.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.182862620639983,
+        0.02575587964296737,
+        -65.78242445107519
+      ],
+      [
+        -0.0176346114843142,
+        1.1530322893590041,
+        -137.42924031441183
+      ],
+      [
+        5.098887331424582e-06,
+        1.6319801111848988e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8448862371499584,
+        -0.019621145521216975,
+        52.882145941990956
+      ],
+      [
+        0.0123842347760607,
+        0.8653070872164641,
+        119.73316062337572
+      ],
+      [
+        -4.510087979566663e-06,
+        -1.4021593553719887e-05,
+        0.9977763385281312
+      ]
+    ],
+    "xs": [
+      1,
+      256,
+      520,
+      755,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      136,
+      182,
+      229,
+      275,
+      321,
+      368,
+      414,
+      460,
+      506,
+      552,
+      599,
+      645,
+      691,
+      737,
+      784,
+      830,
+      877,
+      924,
+      970,
+      1017,
+      1064,
+      1111,
+      1158,
+      1206,
+      1254,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "4c0e7cc62267e92ab403ff2c9292a0fadf5cb27134ad8b64857c7fb4e6dafae7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA8",
+    "date": "2026-10-24T09:47:47.462692+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0604/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 604,
+    "printed_page": 581,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 73,
+    "human_verified": 0
+  }
+}

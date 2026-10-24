@@ -1,0 +1,130 @@
+{
+  "pdf_page": 525,
+  "printed_page": 502,
+  "words": [
+    "打嗝",
+    "打饱嗝",
+    "熏（用烟熏老鼠）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        119.0
+      ],
+      [
+        993.0,
+        132.0
+      ],
+      [
+        979.0,
+        1374.0
+      ],
+      [
+        50.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1072695269284905,
+        0.03732369191893788,
+        -106.31031581577474
+      ],
+      [
+        -0.016737455083716817,
+        1.1600343869560612,
+        -136.5042461800693
+      ],
+      [
+        -4.171284842633341e-06,
+        2.4820240849958575e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9029993179268926,
+        -0.03101707828100367,
+        91.76417978078051
+      ],
+      [
+        0.013432847667598315,
+        0.8590716016293448,
+        118.69497167296603
+      ],
+      [
+        3.433260853366098e-06,
+        -2.1451745128296326e-05,
+        0.9974367367476141
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      504,
+      769,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      746,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f9d6e8f1e384097041d644e4517a0c47283dfc769ddc3da9e02d882c9aad3f6f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB6",
+    "date": "2026-10-24T09:19:38.221069+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0525/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 525,
+    "printed_page": 502,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 11,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 73,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 47,
+    "human_verified": 0
+  }
+}

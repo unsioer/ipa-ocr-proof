@@ -1,0 +1,49 @@
+{
+  "reviewer": "agent:Codex-LC13",
+  "review_date": "2026-10-24",
+  "scope": "Actual source images, enlarged headers, overlays and all sixteen seven-row review sheets inspected; initial TSV saved before independent full second visual reading; tones, marks, blanks and edges checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；细微附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 681,
+      "row": 11,
+      "column": 3,
+      "new": "dɯ⁵⁵",
+      "reason": "Second visual reading shows ordinary barred-u shape, not initial crossed-u candidate; glyph convention remains open if applicable."
+    },
+    {
+      "page": 682,
+      "row": 3,
+      "column": 1,
+      "new": "dzʅ²¹",
+      "reason": "Second visual reading: source affricate is plain z before hooked vowel, not initial curled-z reading."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 682,
+      "row": 14,
+      "column": 2,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "原印末尾ŋg后未见上标调值，照录不补。"
+    },
+    {
+      "page": 683,
+      "row": 2,
+      "column": 1,
+      "code": "SOURCE_TONE_12",
+      "message": "原印调值12照录，不按常见调值改写。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      682,
+      14,
+      2
+    ]
+  ]
+}

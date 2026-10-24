@@ -1,0 +1,130 @@
+{
+  "pdf_page": 581,
+  "printed_page": 558,
+  "words": [
+    "娶",
+    "怀孕",
+    "接生"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        120.0
+      ],
+      [
+        1005.0,
+        130.0
+      ],
+      [
+        996.0,
+        1371.0
+      ],
+      [
+        66.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.098395767330184,
+        0.027349613483723455,
+        -109.82634304907468
+      ],
+      [
+        -0.012696133203654801,
+        1.152808894891855,
+        -137.10554246626805
+      ],
+      [
+        -3.883868394745351e-06,
+        1.9375046736173657e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9104924907473909,
+        -0.023227911351278795,
+        96.81138524625393
+      ],
+      [
+        0.01042400050225444,
+        0.8651862657878635,
+        119.76666216031413
+      ],
+      [
+        3.334267511557688e-06,
+        -1.68532384859086e-05,
+        0.9980555180026178
+      ]
+    ],
+    "xs": [
+      5,
+      256,
+      507,
+      772,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      560,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6aca48ee02048adaa945962c2f21be152d25417392767e9ee0e83225d45ef7de",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB9",
+    "date": "2026-10-24T09:41:32.950049+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0581/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 581,
+    "printed_page": 558,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 11,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 73,
+    "diacritic_needs_review": 12,
+    "unresolved_cells": 52,
+    "human_verified": 0
+  }
+}

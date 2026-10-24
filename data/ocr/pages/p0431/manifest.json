@@ -1,0 +1,130 @@
+{
+  "pdf_page": 431,
+  "printed_page": 408,
+  "words": [
+    "访（访朋友）",
+    "交（交朋友）",
+    "秃（头秃了）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        114.0
+      ],
+      [
+        999.0,
+        136.0
+      ],
+      [
+        972.0,
+        1377.0
+      ],
+      [
+        45.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.104712228875325,
+        0.04614059108555576,
+        -112.41711358465993
+      ],
+      [
+        -0.028193381067933343,
+        1.1559286237852686,
+        -129.04110514793112
+      ],
+      [
+        -4.5365181849507195e-06,
+        2.2029184585502623e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9046419784625388,
+        -0.037954877811911376,
+        96.79950066767096
+      ],
+      [
+        0.02246732478706864,
+        0.8620404302905943,
+        113.76436160942768
+      ],
+      [
+        3.608987941288331e-06,
+        -1.9162230752438923e-05,
+        0.997932996573927
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      500,
+      759,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      514,
+      560,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "53385c3d4fb9bfbf26a590e1fc9710fccdbb34116ef8b1db21532f78ab1fe45b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC2",
+    "date": "2026-10-24T08:46:39.601570+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0431/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 431,
+    "printed_page": 408,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 13,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 71,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 49,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 734,
+  "printed_page": 711,
+  "words": [
+    "臭烘烘",
+    "腥（腥气）",
+    "膻（羊膻）",
+    "臊（尿臊）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        30.0,
+        117.0
+      ],
+      [
+        826.0,
+        133.0
+      ],
+      [
+        815.0,
+        1376.0
+      ],
+      [
+        8.0,
+        1354.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.26223752439767,
+        0.022448848453313464,
+        -40.493641000967784
+      ],
+      [
+        -0.023074691460025987,
+        1.1479659001362916,
+        -133.61976957214532
+      ],
+      [
+        5.566887616669128e-06,
+        1.1339159261525377e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7918233285955133,
+        -0.015780250374941254,
+        29.95525618544765
+      ],
+      [
+        0.015382667167607752,
+        0.8696512446729078,
+        116.82549912324576
+      ],
+      [
+        -4.582417995428634e-06,
+        -9.773267084929674e-06,
+        0.9985085395149214
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      539,
+      774,
+      994
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      229,
+      276,
+      322,
+      368,
+      415,
+      461,
+      508,
+      554,
+      600,
+      646,
+      693,
+      739,
+      785,
+      832,
+      878,
+      925,
+      972,
+      1019,
+      1066,
+      1113,
+      1160,
+      1207,
+      1255,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "c2c8c14a85dcea61e06050827018a6578d5ec6d28b53b9c957a77ce6449da230",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC16",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0734/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 734,
+    "printed_page": 711,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 5,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

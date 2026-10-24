@@ -1,0 +1,130 @@
+{
+  "pdf_page": 447,
+  "printed_page": 424,
+  "words": [
+    "抖（抖灰尘）",
+    "抖（怕而发抖）",
+    "折（折纸）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        122.0
+      ],
+      [
+        988.0,
+        124.0
+      ],
+      [
+        989.0,
+        1365.0
+      ],
+      [
+        69.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1139215200284884,
+        0.020578469847915833,
+        -104.99135316406664
+      ],
+      [
+        -0.0025812388416121966,
+        1.1563950010423274,
+        -140.84271615373558
+      ],
+      [
+        -3.5952477211633864e-06,
+        2.1500464407812696e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8979845842439284,
+        -0.017686575532327154,
+        91.78959128281068
+      ],
+      [
+        0.0023913789186024797,
+        0.8624507461459014,
+        121.72097974459676
+      ],
+      [
+        3.177061272817828e-06,
+        -1.860667919137924e-05,
+        0.9977129487262032
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      502,
+      764,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      186,
+      233,
+      279,
+      326,
+      373,
+      419,
+      466,
+      513,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      929,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d8c8f4841b8fb70273a07e50deb4c7c57212c24343d72ca5ff8a1565db4eab7a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC2",
+    "date": "2026-10-24T08:50:55.711957+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0447/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 447,
+    "printed_page": 424,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

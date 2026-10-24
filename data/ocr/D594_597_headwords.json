@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 617,
+    "printed_page": 594,
+    "words": [
+      "有",
+      "没有",
+      "来"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 618,
+    "printed_page": 595,
+    "words": [
+      "来了（他来了）",
+      "去（他去了）",
+      "去（他明天去）",
+      "回（返回）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 619,
+    "printed_page": 596,
+    "words": [
+      "回来",
+      "回去",
+      "去来（往返）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 620,
+    "printed_page": 597,
+    "words": [
+      "到",
+      "即将（将要）",
+      "肯",
+      "愿意"
+    ],
+    "has_dialect_labels": false
+  }
+]

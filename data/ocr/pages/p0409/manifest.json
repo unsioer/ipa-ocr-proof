@@ -1,0 +1,130 @@
+{
+  "pdf_page": 409,
+  "printed_page": 386,
+  "words": [
+    "咬（被狗咬）",
+    "咬（被蛇咬）",
+    "咬（咬牙）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        93.0,
+        121.0
+      ],
+      [
+        987.0,
+        132.0
+      ],
+      [
+        973.0,
+        1375.0
+      ],
+      [
+        53.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1159550013957096,
+        0.03579647157644618,
+        -108.11518819055098
+      ],
+      [
+        -0.014233659587400648,
+        1.1568083337396518,
+        -138.6500780408696
+      ],
+      [
+        -4.059230401431652e-06,
+        2.3204919926836215e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8960535481913611,
+        -0.02958863619836296,
+        92.77453127349405
+      ],
+      [
+        0.011429429055962687,
+        0.8616724565242524,
+        120.70664821605136
+      ],
+      [
+        3.372068818076006e-06,
+        -2.0115147448398834e-05,
+        0.9975756050913337
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      501,
+      759,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      607,
+      654,
+      700,
+      746,
+      793,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "c5aed78284971378206e6bafc77747e85ae8936b95ec616876fe5af7565b979d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC1",
+    "date": "2026-10-24T08:37:43.176130+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0409/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 409,
+    "printed_page": 386,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,1746 @@
+{
+  "scope": "body378-808",
+  "created_at": "2026-10-24T08:33:55+08:00",
+  "excluded_pdf_pages": [
+    36
+  ],
+  "policy": "Only coordinator edits queue; lanes own disjoint pages; no shared proof/manual/source writes.",
+  "chunks": [
+    {
+      "batch": "D378_381",
+      "body_first": 378,
+      "body_last": 381,
+      "pdf_first": 401,
+      "pdf_last": 404,
+      "owner": "LA1",
+      "state": "validated",
+      "validated_pdf_pages": [
+        401,
+        402,
+        403,
+        404
+      ],
+      "claimed_at": "2026-10-24T08:34:22+08:00"
+    },
+    {
+      "batch": "D382_385",
+      "body_first": 382,
+      "body_last": 385,
+      "pdf_first": 405,
+      "pdf_last": 408,
+      "owner": "LB1",
+      "state": "validated",
+      "validated_pdf_pages": [
+        405,
+        406,
+        407,
+        408
+      ],
+      "claimed_at": "2026-10-24T08:34:31+08:00"
+    },
+    {
+      "batch": "D386_389",
+      "body_first": 386,
+      "body_last": 389,
+      "pdf_first": 409,
+      "pdf_last": 412,
+      "owner": "LC1",
+      "state": "validated",
+      "validated_pdf_pages": [
+        409,
+        410,
+        411,
+        412
+      ],
+      "claimed_at": "2026-10-24T08:34:41+08:00"
+    },
+    {
+      "batch": "D390_393",
+      "body_first": 390,
+      "body_last": 393,
+      "pdf_first": 413,
+      "pdf_last": 416,
+      "owner": "LB1",
+      "state": "validated",
+      "validated_pdf_pages": [
+        413,
+        414,
+        415,
+        416
+      ],
+      "claimed_at": "2026-10-24T08:37:47+08:00"
+    },
+    {
+      "batch": "D394_397",
+      "body_first": 394,
+      "body_last": 397,
+      "pdf_first": 417,
+      "pdf_last": 420,
+      "owner": "LC1",
+      "state": "validated",
+      "validated_pdf_pages": [
+        417,
+        418,
+        419,
+        420
+      ],
+      "claimed_at": "2026-10-24T08:37:57+08:00"
+    },
+    {
+      "batch": "D398_401",
+      "body_first": 398,
+      "body_last": 401,
+      "pdf_first": 421,
+      "pdf_last": 424,
+      "owner": "LA1",
+      "state": "validated",
+      "validated_pdf_pages": [
+        421,
+        422,
+        423,
+        424
+      ],
+      "claimed_at": "2026-10-24T08:38:18+08:00"
+    },
+    {
+      "batch": "D402_405",
+      "body_first": 402,
+      "body_last": 405,
+      "pdf_first": 425,
+      "pdf_last": 428,
+      "owner": "LB2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        425,
+        426,
+        427,
+        428
+      ],
+      "claimed_at": "2026-10-24T08:42:12+08:00"
+    },
+    {
+      "batch": "D406_409",
+      "body_first": 406,
+      "body_last": 409,
+      "pdf_first": 429,
+      "pdf_last": 432,
+      "owner": "LC2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        429,
+        430,
+        431,
+        432
+      ],
+      "claimed_at": "2026-10-24T08:42:34+08:00"
+    },
+    {
+      "batch": "D410_413",
+      "body_first": 410,
+      "body_last": 413,
+      "pdf_first": 433,
+      "pdf_last": 436,
+      "owner": "LA2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        433,
+        434,
+        435,
+        436
+      ],
+      "claimed_at": "2026-10-24T08:43:19+08:00"
+    },
+    {
+      "batch": "D414_417",
+      "body_first": 414,
+      "body_last": 417,
+      "pdf_first": 437,
+      "pdf_last": 440,
+      "owner": "LB2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        437,
+        438,
+        439,
+        440
+      ],
+      "claimed_at": "2026-10-24T08:45:28+08:00"
+    },
+    {
+      "batch": "D418_421",
+      "body_first": 418,
+      "body_last": 421,
+      "pdf_first": 441,
+      "pdf_last": 444,
+      "owner": "LA2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        441,
+        442,
+        443,
+        444
+      ],
+      "claimed_at": "2026-10-24T08:46:22+08:00"
+    },
+    {
+      "batch": "D422_425",
+      "body_first": 422,
+      "body_last": 425,
+      "pdf_first": 445,
+      "pdf_last": 448,
+      "owner": "LC2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        445,
+        446,
+        447,
+        448
+      ],
+      "claimed_at": "2026-10-24T08:46:50+08:00"
+    },
+    {
+      "batch": "D426_429",
+      "body_first": 426,
+      "body_last": 429,
+      "pdf_first": 449,
+      "pdf_last": 452,
+      "owner": "LA3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        449,
+        450,
+        451,
+        452
+      ],
+      "claimed_at": "2026-10-24T08:50:40+08:00"
+    },
+    {
+      "batch": "D430_433",
+      "body_first": 430,
+      "body_last": 433,
+      "pdf_first": 453,
+      "pdf_last": 456,
+      "owner": "LB3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        453,
+        454,
+        455,
+        456
+      ],
+      "claimed_at": "2026-10-24T08:51:00+08:00"
+    },
+    {
+      "batch": "D434_437",
+      "body_first": 434,
+      "body_last": 437,
+      "pdf_first": 457,
+      "pdf_last": 460,
+      "owner": "LC3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        457,
+        458,
+        459,
+        460
+      ],
+      "claimed_at": "2026-10-24T08:52:07+08:00"
+    },
+    {
+      "batch": "D438_441",
+      "body_first": 438,
+      "body_last": 441,
+      "pdf_first": 461,
+      "pdf_last": 464,
+      "owner": "LA3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        461,
+        462,
+        463,
+        464
+      ],
+      "claimed_at": "2026-10-24T08:53:51+08:00"
+    },
+    {
+      "batch": "D442_445",
+      "body_first": 442,
+      "body_last": 445,
+      "pdf_first": 465,
+      "pdf_last": 468,
+      "owner": "LB3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        465,
+        466,
+        467,
+        468
+      ],
+      "claimed_at": "2026-10-24T08:54:07+08:00"
+    },
+    {
+      "batch": "D446_449",
+      "body_first": 446,
+      "body_last": 449,
+      "pdf_first": 469,
+      "pdf_last": 472,
+      "owner": "LC3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        469,
+        470,
+        471,
+        472
+      ],
+      "claimed_at": "2026-10-24T08:54:52+08:00"
+    },
+    {
+      "batch": "D450_453",
+      "body_first": 450,
+      "body_last": 453,
+      "pdf_first": 473,
+      "pdf_last": 476,
+      "owner": "LA4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        473,
+        474,
+        475,
+        476
+      ],
+      "claimed_at": "2026-10-24T08:57:42+08:00"
+    },
+    {
+      "batch": "D454_457",
+      "body_first": 454,
+      "body_last": 457,
+      "pdf_first": 477,
+      "pdf_last": 480,
+      "owner": "LB4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        477,
+        478,
+        479,
+        480
+      ],
+      "claimed_at": "2026-10-24T08:58:07+08:00"
+    },
+    {
+      "batch": "D458_461",
+      "body_first": 458,
+      "body_last": 461,
+      "pdf_first": 481,
+      "pdf_last": 484,
+      "owner": "LC4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        481,
+        482,
+        483,
+        484
+      ],
+      "claimed_at": "2026-10-24T08:59:21+08:00"
+    },
+    {
+      "batch": "D462_465",
+      "body_first": 462,
+      "body_last": 465,
+      "pdf_first": 485,
+      "pdf_last": 488,
+      "owner": "LB4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        485,
+        486,
+        487,
+        488
+      ],
+      "claimed_at": "2026-10-24T09:01:08+08:00"
+    },
+    {
+      "batch": "D466_469",
+      "body_first": 466,
+      "body_last": 469,
+      "pdf_first": 489,
+      "pdf_last": 492,
+      "owner": "LC4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        489,
+        490,
+        491,
+        492
+      ],
+      "claimed_at": "2026-10-24T09:01:55+08:00"
+    },
+    {
+      "batch": "D470_473",
+      "body_first": 470,
+      "body_last": 473,
+      "pdf_first": 493,
+      "pdf_last": 496,
+      "owner": "LB5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        493,
+        494,
+        495,
+        496
+      ],
+      "claimed_at": "2026-10-24T09:05:13+08:00"
+    },
+    {
+      "batch": "D474_477",
+      "body_first": 474,
+      "body_last": 477,
+      "pdf_first": 497,
+      "pdf_last": 500,
+      "owner": "LC5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        497,
+        498,
+        499,
+        500
+      ],
+      "claimed_at": "2026-10-24T09:05:32+08:00"
+    },
+    {
+      "batch": "D478_481",
+      "body_first": 478,
+      "body_last": 481,
+      "pdf_first": 501,
+      "pdf_last": 504,
+      "owner": "LA5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        501,
+        502,
+        503,
+        504
+      ],
+      "claimed_at": "2026-10-24T09:15:14+08:00",
+      "assignment_history": [
+        {
+          "owner": "LA4",
+          "claimed_at": "2026-10-24T09:05:38+08:00",
+          "ended_at": "2026-10-24T09:15:14+08:00",
+          "reason": "Worker interrupted after repeated status requests and no delivered review/readings; preserve existing headwords metadata and derived files for recovery."
+        }
+      ]
+    },
+    {
+      "batch": "D482_485",
+      "body_first": 482,
+      "body_last": 485,
+      "pdf_first": 505,
+      "pdf_last": 508,
+      "owner": "LC5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        505,
+        506,
+        507,
+        508
+      ],
+      "claimed_at": "2026-10-24T09:08:23+08:00"
+    },
+    {
+      "batch": "D486_489",
+      "body_first": 486,
+      "body_last": 489,
+      "pdf_first": 509,
+      "pdf_last": 512,
+      "owner": "LB5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        509,
+        510,
+        511,
+        512
+      ],
+      "claimed_at": "2026-10-24T09:09:19+08:00"
+    },
+    {
+      "batch": "D490_493",
+      "body_first": 490,
+      "body_last": 493,
+      "pdf_first": 513,
+      "pdf_last": 516,
+      "owner": "LC6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        513,
+        514,
+        515,
+        516
+      ],
+      "claimed_at": "2026-10-24T09:12:19+08:00"
+    },
+    {
+      "batch": "D494_497",
+      "body_first": 494,
+      "body_last": 497,
+      "pdf_first": 517,
+      "pdf_last": 520,
+      "owner": "LB6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        517,
+        518,
+        519,
+        520
+      ],
+      "claimed_at": "2026-10-24T09:13:40+08:00"
+    },
+    {
+      "batch": "D498_501",
+      "body_first": 498,
+      "body_last": 501,
+      "pdf_first": 521,
+      "pdf_last": 524,
+      "owner": "LC6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        521,
+        522,
+        523,
+        524
+      ],
+      "claimed_at": "2026-10-24T09:16:42+08:00"
+    },
+    {
+      "batch": "D502_505",
+      "body_first": 502,
+      "body_last": 505,
+      "pdf_first": 525,
+      "pdf_last": 528,
+      "owner": "LB6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        525,
+        526,
+        527,
+        528
+      ],
+      "claimed_at": "2026-10-24T09:16:45+08:00"
+    },
+    {
+      "batch": "D506_509",
+      "body_first": 506,
+      "body_last": 509,
+      "pdf_first": 529,
+      "pdf_last": 532,
+      "owner": "LA5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        529,
+        530,
+        531,
+        532
+      ],
+      "claimed_at": "2026-10-24T09:18:35+08:00"
+    },
+    {
+      "batch": "D510_513",
+      "body_first": 510,
+      "body_last": 513,
+      "pdf_first": 533,
+      "pdf_last": 536,
+      "owner": "LB7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        533,
+        534,
+        535,
+        536
+      ],
+      "claimed_at": "2026-10-24T09:20:48+08:00"
+    },
+    {
+      "batch": "D514_517",
+      "body_first": 514,
+      "body_last": 517,
+      "pdf_first": 537,
+      "pdf_last": 540,
+      "owner": "LC7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        537,
+        538,
+        539,
+        540
+      ],
+      "claimed_at": "2026-10-24T09:22:17+08:00"
+    },
+    {
+      "batch": "D518_521",
+      "body_first": 518,
+      "body_last": 521,
+      "pdf_first": 541,
+      "pdf_last": 544,
+      "owner": "LA6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        541,
+        542,
+        543,
+        544
+      ],
+      "claimed_at": "2026-10-24T09:23:22+08:00"
+    },
+    {
+      "batch": "D522_525",
+      "body_first": 522,
+      "body_last": 525,
+      "pdf_first": 545,
+      "pdf_last": 548,
+      "owner": "LB7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        545,
+        546,
+        547,
+        548
+      ],
+      "claimed_at": "2026-10-24T09:24:49+08:00"
+    },
+    {
+      "batch": "D526_529",
+      "body_first": 526,
+      "body_last": 529,
+      "pdf_first": 549,
+      "pdf_last": 552,
+      "owner": "LC7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        549,
+        550,
+        551,
+        552
+      ],
+      "claimed_at": "2026-10-24T09:25:23+08:00"
+    },
+    {
+      "batch": "D530_533",
+      "body_first": 530,
+      "body_last": 533,
+      "pdf_first": 553,
+      "pdf_last": 556,
+      "owner": "LA6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        553,
+        554,
+        555,
+        556
+      ],
+      "claimed_at": "2026-10-24T09:27:45+08:00"
+    },
+    {
+      "batch": "D534_537",
+      "body_first": 534,
+      "body_last": 537,
+      "pdf_first": 557,
+      "pdf_last": 560,
+      "owner": "LC8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        557,
+        558,
+        559,
+        560
+      ],
+      "claimed_at": "2026-10-24T09:29:50+08:00"
+    },
+    {
+      "batch": "D538_541",
+      "body_first": 538,
+      "body_last": 541,
+      "pdf_first": 561,
+      "pdf_last": 564,
+      "owner": "LB8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        561,
+        562,
+        563,
+        564
+      ],
+      "claimed_at": "2026-10-24T09:30:15+08:00"
+    },
+    {
+      "batch": "D542_545",
+      "body_first": 542,
+      "body_last": 545,
+      "pdf_first": 565,
+      "pdf_last": 568,
+      "owner": "LC8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        565,
+        566,
+        567,
+        568
+      ],
+      "claimed_at": "2026-10-24T09:32:47+08:00"
+    },
+    {
+      "batch": "D546_549",
+      "body_first": 546,
+      "body_last": 549,
+      "pdf_first": 569,
+      "pdf_last": 572,
+      "owner": "LB8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        569,
+        570,
+        571,
+        572
+      ],
+      "claimed_at": "2026-10-24T09:33:17+08:00"
+    },
+    {
+      "batch": "D550_553",
+      "body_first": 550,
+      "body_last": 553,
+      "pdf_first": 573,
+      "pdf_last": 576,
+      "owner": "LA7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        573,
+        574,
+        575,
+        576
+      ],
+      "claimed_at": "2026-10-24T09:34:32+08:00"
+    },
+    {
+      "batch": "D554_557",
+      "body_first": 554,
+      "body_last": 557,
+      "pdf_first": 577,
+      "pdf_last": 580,
+      "owner": "LC9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        577,
+        578,
+        579,
+        580
+      ],
+      "claimed_at": "2026-10-24T09:37:23+08:00"
+    },
+    {
+      "batch": "D558_561",
+      "body_first": 558,
+      "body_last": 561,
+      "pdf_first": 581,
+      "pdf_last": 584,
+      "owner": "LB9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        581,
+        582,
+        583,
+        584
+      ],
+      "claimed_at": "2026-10-24T09:37:42+08:00"
+    },
+    {
+      "batch": "D562_565",
+      "body_first": 562,
+      "body_last": 565,
+      "pdf_first": 585,
+      "pdf_last": 588,
+      "owner": "LA7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        585,
+        586,
+        587,
+        588
+      ],
+      "claimed_at": "2026-10-24T09:37:45+08:00"
+    },
+    {
+      "batch": "D566_569",
+      "body_first": 566,
+      "body_last": 569,
+      "pdf_first": 589,
+      "pdf_last": 592,
+      "owner": "LC9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        589,
+        590,
+        591,
+        592
+      ],
+      "claimed_at": "2026-10-24T09:41:45+08:00"
+    },
+    {
+      "batch": "D570_573",
+      "body_first": 570,
+      "body_last": 573,
+      "pdf_first": 593,
+      "pdf_last": 596,
+      "owner": "LB9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        593,
+        594,
+        595,
+        596
+      ],
+      "claimed_at": "2026-10-24T09:41:49+08:00"
+    },
+    {
+      "batch": "D574_577",
+      "body_first": 574,
+      "body_last": 577,
+      "pdf_first": 597,
+      "pdf_last": 600,
+      "owner": "LA8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        597,
+        598,
+        599,
+        600
+      ],
+      "claimed_at": "2026-10-24T09:42:03+08:00"
+    },
+    {
+      "batch": "D578_581",
+      "body_first": 578,
+      "body_last": 581,
+      "pdf_first": 601,
+      "pdf_last": 604,
+      "owner": "LA8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        601,
+        602,
+        603,
+        604
+      ],
+      "claimed_at": "2026-10-24T09:44:52+08:00"
+    },
+    {
+      "batch": "D582_585",
+      "body_first": 582,
+      "body_last": 585,
+      "pdf_first": 605,
+      "pdf_last": 608,
+      "owner": "LC10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        605,
+        606,
+        607,
+        608
+      ],
+      "claimed_at": "2026-10-24T09:46:29+08:00"
+    },
+    {
+      "batch": "D586_589",
+      "body_first": 586,
+      "body_last": 589,
+      "pdf_first": 609,
+      "pdf_last": 612,
+      "owner": "LB10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        609,
+        610,
+        611,
+        612
+      ],
+      "claimed_at": "2026-10-24T09:46:55+08:00"
+    },
+    {
+      "batch": "D590_593",
+      "body_first": 590,
+      "body_last": 593,
+      "pdf_first": 613,
+      "pdf_last": 616,
+      "owner": "LA9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        613,
+        614,
+        615,
+        616
+      ],
+      "claimed_at": "2026-10-24T09:49:06+08:00"
+    },
+    {
+      "batch": "D594_597",
+      "body_first": 594,
+      "body_last": 597,
+      "pdf_first": 617,
+      "pdf_last": 620,
+      "owner": "LC10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        617,
+        618,
+        619,
+        620
+      ],
+      "claimed_at": "2026-10-24T09:49:31+08:00"
+    },
+    {
+      "batch": "D598_601",
+      "body_first": 598,
+      "body_last": 601,
+      "pdf_first": 621,
+      "pdf_last": 624,
+      "owner": "LB10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        621,
+        622,
+        623,
+        624
+      ],
+      "claimed_at": "2026-10-24T09:50:21+08:00"
+    },
+    {
+      "batch": "D602_605",
+      "body_first": 602,
+      "body_last": 605,
+      "pdf_first": 625,
+      "pdf_last": 628,
+      "owner": "LA9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        625,
+        626,
+        627,
+        628
+      ],
+      "claimed_at": "2026-10-24T09:52:42+08:00"
+    },
+    {
+      "batch": "D606_609",
+      "body_first": 606,
+      "body_last": 609,
+      "pdf_first": 629,
+      "pdf_last": 632,
+      "owner": "LC11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        629,
+        630,
+        631,
+        632
+      ],
+      "claimed_at": "2026-10-24T09:53:39+08:00"
+    },
+    {
+      "batch": "D610_613",
+      "body_first": 610,
+      "body_last": 613,
+      "pdf_first": 633,
+      "pdf_last": 636,
+      "owner": "LB11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        633,
+        634,
+        635,
+        636
+      ],
+      "claimed_at": "2026-10-24T09:54:32+08:00"
+    },
+    {
+      "batch": "D614_617",
+      "body_first": 614,
+      "body_last": 617,
+      "pdf_first": 637,
+      "pdf_last": 640,
+      "owner": "LA10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        637,
+        638,
+        639,
+        640
+      ],
+      "claimed_at": "2026-10-24T09:57:17+08:00"
+    },
+    {
+      "batch": "D618_621",
+      "body_first": 618,
+      "body_last": 621,
+      "pdf_first": 641,
+      "pdf_last": 644,
+      "owner": "LC11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        641,
+        642,
+        643,
+        644
+      ],
+      "claimed_at": "2026-10-24T09:57:18+08:00"
+    },
+    {
+      "batch": "D622_625",
+      "body_first": 622,
+      "body_last": 625,
+      "pdf_first": 645,
+      "pdf_last": 648,
+      "owner": "LB11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        645,
+        646,
+        647,
+        648
+      ],
+      "claimed_at": "2026-10-24T09:57:45+08:00"
+    },
+    {
+      "batch": "D626_629",
+      "body_first": 626,
+      "body_last": 629,
+      "pdf_first": 649,
+      "pdf_last": 652,
+      "owner": "LA10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        649,
+        650,
+        651,
+        652
+      ],
+      "claimed_at": "2026-10-24T10:00:48+08:00"
+    },
+    {
+      "batch": "D630_633",
+      "body_first": 630,
+      "body_last": 633,
+      "pdf_first": 653,
+      "pdf_last": 656,
+      "owner": "LB12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        653,
+        654,
+        655,
+        656
+      ],
+      "claimed_at": "2026-10-24T10:01:46+08:00"
+    },
+    {
+      "batch": "D634_637",
+      "body_first": 634,
+      "body_last": 637,
+      "pdf_first": 657,
+      "pdf_last": 660,
+      "owner": "LC12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        657,
+        658,
+        659,
+        660
+      ],
+      "claimed_at": "2026-10-24T10:02:15+08:00"
+    },
+    {
+      "batch": "D638_641",
+      "body_first": 638,
+      "body_last": 641,
+      "pdf_first": 661,
+      "pdf_last": 664,
+      "owner": "LB12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        661,
+        662,
+        663,
+        664
+      ],
+      "claimed_at": "2026-10-24T10:04:53+08:00"
+    },
+    {
+      "batch": "D642_645",
+      "body_first": 642,
+      "body_last": 645,
+      "pdf_first": 665,
+      "pdf_last": 668,
+      "owner": "LC12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        665,
+        666,
+        667,
+        668
+      ],
+      "claimed_at": "2026-10-24T10:05:16+08:00"
+    },
+    {
+      "batch": "D646_649",
+      "body_first": 646,
+      "body_last": 649,
+      "pdf_first": 669,
+      "pdf_last": 672,
+      "owner": "LA11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        669,
+        670,
+        671,
+        672
+      ],
+      "claimed_at": "2026-10-24T10:05:30+08:00"
+    },
+    {
+      "batch": "D650_653",
+      "body_first": 650,
+      "body_last": 653,
+      "pdf_first": 673,
+      "pdf_last": 676,
+      "owner": "LA11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        673,
+        674,
+        675,
+        676
+      ],
+      "claimed_at": "2026-10-24T10:08:34+08:00"
+    },
+    {
+      "batch": "D654_657",
+      "body_first": 654,
+      "body_last": 657,
+      "pdf_first": 677,
+      "pdf_last": 680,
+      "owner": "LB13",
+      "state": "validated",
+      "validated_pdf_pages": [
+        677,
+        678,
+        679,
+        680
+      ],
+      "claimed_at": "2026-10-24T10:10:02+08:00"
+    },
+    {
+      "batch": "D658_661",
+      "body_first": 658,
+      "body_last": 661,
+      "pdf_first": 681,
+      "pdf_last": 684,
+      "owner": "LC13",
+      "state": "validated",
+      "validated_pdf_pages": [
+        681,
+        682,
+        683,
+        684
+      ],
+      "claimed_at": "2026-10-24T10:10:25+08:00"
+    },
+    {
+      "batch": "D662_665",
+      "body_first": 662,
+      "body_last": 665,
+      "pdf_first": 685,
+      "pdf_last": 688,
+      "owner": "LB13",
+      "state": "validated",
+      "validated_pdf_pages": [
+        685,
+        686,
+        687,
+        688
+      ],
+      "claimed_at": "2026-10-24T10:13:13+08:00"
+    },
+    {
+      "batch": "D666_669",
+      "body_first": 666,
+      "body_last": 669,
+      "pdf_first": 689,
+      "pdf_last": 692,
+      "owner": "LC13",
+      "state": "validated",
+      "validated_pdf_pages": [
+        689,
+        690,
+        691,
+        692
+      ],
+      "claimed_at": "2026-10-24T10:13:25+08:00"
+    },
+    {
+      "batch": "D670_673",
+      "body_first": 670,
+      "body_last": 673,
+      "pdf_first": 693,
+      "pdf_last": 696,
+      "owner": "LC14",
+      "state": "validated",
+      "validated_pdf_pages": [
+        693,
+        694,
+        695,
+        696
+      ],
+      "claimed_at": "2026-10-24T10:17:58+08:00"
+    },
+    {
+      "batch": "D674_677",
+      "body_first": 674,
+      "body_last": 677,
+      "pdf_first": 697,
+      "pdf_last": 700,
+      "owner": "LB14",
+      "state": "validated",
+      "validated_pdf_pages": [
+        697,
+        698,
+        699,
+        700
+      ],
+      "claimed_at": "2026-10-24T10:18:33+08:00"
+    },
+    {
+      "batch": "D678_681",
+      "body_first": 678,
+      "body_last": 681,
+      "pdf_first": 701,
+      "pdf_last": 704,
+      "owner": "LC14",
+      "state": "validated",
+      "validated_pdf_pages": [
+        701,
+        702,
+        703,
+        704
+      ],
+      "claimed_at": "2026-10-24T10:21:32+08:00"
+    },
+    {
+      "batch": "D682_685",
+      "body_first": 682,
+      "body_last": 685,
+      "pdf_first": 705,
+      "pdf_last": 708,
+      "owner": "LB14",
+      "state": "validated",
+      "validated_pdf_pages": [
+        705,
+        706,
+        707,
+        708
+      ],
+      "claimed_at": "2026-10-24T10:22:03+08:00"
+    },
+    {
+      "batch": "D686_689",
+      "body_first": 686,
+      "body_last": 689,
+      "pdf_first": 709,
+      "pdf_last": 712,
+      "owner": "LA12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        709,
+        710,
+        711,
+        712
+      ],
+      "claimed_at": "2026-10-24T10:24:14+08:00"
+    },
+    {
+      "batch": "D690_693",
+      "body_first": 690,
+      "body_last": 693,
+      "pdf_first": 713,
+      "pdf_last": 716,
+      "owner": "LC15",
+      "state": "validated",
+      "validated_pdf_pages": [
+        713,
+        714,
+        715,
+        716
+      ],
+      "claimed_at": "2026-10-24T10:25:57+08:00"
+    },
+    {
+      "batch": "D694_697",
+      "body_first": 694,
+      "body_last": 697,
+      "pdf_first": 717,
+      "pdf_last": 720,
+      "owner": "LB15",
+      "state": "validated",
+      "validated_pdf_pages": [
+        717,
+        718,
+        719,
+        720
+      ],
+      "claimed_at": "2026-10-24T10:27:35+08:00"
+    },
+    {
+      "batch": "D698_701",
+      "body_first": 698,
+      "body_last": 701,
+      "pdf_first": 721,
+      "pdf_last": 724,
+      "owner": "LC15",
+      "state": "validated",
+      "validated_pdf_pages": [
+        721,
+        722,
+        723,
+        724
+      ],
+      "claimed_at": "2026-10-24T10:28:49+08:00"
+    },
+    {
+      "batch": "D702_705",
+      "body_first": 702,
+      "body_last": 705,
+      "pdf_first": 725,
+      "pdf_last": 728,
+      "owner": "LA12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        725,
+        726,
+        727,
+        728
+      ],
+      "claimed_at": "2026-10-24T10:29:16+08:00"
+    },
+    {
+      "batch": "D706_709",
+      "body_first": 706,
+      "body_last": 709,
+      "pdf_first": 729,
+      "pdf_last": 732,
+      "owner": "LB15",
+      "state": "validated",
+      "validated_pdf_pages": [
+        729,
+        730,
+        731,
+        732
+      ],
+      "claimed_at": "2026-10-24T10:30:46+08:00"
+    },
+    {
+      "batch": "D710_713",
+      "body_first": 710,
+      "body_last": 713,
+      "pdf_first": 733,
+      "pdf_last": 736,
+      "owner": "LC16",
+      "state": "validated",
+      "validated_pdf_pages": [
+        733,
+        734,
+        735,
+        736
+      ],
+      "claimed_at": "2026-10-24T10:33:14+08:00"
+    },
+    {
+      "batch": "D714_717",
+      "body_first": 714,
+      "body_last": 717,
+      "pdf_first": 737,
+      "pdf_last": 740,
+      "owner": "LB16",
+      "state": "validated",
+      "validated_pdf_pages": [
+        737,
+        738,
+        739,
+        740
+      ],
+      "claimed_at": "2026-10-24T10:35:49+08:00"
+    },
+    {
+      "batch": "D718_721",
+      "body_first": 718,
+      "body_last": 721,
+      "pdf_first": 741,
+      "pdf_last": 744,
+      "owner": "LC16",
+      "state": "validated",
+      "validated_pdf_pages": [
+        741,
+        742,
+        743,
+        744
+      ],
+      "claimed_at": "2026-10-24T10:36:26+08:00"
+    },
+    {
+      "batch": "D722_725",
+      "body_first": 722,
+      "body_last": 725,
+      "pdf_first": 745,
+      "pdf_last": 748,
+      "owner": "LA13",
+      "state": "validated",
+      "validated_pdf_pages": [
+        745,
+        746,
+        747,
+        748
+      ],
+      "claimed_at": "2026-10-24T10:36:27+08:00"
+    },
+    {
+      "batch": "D726_729",
+      "body_first": 726,
+      "body_last": 729,
+      "pdf_first": 749,
+      "pdf_last": 752,
+      "owner": "LB16",
+      "state": "validated",
+      "validated_pdf_pages": [
+        749,
+        750,
+        751,
+        752
+      ],
+      "claimed_at": "2026-10-24T10:40:05+08:00"
+    },
+    {
+      "batch": "D730_733",
+      "body_first": 730,
+      "body_last": 733,
+      "pdf_first": 753,
+      "pdf_last": 756,
+      "owner": "LA13",
+      "state": "validated",
+      "validated_pdf_pages": [
+        753,
+        754,
+        755,
+        756
+      ],
+      "claimed_at": "2026-10-24T10:40:23+08:00"
+    },
+    {
+      "batch": "D734_737",
+      "body_first": 734,
+      "body_last": 737,
+      "pdf_first": 757,
+      "pdf_last": 760,
+      "owner": "LC17",
+      "state": "validated",
+      "validated_pdf_pages": [
+        757,
+        758,
+        759,
+        760
+      ],
+      "claimed_at": "2026-10-24T10:41:14+08:00"
+    },
+    {
+      "batch": "D738_741",
+      "body_first": 738,
+      "body_last": 741,
+      "pdf_first": 761,
+      "pdf_last": 764,
+      "owner": "LC17",
+      "state": "validated",
+      "validated_pdf_pages": [
+        761,
+        762,
+        763,
+        764
+      ],
+      "claimed_at": "2026-10-24T10:44:55+08:00"
+    },
+    {
+      "batch": "D742_745",
+      "body_first": 742,
+      "body_last": 745,
+      "pdf_first": 765,
+      "pdf_last": 768,
+      "owner": "LB17",
+      "state": "validated",
+      "validated_pdf_pages": [
+        765,
+        766,
+        767,
+        768
+      ],
+      "claimed_at": "2026-10-24T10:45:09+08:00"
+    },
+    {
+      "batch": "D746_749",
+      "body_first": 746,
+      "body_last": 749,
+      "pdf_first": 769,
+      "pdf_last": 772,
+      "owner": "LA14",
+      "state": "validated",
+      "validated_pdf_pages": [
+        769,
+        770,
+        771,
+        772
+      ],
+      "claimed_at": "2026-10-24T10:45:48+08:00"
+    },
+    {
+      "batch": "D750_753",
+      "body_first": 750,
+      "body_last": 753,
+      "pdf_first": 773,
+      "pdf_last": 776,
+      "owner": "LA14",
+      "state": "validated",
+      "validated_pdf_pages": [
+        773,
+        774,
+        775,
+        776
+      ],
+      "claimed_at": "2026-10-24T10:49:40+08:00"
+    },
+    {
+      "batch": "D754_757",
+      "body_first": 754,
+      "body_last": 757,
+      "pdf_first": 777,
+      "pdf_last": 780,
+      "owner": "LB17",
+      "state": "validated",
+      "validated_pdf_pages": [
+        777,
+        778,
+        779,
+        780
+      ],
+      "claimed_at": "2026-10-24T10:49:42+08:00"
+    },
+    {
+      "batch": "D758_761",
+      "body_first": 758,
+      "body_last": 761,
+      "pdf_first": 781,
+      "pdf_last": 784,
+      "owner": "LC18",
+      "state": "validated",
+      "validated_pdf_pages": [
+        781,
+        782,
+        783,
+        784
+      ],
+      "claimed_at": "2026-10-24T10:51:10+08:00"
+    },
+    {
+      "batch": "D762_765",
+      "body_first": 762,
+      "body_last": 765,
+      "pdf_first": 785,
+      "pdf_last": 788,
+      "owner": "LC18",
+      "state": "validated",
+      "validated_pdf_pages": [
+        785,
+        786,
+        787,
+        788
+      ],
+      "claimed_at": "2026-10-24T10:54:33+08:00"
+    },
+    {
+      "batch": "D766_769",
+      "body_first": 766,
+      "body_last": 769,
+      "pdf_first": 789,
+      "pdf_last": 792,
+      "owner": "LB18",
+      "state": "validated",
+      "validated_pdf_pages": [
+        789,
+        790,
+        791,
+        792
+      ],
+      "claimed_at": "2026-10-24T10:57:12+08:00"
+    },
+    {
+      "batch": "D770_773",
+      "body_first": 770,
+      "body_last": 773,
+      "pdf_first": 793,
+      "pdf_last": 796,
+      "owner": "LA15",
+      "state": "validated",
+      "validated_pdf_pages": [
+        793,
+        794,
+        795,
+        796
+      ],
+      "claimed_at": "2026-10-24T10:57:47+08:00"
+    },
+    {
+      "batch": "D774_777",
+      "body_first": 774,
+      "body_last": 777,
+      "pdf_first": 797,
+      "pdf_last": 800,
+      "owner": "LC19",
+      "state": "validated",
+      "validated_pdf_pages": [
+        797,
+        798,
+        799,
+        800
+      ],
+      "claimed_at": "2026-10-24T11:00:10+08:00"
+    },
+    {
+      "batch": "D778_781",
+      "body_first": 778,
+      "body_last": 781,
+      "pdf_first": 801,
+      "pdf_last": 804,
+      "owner": "LB18",
+      "state": "validated",
+      "validated_pdf_pages": [
+        801,
+        802,
+        803,
+        804
+      ],
+      "claimed_at": "2026-10-24T11:00:55+08:00"
+    },
+    {
+      "batch": "D782_785",
+      "body_first": 782,
+      "body_last": 785,
+      "pdf_first": 805,
+      "pdf_last": 808,
+      "owner": "LA15",
+      "state": "validated",
+      "validated_pdf_pages": [
+        805,
+        806,
+        807,
+        808
+      ],
+      "claimed_at": "2026-10-24T11:01:41+08:00"
+    },
+    {
+      "batch": "D786_789",
+      "body_first": 786,
+      "body_last": 789,
+      "pdf_first": 809,
+      "pdf_last": 812,
+      "owner": "LC19",
+      "state": "validated",
+      "validated_pdf_pages": [
+        809,
+        810,
+        811,
+        812
+      ],
+      "claimed_at": "2026-10-24T11:03:35+08:00"
+    },
+    {
+      "batch": "D790_793",
+      "body_first": 790,
+      "body_last": 793,
+      "pdf_first": 813,
+      "pdf_last": 816,
+      "owner": "LB19",
+      "state": "validated",
+      "validated_pdf_pages": [
+        813,
+        814,
+        815,
+        816
+      ],
+      "claimed_at": "2026-10-24T11:06:38+08:00"
+    },
+    {
+      "batch": "D794_797",
+      "body_first": 794,
+      "body_last": 797,
+      "pdf_first": 817,
+      "pdf_last": 820,
+      "owner": "LC20",
+      "state": "validated",
+      "validated_pdf_pages": [
+        817,
+        818,
+        819,
+        820
+      ],
+      "claimed_at": "2026-10-24T11:10:46+08:00"
+    },
+    {
+      "batch": "D798_801",
+      "body_first": 798,
+      "body_last": 801,
+      "pdf_first": 821,
+      "pdf_last": 824,
+      "owner": "LC20",
+      "state": "validated",
+      "validated_pdf_pages": [
+        821,
+        822,
+        823,
+        824
+      ],
+      "claimed_at": "2026-10-24T11:14:47+08:00"
+    },
+    {
+      "batch": "D802_805",
+      "body_first": 802,
+      "body_last": 805,
+      "pdf_first": 825,
+      "pdf_last": 828,
+      "owner": "LB19",
+      "state": "validated",
+      "validated_pdf_pages": [
+        825,
+        826,
+        827,
+        828
+      ],
+      "claimed_at": "2026-10-24T11:16:41+08:00"
+    },
+    {
+      "batch": "D806_808",
+      "body_first": 806,
+      "body_last": 808,
+      "pdf_first": 829,
+      "pdf_last": 831,
+      "owner": "LA16",
+      "state": "validated",
+      "validated_pdf_pages": [
+        829,
+        830,
+        831
+      ],
+      "claimed_at": "2026-10-24T11:17:56+08:00"
+    }
+  ],
+  "updated_at": "2026-10-24T11:48:25+08:00"
+}

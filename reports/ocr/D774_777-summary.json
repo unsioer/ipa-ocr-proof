@@ -1,0 +1,77 @@
+{
+  "pages": [
+    {
+      "pdf_page": 797,
+      "printed_page": 774,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 7,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 77,
+      "diacritic_needs_review": 13,
+      "unresolved_cells": 47,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 798,
+      "printed_page": 775,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 7,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 105,
+      "diacritic_needs_review": 28,
+      "unresolved_cells": 87,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 799,
+      "printed_page": 776,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 6,
+      "unresolved_cells": 49,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 800,
+      "printed_page": 777,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 1,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 24,
+      "unresolved_cells": 92,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 15,
+  "unresolved_cells": 275,
+  "warning_count": 539,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 228,
+    "UNRESOLVED_SYLLABLE": 135,
+    "DIACRITIC_ENCODING_CHECK": 71,
+    "RHYME_NOT_IN_DIALECT": 40,
+    "NO_LOCAL_ANALYSIS": 41,
+    "DIACRITIC_REFERENCE_MISMATCH": 21,
+    "SOURCE_THREE_DIGIT_TONE": 1,
+    "ONSET_NOT_IN_DIALECT": 1,
+    "SOURCE_TONE_34": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "2c39289225ee7147fb1c0374469a3485f06259ac69f959a7a4bed8df3987acf6",
+  "decisions_sha256": "5ffddabb258c3f870f76b4138c1e949afacbe0d8fff4b18e0f3642e13db62080"
+}

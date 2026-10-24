@@ -1,0 +1,130 @@
+{
+  "pdf_page": 533,
+  "printed_page": 510,
+  "words": [
+    "缝（衣服）",
+    "缝（刀口）",
+    "裁（衣）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        118.0
+      ],
+      [
+        997.0,
+        134.0
+      ],
+      [
+        975.0,
+        1376.0
+      ],
+      [
+        54.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1074913043405743,
+        0.03822000488494759,
+        -111.93661709745953
+      ],
+      [
+        -0.020448740074597262,
+        1.1502416291960949,
+        -133.74498445790323
+      ],
+      [
+        -4.145795459119818e-06,
+        1.854779181678597e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9027214248118073,
+        -0.031556799659797234,
+        96.82701879479163
+      ],
+      [
+        0.01644806915702697,
+        0.8669366444376257,
+        117.78956925551968
+      ],
+      [
+        3.437423021322328e-06,
+        -1.6210588436106023e-05,
+        0.9982166886060991
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      505,
+      771,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      557,
+      603,
+      650,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "55c59b61c36480485463ed2f74916a2e578434504de58813d7dfd5d540ce22d5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:24:35.351856+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0533/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 533,
+    "printed_page": 510,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 46,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

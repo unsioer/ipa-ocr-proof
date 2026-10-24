@@ -1,0 +1,131 @@
+{
+  "pdf_page": 414,
+  "printed_page": 391,
+  "words": [
+    "吮（吮奶）",
+    "吐（吐口水）",
+    "漱（漱口）",
+    "呕吐"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        43.0,
+        127.0
+      ],
+      [
+        934.0,
+        128.0
+      ],
+      [
+        947.0,
+        1374.0
+      ],
+      [
+        34.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1286512468425633,
+        0.008185222579841313,
+        -49.571526881870064
+      ],
+      [
+        -0.0012999085685562576,
+        1.1582185345833091,
+        -147.03785782363238
+      ],
+      [
+        4.380502575488737e-06,
+        1.993515502379414e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8858387875675167,
+        -0.006998397687028712,
+        42.88335186680777
+      ],
+      [
+        0.0005003152403625418,
+        0.8612114021444275,
+        126.65548109499045
+      ],
+      [
+        -3.890392952284721e-06,
+        -1.7137726310915954e-05,
+        0.9972872527164599
+      ]
+    ],
+    "xs": [
+      1,
+      242,
+      506,
+      749,
+      997
+    ],
+    "ys": [
+      3,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7d3201114ebcf3e2c27c8430aa5565068ec247799271b1015ddfcc651bf1fd8c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB1",
+    "date": "2026-10-24T08:40:27.600889+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0414/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 414,
+    "printed_page": 391,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 110,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

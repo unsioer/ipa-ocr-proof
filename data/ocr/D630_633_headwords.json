@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 653,
+    "printed_page": 630,
+    "words": [
+      "蜕（蛇蜕皮）",
+      "啄（鸡啄米）",
+      "啄（啄木鸟啄树）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 654,
+    "printed_page": 631,
+    "words": [
+      "反刍（牛羊反刍）",
+      "驮（马驮物）",
+      "拱（猪拱土）",
+      "做（不好做人）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 655,
+    "printed_page": 632,
+    "words": [
+      "做（鸟做窝）",
+      "蜇（蜂蜇人）",
+      "抵（牛抵人）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 656,
+    "printed_page": 633,
+    "words": [
+      "生（生孩子）",
+      "生（生小牛）",
+      "生（生虫）",
+      "生（生蛆）"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 594,
+  "printed_page": 571,
+  "has_dialect_labels": false,
+  "words": [
+    "跟踪",
+    "陪同",
+    "相碰（两物）",
+    "骂"
+  ],
+  "layout": {
+    "quad": [
+      [
+        54.0,
+        118.0
+      ],
+      [
+        912.0,
+        124.0
+      ],
+      [
+        919.0,
+        1370.0
+      ],
+      [
+        41.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1705960909431183,
+        0.012252616088776598,
+        -64.65799760940402
+      ],
+      [
+        -0.008079203829714022,
+        1.1553261476491705,
+        -135.89220841579757
+      ],
+      [
+        3.4162928345897537e-06,
+        1.8828653812259358e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.854039836054723,
+        -0.009935314697495319,
+        53.87037382241352
+      ],
+      [
+        0.005616686482661473,
+        0.8635784233992528,
+        117.71674279712586
+      ],
+      [
+        -3.0234048177219886e-06,
+        -1.622607722951082e-05,
+        0.9975995152298801
+      ]
+    ],
+    "xs": [
+      1,
+      255,
+      516,
+      752,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      183,
+      230,
+      277,
+      323,
+      369,
+      415,
+      462,
+      508,
+      554,
+      600,
+      647,
+      693,
+      739,
+      786,
+      832,
+      879,
+      925,
+      972,
+      1019,
+      1065,
+      1112,
+      1159,
+      1207,
+      1254,
+      1301,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "8ce06706fea7c0818c760b196d88d42b5a877c5f08f7bf56d08d722fc063adf9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB9",
+    "date": "2026-10-24T09:45:29.711905+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0594/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 594,
+    "printed_page": 571,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 2,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 93,
+    "human_verified": 0
+  }
+}

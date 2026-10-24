@@ -1,0 +1,84 @@
+{
+  "reviewer": "agent:Codex-LB18",
+  "policies": {
+    "legacy_glyphs": "ɬɣεɪᴀɒɑʂʐʑçɯɭ",
+    "legacy_glyph_message": "旧式元音/擦音或下弯字形已对图；Unicode对应仍待符号册/人工裁决，不凭音系改写。",
+    "combining_message": "原图附标已二读，附着位置及下横/下点编码仍保留复核。"
+  },
+  "review_date": "2026-10-24T11:04:44.571827+08:00",
+  "scope": "Actual four source pages and overlays; all 16 seven-row sheets independent initial reading saved TSV followed by all 16 sheets second visual pass. Enlarged four headers and PDF804 full row11 long strings. Tone/diacritic/blank/line edges checked; legacy encoding doubts retained.",
+  "corrections": [
+    {
+      "page": 803,
+      "row": 11,
+      "column": 3,
+      "new": "ᴀ²¹mɯ̱⁵⁵mɯ⁵⁵",
+      "reason": "二读并比较整格，元音是ɯ形，初读u遗漏其双肩，且第一ɯ有下横。"
+    },
+    {
+      "page": 804,
+      "row": 8,
+      "column": 3,
+      "new": "k‘ɪ³³ᴀ²¹m⁵⁵",
+      "reason": "二读见原印m后直接55，无独立ɪ；删除初读多录元音，不补字。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      802,
+      4,
+      1
+    ]
+  ],
+  "specific_issues": [
+    {
+      "page": 802,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_UNMARKED_SYLLABLE",
+      "message": "原图nε33后bu无可辨调值，照录bu，不填调。"
+    },
+    {
+      "page": 802,
+      "row": 22,
+      "column": 4,
+      "code": "SOURCE_CONSONANT_TONE",
+      "message": "原印ts送气后直接33，未见元音，不补字。"
+    },
+    {
+      "page": 804,
+      "row": 8,
+      "column": 3,
+      "code": "SOURCE_CONSONANT_TONE",
+      "message": "原印末m后直接55，未见元音，不补字。"
+    },
+    {
+      "page": 804,
+      "row": 11,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "原书缩小长串已另看整行三倍放大，或与重复串保留；细小字形仍需人工终校。"
+    },
+    {
+      "page": 804,
+      "row": 11,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书缩小长串已另看整行三倍放大，或与重复串保留；细小字形仍需人工终校。"
+    },
+    {
+      "page": 804,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "原书缩小长串已另看整行三倍放大，或与重复串保留；细小字形仍需人工终校。"
+    },
+    {
+      "page": 804,
+      "row": 11,
+      "column": 4,
+      "code": "LONG_READING_CHECK",
+      "message": "原书缩小长串已另看整行三倍放大，或与重复串保留；细小字形仍需人工终校。"
+    }
+  ]
+}

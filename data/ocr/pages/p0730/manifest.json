@@ -1,0 +1,131 @@
+{
+  "pdf_page": 730,
+  "printed_page": 707,
+  "words": [
+    "热（天）",
+    "暖和（天）",
+    "温和（性情）",
+    "酸（味）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        31.0,
+        121.0
+      ],
+      [
+        835.0,
+        132.0
+      ],
+      [
+        831.0,
+        1378.0
+      ],
+      [
+        17.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2467914123679102,
+        0.014042702955068988,
+        -40.34970084096857
+      ],
+      [
+        -0.015608245007759123,
+        1.1408208169307592,
+        -137.55546325338133
+      ],
+      [
+        2.695297507803808e-06,
+        1.0058865158405189e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.801864870226216,
+        -0.010143372012828514,
+        30.959731392333897
+      ],
+      [
+        0.010697217501437511,
+        0.8753646722380841,
+        120.84282253136776
+      ],
+      [
+        -2.268866254733236e-06,
+        -8.777835797167538e-06,
+        0.9987010126559319
+      ]
+    ],
+    "xs": [
+      1,
+      262,
+      541,
+      773,
+      994
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      183,
+      229,
+      275,
+      322,
+      368,
+      414,
+      460,
+      506,
+      553,
+      599,
+      645,
+      691,
+      737,
+      783,
+      830,
+      876,
+      923,
+      969,
+      1016,
+      1063,
+      1110,
+      1157,
+      1205,
+      1252,
+      1300,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "9a13336501f83f54f68594964af6fc39f8e9193272e4003ea7f724db8c709b71",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB15",
+    "date": "2026-10-24T10:33:44.036587+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0730/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 730,
+    "printed_page": 707,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 11,
+    "unresolved_cells": 41,
+    "human_verified": 0
+  }
+}

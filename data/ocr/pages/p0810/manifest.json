@@ -1,0 +1,134 @@
+{
+  "pdf_page": 810,
+  "printed_page": 787,
+  "words": [
+    "那么（那么说）",
+    "那些",
+    "每（天）",
+    "每（人）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        59.0,
+        129.0
+      ],
+      [
+        881.0,
+        136.0
+      ],
+      [
+        918.0,
+        1376.0
+      ],
+      [
+        81.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2156305380462384,
+        -0.021532908081334356,
+        -68.94445660223593
+      ],
+      [
+        -0.009786969493908719,
+        1.1492698462846815,
+        -147.67837897058328
+      ],
+      [
+        -2.1768473215026417e-06,
+        1.4819647626982546e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8228418307650167,
+        0.014657458230035163,
+        58.894972562923684
+      ],
+      [
+        0.007223578072187679,
+        0.8685925385185475,
+        128.77036373927382
+      ],
+      [
+        1.6841501536853374e-06,
+        -1.2840328303583047e-05,
+        0.9982198739478592
+      ]
+    ],
+    "xs": [
+      1,
+      264,
+      513,
+      754,
+      991
+    ],
+    "ys": [
+      3,
+      94,
+      141,
+      189,
+      236,
+      284,
+      331,
+      378,
+      425,
+      472,
+      519,
+      566,
+      612,
+      658,
+      704,
+      751,
+      797,
+      843,
+      889,
+      935,
+      981,
+      1027,
+      1073,
+      1119,
+      1165,
+      1212,
+      1258,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "8f32fd5aaefac8dff3f63665b558f4fb8c08efdda46af3755483b009d90d7f51",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC19",
+    "date": "2026-10-24T11:08:18.525077+08:00",
+    "result": "28行和4词列真实格线已核；r01c03末上标越右格线，格多边形不变，另存完整上下文裁图。",
+    "evidence": "derived/ocr/p0810/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 810,
+    "printed_page": 787,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 6,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 88,
+    "human_verified": 0
+  },
+  "quality_notes": [
+    "r01c03 source text overflow; context crop preserved; 150dpi tiny marks remain uncertain"
+  ]
+}

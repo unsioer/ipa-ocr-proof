@@ -1,0 +1,130 @@
+{
+  "pdf_page": 671,
+  "printed_page": 648,
+  "words": [
+    "唬（虎吼叫）",
+    "啼（公鸡啼）",
+    "叫（母鸡叫小鸡）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        83.0,
+        127.0
+      ],
+      [
+        997.0,
+        128.0
+      ],
+      [
+        989.0,
+        1371.0
+      ],
+      [
+        47.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0954236684129366,
+        0.03170036339458659,
+        -94.94611062938623
+      ],
+      [
+        -0.0012719348502433874,
+        1.1625484531224808,
+        -147.53808295398488
+      ],
+      [
+        -9.091743032476397e-07,
+        2.4668994200263096e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9129265359126358,
+        -0.026649545784530264,
+        82.74700097861941
+      ],
+      [
+        0.0011007153121550567,
+        0.8574624926984773,
+        126.61288101547792
+      ],
+      [
+        8.028558075529582e-07,
+        -2.1176966341542388e-05,
+        0.9969518190195111
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      503,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      141,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      469,
+      516,
+      562,
+      609,
+      655,
+      701,
+      748,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "77e8f3d53907e2904831c1ecfa5e089d905448bd7f41ed1e8df1cda510226116",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA11",
+    "date": "2026-10-24T10:08:07.350794+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0671/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 671,
+    "printed_page": 648,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 19,
+    "unresolved_cells": 38,
+    "human_verified": 0
+  }
+}

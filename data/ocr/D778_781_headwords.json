@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 801,
+    "printed_page": 778,
+    "words": [
+      "大家",
+      "你",
+      "你的"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 802,
+    "printed_page": 779,
+    "words": [
+      "你们",
+      "你俩",
+      "你家",
+      "他"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 803,
+    "printed_page": 780,
+    "words": [
+      "他的",
+      "他们",
+      "自己"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 804,
+    "printed_page": 781,
+    "words": [
+      "我自己",
+      "你自己",
+      "他自己",
+      "我们自己"
+    ],
+    "has_dialect_labels": false
+  }
+]

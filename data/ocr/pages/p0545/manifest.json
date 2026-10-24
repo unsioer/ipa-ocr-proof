@@ -1,0 +1,130 @@
+{
+  "pdf_page": 545,
+  "printed_page": 522,
+  "words": [
+    "挣脱",
+    "领（在家领小孩子）",
+    "打赤脚"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        106.0,
+        113.0
+      ],
+      [
+        995.0,
+        130.0
+      ],
+      [
+        975.0,
+        1369.0
+      ],
+      [
+        61.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1183844368905487,
+        0.04039109121996366,
+        -123.11294361825409
+      ],
+      [
+        -0.022095453850537343,
+        1.1554622631251605,
+        -128.2251176249862
+      ],
+      [
+        -7.000830292086704e-06,
+        2.2247426356532716e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8941515093388952,
+        -0.03329387078706693,
+        105.81251385755343
+      ],
+      [
+        0.017749358690959373,
+        0.8626621597254693,
+        112.8001326972032
+      ],
+      [
+        5.86492542194198e-06,
+        -1.9425097608206756e-05,
+        0.9982312628071075
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      508,
+      776,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "87e5036c9fa7479ad52358cb63377befa6f7c26e057940a4390af63ce14aa180",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:28:52.697618+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0545/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 545,
+    "printed_page": 522,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 62,
+    "human_verified": 0
+  }
+}

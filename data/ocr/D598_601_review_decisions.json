@@ -1,0 +1,113 @@
+{
+  "reviewer": "agent:Codex-LB10",
+  "review_date": "2026-10-24T09:53:08.278577+08:00",
+  "scope": "Actual four source pages, heading enlargements, overlays and all 16 seven-row sheets initial read; independent TSV saved before actual all 16 sheet second reading, checking every tone, mark, blank and long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 624,
+      "row": 21,
+      "column": 4,
+      "new": "k‘ɪ⁵⁵dɤ̠³³",
+      "reason": "二读末音节卷曲元音暂记ɤ并保留下横，初读ɣ为字形误读，精确编码待符号册。"
+    },
+    {
+      "page": 622,
+      "row": 4,
+      "column": 2,
+      "new": "ʈɯ⁵⁵no²¹",
+      "reason": "二读首辅音为单个下钩t形，初读tʂ为误分；原字形编码仍待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 621,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调值照录，未按常见调类修正。"
+    },
+    {
+      "page": 622,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调值照录，未按常见调类修正。"
+    },
+    {
+      "page": 624,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调值照录，未按常见调类修正。"
+    },
+    {
+      "page": 622,
+      "row": 15,
+      "column": 2,
+      "code": "SOURCE_TONE_12",
+      "message": "原印12照录，留人工核对原书调值或排印。"
+    },
+    {
+      "page": 622,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_TONE_12",
+      "message": "原印12照录，留人工核对原书调值或排印。"
+    },
+    {
+      "page": 623,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_TONE_12",
+      "message": "原印12照录，留人工核对原书调值或排印。"
+    },
+    {
+      "page": 624,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_NO_TONE",
+      "message": "原格仅d加双环元音形，未见调值，不按邻格补调。"
+    },
+    {
+      "page": 622,
+      "row": 4,
+      "column": 2,
+      "code": "LEGACY_ONSET_SHAPE",
+      "message": "下钩t暂记ʈ，原印笔画及Unicode对应待符号册。"
+    },
+    {
+      "page": 621,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "第二变体声母直杆/下伸字形暂记d，仍需符号册核对。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      622,
+      15,
+      2
+    ],
+    [
+      622,
+      15,
+      3
+    ],
+    [
+      623,
+      13,
+      1
+    ],
+    [
+      624,
+      21,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 426,
+  "printed_page": 403,
+  "words": [
+    "擦（擦火柴）",
+    "背（背柴，自动）",
+    "扭（扭着脚）",
+    "搭（搭车）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        125.0
+      ],
+      [
+        938.0,
+        122.0
+      ],
+      [
+        960.0,
+        1367.0
+      ],
+      [
+        46.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1265222679760707,
+        -4.0977155364153165e-18,
+        -51.82002432689923
+      ],
+      [
+        0.003894928074165116,
+        1.158091947385165,
+        -144.9406601145572
+      ],
+      [
+        3.6680388544550418e-06,
+        1.9861527179814683e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8875410717104609,
+        -0.0007868237405933132,
+        45.87835717480289
+      ],
+      [
+        -0.003384037238684208,
+        0.8613511877062717,
+        124.66944884457313
+      ],
+      [
+        -3.188322988365008e-06,
+        -1.7104863925941668e-05,
+        0.9973555907565852
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      507,
+      719,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      416,
+      463,
+      509,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1256,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "9492a38368017035961bba685349e838d172eae9997866ee31adf5bb724eaed8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB2",
+    "date": "2026-10-24T08:45:14.101572+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0426/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 426,
+    "printed_page": 403,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 61,
+    "unresolved_cells": 84,
+    "human_verified": 0
+  }
+}

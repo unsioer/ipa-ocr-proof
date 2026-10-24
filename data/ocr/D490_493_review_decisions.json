@@ -1,0 +1,71 @@
+{
+  "reviewer": "agent:Codex-LC6",
+  "review_date": "2026-10-24T09:16:29.720264+08:00",
+  "scope": "实际查看四页原嵌图、放大页头、四张overlay及全部16张七行review初读；独立TSV落盘后再查看全部16张review，逐格复核文字、调值、附标与空白。Windows OCR未运行。",
+  "policies": {
+    "legacy_glyphs": "ɪᴀɣɒɷʂʅʐʑʉε",
+    "legacy_glyph_message": "旧式印刷字形按图暂编码，符号册未裁决；不可凭音系替换。",
+    "combining_message": "已对图观察下横/下点/下双点/齿化/鼻化，附标Unicode映射或微小笔画仍待人工核定。"
+  },
+  "corrections": [
+    {
+      "page": 513,
+      "row": 8,
+      "column": 1,
+      "new": "mɒ̠²¹",
+      "reason": "二读辨认闭口旧式元音，不是单独b；原下横保留。"
+    },
+    {
+      "page": 513,
+      "row": 15,
+      "column": 2,
+      "new": "sɪ̠³³",
+      "reason": "二读补原图ɪ下横。"
+    },
+    {
+      "page": 513,
+      "row": 27,
+      "column": 2,
+      "new": "çi̠³³",
+      "reason": "二读补i下横。"
+    },
+    {
+      "page": 514,
+      "row": 11,
+      "column": 3,
+      "new": "ʂʉ̠²²",
+      "reason": "二读原ʉ下横清楚。"
+    },
+    {
+      "page": 514,
+      "row": 25,
+      "column": 3,
+      "new": "ɣɣ̤³³to²¹",
+      "reason": "二读下方呈两点形，暂记下双点并保留编码疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 514,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原书三位调213目视保留。"
+    },
+    {
+      "page": 514,
+      "row": 21,
+      "column": 4,
+      "code": "FAINT_DIACRITIC",
+      "message": "末音节a上方鼻化短痕较浅，候选保留并待人工。"
+    },
+    {
+      "page": 513,
+      "row": 8,
+      "column": 1,
+      "code": "LEGACY_VOWEL_SHAPE",
+      "message": "旧式闭口元音与b形相似，暂记ɒ，编码待符号册核。"
+    }
+  ],
+  "tone_needs_review": []
+}

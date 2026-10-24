@@ -1,0 +1,130 @@
+{
+  "pdf_page": 503,
+  "printed_page": 480,
+  "words": [
+    "放牧",
+    "赶（牛）",
+    "拴（马拴在树上）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        121.0
+      ],
+      [
+        991.0,
+        132.0
+      ],
+      [
+        972.0,
+        1372.0
+      ],
+      [
+        55.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1132499540505998,
+        0.036661243466726536,
+        -111.30800604833144
+      ],
+      [
+        -0.014170135472762366,
+        1.1529337498293024,
+        -138.1446507239604
+      ],
+      [
+        -4.864435474395376e-06,
+        1.9548468566986393e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.898305284482555,
+        -0.030189146498127144,
+        95.81810093979406
+      ],
+      [
+        0.01153718377092397,
+        0.8649379461725804,
+        120.77073139286549
+      ],
+      [
+        4.144213818376317e-06,
+        -1.705506540831566e-05,
+        0.9981052181228554
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      505,
+      769,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      651,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "8dbe1c350761f829192b4b16ad13131d3af528a5003512de0bda1217d1006287",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA5",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0503/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 503,
+    "printed_page": 480,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

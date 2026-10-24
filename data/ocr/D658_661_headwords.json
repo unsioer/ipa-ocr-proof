@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 681,
+    "printed_page": 658,
+    "words": [
+      "深（水深）",
+      "深（夜深）",
+      "浅（水浅）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 682,
+    "printed_page": 659,
+    "words": [
+      "清（水清）",
+      "浊（水混浊）",
+      "尖（锥子尖）",
+      "秃"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 683,
+    "printed_page": 660,
+    "words": [
+      "圆（球圆）",
+      "圆（圈儿圆）",
+      "扁"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 684,
+    "printed_page": 661,
+    "words": [
+      "方（桌子是方的）",
+      "方（四方）",
+      "长",
+      "短"
+    ],
+    "has_dialect_labels": false
+  }
+]

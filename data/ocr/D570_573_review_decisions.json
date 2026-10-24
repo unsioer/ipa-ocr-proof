@@ -1,0 +1,108 @@
+{
+  "reviewer": "agent:Codex-LB9",
+  "review_date": "2026-10-24T09:45:29.711905+08:00",
+  "scope": "Actual four source pages, enlarged headers and four overlays checked; all 16 seven-row review sheets first read, independent TSV saved, then all 16 review sheets independently viewed again for every tone, mark, source blank and long string.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒʅɿʑʂɣᴇω",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "已实际对图；附标形状、编码及附着仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 593,
+      "row": 3,
+      "column": 1,
+      "new": "ᴀ²¹dzε̠³³ŋɒ²¹",
+      "reason": "二读补记dzε后ε下横线，初读原串保留。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 593,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按音系改写；附标仍单独待核。"
+    },
+    {
+      "page": 594,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按音系改写；附标仍单独待核。"
+    },
+    {
+      "page": 595,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按音系改写；附标仍单独待核。"
+    },
+    {
+      "page": 595,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按音系改写；附标仍单独待核。"
+    },
+    {
+      "page": 595,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按音系改写；附标仍单独待核。"
+    },
+    {
+      "page": 596,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按音系改写；附标仍单独待核。"
+    },
+    {
+      "page": 594,
+      "row": 7,
+      "column": 3,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印51照录，暂待人工复核。"
+    },
+    {
+      "page": 595,
+      "row": 7,
+      "column": 1,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印51照录，暂待人工复核。"
+    },
+    {
+      "page": 596,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_TONE_CHECK",
+      "message": "原印51照录，暂待人工复核。"
+    },
+    {
+      "page": 596,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_LONG_READING_CHECK",
+      "message": "t‘iᴀso串按原印相连保留，音节分界未推补。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      594,
+      7,
+      3
+    ],
+    [
+      595,
+      7,
+      1
+    ],
+    [
+      596,
+      7,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "reviewer": "agent:Codex-LB19",
+  "review_date": "2026-10-24T11:37:56.319066+08:00",
+  "scope": "Actual four source pages, four enlarged headers and overlays plus all sixteen seven-row review sheets inspected. Independent initial TSV saved before a separate all-sheet second multimodal reading; every cell/blank/tone/visible diacritic reviewed; unresolved encodings retained; human verified zero.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɩɤɣεᴇʂʐʑʉ",
+    "legacy_glyph_message": "旧式相近字形候选保留，编码需符号册/人工复核。",
+    "combining_message": "已对图核可见附标；编码形状与附着关系仍需人工复核。"
+  },
+  "corrections": [
+    {
+      "page": 825,
+      "row": 4,
+      "column": 2,
+      "new": "tsɑ²¹dzʂε̠⁵⁵",
+      "reason": "二读ε下有平横，初读漏附标。"
+    },
+    {
+      "page": 826,
+      "row": 14,
+      "column": 3,
+      "new": "lo⁴⁴¹lo⁴⁴tçe⁵³",
+      "reason": "二读首音节原印441三位值，初读漏末1；保留原貌异常。"
+    },
+    {
+      "page": 828,
+      "row": 11,
+      "column": 1,
+      "new": "dz̠ʉ²²",
+      "reason": "二读卷舌声母下折暂记z下横，初读漏。"
+    },
+    {
+      "page": 827,
+      "row": 11,
+      "column": 3,
+      "new": "dz̠ʉ²²",
+      "reason": "二读卷舌声母下折暂记z下横，初读漏。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 825,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_DIACRITIC_SHAPE",
+      "message": "m后元音下钩暂记ǫ，原书字形映射未定。"
+    },
+    {
+      "page": 825,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_DIACRITIC_SHAPE",
+      "message": "m后元音下钩暂记ǫ，原书字形映射未定。"
+    },
+    {
+      "page": 825,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "dz后卷舌下垂/钩形与元音下横分界未定，暂记dzʂε̠，需人工复核。"
+    },
+    {
+      "page": 826,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印441三位调值保留，疑印刷或数字粘连待人工裁决。"
+    },
+    {
+      "page": 827,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位值保留，不按规则简化。"
+    },
+    {
+      "page": 828,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位值保留，不按规则简化。"
+    },
+    {
+      "page": 828,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213三位值保留，不按规则简化。"
+    },
+    {
+      "page": 825,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_ALTERNATIVE",
+      "message": "原书或连接多读，保留完整串。"
+    },
+    {
+      "page": 828,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_ALTERNATIVE",
+      "message": "原书或连接多读，保留完整串。"
+    },
+    {
+      "page": 825,
+      "row": 1,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书两组长串及分号保留，复读未按相邻格改写。"
+    },
+    {
+      "page": 828,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_DIACRITIC_SHAPE",
+      "message": "u下两点暂记U+0324，附标编码待人工确认。"
+    },
+    {
+      "page": 826,
+      "row": 20,
+      "column": 2,
+      "code": "SOURCE_SYLLABIC_MARK_CHECK",
+      "message": "首n无显式元音，保留原貌；成音节附标不可确定，不据音系补入。"
+    },
+    {
+      "page": 826,
+      "row": 22,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "dz后撇号形是否送气或原书附标待核，按可见位置暂记。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      826,
+      14,
+      3
+    ]
+  ]
+}

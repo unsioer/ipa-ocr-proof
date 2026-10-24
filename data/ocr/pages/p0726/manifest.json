@@ -1,0 +1,129 @@
+{
+  "pdf_page": 726,
+  "printed_page": 703,
+  "words": [
+    "蓬松（头发）",
+    "模糊",
+    "齐（人来齐）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        24.0,
+        119.0
+      ],
+      [
+        831.0,
+        123.0
+      ],
+      [
+        842.0,
+        1369.0
+      ],
+      [
+        24.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2445492068380537,
+        -7.480049072824435e-18,
+        -29.869180964113276
+      ],
+      [
+        -0.005671592519360547,
+        1.1442437907811023,
+        -136.0288928824865
+      ],
+      [
+        4.824341417447502e-06,
+        1.095559973085618e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8034098394936705,
+        -0.00022946306477131367,
+        23.965980277527386
+      ],
+      [
+        0.00351685070820805,
+        0.8728018798801228,
+        118.83131887607331
+      ],
+      [
+        -3.914452572526471e-06,
+        -9.56096103213829e-06,
+        0.9985825115636414
+      ]
+    ],
+    "xs": [
+      1,
+      358,
+      699,
+      994
+    ],
+    "ys": [
+      3,
+      91,
+      137,
+      184,
+      230,
+      277,
+      323,
+      369,
+      416,
+      462,
+      508,
+      554,
+      600,
+      647,
+      693,
+      739,
+      785,
+      832,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "863e10b034d1dd49eca59b8a46bb9519877418fd2291483e1e1b35e6499b02ea",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0726/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 726,
+    "printed_page": 703,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 12,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 71,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

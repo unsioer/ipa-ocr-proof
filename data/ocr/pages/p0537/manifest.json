@@ -1,0 +1,130 @@
+{
+  "pdf_page": 537,
+  "printed_page": 514,
+  "words": [
+    "磨（磨刀）",
+    "磨（面）",
+    "磨（墨）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        124.0
+      ],
+      [
+        991.0,
+        128.0
+      ],
+      [
+        988.0,
+        1369.0
+      ],
+      [
+        64.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1110264369624212,
+        0.026728783567660487,
+        -107.75085423685749
+      ],
+      [
+        -0.005165555833820462,
+        1.1583758957342345,
+        -143.15304882266594
+      ],
+      [
+        -5.432469174315343e-06,
+        2.4053916919711058e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9004214289648979,
+        -0.022723765341239315,
+        93.76820185481043
+      ],
+      [
+        0.0046060622602002,
+        0.8606028135158783,
+        123.69422372336692
+      ],
+      [
+        4.780717817810909e-06,
+        -2.0824314731921185e-05,
+        0.9975340622852172
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      506,
+      773,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1071,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "7d2e27653c1cb3033729184100fea46f07f61220912933d803706ad2b8d2903f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC7",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0537/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 537,
+    "printed_page": 514,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

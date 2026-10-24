@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex-LB15",
+  "review_date": "2026-10-24T10:33:44.036587+08:00",
+  "scope": "Actual source + overlay + all 16 seven-row sheets initial reading; independent TSV saved, then all 16 sheets viewed again for tones, marks, blanks, long readings and edges; header enlarged separately.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɿʅʑʂɭɣɒɷω",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+    "combining_message": "已对图查看附标，附着/编码及微弱下标仍待人工或符号册裁定。"
+  },
+  "corrections": [
+    {
+      "page": 729,
+      "row": 18,
+      "column": 1,
+      "new": "tɯ̠⁵⁵",
+      "reason": "二读原格仅一个ɯ基字带下横，初读tu̠ɯ多录了u。"
+    },
+    {
+      "page": 730,
+      "row": 13,
+      "column": 2,
+      "new": "mω⁵⁵",
+      "reason": "二读为两圆底ω形，保留原书字形与ɯ区分，Unicode对应仍待符号册。"
+    },
+    {
+      "page": 730,
+      "row": 13,
+      "column": 3,
+      "new": "mω⁵⁵",
+      "reason": "二读为两圆底ω形，保留原书字形与ɯ区分，Unicode对应仍待符号册。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 731,
+      "row": 8,
+      "column": 1,
+      "code": "SOURCE_MISSING_VOWEL",
+      "message": "原格只见ts卷舌形及送气与33，没有清晰可补元音，忠实照录并待人工。"
+    },
+    {
+      "page": 732,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_SINGLE_DIGIT_TONE",
+      "message": "原印只可辨上标3；不补造33，留疑复核。"
+    },
+    {
+      "page": 731,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "213按可见原印保留。"
+    },
+    {
+      "page": 730,
+      "row": 13,
+      "column": 2,
+      "code": "LEGACY_OMEGA_SHAPE",
+      "message": "ω形按原字形暂记，不能凭音系等同ɯ。"
+    },
+    {
+      "page": 730,
+      "row": 13,
+      "column": 3,
+      "code": "LEGACY_OMEGA_SHAPE",
+      "message": "ω形按原字形暂记，不能凭音系等同ɯ。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      732,
+      5,
+      3
+    ]
+  ]
+}

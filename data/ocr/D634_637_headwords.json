@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 657,
+    "printed_page": 634,
+    "words": [
+      "养（养子女）",
+      "养（父母）",
+      "养（养家畜）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 658,
+    "printed_page": 635,
+    "words": [
+      "长（猪长得快）",
+      "长（树长高了）",
+      "病（生病）",
+      "发病"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 659,
+    "printed_page": 636,
+    "words": [
+      "发抖",
+      "肿",
+      "浮肿"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 660,
+    "printed_page": 637,
+    "words": [
+      "伤风（感冒）",
+      "发热（发烧）",
+      "发冷",
+      "晕（头）"
+    ],
+    "has_dialect_labels": false
+  }
+]

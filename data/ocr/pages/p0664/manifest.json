@@ -1,0 +1,131 @@
+{
+  "pdf_page": 664,
+  "printed_page": 641,
+  "words": [
+    "得麻风病",
+    "发炎",
+    "打喷嚏",
+    "打哈欠"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        112.0
+      ],
+      [
+        876.0,
+        125.0
+      ],
+      [
+        859.0,
+        1370.0
+      ],
+      [
+        18.0,
+        1352.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2126523706443146,
+        0.02933836380591084,
+        -61.49321053718912
+      ],
+      [
+        -0.018016064879660884,
+        1.1474847477199397,
+        -127.65352063040952
+      ],
+      [
+        4.402288017003498e-06,
+        1.2852962757776542e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.824143645710399,
+        -0.021608088100942852,
+        47.92089019837875
+      ],
+      [
+        0.01251793970614135,
+        0.8698987823653408,
+        111.81541046288373
+      ],
+      [
+        -3.7890103086475933e-06,
+        -1.108565162545975e-05,
+        0.9983518791328906
+      ]
+    ],
+    "xs": [
+      1,
+      255,
+      528,
+      763,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      229,
+      275,
+      321,
+      367,
+      414,
+      460,
+      506,
+      552,
+      598,
+      645,
+      691,
+      737,
+      784,
+      830,
+      877,
+      923,
+      970,
+      1017,
+      1064,
+      1111,
+      1159,
+      1206,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "dd4a34a410a9e8049698c97b73511e83c0b80fe7bc7fdb1d8425d81d4ceac16e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0664/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 664,
+    "printed_page": 641,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 73,
+    "human_verified": 0
+  }
+}

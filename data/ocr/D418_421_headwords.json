@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 441,
+    "printed_page": 418,
+    "words": [
+      "拉（向前拉）",
+      "拉（手拉手）",
+      "拉（拉风箱）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 442,
+    "printed_page": 419,
+    "words": [
+      "撑（撑船）",
+      "划（划船）",
+      "撑（撑伞）",
+      "撬（石头）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 443,
+    "printed_page": 420,
+    "words": [
+      "钩（钩住了）",
+      "推（推车）",
+      "推（将人推开）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 444,
+    "printed_page": 421,
+    "words": [
+      "揉（揉衣服）",
+      "拖（东西）",
+      "掀（掀开窗帘）",
+      "提（提竹篮）"
+    ],
+    "has_dialect_labels": false
+  }
+]

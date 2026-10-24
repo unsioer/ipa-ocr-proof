@@ -1,0 +1,131 @@
+{
+  "pdf_page": 650,
+  "printed_page": 627,
+  "words": [
+    "胀（肚子胀）",
+    "伸长（自动）",
+    "伸（腿伸开，使动）",
+    "缩（布缩短了）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        124.0
+      ],
+      [
+        875.0,
+        125.0
+      ],
+      [
+        881.0,
+        1372.0
+      ],
+      [
+        31.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.205085722695792,
+        0.009702783596584483,
+        -50.61165979650395
+      ],
+      [
+        -0.0013793795298281516,
+        1.1504025278768042,
+        -142.59335889600078
+      ],
+      [
+        4.7091503914174635e-06,
+        1.5493969377291873e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8296479670520334,
+        -0.007548494480200714,
+        40.9134954767589
+      ],
+      [
+        0.0005095350514437891,
+        0.8675901115381313,
+        123.73837656385619
+      ],
+      [
+        -3.914831769265513e-06,
+        -1.3406867624476995e-05,
+        0.9978901335794853
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      525,
+      760,
+      995
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      230,
+      276,
+      322,
+      368,
+      415,
+      461,
+      507,
+      553,
+      600,
+      646,
+      692,
+      738,
+      784,
+      831,
+      877,
+      924,
+      970,
+      1017,
+      1064,
+      1111,
+      1158,
+      1206,
+      1253,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5ed3ddbb930e124a34ad7a1ccf96ab20672424360173e12711631bab35542173",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA10",
+    "date": "2026-10-24T10:04:07.468072+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0650/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 650,
+    "printed_page": 627,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 85,
+    "human_verified": 0
+  }
+}

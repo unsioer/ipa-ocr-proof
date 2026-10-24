@@ -1,0 +1,131 @@
+{
+  "pdf_page": 598,
+  "printed_page": 575,
+  "words": [
+    "逃",
+    "追",
+    "捉（鼠）",
+    "赶（街）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        43.0,
+        125.0
+      ],
+      [
+        902.0,
+        123.0
+      ],
+      [
+        919.0,
+        1369.0
+      ],
+      [
+        41.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1714143231645777,
+        0.0018893779405880205,
+        -50.60698813865034
+      ],
+      [
+        0.002691320733255354,
+        1.155922254933186,
+        -144.60600865817824
+      ],
+      [
+        5.606824794459339e-06,
+        1.7813148382962615e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8534683362451168,
+        -0.002056024157102675,
+        42.89414852200685
+      ],
+      [
+        -0.002580006344542744,
+        0.8631927519738838,
+        124.69229221513622
+      ],
+      [
+        -4.739289393100756e-06,
+        -1.5364652806786584e-05,
+        0.9975383377210897
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      517,
+      753,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      136,
+      183,
+      230,
+      276,
+      322,
+      369,
+      415,
+      461,
+      508,
+      554,
+      600,
+      647,
+      693,
+      739,
+      786,
+      832,
+      879,
+      925,
+      972,
+      1019,
+      1066,
+      1112,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "aecaadcac22cd2c98ee51ee0435ec5a072cc30d57ec1d0be796f6b7941c286b1",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA8",
+    "date": "2026-10-24T09:44:41.534703+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0598/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 598,
+    "printed_page": 575,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

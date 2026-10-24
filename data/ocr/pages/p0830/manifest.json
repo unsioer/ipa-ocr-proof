@@ -1,0 +1,137 @@
+{
+  "pdf_page": 830,
+  "printed_page": 807,
+  "has_dialect_labels": false,
+  "words": [
+    "比（你比他高）",
+    "连（连饭都不吃）",
+    "过（你高过他）",
+    "地（快快地）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        40.0,
+        127.0
+      ],
+      [
+        808.0,
+        133.0
+      ],
+      [
+        808.0,
+        1371.0
+      ],
+      [
+        63.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2938168287083676,
+        -0.023978877566714303,
+        -48.707355697362
+      ],
+      [
+        -0.008517620125781894,
+        1.0902553761000842,
+        -138.12172795967942
+      ],
+      [
+        -2.8535442633238207e-06,
+        -2.4002880447161458e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.773113193102393,
+        0.017887137502529717,
+        40.12690163086336
+      ],
+      [
+        0.006338708883417606,
+        0.9201605917270735,
+        127.40291267799113
+      ],
+      [
+        2.358259988595328e-06,
+        2.2137546414021917e-05,
+        1.0031725407715837
+      ]
+    ],
+    "xs": [
+      1,
+      289,
+      543,
+      783,
+      999
+    ],
+    "ys": [
+      4,
+      92,
+      137,
+      183,
+      229,
+      275,
+      321,
+      367,
+      413,
+      459,
+      505,
+      551,
+      597,
+      643,
+      689,
+      735,
+      781,
+      828,
+      875,
+      921,
+      968,
+      1015,
+      1062,
+      1109,
+      1157,
+      1205,
+      1253,
+      1301,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ],
+    "right_boundary_status": "visible_scan_edge; printed_boundary_unavailable"
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3605698c8f2869f98aefff058455cc2c2386a801508abf61fee8cf9b3bf25195",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA16",
+    "date": "2026-10-24T11:22:14.779685+08:00",
+    "result": "28行及4列已核；右列外框在扫描域外或不可见，只保存可见扫描域，28格layout needs_review，不推断域外内容。",
+    "evidence": "derived/ocr/p0830/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 830,
+    "printed_page": 807,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 18,
+    "agent_visual_checked": 112,
+    "layout_verified": 84,
+    "tone_verified": 94,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 75,
+    "human_verified": 0,
+    "layout_needs_review": 28
+  },
+  "quality_flags": [
+    "source_outer_border_clipped_or_uncertain"
+  ],
+  "layout_geometry_status": "visible_scan_edge; printed_boundary_unavailable"
+}

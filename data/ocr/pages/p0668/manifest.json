@@ -1,0 +1,131 @@
+{
+  "pdf_page": 668,
+  "printed_page": 645,
+  "words": [
+    "喷（用嘴喷水）",
+    "死了",
+    "死（打死掉）",
+    "夭折"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        34.0,
+        130.0
+      ],
+      [
+        862.0,
+        126.0
+      ],
+      [
+        868.0,
+        1371.0
+      ],
+      [
+        30.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2151496822629015,
+        0.003926170217327619,
+        -41.82549132519124
+      ],
+      [
+        0.005533262046015675,
+        1.145385243525291,
+        -149.08821256785234
+      ],
+      [
+        6.8511862670921275e-06,
+        9.759087604604873e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8227666348288913,
+        -0.0031095505653316096,
+        33.94902141201794
+      ],
+      [
+        -0.004702471010599709,
+        0.8719788291161875,
+        129.80508186948035
+      ],
+      [
+        -5.5910356430107465e-06,
+        -8.48841367257563e-06,
+        0.9985006297652337
+      ]
+    ],
+    "xs": [
+      1,
+      255,
+      529,
+      763,
+      995
+    ],
+    "ys": [
+      1,
+      88,
+      134,
+      180,
+      227,
+      273,
+      319,
+      365,
+      411,
+      457,
+      503,
+      550,
+      596,
+      642,
+      688,
+      735,
+      781,
+      828,
+      874,
+      921,
+      968,
+      1015,
+      1062,
+      1110,
+      1157,
+      1205,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3b9b4faeb8a165d0f3ca574fb48046a847b2d9cacfdca789879242176ba14299",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC12",
+    "date": "2026-10-24T10:08:05.481732+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0668/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 668,
+    "printed_page": 645,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 76,
+    "human_verified": 0
+  }
+}

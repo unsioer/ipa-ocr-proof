@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 433,
+    "printed_page": 410,
+    "words": [
+      "摘（摘果子）",
+      "摘（摘花）",
+      "搓（搓绳子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 434,
+    "printed_page": 411,
+    "words": [
+      "搓（搓手）",
+      "捻（捻麻）",
+      "捻（捻毛线）",
+      "撕（撕纸）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 435,
+    "printed_page": 412,
+    "words": [
+      "划破（手）",
+      "扎破（手）",
+      "拧（拧毛巾）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 436,
+    "printed_page": 413,
+    "words": [
+      "拾（拾得东西）",
+      "掰（开）",
+      "捉（捉鸡）",
+      "扔（丢掉）"
+    ],
+    "has_dialect_labels": false
+  }
+]

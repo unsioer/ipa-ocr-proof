@@ -1,0 +1,131 @@
+{
+  "pdf_page": 534,
+  "printed_page": 511,
+  "words": [
+    "连（衣服）",
+    "纳（鞋底）",
+    "绱（绱鞋底）",
+    "绣（花）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        121.0
+      ],
+      [
+        929.0,
+        125.0
+      ],
+      [
+        939.0,
+        1371.0
+      ],
+      [
+        44.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1474820297312645,
+        0.008321787483949543,
+        -61.823483861314905
+      ],
+      [
+        -0.005271164673758463,
+        1.1543850635530923,
+        -139.401220962215
+      ],
+      [
+        4.353674753819932e-06,
+        1.7513721017585036e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.871240189795159,
+        -0.007082841806394282,
+        52.87574701743637
+      ],
+      [
+        0.0035127897286780264,
+        0.8644053069662408,
+        120.71632809641139
+      ],
+      [
+        -3.8546184381259755e-06,
+        -1.51081170027689e-05,
+        0.9976556041025731
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      510,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      183,
+      230,
+      276,
+      323,
+      370,
+      416,
+      462,
+      509,
+      555,
+      601,
+      647,
+      694,
+      740,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1019,
+      1066,
+      1113,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b7a6b00e60f532ea11ed7f8fd899d9ad8a31eb7919636f8d446ad7838424dff5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:24:35.351856+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0534/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 534,
+    "printed_page": 511,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

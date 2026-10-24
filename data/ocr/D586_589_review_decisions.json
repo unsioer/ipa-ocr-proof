@@ -1,0 +1,56 @@
+{
+  "reviewer": "agent:Codex-LB10",
+  "review_date": "2026-10-24T09:50:08.686635+08:00",
+  "scope": "Actual four source pages, heading enlargements, overlays and all 16 seven-row sheets initial read; independent TSV saved before actual all 16 sheet second reading, checking every tone, mark, blank and long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 610,
+      "row": 27,
+      "column": 1,
+      "new": "dɤ²¹n̪i⁵⁵",
+      "reason": "二读首音节卷曲元音暂编码ɤ，首读误作ɣ；保留旧式字形疑点。"
+    },
+    {
+      "page": 610,
+      "row": 27,
+      "column": 2,
+      "new": "dɤ²¹tsɛr²¹",
+      "reason": "二读首音节卷曲元音暂编码ɤ，初读保留。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 609,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按常见调类改写。"
+    },
+    {
+      "page": 609,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未按常见调类改写。"
+    },
+    {
+      "page": 609,
+      "row": 19,
+      "column": 2,
+      "code": "SOURCE_TONE_12",
+      "message": "原印末调12照录，疑点留人工。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      609,
+      19,
+      2
+    ]
+  ]
+}

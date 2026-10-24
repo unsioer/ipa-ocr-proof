@@ -1,0 +1,131 @@
+{
+  "pdf_page": 480,
+  "printed_page": 457,
+  "words": [
+    "糊（用泥糊墙）",
+    "抵（石灰）",
+    "春（春墙）",
+    "盖（瓦）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        124.0
+      ],
+      [
+        928.0,
+        128.0
+      ],
+      [
+        941.0,
+        1374.0
+      ],
+      [
+        41.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1419392769483525,
+        0.00734956895863783,
+        -56.86637112134036
+      ],
+      [
+        -0.005256941932864228,
+        1.1552129897468615,
+        -142.98882057390048
+      ],
+      [
+        2.5150189076404905e-06,
+        1.9256906161569202e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8755662637603825,
+        -0.006385194417099395,
+        48.87726467748719
+      ],
+      [
+        0.0037029829307715454,
+        0.8635558276008939,
+        123.68940448996761
+      ],
+      [
+        -2.2733737030652623e-06,
+        -1.661335465269868e-05,
+        0.9974951974997387
+      ]
+    ],
+    "xs": [
+      1,
+      247,
+      508,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      602,
+      648,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0e91ba0fd1bba1d587cbd49b7daba65b890718599fea742d984a9e5b4ff90e0f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:00:53.375734+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0480/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 480,
+    "printed_page": 457,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 93,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 733,
+  "printed_page": 710,
+  "words": [
+    "味美可口",
+    "香（花香）",
+    "臭"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        77.0,
+        128.0
+      ],
+      [
+        976.0,
+        126.0
+      ],
+      [
+        982.0,
+        1367.0
+      ],
+      [
+        56.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1109988742678656,
+        0.01873974004789169,
+        -87.94560004475576
+      ],
+      [
+        0.002582398229716408,
+        1.1607880042575518,
+        -148.77970920865477
+      ],
+      [
+        -3.373821675600022e-06,
+        2.415165635592436e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9003615896277799,
+        -0.016132979117582186,
+        76.78258031528209
+      ],
+      [
+        -0.0016087085193366034,
+        0.8588540371885389,
+        127.63857506955983
+      ],
+      [
+        3.076512422299762e-06,
+        -2.0797177360714773e-05,
+        0.9971763677309364
+      ]
+    ],
+    "xs": [
+      2,
+      251,
+      499,
+      755,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      560,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "cc6cb6520de309ef104757792fbe6bf4f63d0c9332be57e040c9137979e92a28",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC16",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0733/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 733,
+    "printed_page": 710,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 5,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pages": [
+    {
+      "pdf_page": 725,
+      "printed_page": 702,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 11,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 73,
+      "diacritic_needs_review": 27,
+      "unresolved_cells": 53,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 726,
+      "printed_page": 703,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 12,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 71,
+      "diacritic_needs_review": 20,
+      "unresolved_cells": 48,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 727,
+      "printed_page": 704,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 8,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 75,
+      "diacritic_needs_review": 26,
+      "unresolved_cells": 59,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 728,
+      "printed_page": 705,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 12,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 99,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    }
+  ],
+  "cells": 364,
+  "words": 13,
+  "revisions": 1,
+  "source_blank": 43,
+  "unresolved_cells": 227,
+  "warning_count": 567,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 106,
+    "UNRESOLVED_SYLLABLE": 136,
+    "DIACRITIC_REFERENCE_MISMATCH": 64,
+    "RHYME_NOT_IN_DIALECT": 81,
+    "NO_LOCAL_ANALYSIS": 81,
+    "LEGACY_GLYPH_CHECK": 94,
+    "SOURCE_TONE_51": 1,
+    "SOURCE_TONE_ABSENT": 1,
+    "MISSING_TONE": 1,
+    "LEGACY_GLYPH_LOCAL": 1,
+    "SOURCE_THREE_DIGIT_TONE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "d119586eff8caadc4c06cfc027b72c078f60699df39dadfcf463d385453ec612",
+  "decisions_sha256": "e95399c9f99f87d48eb5bc3d762a83bef18d1aa6ac28978b9fd73a54ce970577"
+}

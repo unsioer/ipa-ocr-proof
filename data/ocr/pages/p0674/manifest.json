@@ -1,0 +1,131 @@
+{
+  "pdf_page": 674,
+  "printed_page": 651,
+  "words": [
+    "孵（孵小鸡）",
+    "发芽（种子发芽）",
+    "发芽（树发芽）",
+    "开（开花）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        34.0,
+        124.0
+      ],
+      [
+        866.0,
+        118.0
+      ],
+      [
+        878.0,
+        1364.0
+      ],
+      [
+        34.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2105120431130785,
+        8.480293491038291e-19,
+        -41.15740946584466
+      ],
+      [
+        0.008280251102023762,
+        1.1481948194806484,
+        -142.65768615306922
+      ],
+      [
+        7.836064665724484e-06,
+        1.1594424098371495e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8258793217053059,
+        -0.0003427465163994271,
+        33.94215798783276
+      ],
+      [
+        -0.0067502070973037695,
+        0.8696823225039285,
+        123.7890467791548
+      ],
+      [
+        -6.3933790071294735e-06,
+        -1.0080779894100782e-05,
+        0.9982987643480224
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      530,
+      765,
+      996
+    ],
+    "ys": [
+      1,
+      88,
+      135,
+      181,
+      228,
+      274,
+      320,
+      367,
+      413,
+      459,
+      505,
+      552,
+      598,
+      644,
+      690,
+      737,
+      783,
+      830,
+      876,
+      923,
+      970,
+      1016,
+      1063,
+      1111,
+      1158,
+      1206,
+      1253,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "44a1074e0b8f7f37aae418f663604d913385415ff74808bf2ad07f9dbb3a690e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA11",
+    "date": "2026-10-24T10:17:01.736005+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0674/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 674,
+    "printed_page": 651,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

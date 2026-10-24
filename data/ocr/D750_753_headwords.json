@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 773,
+    "printed_page": 750,
+    "words": [
+      "把（一把筷子）",
+      "把（一把米）",
+      "把（一把椅子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 774,
+    "printed_page": 751,
+    "words": [
+      "筒（一筒米）",
+      "筒（一筒竹子）",
+      "袋（一袋米）",
+      "筐（一筐菜）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 775,
+    "printed_page": 752,
+    "words": [
+      "桌（一桌菜）",
+      "顿（一顿饭）",
+      "顿（打一顿）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 776,
+    "printed_page": 753,
+    "words": [
+      "碗（一碗饭）",
+      "捧（一捧豆）",
+      "掬（一掬盐）",
+      "盒（一盒糖）"
+    ],
+    "has_dialect_labels": false
+  }
+]

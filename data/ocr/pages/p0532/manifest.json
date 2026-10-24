@@ -1,0 +1,131 @@
+{
+  "pdf_page": 532,
+  "printed_page": 509,
+  "words": [
+    "剔（煮熟了剔骨头）",
+    "刮（刮猪毛）",
+    "刮（刮胡子）",
+    "剪（羊毛）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        60.0,
+        119.0
+      ],
+      [
+        933.0,
+        130.0
+      ],
+      [
+        936.0,
+        1376.0
+      ],
+      [
+        44.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1511283688492169,
+        0.014841300484760265,
+        -70.8338168886395
+      ],
+      [
+        -0.01454503720206318,
+        1.1543470434000889,
+        -136.4945959324868
+      ],
+      [
+        4.087607831729625e-06,
+        1.7620666372541983e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.868347674347487,
+        -0.012077978134748672,
+        59.85980141522193
+      ],
+      [
+        0.010499800038720105,
+        0.8643433665210308,
+        118.72193947352349
+      ],
+      [
+        -3.734478227787684e-06,
+        -1.5180936054771804e-05,
+        0.9976633569203653
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      510,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      183,
+      230,
+      277,
+      323,
+      369,
+      416,
+      462,
+      509,
+      555,
+      601,
+      647,
+      694,
+      740,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1019,
+      1066,
+      1113,
+      1160,
+      1207,
+      1254,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6262d53d05f716c7f7ad31f78e6926042b166f8aa50a645bcb7b49e10191b5a8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA5",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0532/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 532,
+    "printed_page": 509,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 45,
+    "unresolved_cells": 74,
+    "human_verified": 0
+  }
+}

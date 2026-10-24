@@ -1,0 +1,50 @@
+{
+  "reviewer": "agent:Codex-LA2",
+  "review_date": "2026-10-24T08:46:10.439018+08:00",
+  "scope": "Actual four original images and overlays, all sixteen seven-row sheets initial reading saved separately; all sixteen sheets actually viewed again for independent second read of every cell, tones, marks, blanks and long strings.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬʐɴɷωɪʊᴀ",
+    "legacy_glyph_message": "扫描旧式字形暂编码；Unicode对应仍需符号册或人工裁决，不按音系补字。",
+    "combining_message": "细下横、下点、成音节附标与附着已目视，精确编码仍待符号册或人工核验。"
+  },
+  "corrections": [
+    {
+      "page": 435,
+      "row": 14,
+      "column": 1,
+      "new": "ŋdei⁴⁴ʑu⁴⁴",
+      "reason": "二读确认第二声母为下伸z形，非元音ɥ。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 436,
+      "row": 5,
+      "column": 2,
+      "code": "SOURCE_MARK_ENCODING",
+      "message": "首辅音原图为横穿l形，暂记ɬ，精确Unicode仍待核。"
+    },
+    {
+      "page": 435,
+      "row": 20,
+      "column": 3,
+      "code": "SOURCE_MARK_ENCODING",
+      "message": "首辅音n下附小钩/齿化形暂记n̪，编码待核。"
+    },
+    {
+      "page": 436,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_MARK_ENCODING",
+      "message": "p下短横与元音鼻化波纹均可见，附着及编码待核。"
+    },
+    {
+      "page": 436,
+      "row": 19,
+      "column": 2,
+      "code": "SOURCE_MARK_ENCODING",
+      "message": "元音上波纹为鼻化候选，旧式小型大写A对应待核。"
+    }
+  ],
+  "tone_needs_review": []
+}

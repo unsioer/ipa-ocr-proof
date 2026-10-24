@@ -1,0 +1,64 @@
+{
+  "reviewer": "agent:Codex-LC11",
+  "review_date": "2026-10-24T10:00:13.254624+08:00",
+  "scope": "Actual four original embedded images, enlarged headings, four overlays and all sixteen seven-row sheets initial reading; independent TSV saved before actual second inspection of all sixteen sheets, checking every tone/diacritic/blank/long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩᴇ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等对图，细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 641,
+      "row": 21,
+      "column": 2,
+      "new": "mɤ³³le³³lʌ²¹",
+      "reason": "二读首音节为ɤ形，初读v误读；保留初读原串与旧式元音疑点。"
+    },
+    {
+      "page": 644,
+      "row": 12,
+      "column": 1,
+      "new": "biᴀ¹³ts‘ɛ̠²¹",
+      "reason": "二读末元音下横可见，补初读漏失附标，编码仍待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 643,
+      "row": 3,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "图中调值555照录，不自动改55。"
+    },
+    {
+      "page": 643,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 643,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 644,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 644,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    }
+  ],
+  "tone_needs_review": []
+}

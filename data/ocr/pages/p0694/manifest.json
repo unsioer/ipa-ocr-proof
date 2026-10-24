@@ -1,0 +1,131 @@
+{
+  "pdf_page": 694,
+  "printed_page": 671,
+  "has_dialect_labels": false,
+  "words": [
+    "光滑（石板光滑）",
+    "正（帽子戴正）",
+    "反（衣服穿反）",
+    "倒（字倒了）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        120.0
+      ],
+      [
+        863.0,
+        128.0
+      ],
+      [
+        855.0,
+        1375.0
+      ],
+      [
+        23.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2246583277761323,
+        0.017791646408369964,
+        -52.34598900782583
+      ],
+      [
+        -0.011138748812850654,
+        1.1445064405204095,
+        -136.8840841611223
+      ],
+      [
+        7.57836008539196e-06,
+        9.993540214497402e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8161822979756664,
+        -0.013045225198215691,
+        40.9381858942829
+      ],
+      [
+        0.007195009593936103,
+        0.8725809980398177,
+        119.81908066619387
+      ],
+      [
+        -6.257226967102971e-06,
+        -8.62131188037009e-06,
+        0.9984923388849486
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      532,
+      767,
+      995
+    ],
+    "ys": [
+      2,
+      89,
+      135,
+      182,
+      228,
+      274,
+      320,
+      366,
+      412,
+      458,
+      504,
+      550,
+      596,
+      642,
+      689,
+      735,
+      781,
+      828,
+      874,
+      921,
+      968,
+      1015,
+      1062,
+      1109,
+      1157,
+      1205,
+      1252,
+      1301,
+      1348,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b072186bddba40bedea40b25156c8259986247019a58263dfe69e578bced1711",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC14",
+    "date": "2026-10-24T10:21:17.717924+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0694/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 694,
+    "printed_page": 671,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

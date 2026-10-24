@@ -1,0 +1,130 @@
+{
+  "pdf_page": 477,
+  "printed_page": 454,
+  "words": [
+    "建筑",
+    "竖（柱子）",
+    "拆（房子）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        126.0
+      ],
+      [
+        988.0,
+        129.0
+      ],
+      [
+        981.0,
+        1370.0
+      ],
+      [
+        61.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.111211177578952,
+        0.025883633855252698,
+        -103.27034384786751
+      ],
+      [
+        -0.0038538127730244707,
+        1.1535746233919917,
+        -145.00355939781875
+      ],
+      [
+        -3.6296431857507645e-06,
+        1.961488424485563e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9001369571269214,
+        -0.021724105473221775,
+        89.80738045431954
+      ],
+      [
+        0.0034094147144066145,
+        0.8646563003477324,
+        125.73033263604736
+      ],
+      [
+        3.200300697712365e-06,
+        -1.7038983994303304e-05,
+        0.9978597828257728
+      ]
+    ],
+    "xs": [
+      3,
+      257,
+      503,
+      765,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      186,
+      232,
+      279,
+      326,
+      372,
+      419,
+      466,
+      512,
+      558,
+      605,
+      651,
+      697,
+      743,
+      790,
+      837,
+      883,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "4ff404912f98f8d03c4d5500535ce8c6cdc92a01aee9e7d2e9621698b0dee687",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB4",
+    "date": "2026-10-24T09:00:53.375734+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0477/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 477,
+    "printed_page": 454,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

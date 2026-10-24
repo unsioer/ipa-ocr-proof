@@ -1,0 +1,98 @@
+{
+  "reviewer": "agent:Codex-LB8",
+  "review_date": "2026-10-24T09:33:06.463693+08:00",
+  "scope": "实际查看4原页、4覆盖图、4放大页头和全部16张七行review初读；独立TSV落盘后再次实际查看全部16张review，逐格查边界、调值、附标、空白及多读；非人工审定。",
+  "policies": {
+    "legacy_glyphs": "ɦɣᴀɒɪɿʅʂʐʑɭωɷᴇɬʉɖɳʈʌ",
+    "legacy_glyph_message": "旧式字形暂拟Unicode，仍待符号册/人工；不凭音系补字。",
+    "combining_message": "可见下横、下点、鼻化等附标已对图，编码对应仍待符号册/人工；原串保留。"
+  },
+  "corrections": [
+    {
+      "page": 563,
+      "row": 26,
+      "column": 1,
+      "new": "tʂo̠³³k‘ε³³",
+      "reason": "二读确认o下可见短横，补初读漏下附标；下横字形编码仍待人工。"
+    },
+    {
+      "page": 564,
+      "row": 3,
+      "column": 4,
+      "new": "nd‘ɣ̄⁵⁵",
+      "reason": "二读确认末元音上有独立短横，保留上横而不按邻行补调。"
+    },
+    {
+      "page": 563,
+      "row": 7,
+      "column": 3,
+      "new": "ʑə̠³³",
+      "reason": "二读确认元音下短横，初稿遗漏。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 561,
+      "row": 20,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "原印调值12照录，勿按常见21倒转。"
+    },
+    {
+      "page": 563,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "原印三位213照录。"
+    },
+    {
+      "page": 564,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "鼻音后圆形尾字母下钩/附标轮廓仍有疑，暂拟ɡ，待符号册。"
+    },
+    {
+      "page": 564,
+      "row": 3,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "元音上短横可见，编码暂拟上横，待核其性质。"
+    },
+    {
+      "page": 563,
+      "row": 22,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "原印z形下带卷尾，暂拟ʑ，待符号册。"
+    },
+    {
+      "page": 562,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "鼻音下短竖与下点对应未定，暂拟成音节附标保留。"
+    },
+    {
+      "page": 562,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "鼻音下短竖与下点对应未定，暂拟成音节附标保留。"
+    },
+    {
+      "page": 564,
+      "row": 24,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首辅音横穿竖划字形暂拟ɬ，待符号册。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      561,
+      20,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 677,
+  "printed_page": 654,
+  "words": [
+    "霉",
+    "发酵",
+    "褪色"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        88.0,
+        120.0
+      ],
+      [
+        999.0,
+        128.0
+      ],
+      [
+        985.0,
+        1370.0
+      ],
+      [
+        45.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0937211669877003,
+        0.03768430302922365,
+        -100.76957905842447
+      ],
+      [
+        -0.010179479223039863,
+        1.1591881965236637,
+        -138.20678941121213
+      ],
+      [
+        -5.567179307588983e-06,
+        2.5318350117163886e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9144620776056442,
+        -0.0316456100611019,
+        87.77632045970903
+      ],
+      [
+        0.008611390513455403,
+        0.8597784287887464,
+        119.69498244505775
+      ],
+      [
+        4.8729481560056854e-06,
+        -2.1944348068766736e-05,
+        0.9974581870421478
+      ]
+    ],
+    "xs": [
+      3,
+      252,
+      500,
+      760,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      141,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      470,
+      516,
+      563,
+      609,
+      656,
+      702,
+      748,
+      795,
+      841,
+      887,
+      933,
+      979,
+      1026,
+      1072,
+      1118,
+      1165,
+      1211,
+      1258,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "dddcebcc17254e8e0395f3cf207b42a07cda9bdb74cd81ca3744cfee28f51a4e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB13",
+    "date": "2026-10-24T10:12:58.048347+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0677/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 677,
+    "printed_page": 654,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 16,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 68,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 52,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 429,
+    "printed_page": 406,
+    "words": [
+      "硌（石头硌脚）",
+      "通（路不通）",
+      "躲（躲起来）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 430,
+    "printed_page": 407,
+    "words": [
+      "避（避雨）",
+      "替（我替你做）",
+      "托（托人办事）",
+      "探（探亲戚）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 431,
+    "printed_page": 408,
+    "words": [
+      "访（访朋友）",
+      "交（交朋友）",
+      "秃（头秃了）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 432,
+    "printed_page": 409,
+    "words": [
+      "脱（锄头脱落）",
+      "脱（脱衣服）",
+      "握（握刀把）",
+      "握（握手）"
+    ],
+    "has_dialect_labels": false
+  }
+]

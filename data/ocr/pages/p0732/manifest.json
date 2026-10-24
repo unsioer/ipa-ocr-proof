@@ -1,0 +1,131 @@
+{
+  "pdf_page": 732,
+  "printed_page": 709,
+  "words": [
+    "涩（味涩）",
+    "咸（味）",
+    "淡（酒）",
+    "浓茶"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        26.0,
+        126.0
+      ],
+      [
+        825.0,
+        131.0
+      ],
+      [
+        838.0,
+        1375.0
+      ],
+      [
+        26.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2553671592652778,
+        6.622747304570805e-18,
+        -32.63954614089724
+      ],
+      [
+        -0.007181418978829381,
+        1.1475907528169027,
+        -144.4097179614802
+      ],
+      [
+        2.819370543785467e-06,
+        1.3102457686944516e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7965197169725764,
+        -0.0002963404269495278,
+        25.955247616784444
+      ],
+      [
+        0.0046941483894437355,
+        0.8699546676388938,
+        125.78312306595535
+      ],
+      [
+        -2.307189108225744e-06,
+        -1.139770872882781e-05,
+        0.998278754491709
+      ]
+    ],
+    "xs": [
+      1,
+      262,
+      542,
+      775,
+      995
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      880,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5dda6c3e125625a3edd41aaaf5cdafe3b1e5ee0fee84edf2ca868a8f38dac6fa",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB15",
+    "date": "2026-10-24T10:33:44.036587+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0732/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 732,
+    "printed_page": 709,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

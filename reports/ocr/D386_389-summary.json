@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 409,
+      "printed_page": 386,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 83,
+      "diacritic_needs_review": 41,
+      "unresolved_cells": 53,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 410,
+      "printed_page": 387,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 1,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 109,
+      "diacritic_needs_review": 35,
+      "unresolved_cells": 85,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 411,
+      "printed_page": 388,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 83,
+      "diacritic_needs_review": 25,
+      "unresolved_cells": 55,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 412,
+      "printed_page": 389,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 6,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 105,
+      "diacritic_needs_review": 17,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 9,
+  "unresolved_cells": 260,
+  "warning_count": 479,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 162,
+    "DIACRITIC_ENCODING_CHECK": 118,
+    "UNRESOLVED_SYLLABLE": 99,
+    "RHYME_NOT_IN_DIALECT": 32,
+    "NO_LOCAL_ANALYSIS": 33,
+    "DIACRITIC_REFERENCE_MISMATCH": 24,
+    "SOURCE_TONE_OR_MARK_CHECK": 7,
+    "REFERENCE_EXTENSION": 2,
+    "ASCII_TONE_DIGITS": 1,
+    "ONSET_NOT_IN_DIALECT": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "12ae67e9939f0f4d2cd341bc6ed20b0b0e1e9a9d670cd891caa093f6774fb451",
+  "decisions_sha256": "ea6f01a9341d91992cf70bcaf8b66f263deb890a778e5feebdcdb6a18f57ad10"
+}

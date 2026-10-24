@@ -1,0 +1,131 @@
+{
+  "pdf_page": 728,
+  "printed_page": 705,
+  "words": [
+    "松（绑得松）",
+    "松（工作轻松）",
+    "松（土松）",
+    "紧（绑紧）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        38.0,
+        117.0
+      ],
+      [
+        839.0,
+        144.0
+      ],
+      [
+        817.0,
+        1387.0
+      ],
+      [
+        0.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2487049643425505,
+        0.03820514383656757,
+        -51.92079047389533
+      ],
+      [
+        -0.03876058901954834,
+        1.1498974742466004,
+        -133.0651021041094
+      ],
+      [
+        -8.895524048499793e-08,
+        1.6118716878617917e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7999908349483476,
+        -0.02711122162194332,
+        37.928599049098715
+      ],
+      [
+        0.026923998351544968,
+        0.8671112344896801,
+        116.7801602301197
+      ],
+      [
+        -3.6281692956030435e-07,
+        -1.3979132176247247e-05,
+        0.9981210276078608
+      ]
+    ],
+    "xs": [
+      2,
+      259,
+      540,
+      774,
+      993
+    ],
+    "ys": [
+      1,
+      89,
+      136,
+      182,
+      229,
+      275,
+      322,
+      368,
+      415,
+      461,
+      507,
+      553,
+      599,
+      646,
+      692,
+      738,
+      785,
+      831,
+      878,
+      924,
+      970,
+      1017,
+      1064,
+      1111,
+      1158,
+      1205,
+      1253,
+      1300,
+      1348,
+      1395
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "60f2de45464a939745780090bea99aee058dabfe40a9016a5073024e34bfc07d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0728/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 728,
+    "printed_page": 705,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 12,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 616,
+  "printed_page": 593,
+  "words": [
+    "像（他像你）",
+    "当（兵）",
+    "是",
+    "不是（我不是）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        121.0
+      ],
+      [
+        903.0,
+        123.0
+      ],
+      [
+        908.0,
+        1369.0
+      ],
+      [
+        37.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.175911672023239,
+        0.011361465430176215,
+        -58.99440924619003
+      ],
+      [
+        -0.002696076126648538,
+        1.1512245060790154,
+        -139.1660575053551
+      ],
+      [
+        3.6306682992202825e-06,
+        1.6081739121112317e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8502322358507343,
+        -0.00907400711474625,
+        48.89615468014661
+      ],
+      [
+        0.0016148747845474778,
+        0.8669376658181606,
+        120.7435656387294
+      ],
+      [
+        -3.112881220676799e-06,
+        -1.3908920665975299e-05,
+        0.997880707758094
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      517,
+      753,
+      997
+    ],
+    "ys": [
+      3,
+      91,
+      137,
+      183,
+      230,
+      276,
+      322,
+      368,
+      414,
+      460,
+      507,
+      553,
+      599,
+      645,
+      692,
+      738,
+      784,
+      831,
+      877,
+      924,
+      970,
+      1017,
+      1064,
+      1111,
+      1159,
+      1206,
+      1253,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "e5f3afb356ba720339a1f1a75c2e0a03b9c6fc9126033d59db7f696210ee2b8d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA9",
+    "date": "2026-10-24T09:52:30.408752+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0616/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 616,
+    "printed_page": 593,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 66,
+    "human_verified": 0
+  }
+}

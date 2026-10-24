@@ -1,0 +1,131 @@
+{
+  "pdf_page": 746,
+  "printed_page": 723,
+  "words": [
+    "巧（手巧）",
+    "乖",
+    "知事",
+    "调皮"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        26.0,
+        120.0
+      ],
+      [
+        810.0,
+        129.0
+      ],
+      [
+        809.0,
+        1372.0
+      ],
+      [
+        11.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.281334215946552,
+        0.015525051081743364,
+        -35.17769574441956
+      ],
+      [
+        -0.01322699395743473,
+        1.152218140292091,
+        -137.9222749921576
+      ],
+      [
+        4.739932671412869e-06,
+        1.4512533024898732e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7802286100580546,
+        -0.010839711806857145,
+        25.951606943052525
+      ],
+      [
+        0.00849925738648781,
+        0.8662680712442671,
+        119.77664742947313
+      ],
+      [
+        -3.821576833493742e-06,
+        -1.252036448820573e-05,
+        0.9981387285789429
+      ]
+    ],
+    "xs": [
+      1,
+      259,
+      543,
+      777,
+      993
+    ],
+    "ys": [
+      2,
+      90,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1209,
+      1256,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "fee61d7acc0d69dfec73e9250ad9a6b7cd05b142efdb0d9d859d65cb44bb3abb",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA13",
+    "date": "2026-10-24T10:40:07.685277+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0746/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 746,
+    "printed_page": 723,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 12,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 44,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

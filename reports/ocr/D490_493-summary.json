@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 513,
+      "printed_page": 490,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 3,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 81,
+      "diacritic_needs_review": 29,
+      "unresolved_cells": 64,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 514,
+      "printed_page": 491,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 4,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 108,
+      "diacritic_needs_review": 30,
+      "unresolved_cells": 83,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 515,
+      "printed_page": 492,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 16,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 68,
+      "diacritic_needs_review": 17,
+      "unresolved_cells": 49,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 516,
+      "printed_page": 493,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 6,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 106,
+      "diacritic_needs_review": 17,
+      "unresolved_cells": 63,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 5,
+  "source_blank": 29,
+  "unresolved_cells": 259,
+  "warning_count": 529,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 93,
+    "ONSET_NOT_IN_DIALECT": 1,
+    "NO_LOCAL_ANALYSIS": 44,
+    "RHYME_NOT_IN_DIALECT": 43,
+    "LEGACY_GLYPH_CHECK": 165,
+    "UNRESOLVED_SYLLABLE": 144,
+    "LEGACY_VOWEL_SHAPE": 1,
+    "DIACRITIC_REFERENCE_MISMATCH": 36,
+    "SOURCE_THREE_DIGIT_TONE": 1,
+    "FAINT_DIACRITIC": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "f058dfcc531be737c45749c73210e42d9a59ceb3d84ae2b00c1ca1f551f950a9",
+  "decisions_sha256": "10fd9651cd9d656fe5048aef6462b571df4c772a74bfada71f6d071c6872a8b9"
+}

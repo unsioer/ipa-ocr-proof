@@ -1,0 +1,92 @@
+{
+  "reviewer": "agent:Codex-LA9",
+  "review_date": "2026-10-24T09:52:30.408752+08:00",
+  "scope": "Actually viewed 4 original embedded images, 4 overlays, all 16 review sheets for initial reading; independent TSV preserved before a second viewing of all 16 sheets; enlarged headers checked, 28 source rows. Human 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀᴅɪɿʅωʑɭʈᴇ",
+    "legacy_glyph_message": "原书旧式/衬线/卷舌字形暂按可见形编码，待符号册及人工核定，不凭音系统一。",
+    "combining_message": "实际二读可见下横/下圈/齿化等，Unicode附着与形类仍待人工核定。"
+  },
+  "corrections": [
+    {
+      "page": 613,
+      "row": 11,
+      "column": 2,
+      "new": "tɯ³³çɪ⁵⁵",
+      "reason": "二读见横笔为原字衬线，不额外编码叠加横划；保留旧式元音疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 613,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，实际二读照录。"
+    },
+    {
+      "page": 614,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，实际二读照录。"
+    },
+    {
+      "page": 616,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，实际二读照录。"
+    },
+    {
+      "page": 616,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213，实际二读照录。"
+    },
+    {
+      "page": 613,
+      "row": 11,
+      "column": 2,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "衬线/下附笔字形已对图；Unicode类别或附着对象仍需符号册/人工裁决。"
+    },
+    {
+      "page": 613,
+      "row": 12,
+      "column": 3,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "衬线/下附笔字形已对图；Unicode类别或附着对象仍需符号册/人工裁决。"
+    },
+    {
+      "page": 613,
+      "row": 24,
+      "column": 3,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "衬线/下附笔字形已对图；Unicode类别或附着对象仍需符号册/人工裁决。"
+    },
+    {
+      "page": 615,
+      "row": 5,
+      "column": 1,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "衬线/下附笔字形已对图；Unicode类别或附着对象仍需符号册/人工裁决。"
+    },
+    {
+      "page": 616,
+      "row": 1,
+      "column": 3,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "衬线/下附笔字形已对图；Unicode类别或附着对象仍需符号册/人工裁决。"
+    },
+    {
+      "page": 616,
+      "row": 1,
+      "column": 4,
+      "code": "GLYPH_ENCODING_OPEN",
+      "message": "衬线/下附笔字形已对图；Unicode类别或附着对象仍需符号册/人工裁决。"
+    }
+  ],
+  "tone_needs_review": []
+}

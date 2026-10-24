@@ -1,0 +1,14 @@
+{
+  "previous_fingerprints_unchanged": 36764,
+  "current_records": 78876,
+  "manual_history_preserved": true,
+  "tests_passed": 23,
+  "browser_checks": [
+    "78876 records loaded",
+    "PDF830 layout needs_review and visible-region highlight",
+    "PDF810 r01c03 full-context link and annotations",
+    "PDF831: 808-1/2/3 and passive annotation"
+  ],
+  "screenshot": "reports/ocr/proof-lower-integrated.png",
+  "local_service_port": 8765
+}

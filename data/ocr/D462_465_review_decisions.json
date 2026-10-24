@@ -1,0 +1,61 @@
+{
+  "reviewer": "agent:Codex-LB4",
+  "review_date": "2026-10-24T09:04:07.144554+08:00",
+  "scope": "Actual source and overlays inspected; initial visual TSV preserved before independent second inspection of all 16 seven-row review sheets; Chinese headers enlarged separately. Tones, blanks and visible marks checked; legacy coding left open.",
+  "policies": {
+    "legacy_glyphs": "ɦɣᴀɒɪɿʅʂʐʑɭω",
+    "legacy_glyph_message": "原书旧式字形暂拟Unicode，仍待符号册/人工核对；未凭音系补字。",
+    "combining_message": "下横/下点及叠加附标可见，编码对应仍需人工核；保留原串。"
+  },
+  "corrections": [
+    {
+      "page": 485,
+      "row": 6,
+      "column": 2,
+      "new": "nɬɤ¹³ 或 kui¹³",
+      "reason": "二读辨别原元音ɤ形，初录ɣ形更正；旧式字形仍待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 486,
+      "row": 7,
+      "column": 1,
+      "code": "SOURCE_PRINT_OR_GLYPH_CHECK",
+      "message": "原印调值12照录，疑排印错误另待人工，不改为21。"
+    },
+    {
+      "page": 486,
+      "row": 22,
+      "column": 1,
+      "code": "SOURCE_PRINT_OR_GLYPH_CHECK",
+      "message": "原印只见单数字3，照录并待人工，不补成33。"
+    },
+    {
+      "page": 488,
+      "row": 11,
+      "column": 4,
+      "code": "SOURCE_PRINT_OR_GLYPH_CHECK",
+      "message": "原印声母后及元音间形暂录tε‘ε，字形仍待人工。"
+    },
+    {
+      "page": 488,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_PRINT_OR_GLYPH_CHECK",
+      "message": "原印长串ɣᴀ²¹ʔũ³³，喉塞/鼻化字形待人工。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      486,
+      7,
+      1
+    ],
+    [
+      486,
+      22,
+      1
+    ]
+  ]
+}

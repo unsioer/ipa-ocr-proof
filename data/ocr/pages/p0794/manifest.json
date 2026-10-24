@@ -1,0 +1,131 @@
+{
+  "pdf_page": 794,
+  "printed_page": 771,
+  "words": [
+    "拃（张开的大拇指与食指两端的距离）",
+    "趟（去一趟）",
+    "觉（睡一觉）",
+    "步（走一步）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        60.0,
+        129.0
+      ],
+      [
+        886.0,
+        146.0
+      ],
+      [
+        904.0,
+        1384.0
+      ],
+      [
+        68.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2078076839382232,
+        -0.007786028583002244,
+        -71.46406334908609
+      ],
+      [
+        -0.023511893877839706,
+        1.142401431946816,
+        -145.9590710884689
+      ],
+      [
+        -3.296020060131339e-06,
+        9.832695343043002e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8282097808348022,
+        0.00512878758085041,
+        59.93582931502201
+      ],
+      [
+        0.017372427949040245,
+        0.8743583237691762,
+        128.86203302729734
+      ],
+      [
+        2.5589782602366097e-06,
+        -8.58039443152543e-06,
+        0.9989304885837004
+      ]
+    ],
+    "xs": [
+      1,
+      267,
+      511,
+      749,
+      987
+    ],
+    "ys": [
+      4,
+      95,
+      143,
+      191,
+      239,
+      286,
+      333,
+      380,
+      427,
+      474,
+      521,
+      567,
+      613,
+      660,
+      706,
+      752,
+      798,
+      844,
+      890,
+      936,
+      983,
+      1029,
+      1075,
+      1121,
+      1167,
+      1213,
+      1260,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "c3264524d32c860b4c6cb9e81730ab15cace69de96e99e0b2c3319f0fa6c5af2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA15",
+    "date": "2026-10-24T11:01:25+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0794/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 794,
+    "printed_page": 771,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

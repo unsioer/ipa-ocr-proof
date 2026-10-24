@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 437,
+      "printed_page": 414,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 9,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 75,
+      "diacritic_needs_review": 28,
+      "unresolved_cells": 48,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 438,
+      "printed_page": 415,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 0,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 111,
+      "diacritic_needs_review": 63,
+      "unresolved_cells": 88,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 439,
+      "printed_page": 416,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 41,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 440,
+      "printed_page": 417,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 9,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 103,
+      "diacritic_needs_review": 48,
+      "unresolved_cells": 76,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 6,
+  "source_blank": 22,
+  "unresolved_cells": 273,
+  "warning_count": 636,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 177,
+    "DIACRITIC_ENCODING_CHECK": 180,
+    "UNRESOLVED_SYLLABLE": 168,
+    "RHYME_NOT_IN_DIALECT": 28,
+    "NO_LOCAL_ANALYSIS": 35,
+    "ONSET_NOT_IN_DIALECT": 7,
+    "DIACRITIC_REFERENCE_MISMATCH": 34,
+    "SOURCE_TONE_CHECK": 1,
+    "TONE_LENGTH": 1,
+    "SOURCE_GLYPH_CHECK": 5
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "88a8686d95fe2196841bfabdcdec4129c599779d7001001d74c17087cd3e2fb9",
+  "decisions_sha256": "f4702168b8bb0f51f8fe34d7e06449219c90ed6d17da38d8e2d06afd0f555f41"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 613,
+    "printed_page": 590,
+    "words": [
+      "可怕",
+      "害羞",
+      "丢脸"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 614,
+    "printed_page": 591,
+    "words": [
+      "发愁",
+      "痛苦",
+      "劳累",
+      "可怜"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 615,
+    "printed_page": 592,
+    "words": [
+      "可惜",
+      "敢",
+      "会（做）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 616,
+    "printed_page": 593,
+    "words": [
+      "像（他像你）",
+      "当（兵）",
+      "是",
+      "不是（我不是）"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 636,
+  "printed_page": 613,
+  "words": [
+    "皱（人老皮肤皱）",
+    "倒塌（房子）",
+    "倒塌（墙）",
+    "陷落（地面陷落）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        32.0,
+        130.0
+      ],
+      [
+        871.0,
+        125.0
+      ],
+      [
+        889.0,
+        1369.0
+      ],
+      [
+        37.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1966132805933603,
+        -0.004825053550779675,
+        -37.664368017386174
+      ],
+      [
+        0.006839083565905666,
+        1.1475982223589585,
+        -149.4066195807736
+      ],
+      [
+        3.940365866411753e-06,
+        1.2444773370235742e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8355685889054123,
+        0.0031667212811266323,
+        31.944291958069133
+      ],
+      [
+        -0.0053994482899182615,
+        0.8699551147857192,
+        129.77368607965585
+      ],
+      [
+        -3.2252510364763808e-06,
+        -1.0838872286230289e-05,
+        0.9982591236896603
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      525,
+      760,
+      996
+    ],
+    "ys": [
+      2,
+      89,
+      136,
+      182,
+      229,
+      275,
+      321,
+      367,
+      414,
+      460,
+      506,
+      553,
+      599,
+      645,
+      691,
+      738,
+      784,
+      830,
+      877,
+      924,
+      970,
+      1017,
+      1064,
+      1111,
+      1159,
+      1206,
+      1254,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "f1345a3edac0c69e4e622a03eaf3c2508c418b8535711c6409eb8d9c798050cb",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB11",
+    "date": "2026-10-24T09:57:34.270585+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0636/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 636,
+    "printed_page": 613,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

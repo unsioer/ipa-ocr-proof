@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 449,
+    "printed_page": 426,
+    "words": [
+      "扣（扣纽子）",
+      "扣（小鸟）",
+      "抚摸"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 450,
+    "printed_page": 427,
+    "words": [
+      "勒（用绳子勒）",
+      "弹（三弦）",
+      "弹（用手指弹）",
+      "戳（用尖物戳）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 451,
+    "printed_page": 428,
+    "words": [
+      "甩（甩掉）",
+      "绕（绕线）",
+      "捏（捏住了）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 452,
+    "printed_page": 429,
+    "words": [
+      "擤（擤鼻涕）",
+      "抠（用手抠）",
+      "掏",
+      "抽（烟）"
+    ],
+    "has_dialect_labels": false
+  }
+]

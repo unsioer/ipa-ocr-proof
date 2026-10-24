@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 773,
+      "printed_page": 750,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 83,
+      "diacritic_needs_review": 30,
+      "unresolved_cells": 62,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 774,
+      "printed_page": 751,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 9,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 42,
+      "unresolved_cells": 81,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 775,
+      "printed_page": 752,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 6,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 78,
+      "diacritic_needs_review": 22,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 776,
+      "printed_page": 753,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 7,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 105,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 23,
+  "unresolved_cells": 260,
+  "warning_count": 547,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 117,
+    "LEGACY_GLYPH_CHECK": 173,
+    "RHYME_NOT_IN_DIALECT": 71,
+    "NO_LOCAL_ANALYSIS": 76,
+    "DIACRITIC_REFERENCE_MISMATCH": 41,
+    "UNRESOLVED_SYLLABLE": 59,
+    "SOURCE_UNUSUAL_TONE": 1,
+    "STACKED_MARK_SHAPE": 1,
+    "ONSET_NOT_IN_DIALECT": 5,
+    "SOURCE_THREE_DIGIT_TONE": 3
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "a1a72b1bca2c76a775c936c49d26d33e7210fd564303bc68dd50c81d6a3117a9",
+  "decisions_sha256": "fdcd4761fa7f5caec91d2abab10ee2b45a3bfd64657e4a46518f53d3dc16efe9"
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 740,
+  "printed_page": 717,
+  "words": [
+    "笨（手脚笨）",
+    "哑",
+    "懒",
+    "瘦（身体）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        24.0,
+        122.0
+      ],
+      [
+        800.0,
+        134.0
+      ],
+      [
+        799.0,
+        1374.0
+      ],
+      [
+        13.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2886596139896969,
+        0.011431657866037628,
+        -32.322492995409306
+      ],
+      [
+        -0.017691482557451614,
+        1.144049205381871,
+        -139.14940747520941
+      ],
+      [
+        -3.197058454736087e-07,
+        1.0402561233618588e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7758966253916453,
+        -0.007970926120590019,
+        23.9697635926744
+      ],
+      [
+        0.012013372579938822,
+        0.8728603183835618,
+        121.84629826276158
+      ],
+      [
+        1.2308884273586766e-07,
+        -9.082531262055409e-06,
+        0.998740149694767
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      538,
+      775,
+      992
+    ],
+    "ys": [
+      1,
+      89,
+      135,
+      182,
+      228,
+      275,
+      321,
+      368,
+      414,
+      460,
+      507,
+      553,
+      599,
+      645,
+      692,
+      738,
+      784,
+      831,
+      877,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1207,
+      1254,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "2eee35343524019fd6ef191b2335ad9d7280fcad8d7f1b75f44c1cb798ce44fd",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB16",
+    "date": "2026-10-24T10:39:50.574812+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0740/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 740,
+    "printed_page": 717,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 16,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

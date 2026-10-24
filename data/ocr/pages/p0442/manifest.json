@@ -1,0 +1,131 @@
+{
+  "pdf_page": 442,
+  "printed_page": 419,
+  "words": [
+    "撑（撑船）",
+    "划（划船）",
+    "撑（撑伞）",
+    "撬（石头）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        39.0,
+        127.0
+      ],
+      [
+        924.0,
+        127.0
+      ],
+      [
+        946.0,
+        1374.0
+      ],
+      [
+        39.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.136321225780763,
+        3.722301236660967e-18,
+        -44.316527805449766
+      ],
+      [
+        2.2533067730235734e-16,
+        1.1574285184499893,
+        -146.99342184314867
+      ],
+      [
+        4.450588131208642e-06,
+        1.998891589362339e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.879880507258036,
+        -0.0006717124296137992,
+        38.89451165685049
+      ],
+      [
+        -0.0004960708676017765,
+        0.8617968697334478,
+        126.6564866774362
+      ],
+      [
+        -3.906069823634685e-06,
+        -1.7223395631122977e-05,
+        0.9972951706884738
+      ]
+    ],
+    "xs": [
+      1,
+      244,
+      507,
+      750,
+      997
+    ],
+    "ys": [
+      3,
+      92,
+      138,
+      185,
+      232,
+      279,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "17435c5d4026deb425968a9f7ca1d2b9812a20e4eef4717b49a2d892b5e55beb",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA2",
+    "date": "2026-10-24T08:49:32.264644+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0442/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 442,
+    "printed_page": 419,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 15,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 97,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

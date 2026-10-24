@@ -1,0 +1,130 @@
+{
+  "pdf_page": 675,
+  "printed_page": 652,
+  "words": [
+    "成熟（果子）",
+    "凋谢（花儿）",
+    "结（果子）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        91.0,
+        120.0
+      ],
+      [
+        999.0,
+        122.0
+      ],
+      [
+        997.0,
+        1365.0
+      ],
+      [
+        59.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1007616548995505,
+        0.02826996224461125,
+        -103.56170606521243
+      ],
+      [
+        -0.002562170021370228,
+        1.1632251897020998,
+        -139.35386529230732
+      ],
+      [
+        -2.689583146164809e-06,
+        2.6521023012655985e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9086273594188787,
+        -0.024151131871738073,
+        90.73344594143713
+      ],
+      [
+        0.002286885557927828,
+        0.8568952581410126,
+        119.6485001425545
+      ],
+      [
+        2.3831782875281365e-06,
+        -2.2790695337836623e-05,
+        0.9970708345212872
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      502,
+      762,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      141,
+      188,
+      235,
+      282,
+      329,
+      376,
+      423,
+      470,
+      516,
+      563,
+      609,
+      655,
+      702,
+      748,
+      794,
+      841,
+      887,
+      933,
+      979,
+      1026,
+      1072,
+      1119,
+      1165,
+      1211,
+      1258,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d34dbd35c25cf95c70f785be947c7dccb7b3e6e33603a95c78cb440bcca593ce",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA11",
+    "date": "2026-10-24T10:17:01.736005+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0675/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 675,
+    "printed_page": 652,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 43,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 533,
+    "printed_page": 510,
+    "words": [
+      "缝（衣服）",
+      "缝（刀口）",
+      "裁（衣）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 534,
+    "printed_page": 511,
+    "words": [
+      "连（衣服）",
+      "纳（鞋底）",
+      "绱（绱鞋底）",
+      "绣（花）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 535,
+    "printed_page": 512,
+    "words": [
+      "扎（用手扎）",
+      "扎（扎篱笆）",
+      "砸（碎）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 536,
+    "printed_page": 513,
+    "words": [
+      "磕（烟杆）",
+      "扇（扇扇子）",
+      "插（把刀插入鞘）",
+      "套"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 466,
+  "printed_page": 443,
+  "words": [
+    "坐",
+    "背（背小孩，自动）",
+    "背（背小孩，使动）",
+    "背（背柴，自动）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        125.0
+      ],
+      [
+        929.0,
+        118.0
+      ],
+      [
+        954.0,
+        1365.0
+      ],
+      [
+        52.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1438966819041565,
+        -0.0027652619224113437,
+        -55.70527967300225
+      ],
+      [
+        0.009215658848286769,
+        1.1585399694989174,
+        -145.26906347093072
+      ],
+      [
+        5.69148025535685e-06,
+        2.007379529568014e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8739517190194062,
+        0.001239339410412305,
+        48.86376260415031
+      ],
+      [
+        -0.007556567056697068,
+        0.8609775083262757,
+        124.6524556228324
+      ],
+      [
+        -4.8223899726999095e-06,
+        -1.7290139932110447e-05,
+        0.9972196449826594
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      509,
+      750,
+      998
+    ],
+    "ys": [
+      3,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      418,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "8f5cc004bce0dec6a2d6055fbbd74b2cf3e7b675dfa49dd0d28ebb1c824cc7da",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB3",
+    "date": "2026-10-24T08:56:49.213599+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0466/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 466,
+    "printed_page": 443,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 46,
+    "human_verified": 0
+  }
+}

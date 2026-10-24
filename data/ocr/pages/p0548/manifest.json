@@ -1,0 +1,131 @@
+{
+  "pdf_page": 548,
+  "printed_page": 525,
+  "words": [
+    "洗（澡）",
+    "剃（头）",
+    "削（果皮）",
+    "削（树皮）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        60.0,
+        122.0
+      ],
+      [
+        928.0,
+        133.0
+      ],
+      [
+        928.0,
+        1379.0
+      ],
+      [
+        40.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.15790223227237,
+        0.01866079342904706,
+        -71.75075073468594
+      ],
+      [
+        -0.014649341141045946,
+        1.1559661918570803,
+        -140.14891493810103
+      ],
+      [
+        4.0800723288734855e-06,
+        1.8679472901949013e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8632313467526249,
+        -0.014902277398581272,
+        59.84895917969708
+      ],
+      [
+        0.010488802248805173,
+        0.8629414240070272,
+        121.69288366538403
+      ],
+      [
+        -3.7179716286820354e-06,
+        -1.605848857605741e-05,
+        0.9974826529949513
+      ]
+    ],
+    "xs": [
+      1,
+      252,
+      510,
+      749,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "57a78865a526ab128cf9453e43083aa18f096070c47c4a7d8a12c4a1dc72f670",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:28:52.697618+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0548/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 548,
+    "printed_page": 525,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 96,
+    "human_verified": 0
+  }
+}

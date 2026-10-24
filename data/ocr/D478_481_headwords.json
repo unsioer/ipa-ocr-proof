@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 501,
+    "printed_page": 478,
+    "words": [
+      "砍（树）",
+      "砍（柴）",
+      "劈（柴）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 502,
+    "printed_page": 479,
+    "words": [
+      "破（篾）",
+      "编（竹器）",
+      "拔（草）",
+      "拔（秧）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 503,
+    "printed_page": 480,
+    "words": [
+      "放牧",
+      "赶（牛）",
+      "拴（马拴在树上）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 504,
+    "printed_page": 481,
+    "words": [
+      "拴（马拴在树桩上）",
+      "搅（面糊）",
+      "拌（猪食）",
+      "调（鸡蛋）"
+    ],
+    "has_dialect_labels": false
+  }
+]

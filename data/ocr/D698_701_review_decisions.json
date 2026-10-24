@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex-LC15",
+  "review_date": "2026-10-24T10:31:39.429652+08:00",
+  "scope": "Actual source, headers and overlay inspected; every cell in all sixteen review sheets visually read then independently reread after TSV preservation; tone strings and blanks checked. Uncertain historical glyph encoding remains open.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɿʅʑʂɭɣɒɷ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+    "combining_message": "已对图查看附标，附着/编码及微弱下标仍待人工或符号册裁定。"
+  },
+  "corrections": [
+    {
+      "page": 724,
+      "row": 28,
+      "column": 3,
+      "new": "ᴇ̃³³di²¹hi³³",
+      "reason": "二读确认鼻化元音为小型大写E形，初读ɛ形不符；编码仍待符号册。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 721,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 721,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 722,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 721,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_SINGLE_TONE",
+      "message": "首音节原印单个上标5，照录待核。"
+    },
+    {
+      "page": 724,
+      "row": 28,
+      "column": 3,
+      "code": "LEGACY_GLYPH_CHECK",
+      "message": "带鼻化小型大写E形Unicode暂记ᴇ，待符号册裁定。"
+    },
+    {
+      "page": 723,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    },
+    {
+      "page": 723,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      721,
+      13,
+      1
+    ]
+  ]
+}

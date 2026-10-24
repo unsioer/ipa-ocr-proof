@@ -1,0 +1,68 @@
+{
+  "reviewer": "agent:Codex-LA4",
+  "review_date": "2026-10-24T09:03:50.696108+08:00",
+  "scope": "Actual four source pages, heading enlargements, overlays and all 16 seven-row sheets initial read; independent TSV saved before actual all 16 sheet second reading, checking every tone, mark, blank and long sequence.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒεʅɿʑʂɣʐɴωʏɩ",
+    "legacy_glyph_message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+    "combining_message": "下横、下点、鼻化等已对图；细微附标形状及编码附着保留复核。"
+  },
+  "corrections": [
+    {
+      "page": 473,
+      "row": 21,
+      "column": 1,
+      "new": "ʐɩ⁵³ŋv̠⁵⁵tsɪ⁵³",
+      "reason": "二读补v下横，首读TSV保留。"
+    },
+    {
+      "page": 474,
+      "row": 18,
+      "column": 4,
+      "new": "mi̠³³pu⁵⁵",
+      "reason": "二读补mi中i下横，首读保留。"
+    },
+    {
+      "page": 476,
+      "row": 16,
+      "column": 1,
+      "new": "ʔɪ̠²¹χa²¹",
+      "reason": "二读首音节I下横可见，补录并保留编码疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 475,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印首调443照录，不按常见调类改写。"
+    },
+    {
+      "page": 475,
+      "row": 10,
+      "column": 1,
+      "code": "SOURCE_TONE_12",
+      "message": "原印12照录，排印或变调待人工。"
+    },
+    {
+      "page": 474,
+      "row": 1,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "原格分号多读照录，未分格。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      475,
+      13,
+      2
+    ],
+    [
+      475,
+      10,
+      1
+    ]
+  ]
+}

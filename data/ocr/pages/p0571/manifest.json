@@ -1,0 +1,130 @@
+{
+  "pdf_page": 571,
+  "printed_page": 548,
+  "has_dialect_labels": true,
+  "words": [
+    "合拢（伤口合拢）",
+    "射（箭）",
+    "中（射中）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        121.0
+      ],
+      [
+        995.0,
+        136.0
+      ],
+      [
+        976.0,
+        1377.0
+      ],
+      [
+        55.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.109348729290537,
+        0.03739377739181586,
+        -112.13147380559184
+      ],
+      [
+        -0.0192606506933314,
+        1.1530709548407743,
+        -137.65330241848056
+      ],
+      [
+        -5.039339818446191e-06,
+        2.0352665459681626e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9013324004243441,
+        -0.030938722729428242,
+        96.80891309199805
+      ],
+      [
+        0.015560094510612592,
+        0.8646131653650807,
+        120.76163385702849
+      ],
+      [
+        4.2254308570185575e-06,
+        -1.7753093244094152e-05,
+        0.9980300318762684
+      ]
+    ],
+    "xs": [
+      4,
+      257,
+      508,
+      775,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6b422131706eac0571e0cb191ba99fdf521c64c49f476dc62ecdb8f46a723baa",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB8",
+    "date": "2026-10-24T09:36:18.733715+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0571/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 571,
+    "printed_page": 548,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 58,
+    "human_verified": 0
+  }
+}

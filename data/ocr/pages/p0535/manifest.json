@@ -1,0 +1,130 @@
+{
+  "pdf_page": 535,
+  "printed_page": 512,
+  "words": [
+    "扎（用手扎）",
+    "扎（扎篱笆）",
+    "砸（碎）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        119.0
+      ],
+      [
+        998.0,
+        124.0
+      ],
+      [
+        990.0,
+        1366.0
+      ],
+      [
+        66.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1033218089306494,
+        0.024793748515295505,
+        -106.66270611280123
+      ],
+      [
+        -0.006357721040215947,
+        1.1494759640710401,
+        -136.19001394667347
+      ],
+      [
+        -3.674388676013896e-06,
+        1.7681042935248454e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9065453830797593,
+        -0.02099718415767252,
+        93.83497697007887
+      ],
+      [
+        0.005397428819635631,
+        0.8680179998271477,
+        118.7910878663764
+      ],
+      [
+        3.235567919181021e-06,
+        -1.5424615339209413e-05,
+        0.9982444358519026
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      506,
+      772,
+      998
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      651,
+      698,
+      744,
+      791,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "42e53394d39951c91b50cb55c17c2490675259ff3aa4471896d0ec657d7abc24",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB7",
+    "date": "2026-10-24T09:24:35.351856+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0535/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 535,
+    "printed_page": 512,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

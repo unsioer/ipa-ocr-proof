@@ -1,0 +1,131 @@
+{
+  "pdf_page": 638,
+  "printed_page": 615,
+  "words": [
+    "沾（手沾着泥）",
+    "缺（碗口缺了）",
+    "缺（刀缺口）",
+    "缺（牙缺）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        123.0
+      ],
+      [
+        884.0,
+        125.0
+      ],
+      [
+        887.0,
+        1372.0
+      ],
+      [
+        32.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1982937600926853,
+        0.011596391226703405,
+        -54.15128156496268
+      ],
+      [
+        -0.0027397606314656336,
+        1.150699465215507,
+        -141.41548475372286
+      ],
+      [
+        6.547289739062656e-06,
+        1.4477957438295764e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8342595108341841,
+        -0.008959867367607063,
+        43.90915768231071
+      ],
+      [
+        0.0013127256323098094,
+        0.8674790378748364,
+        122.74605443009585
+      ],
+      [
+        -5.4811443208328246e-06,
+        -1.2500661741286342e-05,
+        0.997935401870698
+      ]
+    ],
+    "xs": [
+      1,
+      258,
+      526,
+      761,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      183,
+      230,
+      276,
+      322,
+      369,
+      415,
+      461,
+      508,
+      554,
+      600,
+      646,
+      692,
+      738,
+      785,
+      831,
+      878,
+      924,
+      971,
+      1018,
+      1065,
+      1112,
+      1159,
+      1206,
+      1254,
+      1301,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7f8e751b80a4c1f80793a75dc4b62d85fcc2d3c5fcfd0da1c67ebf79e3ea8e9a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA10",
+    "date": "2026-10-24T10:00:35.356089+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0638/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 638,
+    "printed_page": 615,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 87,
+    "human_verified": 0
+  }
+}

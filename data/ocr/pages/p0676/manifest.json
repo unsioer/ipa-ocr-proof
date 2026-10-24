@@ -1,0 +1,131 @@
+{
+  "pdf_page": 676,
+  "printed_page": 653,
+  "words": [
+    "结巴（口吃）",
+    "枯（叶子枯）",
+    "垂（杨柳）",
+    "烂（瓜烂）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        30.0,
+        128.0
+      ],
+      [
+        858.0,
+        124.0
+      ],
+      [
+        864.0,
+        1368.0
+      ],
+      [
+        26.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2130889263057183,
+        0.003916348430365522,
+        -36.89396038825834
+      ],
+      [
+        0.005528275927678934,
+        1.1443531170295442,
+        -146.64304725761207
+      ],
+      [
+        4.9160612862386776e-06,
+        9.75332578065157e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8242344874891957,
+        -0.0030761320867564415,
+        29.958181149093914
+      ],
+      [
+        -0.004495432163986514,
+        0.872782103157934,
+        127.82157290280074
+      ],
+      [
+        -4.008141840308232e-06,
+        -8.497405733758516e-06,
+        0.9986060383031304
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      531,
+      765,
+      995
+    ],
+    "ys": [
+      1,
+      87,
+      133,
+      180,
+      225,
+      272,
+      318,
+      364,
+      410,
+      456,
+      502,
+      548,
+      594,
+      641,
+      687,
+      733,
+      780,
+      827,
+      873,
+      920,
+      967,
+      1014,
+      1061,
+      1109,
+      1157,
+      1204,
+      1252,
+      1300,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "db96290fbf49aca33bb3d50c976bb504bfda0b4bf020e473501e4c208b2b0d19",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA11",
+    "date": "2026-10-24T10:17:01.736005+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0676/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 676,
+    "printed_page": 653,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

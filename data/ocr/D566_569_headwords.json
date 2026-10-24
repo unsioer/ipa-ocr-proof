@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 589,
+    "printed_page": 566,
+    "words": [
+      "发现",
+      "欠",
+      "赊（赊欠）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 590,
+    "printed_page": 567,
+    "words": [
+      "要（账）",
+      "赔偿",
+      "值",
+      "赚（钱）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 591,
+    "printed_page": 568,
+    "words": [
+      "涨（价）",
+      "跌（价）",
+      "划算"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 592,
+    "printed_page": 569,
+    "words": [
+      "等候",
+      "遇见",
+      "碰见",
+      "相逢"
+    ],
+    "has_dialect_labels": false
+  }
+]

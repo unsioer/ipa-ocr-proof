@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 497,
+    "printed_page": 474,
+    "words": [
+      "驱赶",
+      "施（肥）",
+      "割（肉）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 498,
+    "printed_page": 475,
+    "words": [
+      "割（谷子）",
+      "割（玉米）",
+      "割（荞子）",
+      "间（苗）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 499,
+    "printed_page": 476,
+    "words": [
+      "补（苗）",
+      "移植",
+      "车（用车床车零件）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 500,
+    "printed_page": 477,
+    "words": [
+      "扇（用风箱扇谷子）",
+      "扬（谷子）",
+      "搅（谷子）",
+      "选（种）"
+    ],
+    "has_dialect_labels": false
+  }
+]

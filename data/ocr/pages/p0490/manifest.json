@@ -1,0 +1,131 @@
+{
+  "pdf_page": 490,
+  "printed_page": 467,
+  "words": [
+    "扛（用肩扛，使动）",
+    "扛（用肩扛，自动）",
+    "犁（地）",
+    "犁（犁生地）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        131.0
+      ],
+      [
+        929.0,
+        120.0
+      ],
+      [
+        959.0,
+        1366.0
+      ],
+      [
+        53.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1373937143009127,
+        -0.00825527695863567,
+        -48.963882147658865
+      ],
+      [
+        0.014391632708228063,
+        1.157872267889222,
+        -152.3144989326501
+      ],
+      [
+        5.824425109486864e-06,
+        1.9008718443994575e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8789081554753866,
+        0.005545980828647918,
+        43.87948863431866
+      ],
+      [
+        -0.011568760302273792,
+        0.8614259123925069,
+        130.6412047976306
+      ],
+      [
+        -4.899227422351642e-06,
+        -1.640690477902541e-05,
+        0.9972611053254244
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      509,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      787,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "2d24fcf35bab4eb8300ca1d34d545a32ba495c09083c25e17de98afdf19b131d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC4",
+    "date": "2026-10-24T09:04:19.470602+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0490/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 490,
+    "printed_page": 467,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

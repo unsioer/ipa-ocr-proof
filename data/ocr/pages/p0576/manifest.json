@@ -1,0 +1,131 @@
+{
+  "pdf_page": 576,
+  "printed_page": 553,
+  "has_dialect_labels": false,
+  "words": [
+    "借（钱）",
+    "借（物）",
+    "还（钱）",
+    "栖（鸟栖树上）"
+  ],
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        128.0
+      ],
+      [
+        905.0,
+        127.0
+      ],
+      [
+        916.0,
+        1374.0
+      ],
+      [
+        38.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1689977039420258,
+        0.006588553886951823,
+        -53.44823157492098
+      ],
+      [
+        0.0013403005387724203,
+        1.1526584633441843,
+        -147.60059683230034
+      ],
+      [
+        4.634759244338854e-06,
+        1.6876515706608994e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8552620407855704,
+        -0.005545952046630217,
+        44.89365778106075
+      ],
+      [
+        -0.0014988425531209074,
+        0.8656985723111896,
+        127.69751546612838
+      ],
+      [
+        -3.938638409973557e-06,
+        -1.4584271400281998e-05,
+        0.9976368395791281
+      ]
+    ],
+    "xs": [
+      1,
+      251,
+      514,
+      752,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      183,
+      230,
+      276,
+      323,
+      369,
+      415,
+      462,
+      508,
+      554,
+      601,
+      647,
+      693,
+      740,
+      786,
+      832,
+      879,
+      925,
+      972,
+      1019,
+      1066,
+      1112,
+      1160,
+      1207,
+      1254,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "001e95c9300a1e62c76959133a2cb5dbb353ba77fa7009bcaee16a6f1795cb47",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA7",
+    "date": "2026-10-24T09:37:32.078216+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0576/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 576,
+    "printed_page": 553,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 53,
+    "human_verified": 0
+  }
+}

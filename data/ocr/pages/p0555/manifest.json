@@ -1,0 +1,130 @@
+{
+  "pdf_page": 555,
+  "printed_page": 532,
+  "words": [
+    "闩（闩门）",
+    "敲（门）",
+    "敲（锣）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        101.0,
+        117.0
+      ],
+      [
+        996.0,
+        132.0
+      ],
+      [
+        985.0,
+        1370.0
+      ],
+      [
+        68.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1100632007518085,
+        0.02939974769246363,
+        -115.55615375595089
+      ],
+      [
+        -0.019299229577662176,
+        1.151520698133841,
+        -132.7786994943155
+      ],
+      [
+        -7.660554050818421e-06,
+        1.9487994138351184e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9011159034562793,
+        -0.024713326585909672,
+        100.84808452747102
+      ],
+      [
+        0.015862827163909184,
+        0.8660347770630702,
+        116.82401871004068
+      ],
+      [
+        6.59391240169096e-06,
+        -1.7066598433100273e-05,
+        0.9984958864106043
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      506,
+      773,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1067,
+      1115,
+      1162,
+      1208,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "14e834932a6b8a416ce3ac40b4a17a0d3a3a0f6220cea98ed22a82d379969480",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA6",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0555/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 555,
+    "printed_page": 532,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 52,
+    "human_verified": 0
+  }
+}

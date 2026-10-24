@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 549,
+    "printed_page": 526,
+    "words": [
+      "削（削铅笔）",
+      "剥（牛皮）",
+      "剥（果皮）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 550,
+    "printed_page": 527,
+    "words": [
+      "剖（肚子）",
+      "剔（牙）",
+      "染（衣服）",
+      "补（衣服）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 551,
+    "printed_page": 528,
+    "words": [
+      "补（锅）",
+      "梳（头）",
+      "编（辫子）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 552,
+    "printed_page": 529,
+    "words": [
+      "编（竹器）",
+      "扫（地）",
+      "撮（粮）",
+      "倒（垃圾）"
+    ],
+    "has_dialect_labels": false
+  }
+]

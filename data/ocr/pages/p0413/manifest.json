@@ -1,0 +1,130 @@
+{
+  "pdf_page": 413,
+  "printed_page": 390,
+  "words": [
+    "吞",
+    "咽（嚼咽）",
+    "咽（呜咽）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        100.0,
+        122.0
+      ],
+      [
+        996.0,
+        134.0
+      ],
+      [
+        975.0,
+        1375.0
+      ],
+      [
+        54.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1131907883076708,
+        0.04112994077281352,
+        -116.3369316050503
+      ],
+      [
+        -0.015496151724613445,
+        1.1570459954378052,
+        -139.6099962709509
+      ],
+      [
+        -4.085874652074341e-06,
+        2.224588196599064e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8982136345761386,
+        -0.03384735364937731,
+        99.76998925563677
+      ],
+      [
+        0.012439081272150994,
+        0.8614874690725456,
+        121.7193868918769
+      ],
+      [
+        3.393269987916574e-06,
+        -1.9302844596483645e-05,
+        0.9976998925563679
+      ]
+    ],
+    "xs": [
+      4,
+      257,
+      502,
+      762,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      560,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "8c6e73b8d96c47ed835fd557a8ca6fd52e27e2d5c5e8e5260f5ba8f54230c6bd",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB1",
+    "date": "2026-10-24T08:40:27.600889+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0413/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 413,
+    "printed_page": 390,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 29,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 55,
+    "diacritic_needs_review": 2,
+    "unresolved_cells": 30,
+    "human_verified": 0
+  }
+}

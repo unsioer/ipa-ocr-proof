@@ -1,0 +1,131 @@
+{
+  "pdf_page": 580,
+  "printed_page": 557,
+  "words": [
+    "做（媒）",
+    "招赘（招姑爷）",
+    "入赘（上门）",
+    "回门"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        57.0,
+        119.0
+      ],
+      [
+        909.0,
+        132.0
+      ],
+      [
+        903.0,
+        1379.0
+      ],
+      [
+        31.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1794275221795183,
+        0.024690109159957688,
+        -70.16549175426748
+      ],
+      [
+        -0.017629216797931925,
+        1.1553917470644612,
+        -136.48675254318877
+      ],
+      [
+        4.053159098355313e-06,
+        1.9053773601207923e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8473888920716613,
+        -0.019045906034190874,
+        56.857944455462565
+      ],
+      [
+        0.012495786356566573,
+        0.8632827194448603,
+        118.70342789824645
+      ],
+      [
+        -3.6726938819525637e-06,
+        -1.637159740280856e-05,
+        0.9975077974642559
+      ]
+    ],
+    "xs": [
+      1,
+      252,
+      514,
+      752,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      276,
+      323,
+      369,
+      416,
+      462,
+      508,
+      555,
+      601,
+      647,
+      693,
+      740,
+      786,
+      832,
+      879,
+      925,
+      972,
+      1019,
+      1066,
+      1113,
+      1160,
+      1207,
+      1254,
+      1301,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "223448ea44a414a371aa25e55c4aab05d291c9140f3aa0864bfe674d9ffe2df6",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC9",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0580/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 580,
+    "printed_page": 557,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 17,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 94,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 75,
+    "human_verified": 0
+  }
+}

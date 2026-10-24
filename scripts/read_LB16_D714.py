@@ -1,0 +1,119 @@
+# -*- coding:utf-8 -*-
+import csv
+from pathlib import Path
+pages={737:'''ʑo³³|no²¹|ts‘e̠²¹
+ʑo³³|tɕ‘ɣ̠²¹|tɕ‘ɣ̠²¹
+ʐo³³|no²¹|p‘ɣ²¹no²¹
+ʑu³³|nu²¹|tsɪ̠³³
+ʐu³³|nu²¹|p‘ə²¹nu²¹
+ʑu³³|no¹³|p‘e¹³
+k‘ɯ⁵⁵|nɒ³³|ʔə⁵¹nɒ³³
+ʑɒ⁵⁵|nɒ²¹|tʂi³³nɒ²¹
+ʑu³³|nu̠²¹³|p‘æ̠r²¹³tsei³³
+ʐo²¹|no²²|tʂi⁵⁵no²²
+ɣɯ̠²²|no²²|tsi²¹tsi²¹e²²no²²
+k‘ᴀ⁵⁵|no³³|ni¹³p‘ᴀ̠³³
+nɒ⁴⁴|nɒ²¹|p‘ɪ²¹
+k‘ui⁵³|nɔ¹³|dʐɑŋ⁴⁴nɔ¹³
+kɛ̠²¹|no²¹|ʐᴀ⁵⁵
+dzɪ̠³³|nɑ⁵⁵|p‘ɪ⁵⁵nɑ⁵⁵
+dzɪ⁵⁵|no¹³|gu̠⁵⁵no¹³
+zɑ³³|no³³|dzi³³
+kᴀ²¹|nu⁵⁵|dzɪ̠³³nu⁵⁵
+ʑəu²¹|nu⁵⁵|dzɪ̠³³nu⁵⁵
+dzɪ⁵⁵|nɑ²¹|p‘i⁵⁵nɑ²¹
+li⁴⁴ʑi³³|na³³|vu³³dʑi⁵⁵
+ʑi³³|na³³|p‘ɪ³⁵tʂɿ³³
+xɛ²¹|no²¹|ʑᴀ⁵⁵
+ka²¹|no²¹|zᴀ⁵⁵li⁵⁵bi²¹tɕ‘e²¹
+xɛ²¹|no²¹|ʐᴀ⁵⁵
+ʔɛ̠²¹|no²¹|zᴀ⁵⁵no²¹
+dzɪ³³|nɑ⁵⁵|p‘i⁵⁵nɑ⁵⁵''',738:'''p‘ə²¹ts‘e̠²¹|dʐə⁵⁵no²¹ʂɔ³³；no²¹li³³|tɕ‘e³³ŋə³³|tɕ‘e³³te⁵⁵
+no²¹|no²¹tɕi²¹|n̪e̠⁵⁵nu³³|n̪e̠⁵⁵bɣ⁵⁵
+p‘ɣ²¹no²¹|pɛ²¹|n̪i⁵⁵pu²¹nɣ³³|dɒ⁵⁵mᴀ²¹dzɒ²¹
+tsɪ̠³³tsɪ̠³³p‘ɛ²¹p‘ɛ²¹|li³³|nɪ̠²¹nɛ³³|nɪ̠²¹dɣ⁵⁵
+p‘ə²¹nu²¹||ŋie¹³me⁵⁵|ŋie¹³dɯ²¹
+p‘e¹³|(no¹³)pi²¹e³³|(hi²¹du²¹)tʂ‘ɣ¹³|k‘ɣ³³tɣ¹³
+ʔe⁵¹nɒ³³|ʔa³³nɒ³³|mi³³|k‘i²¹na²¹xa⁵⁵
+tsi³³nɒ³³|ʂo²¹lo²¹|nɛ³³ni⁵⁵|ni⁵⁵mɑ²¹tɪ̠²¹
+p‘æ̠r²¹³nu̠²¹³|ʂᴀo⁴⁴|mɪ⁵⁵p‘ɪ³³tʂ‘ɣ⁴⁴|zɔ²¹tei³³
+tʂi⁵⁵no²²|ʂo̠²¹lo̠²¹|ni²¹nɛ³³no³³nɛ³³|tɕe̠²¹tsi³³
+tsi³³ᴀ³³no²²|li²¹|dʐɯ̠²²go²²gɯ⁵⁵|lo³³dzᴀ²²
+ni¹³p‘ᴀ̠³³|no³³lɛ¹³|ni¹³tu⁵⁵miᴀ³³|pɣ¹³
+p‘ɪ²¹|nɒ²¹kɒ⁵⁵|ni⁴⁴ku³³ts‘u²¹|ni⁴⁴ku³³nɪ⁴⁴
+dʐɑŋ⁴⁴nɔ¹³||ma²¹tɕ‘o⁴⁴|
+ʐᴀ⁵⁵|ʂᴀ³³|n̪e̠²¹lɛ̠³³|
+p‘ɪ⁵⁵nɑ⁵⁵|c‘e⁵⁵|c‘e²¹nu̠²¹|c‘e³³ʅ²¹
+dzɪ⁵³no¹³|tɕin¹³|kᴀ²¹p‘ei⁵⁵dᴀ⁵⁵|kᴀ²¹p‘ei⁵⁵mᴀ²¹dᴀ⁵⁵
+dzi³³|pɛ³³ 或 tɕi²¹|ʐʅ⁵⁵la̠³³|lo̠³³gɑ³³
+dzɪ̠³³nu⁵⁵|lɑu²¹xo²¹|k‘ᴀ²¹p‘ie²¹tʂ‘ʅ⁵⁵|
+dzɪ̠³³nu⁵⁵|nu⁵⁵lɑu²¹xo²¹|k‘e²¹p‘e²¹tʂ‘u̠⁵⁵|k‘e²¹p‘e²¹su̠²¹t‘ɯ⁵⁵ŋ²¹ko²¹
+æ³³nɑ³³|ɑ⁵⁵dʐʅ²¹nɑ³³||
+p‘ɪ³³|lie⁴⁴kɒ³³|ŋuɛ²¹lɛ³³tʂʅ³³|k‘ui³³a²¹diɛ³³
+p‘ɪ³³ts‘i³³|lɛ³⁵kɔ³³|k‘ɣ³³sa³⁵|k‘ɣ³³lɪ³³
+ʑᴀ⁵⁵||n̪e²¹ts‘ɪ⁵⁵|tɕe²¹pɣ⁵⁵
+zo²¹tɕi⁵⁵zᴀ⁵⁵nve²¹mie²¹|no²¹do²¹sᴀ³³|nie²¹bᴀ²¹ɬo⁵⁵bᴀ⁵⁵|nie²¹mᴀ²¹bᴀ²¹
+ʐᴀ⁵⁵||nie²¹mie²¹tʂ‘ʅ⁵⁵|nie²¹mᴀ²¹su⁵⁵
+zᴀ⁵⁵||nie²¹p‘o²¹tʂ‘ɪ⁵⁵|ɬo⁵⁵kɛr²¹
+p‘i⁵⁵nɑ⁵⁵|ɑ²¹ʐɪ̠²¹nɑ⁵⁵|tʂ‘ʅ⁵⁵|lɑ⁵⁵tɛ²¹''',739:'''tə̠²¹|bɔ³³|no³³li³³
+ʔə̠²¹|bɔ³³|no²¹pɔ³³fə̠⁵⁵
+nᴀ̠³³dʑi⁵⁵|no²¹bɒ³³|no²¹pɒ³³li³³
+dzɪ³³|bo³³|li³³
+na³³tə̠³³|no³³bo³³|no³³li³³
+nɑ³³dʑi³³|bo³³|lo²¹po¹³mɑ²¹tsu⁵⁵
+dʑi²¹|bo̠²¹|bo̠²¹
+ʂɒ³³|bo²¹|nɒ⁵⁵tɕe⁵⁵bo²¹
+dʐə³³|bo³³|nu⁴⁴sei⁴⁴
+ne̠³³tɯ⁵⁵|no⁵⁵bu²¹|no³³pᴀ³³ɬɯ²¹
+tᴀ³³|bɯ²¹|tʂᴀ⁵⁵bɯ²¹
+mo⁵⁵ɕᴀ̠²¹|bɣ¹³ts‘ɛ¹³|bɣ¹³ts‘ɛ¹³
+tɯ³³|bɯ⁴⁴|na⁵⁵ko⁵⁵mɒ⁴⁴lɪ²¹
+da⁵³|ts‘i⁵³|ba⁵⁵ts‘i⁵³
+tɛ̠³³|bᴀ³³|bᴀ³³
+lɑ³³te⁵⁵|ʔnɑ²¹bu²¹|ʔnɑ²¹bu²¹
+tɛ³³|bᴀ²¹|nᴀ²¹pᴀ³³bᴀ¹³
+ka̠³³|bɑ²¹|li²¹
+miᴀ³³k‘u̬²¹|nu²¹bɛ²¹ʂʅ²¹|nu²¹lɑ⁵⁵ʂʅ²¹
+k‘u̬²¹|bɑ²¹|nu²¹pa⁵⁵ti̠³³pu⁵⁵ɕin²¹
+|nɑ⁵⁵bo³³|nɑ³³lɣ³³
+n̪ɛ²¹bi⁵⁵|nɣ³³bo³³|nɣ³³tɕ‘i³³t‘u³³
+n̪ɔ³³bi⁵⁵|lo³³bo³³|nḁ³³tɕ‘i³³tu³³
+ne³³p‘e³³|ba³³|ba³³
+tɛ³³|bᴀ³³|lo⁵⁵pᴀ⁵⁵li³³
+tɛ³³|bᴀ³³|no³³bᴀ³³
+tɛr³³|pᴀ³³|pᴀ³³
+tɛ⁵⁵|bu²¹|bu²¹''',740:'''mb‘ɣ⁵⁵|so⁵⁵|pᴀ²¹tɔ³³|ʂe²¹；dʐu²¹
+bɣ⁵⁵|su⁵⁵|tɔ³³|dʐu²¹
+|so⁵⁵|tɒ³³|dɣ³³
+li³³|tɕ‘o³³sɑ̠³³|pɛ²¹|dʑi³³
+|sa̠³³|pə̠¹³|ɕie²¹
+tɕ‘i¹³li³³lɑ¹³li³³|(tɕ‘ɣ²¹t‘o²¹)se¹³|t‘e³³|dʐu¹³ɣɑ⁵⁵ɣɑ³³
+pu̠ɯ³³|k‘i²¹na²¹mɒ³³ku̬⁵⁵|ʔə̠⁵¹|ʔɒ³³
+pu⁵⁵|se³³su̠²¹|tɬɒ³³|gu²¹tɕi⁵⁵
+pə̠̃²¹³dɯ̠²¹³|bei⁵⁵|tɕ‘ɪ²¹tᴀo⁴⁴|ɕə⁴⁴
+pu⁵⁵|tʂ‘o²¹ʂo⁵⁵|go²¹tᴀ³³|kɛ̠³³tɯ⁵⁵mo³³
+pu³³|pɪ⁵⁵|ʂo²²|ɕɪ³³
+pɣ¹³|tɕ‘u¹³sɣ¹³|tᴀ̠³³kᴀ̠⁵⁵|ɕe⁵⁵
+mɒ⁴⁴lɪ²¹|xa³³|pa³³|dzo⁴⁴
+pɛ¹³|ʂa⁵³|kie¹³ŋgia⁵³|kui¹³
+də²¹|ʂu²¹|pie̠³³|kə̠³³
+peŋ⁵⁵|zɑ²¹mɯ⁵⁵|vu̬⁵⁵dʐʅ³³|ʝɣ⁵⁵
+ʐʅ¹³|k‘ɛ²¹zu⁵⁵|k‘ɯ³³pɛ³³|gɛ⁵⁵
+li²¹|xɛ⁵⁵|ŋa̠³³|gə²¹
+|ʑiᴀ²¹|ts‘ɪ⁵⁵ti²¹|di³³
+hua²¹dɑ³³ŋ²¹n̪i⁵⁵|mɣ⁵⁵|ʔə³³|de³³
+lɛ³³p‘e³³pɣ⁵⁵|se³³sɪ⁵³|tɕ‘ɪ⁵³k‘ʅ⁵³|dzɑ²¹
+di³³|so⁵⁵|pie³³|gu³³di³³
+lo⁵⁵lɪ³³|kɣ³³|tɕ‘ɛ³³pɛ³³|gɣ⁵⁵dʑi³³
+kɛ²¹|tʂo³³ʂʅ²¹|gɣ²¹ɬɛ³³|kɛ⁵⁵k⁵⁵zo³³
+dɣ²¹|sɣ³³|pie³³|ɕe⁵⁵kɛ⁵⁵
+dɣ²¹|go²¹|pɛ³³|kɛ⁵⁵
+pɣ⁵⁵|su²¹|tɛr³³ 或 bie³³|kɣ³³
+peŋ⁵⁵|ʂu²¹|p‘a³³|ɑ²¹dʐɣ⁵⁵gu̬³³'''}
+p=Path('data/ocr/D714_717_visual_readings.tsv')
+with p.open('w',encoding='utf8',newline='') as f:
+ w=csv.writer(f,delimiter='\t');w.writerow(['pdf_page','dialect_id','c1','c2','c3','c4'])
+ for page,rows in pages.items():
+  rows=rows.splitlines();assert len(rows)==28
+  for r,line in enumerate(rows,1):
+   vs=line.split('|');w.writerow([page,f'{r:02}']+vs+['']*(4-len(vs)))

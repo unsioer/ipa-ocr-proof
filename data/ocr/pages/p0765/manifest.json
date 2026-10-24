@@ -1,0 +1,130 @@
+{
+  "pdf_page": 765,
+  "printed_page": 742,
+  "words": [
+    "朵（花）",
+    "种（一种水稻）",
+    "样（一样东西）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        82.0,
+        126.0
+      ],
+      [
+        966.0,
+        126.0
+      ],
+      [
+        965.0,
+        1366.0
+      ],
+      [
+        52.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1299875898022405,
+        0.027250504577224475,
+        -96.09254594051403
+      ],
+      [
+        2.9422059451763985e-17,
+        1.1650085285221672,
+        -146.7910745937931
+      ],
+      [
+        -3.5328851047895324e-06,
+        2.6362740751829687e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8852210678227388,
+        -0.022555998726954164,
+        81.7521268356016
+      ],
+      [
+        0.00039274583899595334,
+        0.8555110187927664,
+        125.61912172299758
+      ],
+      [
+        3.1170304682220285e-06,
+        -2.2633302950693505e-05,
+        0.9969771565317265
+      ]
+    ],
+    "xs": [
+      2,
+      250,
+      498,
+      751,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      233,
+      279,
+      326,
+      373,
+      420,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "5b61aaab17dac9b24ca3499a4a48c528d0f73366bc0e1f7cbe4e2b14d561f88e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB17",
+    "date": "2026-10-24T10:49:30+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0765/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 765,
+    "printed_page": 742,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 19,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

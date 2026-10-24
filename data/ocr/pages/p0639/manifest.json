@@ -1,0 +1,130 @@
+{
+  "pdf_page": 639,
+  "printed_page": 616,
+  "words": [
+    "缺乏",
+    "露（牙露出来）",
+    "露（屁股露出来）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        124.0
+      ],
+      [
+        1001.0,
+        129.0
+      ],
+      [
+        998.0,
+        1371.0
+      ],
+      [
+        62.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0955364622986574,
+        0.024618796905587787,
+        -101.65101242317202
+      ],
+      [
+        -0.006345847223585295,
+        1.1562133641372379,
+        -142.7993309028948
+      ],
+      [
+        -3.6765100943567943e-06,
+        2.198568767567187e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9129736296512513,
+        -0.021146871898634303,
+        89.78493461189358
+      ],
+      [
+        0.005410695227230554,
+        0.8624248045215461,
+        123.70368768749786
+      ],
+      [
+        3.237598909920247e-06,
+        -1.9038749083962475e-05,
+        0.9976103845765957
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      503,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "fbe1fb8a73fe4d96b4d28575933afcca51a420c481282eb744ebcfe93e3e5afc",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA10",
+    "date": "2026-10-24T10:00:35.356089+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0639/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 639,
+    "printed_page": 616,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 45,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 696,
+  "printed_page": 673,
+  "has_dialect_labels": false,
+  "words": [
+    "斜（线画斜）",
+    "侧（侧身睡）",
+    "轻",
+    "重"
+  ],
+  "layout": {
+    "quad": [
+      [
+        33.0,
+        123.0
+      ],
+      [
+        845.0,
+        126.0
+      ],
+      [
+        840.0,
+        1369.0
+      ],
+      [
+        19.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.235665695291611,
+        0.013962324240583168,
+        -42.494333826214884
+      ],
+      [
+        -0.004223046410620131,
+        1.143037895141167,
+        -140.45430057081305
+      ],
+      [
+        3.870736432400171e-06,
+        9.016397639044189e-06,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8091424644942367,
+        -0.010143743341903098,
+        32.959237622927475
+      ],
+      [
+        0.002601708780569523,
+        0.8738608153925332,
+        122.84806750363877
+      ],
+      [
+        -3.155435257226511e-06,
+        -7.839812835844047e-06,
+        0.9987647764523478
+      ]
+    ],
+    "xs": [
+      0,
+      249,
+      530,
+      767,
+      994
+    ],
+    "ys": [
+      1,
+      89,
+      135,
+      181,
+      227,
+      274,
+      320,
+      366,
+      412,
+      458,
+      505,
+      551,
+      597,
+      643,
+      689,
+      736,
+      782,
+      829,
+      875,
+      922,
+      969,
+      1016,
+      1063,
+      1111,
+      1158,
+      1206,
+      1254,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3544ad3533836ff581fb0bedc1a79157a18c206bd5148029196ef289afd5db14",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LC14",
+    "date": "2026-10-24T10:21:17.717924+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0696/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 696,
+    "printed_page": 673,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

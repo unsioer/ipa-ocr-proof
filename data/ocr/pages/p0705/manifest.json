@@ -1,0 +1,148 @@
+{
+  "pdf_page": 705,
+  "printed_page": 682,
+  "words": [
+    "黏（黏糊得很）",
+    "稀（粥稀）",
+    "稀（布织得稀）"
+  ],
+  "has_dialect_labels": true,
+  "manual_quad": [
+    [
+      94,
+      116
+    ],
+    [
+      1007,
+      136
+    ],
+    [
+      975,
+      1378
+    ],
+    [
+      25,
+      1363
+    ]
+  ],
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        116.0
+      ],
+      [
+        1007.0,
+        136.0
+      ],
+      [
+        975.0,
+        1378.0
+      ],
+      [
+        25.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0914644739077908,
+        0.06039378404140941,
+        -109.6033394961358
+      ],
+      [
+        -0.02561871121553441,
+        1.1694941669891468,
+        -133.2531645164808
+      ],
+      [
+        -5.6207340718488006e-06,
+        3.215980311033445e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.915512576287178,
+        -0.04985458035885615,
+        93.69995511332672
+      ],
+      [
+        0.020566002541987916,
+        0.8508287941579614,
+        115.62973184197773
+      ],
+      [
+        4.484454138226447e-06,
+        -2.7642705839184065e-05,
+        0.9968080331204974
+      ]
+    ],
+    "xs": [
+      0,
+      243,
+      499,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      329,
+      376,
+      423,
+      470,
+      516,
+      563,
+      610,
+      656,
+      703,
+      749,
+      795,
+      842,
+      888,
+      935,
+      981,
+      1027,
+      1074,
+      1120,
+      1166,
+      1213,
+      1259,
+      1306,
+      1352,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "867e674143f6672d2ad880d3e91aac92567178b4292aa0f970c1a66dac054b11",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB14",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0705/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 705,
+    "printed_page": 682,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

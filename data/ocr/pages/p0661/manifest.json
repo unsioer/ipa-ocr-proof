@@ -1,0 +1,130 @@
+{
+  "pdf_page": 661,
+  "printed_page": 638,
+  "words": [
+    "昏（头昏）",
+    "昏迷",
+    "出汗"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        97.0,
+        122.0
+      ],
+      [
+        1007.0,
+        138.0
+      ],
+      [
+        986.0,
+        1379.0
+      ],
+      [
+        49.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0968894918953946,
+        0.042323710298214585,
+        -111.56177337023546
+      ],
+      [
+        -0.020396926796630757,
+        1.1600752115583752,
+        -139.55067391084862
+      ],
+      [
+        -3.404240548399245e-06,
+        2.3728504965736198e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9113140853720925,
+        -0.03522700081204628,
+        96.75186375820572
+      ],
+      [
+        0.016349629808360293,
+        0.8589275426915892,
+        121.68791111856801
+      ],
+      [
+        2.714380089655422e-06,
+        -2.0500987646527828e-05,
+        0.9974418944144919
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      502,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      187,
+      235,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      701,
+      747,
+      793,
+      840,
+      886,
+      932,
+      979,
+      1025,
+      1072,
+      1118,
+      1165,
+      1212,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "ae869c13f30c0f0b19f5de306a763904a78a010666805e3d62d0a168e0318f7a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB12",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0661/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 661,
+    "printed_page": 638,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 76,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

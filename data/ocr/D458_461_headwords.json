@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 481,
+    "printed_page": 458,
+    "words": [
+      "盖（草）",
+      "搭（棚子）",
+      "锯（木头）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 482,
+    "printed_page": 459,
+    "words": [
+      "锯（木板）",
+      "刨（用推刨刨平）",
+      "凿（眼）",
+      "弹（弹墨线）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 483,
+    "printed_page": 460,
+    "words": [
+      "箍（箍桶）",
+      "铸（犁头）",
+      "连接"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 484,
+    "printed_page": 461,
+    "words": [
+      "接（用装的接东西）",
+      "打（铁）",
+      "打（枪）",
+      "打（电话）"
+    ],
+    "has_dialect_labels": false
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 771,
+  "printed_page": 748,
+  "words": [
+    "丝（一丝）",
+    "抱（一抱柴）",
+    "背（一背柴）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        120.0
+      ],
+      [
+        1012.0,
+        133.0
+      ],
+      [
+        990.0,
+        1375.0
+      ],
+      [
+        40.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.0942814309286415,
+        0.04937933934891532,
+        -110.9765380910194
+      ],
+      [
+        -0.016642198179780684,
+        1.172634887129161,
+        -139.11853543024037
+      ],
+      [
+        1.407535170183598e-08,
+        3.0026207640009072e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9132183743415776,
+        -0.04090470423904515,
+        95.6552111595938
+      ],
+      [
+        0.01291299868147022,
+        0.8491749405936417,
+        119.56901394949229
+      ],
+      [
+        -4.0058224946442484e-07,
+        -2.549692734085863e-05,
+        0.9964084495791024
+      ]
+    ],
+    "xs": [
+      2,
+      250,
+      503,
+      768,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      469,
+      516,
+      562,
+      609,
+      655,
+      702,
+      748,
+      794,
+      841,
+      887,
+      933,
+      980,
+      1026,
+      1073,
+      1119,
+      1166,
+      1212,
+      1259,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "14d0dfae9b7542e0b48a81a373f9b69958eeaf4eefc77461bf86da7d7a83511f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA14",
+    "date": "2026-10-24T10:49:25.869158+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0771/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 771,
+    "printed_page": 748,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  }
+}

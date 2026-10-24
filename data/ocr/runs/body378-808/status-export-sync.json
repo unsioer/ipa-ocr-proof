@@ -1,0 +1,59 @@
+{
+  "checked_records": 42112,
+  "checked_batches": 108,
+  "changed_batches": [
+    {
+      "batch": "D390_393",
+      "records": [
+        "yndy2016-p0413-t01-r09-c01"
+      ],
+      "old_sha256": "97e256995558fffc9b4bb9d80819d681c3fb3476e709b6e0edf17c57b6659899",
+      "new_sha256": "6f1f915bd729e984699b5cfdf82a6404763f4557414c03ba9b67c56a9bb9495e"
+    },
+    {
+      "batch": "D794_797",
+      "records": [
+        "yndy2016-p0820-t01-r07-c03"
+      ],
+      "old_sha256": "9a90b1b46d34451094c030ef6a76f6159696382d97146186f5d232ba33069058",
+      "new_sha256": "6b3e89edda9a551cbc336471e6d5a2fa8ddb601910d397d75754a6335fa124e8"
+    },
+    {
+      "batch": "D798_801",
+      "records": [
+        "yndy2016-p0824-t01-r01-c04",
+        "yndy2016-p0824-t01-r02-c04",
+        "yndy2016-p0824-t01-r03-c04",
+        "yndy2016-p0824-t01-r04-c04",
+        "yndy2016-p0824-t01-r05-c04",
+        "yndy2016-p0824-t01-r06-c04",
+        "yndy2016-p0824-t01-r07-c04",
+        "yndy2016-p0824-t01-r08-c04",
+        "yndy2016-p0824-t01-r09-c04",
+        "yndy2016-p0824-t01-r10-c04",
+        "yndy2016-p0824-t01-r11-c04",
+        "yndy2016-p0824-t01-r12-c04",
+        "yndy2016-p0824-t01-r13-c04",
+        "yndy2016-p0824-t01-r14-c04",
+        "yndy2016-p0824-t01-r15-c04",
+        "yndy2016-p0824-t01-r16-c04",
+        "yndy2016-p0824-t01-r17-c04",
+        "yndy2016-p0824-t01-r18-c04",
+        "yndy2016-p0824-t01-r19-c04",
+        "yndy2016-p0824-t01-r20-c04",
+        "yndy2016-p0824-t01-r21-c04",
+        "yndy2016-p0824-t01-r22-c04",
+        "yndy2016-p0824-t01-r23-c04",
+        "yndy2016-p0824-t01-r24-c04",
+        "yndy2016-p0824-t01-r25-c04",
+        "yndy2016-p0824-t01-r26-c04",
+        "yndy2016-p0824-t01-r27-c04",
+        "yndy2016-p0824-t01-r28-c04"
+      ],
+      "old_sha256": "8c09716019b389b994db625bafbf9520c33168f9a9fdfcafa43ba8bc410f1e3f",
+      "new_sha256": "13082f2043490b29c1835bfaebbe44cd3f2754ecd479a51f56c7dd80ee0fd4b7"
+    }
+  ],
+  "basis": "Canonical per-page cells; separate pipeline status overrides are not written back",
+  "source_files_modified": false
+}

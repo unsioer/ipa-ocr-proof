@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 401,
+    "printed_page": 378,
+    "words": [
+      "看（看人）",
+      "看守",
+      "窥探"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 402,
+    "printed_page": 379,
+    "words": [
+      "望（远望）",
+      "见（自动）",
+      "见（使动）",
+      "闭（闭眼）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 403,
+    "printed_page": 380,
+    "words": [
+      "闭（嘴）",
+      "张（张嘴）",
+      "张（张大口袋）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 404,
+    "printed_page": 381,
+    "words": [
+      "睁（睁眼）",
+      "瞪（瞪眼）",
+      "迷（迷眼）",
+      "眨（眨眼）"
+    ],
+    "has_dialect_labels": false
+  }
+]

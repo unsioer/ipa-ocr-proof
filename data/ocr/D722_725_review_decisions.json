@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex-LA13",
+  "review_date": "2026-10-24T10:40:07.685277+08:00",
+  "scope": "Actual source + overlay + 16 seven-row review sheets initial reading, independent TSV saved then all 16 sheets viewed again; four enlarged page headers checked; tones, marks, blanks and edges checked.",
+  "policies": {
+    "legacy_glyphs": "ᴀʌɪɿʅʑʂɣωᴇ",
+    "legacy_glyph_message": "旧式字形Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+    "combining_message": "已对原图附标核查，附着与编码仍需人工裁定。"
+  },
+  "corrections": [
+    {
+      "page": 745,
+      "row": 6,
+      "column": 1,
+      "new": "nɪ³³nu³³",
+      "reason": "二读原图i为衬线ɪ形。"
+    },
+    {
+      "page": 745,
+      "row": 17,
+      "column": 1,
+      "new": "ni⁵⁵mo³³nu̪²¹",
+      "reason": "二读u下为小拱齿化标而非平横，编码仍待人工。"
+    },
+    {
+      "page": 745,
+      "row": 28,
+      "column": 1,
+      "new": "ʔṃ³³ma³³nu̪²¹",
+      "reason": "二读u下为小拱齿化标。"
+    },
+    {
+      "page": 747,
+      "row": 17,
+      "column": 2,
+      "new": "gu̪¹³",
+      "reason": "二读u下为小拱齿化标。"
+    },
+    {
+      "page": 747,
+      "row": 19,
+      "column": 1,
+      "new": "bu̪⁵⁵",
+      "reason": "二读u下为小拱齿化标。"
+    },
+    {
+      "page": 747,
+      "row": 20,
+      "column": 1,
+      "new": "bu̪⁵⁵",
+      "reason": "二读u下为小拱齿化标。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 746,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "末音节tɕ‘i后未见调值，按原格保留不补。"
+    },
+    {
+      "page": 748,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图第一音节333，照录不改33。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      746,
+      16,
+      3
+    ]
+  ]
+}

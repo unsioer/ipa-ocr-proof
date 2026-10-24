@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 605,
+    "printed_page": 582,
+    "words": [
+      "疼痛",
+      "心疼（心疼自己的东西）",
+      "喜欢"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 606,
+    "printed_page": 583,
+    "words": [
+      "高兴",
+      "痛快",
+      "满意",
+      "羡慕"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 607,
+    "printed_page": 584,
+    "words": [
+      "爱慕",
+      "相信",
+      "叹气"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 608,
+    "printed_page": 585,
+    "words": [
+      "知道",
+      "相识",
+      "认识",
+      "懂"
+    ],
+    "has_dialect_labels": false
+  }
+]

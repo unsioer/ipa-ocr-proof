@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 533,
+      "printed_page": 510,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 83,
+      "diacritic_needs_review": 46,
+      "unresolved_cells": 72,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 534,
+      "printed_page": 511,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 8,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 104,
+      "diacritic_needs_review": 34,
+      "unresolved_cells": 86,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 535,
+      "printed_page": 512,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 26,
+      "unresolved_cells": 53,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 536,
+      "printed_page": 513,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 13,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 98,
+      "diacritic_needs_review": 17,
+      "unresolved_cells": 54,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 24,
+  "unresolved_cells": 265,
+  "warning_count": 488,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 161,
+    "DIACRITIC_ENCODING_CHECK": 123,
+    "RHYME_NOT_IN_DIALECT": 32,
+    "NO_LOCAL_ANALYSIS": 32,
+    "DIACRITIC_REFERENCE_MISMATCH": 23,
+    "UNRESOLVED_SYLLABLE": 111,
+    "SOURCE_THREE_DIGIT_TONE": 2,
+    "GLYPH_ENCODING_CHECK": 2,
+    "LONG_READING_CHECK": 1,
+    "SOURCE_TONE_CHECK": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "bf86b8ff77e3f984a01a69d1f6b1206f4c5259453c9e1d289fd7b418648d2a4a",
+  "decisions_sha256": "ac1dd66c062e78c0c3958380b6da26f8b31c507c62bb6b3e504a96f00bea7d41"
+}

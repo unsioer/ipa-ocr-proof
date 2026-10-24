@@ -1,0 +1,131 @@
+{
+  "pdf_page": 476,
+  "printed_page": 453,
+  "words": [
+    "醒（睡醒）",
+    "醒（酒醒）",
+    "做（工）",
+    "修理（房屋）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        55.0,
+        120.0
+      ],
+      [
+        941.0,
+        129.0
+      ],
+      [
+        946.0,
+        1375.0
+      ],
+      [
+        40.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1334452191407682,
+        0.013688951921989951,
+        -63.98216128338105
+      ],
+      [
+        -0.011726398849820628,
+        1.15439882010459,
+        -137.8829064758107
+      ],
+      [
+        3.1962967976714086e-06,
+        1.8242716784199065e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8819939332345944,
+        -0.011325855932847233,
+        54.87023615283216
+      ],
+      [
+        0.008603840406335694,
+        0.864257866476565,
+        119.71687887890654
+      ],
+      [
+        -2.976071808152575e-06,
+        -1.573021068959906e-05,
+        0.9976406573242211
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      508,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      183,
+      230,
+      276,
+      323,
+      369,
+      416,
+      462,
+      509,
+      555,
+      601,
+      647,
+      694,
+      740,
+      786,
+      833,
+      879,
+      926,
+      972,
+      1019,
+      1066,
+      1113,
+      1160,
+      1207,
+      1254,
+      1301,
+      1348,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "aecba74c552726d8d18fe87f60e37c6cc1d014d4b9af847270378bff47b67434",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LA4",
+    "date": "2026-10-24T09:03:50.696108+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0476/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 476,
+    "printed_page": 453,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

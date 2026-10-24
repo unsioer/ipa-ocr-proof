@@ -1,0 +1,131 @@
+{
+  "pdf_page": 768,
+  "printed_page": 745,
+  "words": [
+    "尾（鱼）",
+    "群（人群）",
+    "群（一群羊）",
+    "只（一只虎）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        26.0,
+        121.0
+      ],
+      [
+        778.0,
+        134.0
+      ],
+      [
+        781.0,
+        1375.0
+      ],
+      [
+        0.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.334585770071521,
+        0.028005835368732482,
+        -38.087936101476174
+      ],
+      [
+        -0.02034213959794286,
+        1.1767145367425147,
+        -141.85356331629777
+      ],
+      [
+        1.0136171830588661e-06,
+        3.126088311689133e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.74899429489479,
+        -0.018514184295958934,
+        25.901343830046553
+      ],
+      [
+        0.01280825039598632,
+        0.8463166291605015,
+        120.54086936290898
+      ],
+      [
+        -1.1595907058792246e-06,
+        -2.6437838928735208e-05,
+        0.9962055319248674
+      ]
+    ],
+    "xs": [
+      2,
+      254,
+      547,
+      780,
+      992
+    ],
+    "ys": [
+      2,
+      93,
+      141,
+      189,
+      236,
+      283,
+      331,
+      378,
+      425,
+      472,
+      518,
+      565,
+      611,
+      658,
+      704,
+      750,
+      797,
+      843,
+      889,
+      935,
+      981,
+      1028,
+      1074,
+      1120,
+      1166,
+      1213,
+      1259,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "18f352f733d941a9d463c60d73e8c0b82289f17c9766082fb2246f4749480949",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-LB17",
+    "date": "2026-10-24T10:49:30+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0768/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 768,
+    "printed_page": 745,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 81,
+    "human_verified": 0
+  }
+}
