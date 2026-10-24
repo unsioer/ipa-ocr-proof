@@ -1,0 +1,131 @@
+{
+  "pdf_page": 222,
+  "printed_page": 199,
+  "words": [
+    "肺",
+    "胆",
+    "膀胱",
+    "胎胞"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        51.0,
+        120.0
+      ],
+      [
+        948.0,
+        130.0
+      ],
+      [
+        955.0,
+        1377.0
+      ],
+      [
+        35.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1197702012842834,
+        0.014413775720473483,
+        -58.837933351955286
+      ],
+      [
+        -0.012900968163104078,
+        1.1572168442304385,
+        -138.2080719313343
+      ],
+      [
+        3.050822663894886e-06,
+        2.07031693518151e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8927631933631077,
+        -0.012029871532661381,
+        50.865715920066535
+      ],
+      [
+        0.009603729764112558,
+        0.8618814529615222,
+        119.68403745898006
+      ],
+      [
+        -2.922489827518831e-06,
+        -1.780697667713527e-05,
+        0.9973669788248337
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      522,
+      768,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "ee2d48436b7d3b42c89d7e7aadad47d0de0bf2bb8f9b88f4475a5932d892c8b5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A4-multimodal",
+    "date": "2026-10-24T05:33:05.481921+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0222/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 222,
+    "printed_page": 199,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 80,
+    "human_verified": 0
+  }
+}

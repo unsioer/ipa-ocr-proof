@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 300,
+    "printed_page": 277,
+    "words": [
+      "挎包",
+      "背布（背小孩的）",
+      "斗笠（篾帽）",
+      "斗笠（毕摩诵经时戴）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 301,
+    "printed_page": 278,
+    "words": [
+      "耳环",
+      "手镯",
+      "戒指（单个的）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 302,
+    "printed_page": 279,
+    "words": [
+      "珠子",
+      "衣服（上衣）",
+      "长衫",
+      "单衣"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 303,
+    "printed_page": 280,
+    "words": [
+      "棉衣",
+      "衣领",
+      "衣扣"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 76,
+    "printed_page": 53,
+    "words": [
+      "子",
+      "丑",
+      "寅",
+      "卯"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 77
+  },
+  {
+    "pdf_page": 77,
+    "printed_page": 54,
+    "words": [
+      "辰",
+      "巳",
+      "午"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 77
+  },
+  {
+    "pdf_page": 78,
+    "printed_page": 55,
+    "words": [
+      "未",
+      "申",
+      "酉",
+      "戌"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 77
+  },
+  {
+    "pdf_page": 79,
+    "printed_page": 56,
+    "words": [
+      "亥",
+      "天（日）",
+      "今天"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 79
+  }
+]

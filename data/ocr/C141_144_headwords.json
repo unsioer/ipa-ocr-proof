@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 164,
+    "printed_page": 141,
+    "words": [
+      "玉米天花",
+      "玉米穗",
+      "向日葵",
+      "葵花籽"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 165,
+    "printed_page": 142,
+    "words": [
+      "甘薯（白薯）",
+      "洋芋（马铃薯）",
+      "魔芋"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 166,
+    "printed_page": 143,
+    "words": [
+      "芋头",
+      "山药",
+      "慈菇",
+      "甘蔗"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 167,
+    "printed_page": 144,
+    "words": [
+      "花生",
+      "芝麻",
+      "棉花"
+    ],
+    "has_dialect_labels": true
+  }
+]

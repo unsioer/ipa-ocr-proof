@@ -1,0 +1,130 @@
+{
+  "pdf_page": 285,
+  "printed_page": 262,
+  "words": [
+    "楼",
+    "楼板",
+    "楼梯"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        107.0,
+        117.0
+      ],
+      [
+        988.0,
+        131.0
+      ],
+      [
+        971.0,
+        1373.0
+      ],
+      [
+        66.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1318254080854881,
+        0.03724305114888042,
+        -125.46275564956623
+      ],
+      [
+        -0.018355837366457115,
+        1.155106622846336,
+        -133.1834002748104
+      ],
+      [
+        -4.237247101211919e-06,
+        2.1714852067797533e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8834337390947217,
+        -0.03049105320657944,
+        106.77712919661131
+      ],
+      [
+        0.014434139988746226,
+        0.8630606587154848,
+        116.75630014956562
+      ],
+      [
+        3.429891835510411e-06,
+        -1.887043265635512e-05,
+        0.9979170952954328
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      488,
+      750,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      651,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d46a3d992120019de35bce7f5bb7a1631913ab7755354b0115b68f5e18293806",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B7-multimodal",
+    "date": "2026-10-24T06:17:44.700650+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0285/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 285,
+    "printed_page": 262,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

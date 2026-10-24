@@ -1,0 +1,422 @@
+{
+  "reviewer": "agent:Codex-A5-multimodal",
+  "review_date": "2026-10-24T05:52:17.599487+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "252": "verified",
+    "253": "verified",
+    "254": "verified",
+    "255": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 252,
+      "row": 4,
+      "column": 1,
+      "new": "ɬɛ³³dʑɪ³³ [?]u²¹ts‘o²¹",
+      "reason": "二读第三音节旧式带钩t形声母，不能强定ʃ；保留局部疑问。"
+    },
+    {
+      "page": 254,
+      "row": 13,
+      "column": 2,
+      "new": "dzᴅ²¹ l[?]²¹dzᴅ⁴⁴",
+      "reason": "二读双环ω形元音编码未定，保留疑问。"
+    },
+    {
+      "page": 253,
+      "row": 28,
+      "column": 1,
+      "new": "ts‘u[?]⁵⁵tsɪ³³",
+      "reason": "二读u下附标微小，弧形/鼻化精确编码未定，去掉强定032C。"
+    },
+    {
+      "page": 255,
+      "row": 16,
+      "column": 3,
+      "new": "nɑ⁵⁵vu[?]³³ ɣ̣²¹pa²¹",
+      "reason": "二读v后元音下附标模糊，保留基字与局部疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 252,
+      "row": 5,
+      "column": 1,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "第二音节原印34照录。"
+    },
+    {
+      "page": 253,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "bie末调原印31照录。"
+    },
+    {
+      "page": 254,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "la调原印34照录。"
+    },
+    {
+      "page": 254,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_SUPRASEGMENTAL_MARK",
+      "message": "ga21与a44上弧原貌另存，编码和附着待符号册。"
+    },
+    {
+      "page": 252,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "中调213原印保留。"
+    },
+    {
+      "page": 252,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "ts后调213原印保留。"
+    },
+    {
+      "page": 253,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213原印保留。"
+    },
+    {
+      "page": 254,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213原印保留。"
+    },
+    {
+      "page": 254,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "中调213原印保留。"
+    },
+    {
+      "page": 255,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213原印保留。"
+    },
+    {
+      "page": 253,
+      "row": 5,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "含“或”两读长串，保存全部音节调值与原书连接词。"
+    },
+    {
+      "page": 255,
+      "row": 6,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "含原书“或”两读，非agent不确定标记。"
+    },
+    {
+      "page": 255,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末音节m33原印未见独立元音或下标，保留m且不补读音。"
+    },
+    {
+      "page": 252,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 2,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 2,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 4,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 6,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 6,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 11,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 15,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 22,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 22,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 22,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 23,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 23,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 24,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 24,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 24,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 25,
+      "column": 1,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 25,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 25,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 26,
+      "column": 1,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 26,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 26,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    },
+    {
+      "page": 252,
+      "row": 27,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原图带钩/横笔旧t形暂码ɬ，与普通l或现代IPA对应未定，须符号册复核，不作为确定声母。"
+    }
+  ],
+  "tone_needs_review": []
+}

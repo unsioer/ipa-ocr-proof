@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 88,
+    "printed_page": 65,
+    "words": [
+      "晚上",
+      "半夜",
+      "黎明",
+      "现在"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 89,
+    "printed_page": 66,
+    "words": [
+      "刚才",
+      "从前",
+      "古代"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 90,
+    "printed_page": 67,
+    "words": [
+      "过去",
+      "以上",
+      "以下",
+      "今后"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 91,
+    "printed_page": 68,
+    "words": [
+      "将来",
+      "近来",
+      "后来"
+    ],
+    "has_dialect_labels": true
+  }
+]

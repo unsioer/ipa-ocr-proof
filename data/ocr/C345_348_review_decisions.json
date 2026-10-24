@@ -1,0 +1,50 @@
+{
+  "reviewer": "agent:Codex-A10",
+  "review_date": "2026-10-24T07:00:48.749925+08:00",
+  "scope": "Actual source pages and overlays checked; all seven-row sheets viewed for initial transcription, TSV saved, then all sheets viewed again cell by cell for tones, diacritics, long readings and source blanks. Human verified 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀɒɷʅɿɪɬɦʂʑʐɩᴇɴ",
+    "legacy_glyph_message": "旧式及卷曲/衬线字形暂记候选编码，待符号册及人工确认。",
+    "combining_message": "可见附标已二读核图；下横/齿化/鼻化等Unicode与附着仍待人工确认。"
+  },
+  "corrections": [
+    {
+      "page": 368,
+      "row": 4,
+      "column": 2,
+      "new": "sɑ̱³³ k‘ɑ̱³³",
+      "reason": "二读两元音下横细线可见，补记附标。"
+    },
+    {
+      "page": 369,
+      "row": 20,
+      "column": 3,
+      "new": "sɪ̱³³ p‘ɤ⁵⁵",
+      "reason": "二读衬线I下短横补记。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 368,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "末尾鼻音/小型大写元音组合字形编码未定，暂录候选。"
+    },
+    {
+      "page": 369,
+      "row": 12,
+      "column": 1,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "末尾鼻音与小型大写元音组合编码未定。"
+    },
+    {
+      "page": 371,
+      "row": 24,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "第三音节原印仅x加21，照录不补元音；请人工复核原书排印。"
+    }
+  ],
+  "tone_needs_review": []
+}

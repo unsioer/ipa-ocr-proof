@@ -1,0 +1,130 @@
+{
+  "pdf_page": 357,
+  "printed_page": 334,
+  "words": [
+    "扫帚",
+    "锅（炒菜锅）",
+    "锅（煮饭用）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        122.0
+      ],
+      [
+        985.0,
+        134.0
+      ],
+      [
+        971.0,
+        1375.0
+      ],
+      [
+        54.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1204359742390415,
+        0.03773721805777044,
+        -112.16579412999596
+      ],
+      [
+        -0.015651136507656514,
+        1.1594883629422208,
+        -139.95507117421593
+      ],
+      [
+        -5.928427189677448e-06,
+        2.5055570467866518e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8925817103619208,
+        -0.031119688452473655,
+        95.76177815636952
+      ],
+      [
+        0.0126488119266291,
+        0.8594079135304244,
+        121.69725974038629
+      ],
+      [
+        4.974682482155966e-06,
+        -2.171744634525962e-05,
+        0.9975185224621825
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      492,
+      756,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      328,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "80aa4e2e49f65a13814d8c31c851cfcc5b99f033b4d5f622d7746573b834b0a7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B8",
+    "date": "2026-10-24T06:55:27.030201+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0357/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 357,
+    "printed_page": 334,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 53,
+    "unresolved_cells": 76,
+    "human_verified": 0
+  }
+}

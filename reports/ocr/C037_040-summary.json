@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "pdf_page": 60,
+      "printed_page": 37,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 7,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 105,
+      "diacritic_needs_review": 30,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 61,
+      "printed_page": 38,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 13,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 71,
+      "diacritic_needs_review": 31,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 62,
+      "printed_page": 39,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 6,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 106,
+      "diacritic_needs_review": 30,
+      "unresolved_cells": 95,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 63,
+      "printed_page": 40,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 22,
+      "unresolved_cells": 73,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 26,
+  "unresolved_cells": 293,
+  "warning_count": 666,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 246,
+    "UNRESOLVED_GLYPH": 22,
+    "UNCERTAINTY_MARKER": 22,
+    "MISSING_TONE": 22,
+    "SOURCE_TONE_34": 5,
+    "DIACRITIC_ENCODING_CHECK": 95,
+    "RHYME_NOT_IN_DIALECT": 49,
+    "NO_LOCAL_ANALYSIS": 51,
+    "DIACRITIC_REFERENCE_MISMATCH": 22,
+    "UNRESOLVED_SYLLABLE": 125,
+    "SOURCE_PARENTHESES": 3,
+    "SOURCE_ALTERNATIVES": 2,
+    "ONSET_NOT_IN_DIALECT": 2
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "4d9ffeb918b210be7ff73c7f5141959852bcf5d05d24844e91d3c44028519651",
+  "decisions_sha256": "9d149329fab68a6f4afec5135b9bbc40a534b2f5dc5e9b92a04bedde936d64a6"
+}

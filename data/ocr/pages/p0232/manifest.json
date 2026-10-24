@@ -1,0 +1,131 @@
+{
+  "pdf_page": 232,
+  "printed_page": 209,
+  "words": [
+    "瘟疫",
+    "感冒",
+    "头疼",
+    "咳嗽"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        114.0
+      ],
+      [
+        949.0,
+        128.0
+      ],
+      [
+        951.0,
+        1375.0
+      ],
+      [
+        28.0,
+        1356.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1139318989108888,
+        0.0170408261508107,
+        -54.29745343000419
+      ],
+      [
+        -0.017927311520875067,
+        1.1550310708449343,
+        -130.8309584348414
+      ],
+      [
+        3.7930601364220413e-06,
+        1.8840167732873302e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8973359063432814,
+        -0.014003760209343057,
+        46.89092921586488
+      ],
+      [
+        0.013513237510849279,
+        0.8637230232012928,
+        113.7354453320978
+      ],
+      [
+        -3.6582407166493993e-06,
+        -1.62195695272467e-05,
+        0.9976793450184017
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      521,
+      769,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      649,
+      695,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5013cc43590114b6be7bf17f432195adc3bf60fba37a59d3c3e1fcb887028be0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C5-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0232/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 232,
+    "printed_page": 209,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 91,
+    "human_verified": 0
+  }
+}

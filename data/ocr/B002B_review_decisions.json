@@ -1,0 +1,125 @@
+{
+  "reviewer": "agent:Codex-ocr_body17_18-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Two full source pages, both complete grid overlays and every one of eight enlarged seven-row sheets actually viewed; independently re-viewed all eight sheets for second-pass tone/diacritic checking; extra detail sheet for PDF41. 196 source cells checked. Unicode correspondences of legacy types remain provisional; agent review is not human approval.",
+  "layout": {
+    "40": "verified",
+    "41": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 40,
+      "row": 1,
+      "column": 1,
+      "new": "bɣ²¹ndz‘u³³; bɣ²¹o³³duɯ³³",
+      "reason": "二读确认原书分隔为普通分号；初读全角分号改为可追溯的源标点候选，不合并两读。"
+    },
+    {
+      "page": 41,
+      "row": 3,
+      "column": 2,
+      "new": "[?]‘o³³bɛ̃³³z̠i³³",
+      "reason": "二读及4倍原像素放大见h形/上横复杂字，不能确认h加鼻化符号；撤回初读h̃，改局部[?]，ɛ鼻化仍保留待核。"
+    },
+    {
+      "page": 41,
+      "row": 4,
+      "column": 3,
+      "new": "bɣ²¹ni̠²¹",
+      "reason": "4倍原像素切片显示鼻音基字为n，初读mi误读；i下横标存在，编码仍待核。"
+    },
+    {
+      "page": 41,
+      "row": 14,
+      "column": 2,
+      "new": "pei¹³ɔ³³ŋi³³",
+      "reason": "4倍原像素切片右侧鼻音见下伸形，候选ŋ而非初读n；鼻音字形编码仍需人工确认。"
+    },
+    {
+      "page": 41,
+      "row": 22,
+      "column": 2,
+      "new": "z[?]⁴⁴b‘o³³",
+      "reason": "4倍图首音节末基字呈n/舌尖元音旧形，无法确认初读ɿ；撤回确定性编码，保留调值44及后续b‘o33。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 40,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 40,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 40,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 40,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 41,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 41,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 41,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调原书清晰213，按原值保留，不能自动缩成21或13。"
+    },
+    {
+      "page": 40,
+      "row": 20,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串接近左/右边界；原页与切片首尾均在格内，旧式字形仍待核。"
+    },
+    {
+      "page": 41,
+      "row": 14,
+      "column": 2,
+      "code": "SOURCE_SEGMENT_CHECK",
+      "message": "鼻音候选ŋ有下伸形；具体旧字形编码仍需人工复核。"
+    },
+    {
+      "page": 41,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "首调原图为34，保留不按常见调值改写。"
+    }
+  ]
+}

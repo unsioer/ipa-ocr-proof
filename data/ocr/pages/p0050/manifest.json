@@ -1,0 +1,145 @@
+{
+  "pdf_page": 50,
+  "printed_page": 27,
+  "words": [
+    "锡",
+    "石头",
+    "火石",
+    "磨石"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 49,
+  "layout": {
+    "quad": [
+      [
+        65.0,
+        123.0
+      ],
+      [
+        975.0,
+        128.0
+      ],
+      [
+        979.0,
+        1375.0
+      ],
+      [
+        47.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1048711263691529,
+        0.016012625019842807,
+        -73.7861760914356
+      ],
+      [
+        -0.006355022669378982,
+        1.1566141258269569,
+        -141.85046100320608
+      ],
+      [
+        4.118187250161506e-06,
+        1.956308484022835e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9047629513371812,
+        -0.01362238184414914,
+        64.82665730381797
+      ],
+      [
+        0.0045034547601269575,
+        0.8624553541203772,
+        122.6719822826094
+      ],
+      [
+        -3.8140847181617688e-06,
+        -1.6816187744338718e-05,
+        0.9973331892895071
+      ]
+    ],
+    "xs": [
+      1,
+      233,
+      499,
+      717,
+      997
+    ],
+    "ys": [
+      1,
+      89,
+      136,
+      183,
+      230,
+      276,
+      323,
+      370,
+      416,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1160,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "1a5a59c76bd9c703e9f5266d072a02765058cfcb475e32187e49adef6bb7716c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0050/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 50,
+    "printed_page": 27,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 90,
+    "human_verified": 0
+  },
+  "batch_id": "C025_028",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "printed_page_seen": 27,
+    "series": "body",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "page_label_status": "visually_verified"
+  }
+}

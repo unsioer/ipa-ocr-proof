@@ -1,0 +1,79 @@
+{
+  "reviewer": "agent:Codex-lane-A-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed originals and overlays PDF64-67, all16 seven-row enlarged sheets, saved initial TSV then independently reread all16 for tones, diacritic attachment and blanks;392 cells. Windows OCR not run; no human approval.",
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 65,
+      "row": 9,
+      "column": 3,
+      "new": "k‘u⁵⁵mær³³",
+      "reason": "Second pass removes accidentally typed Cyrillic ae; source joined ae preserved as Latin IPA æ, glyph encoding remains provisional."
+    },
+    {
+      "page": 65,
+      "row": 21,
+      "column": 1,
+      "new": "tɕ‘ɪ³³hɑ⁴⁴ʑi³³tɕ‘ɪ¹⁵hɑ⁴⁴",
+      "reason": "Second pass reads second tɕ syllable upper digits as15, not initial55; retain unusual printed sequence."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 65,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_TONE_34",
+      "message": "Printed34 retained after second visual inspection."
+    },
+    {
+      "page": 65,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_TONE_34",
+      "message": "Printed34 retained after second visual inspection."
+    },
+    {
+      "page": 65,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_TONE_34",
+      "message": "Printed34 retained after second visual inspection."
+    },
+    {
+      "page": 66,
+      "row": 6,
+      "column": 4,
+      "code": "SOURCE_TONE_34",
+      "message": "Printed34 retained after second visual inspection."
+    },
+    {
+      "page": 64,
+      "row": 26,
+      "column": 1,
+      "code": "SOURCE_SINGLE_TONE_DIGIT",
+      "message": "Initial syllable visibly carries single upper3; retain without supplying another digit, requires human decision."
+    },
+    {
+      "page": 67,
+      "row": 13,
+      "column": 3,
+      "code": "LONG_CELL_ENCODING_REVIEW",
+      "message": "Long cell retained in source order; medial hooked glyph unresolved[?], exact old glyph encoding deferred."
+    }
+  ],
+  "tone_needs_review": [
+    [
+      64,
+      26,
+      1
+    ]
+  ]
+}

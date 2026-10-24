@@ -1,0 +1,200 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "All four source pages, all four full grid overlays and all 16 seven-row sheets actually viewed for initial readings, then all 16 sheets independently re-viewed after raw readings saved. PDF69 r01c01 left crop padding expanded and re-viewed; PDF71 true bottom edge line detected and full overlay checked. 392 cells. Legacy encoding provisional, no human approval.",
+  "layout": {
+    "68": "verified",
+    "69": "verified",
+    "70": "verified",
+    "71": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔε",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 68,
+      "row": 1,
+      "column": 2,
+      "new": "ke̠⁵⁵t‘ɔ³³n[?]i³³k‘o̠⁵⁵",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 3,
+      "column": 2,
+      "new": "tɔ³³n[?]i³³k‘u̠⁵⁵",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 9,
+      "column": 2,
+      "new": "kuɯ⁴⁴n[?]ɿ²¹k‘u³³",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 11,
+      "column": 1,
+      "new": "ᴀ²¹çɿ³³çɿ³³n[?]ɿ³³k‘u̠²¹",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 22,
+      "column": 1,
+      "new": "nɔ³³lɣ⁴⁴nɔ³³n[?]ε³³dz‘ɿ³³k‘o⁵⁵",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 22,
+      "column": 2,
+      "new": "a²¹n[?]i⁵⁵ɣa³³",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 23,
+      "column": 1,
+      "new": "n[?]ε³³n[?]ε³³z̠ε²¹dɣ²¹k‘u⁵⁵",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 28,
+      "column": 2,
+      "new": "a²¹n[?]i³³ʂɭ³³n[?]i³³",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 69,
+      "row": 22,
+      "column": 1,
+      "new": "n[?]ε²¹hi⁵⁵mi⁵⁵dzo⁵⁵",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 70,
+      "row": 9,
+      "column": 2,
+      "new": "tɕ‘iu⁵⁵hũ̠²¹n[?]ɿ²¹tsei⁴⁴ɬɿ⁴⁴",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 70,
+      "row": 15,
+      "column": 1,
+      "new": "ŋo³³xo²¹ŋo³³n[?]i²¹",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 70,
+      "row": 23,
+      "column": 4,
+      "new": "n[?]i³⁵k‘ɣ³³",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 70,
+      "row": 26,
+      "column": 2,
+      "new": "tʂ‘u̠²¹xo²¹n[?]i²¹tsɣ⁵⁵ɬi³³",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 70,
+      "row": 27,
+      "column": 2,
+      "new": "ts‘u̠²¹xo²¹n[?]i²¹tɕe⁵⁵sᴀ⁵⁵",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 71,
+      "row": 15,
+      "column": 1,
+      "new": "nə⁵⁵n[?]i²¹",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 71,
+      "row": 23,
+      "column": 1,
+      "new": "n[?]i³⁵k‘ɣ³³t‘ɣ³³ko³³",
+      "reason": "第二遍复看鼻音下伸/小钩与后续元音相邻，不能支持初读分拆出的ɒ；保留可辨n和后续字母，局部[?]待符号册/人工核定，不凭音系补字。"
+    },
+    {
+      "page": 68,
+      "row": 7,
+      "column": 2,
+      "new": "tɔ³³ṇ⁵⁵ko⁵⁵",
+      "reason": "二读鼻音基字呈n，下有点形，初读ŋ依据不足；下点对应仍待核。"
+    },
+    {
+      "page": 69,
+      "row": 5,
+      "column": 3,
+      "new": "[?]ɯ²¹tə³³",
+      "reason": "二读词首辅音呈复杂h/f形，不能确认初读h；保留局部[?]。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 70,
+      "row": 5,
+      "column": 1,
+      "code": "SOURCE_FOUR_DIGIT_TONE",
+      "message": "原图连续上标3321，保留原书串，不擅自拆调或缩写；调值/排印待人工。"
+    },
+    {
+      "page": 70,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图ts后调值213，忠实保留。"
+    },
+    {
+      "page": 69,
+      "row": 1,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串首部越原格线，裁片左扩16px，已复看完整首尾；或字保留。"
+    },
+    {
+      "page": 70,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "原书toŋ后未见独立上标，保存原串不补调值。"
+    },
+    {
+      "page": 71,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_HAN_TEXT",
+      "message": "原书此格直接印汉字春/夏/秋，按原貌保存；非IPA注字，没有调值，tone_status=not_applicable。"
+    },
+    {
+      "page": 71,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_HAN_TEXT",
+      "message": "原书此格直接印汉字春/夏/秋，按原貌保存；非IPA注字，没有调值，tone_status=not_applicable。"
+    },
+    {
+      "page": 71,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_HAN_TEXT",
+      "message": "原书此格直接印汉字春/夏/秋，按原貌保存；非IPA注字，没有调值，tone_status=not_applicable。"
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0070-t01-r05-c01"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 221,
+  "printed_page": 198,
+  "words": [
+    "心",
+    "心脏",
+    "肝"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        79.0,
+        130.0
+      ],
+      [
+        922.0,
+        129.0
+      ],
+      [
+        923.0,
+        1370.0
+      ],
+      [
+        56.0,
+        1375.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1845729116982304,
+        0.021883676280368913,
+        -96.42613794060816
+      ],
+      [
+        0.0013746339883431774,
+        1.1588164521733129,
+        -150.75473486760978
+      ],
+      [
+        -3.6624782872130315e-06,
+        2.2864019532380897e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8444500207103667,
+        -0.017501559626237822,
+        78.78861119974408
+      ],
+      [
+        -0.0005975913413955716,
+        0.8604026172130748,
+        129.6521450122371
+      ],
+      [
+        3.106443205590362e-06,
+        -1.9736361327794845e-05,
+        0.9973241924018238
+      ]
+    ],
+    "xs": [
+      4,
+      250,
+      441,
+      697,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      886,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "dcf414450343f3b44ee53d408611f802e5fcbe357f6460523995d79a4c8e36f2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A4-multimodal",
+    "date": "2026-10-24T05:33:05.481921+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0221/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 221,
+    "printed_page": 198,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

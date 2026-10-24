@@ -1,0 +1,112 @@
+{
+  "reviewer": "agent:Codex-lane_A2-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four original embedded pages, four overlays and all sixteen seven-row review sheets; after preserving all 112 initial TSV rows re-viewed all sixteen sheets for second inspection of tones, marks, blanks, long strings and boundaries. Agent review only; provisional glyph encoding remains open.",
+  "layout": {
+    "152": "verified",
+    "153": "verified",
+    "154": "verified",
+    "155": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂɭɔɛɯʔɚœʅɪãz",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 152,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原图首调可见221三位连排，照录并留tone needs_review，不自动缩为21。"
+    },
+    {
+      "page": 152,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原印末调213照录。"
+    },
+    {
+      "page": 152,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原印末调213照录。"
+    },
+    {
+      "page": 152,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原印中调34照录。"
+    },
+    {
+      "page": 153,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "四音节原串及末213完整保留。"
+    },
+    {
+      "page": 153,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原印首调213照录。"
+    },
+    {
+      "page": 153,
+      "row": 11,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "长串已逐节复看，保留ɛi55-sɛ33-dzɛ22-lɪ21-go22-sɛ33-dzɛ22；旧形编码待核。"
+    },
+    {
+      "page": 154,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末音节鼻化形与下横均可见，候选hõ̠213，Unicode附着待核。"
+    },
+    {
+      "page": 154,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原印末调34照录。"
+    },
+    {
+      "page": 155,
+      "row": 19,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末音节ʔl为候选；竖笔是否旧式元音不能确定，不凭邻点补字。"
+    },
+    {
+      "page": 155,
+      "row": 23,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "原书ts和ɣ间留空、未见送气撇，保留未送气候选。"
+    },
+    {
+      "page": 155,
+      "row": 28,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末音节竖笔下点可见，暂记ḷ，精确旧式元音/下点编码未定。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      152,
+      13,
+      3
+    ]
+  ]
+}

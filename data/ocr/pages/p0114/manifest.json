@@ -1,0 +1,132 @@
+{
+  "pdf_page": 114,
+  "printed_page": 91,
+  "words": [
+    "鸡",
+    "公鸡",
+    "母鸡（下过蛋）",
+    "母鸡（未下过蛋）"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 115,
+  "layout": {
+    "quad": [
+      [
+        54.0,
+        124.0
+      ],
+      [
+        952.0,
+        125.0
+      ],
+      [
+        986.0,
+        1371.0
+      ],
+      [
+        60.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1205290354622897,
+        -0.005417545699253624,
+        -59.83679224825618
+      ],
+      [
+        -0.0012986482665508067,
+        1.1661861433623806,
+        -144.5369547705414
+      ],
+      [
+        4.3105168205497075e-06,
+        2.5066249435728796e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8922320225338237,
+        0.002988062863950413,
+        53.820187676616165
+      ],
+      [
+        0.000515305570104612,
+        0.8548420270206565,
+        123.58709762778524
+      ],
+      [
+        -3.858897918920995e-06,
+        -2.1440563572679706e-05,
+        0.9966701421595588
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      457,
+      718,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      230,
+      277,
+      324,
+      370,
+      417,
+      464,
+      510,
+      557,
+      603,
+      650,
+      697,
+      743,
+      789,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "46ba517f0966e1f8882de5393a08950c022392e51269d4e17a820e9c49fda1d6",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0114/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 114,
+    "printed_page": 91,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 80,
+    "unresolved_cells": 112,
+    "human_verified": 0
+  }
+}

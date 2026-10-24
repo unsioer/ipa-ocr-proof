@@ -1,0 +1,131 @@
+{
+  "pdf_page": 390,
+  "printed_page": 367,
+  "words": [
+    "力气",
+    "胆量",
+    "事情",
+    "工作（名词）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        119.0
+      ],
+      [
+        940.0,
+        124.0
+      ],
+      [
+        954.0,
+        1370.0
+      ],
+      [
+        36.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.122475172575503,
+        0.008133878062141331,
+        -51.479314255292465
+      ],
+      [
+        -0.006470810660200082,
+        1.1582751081757412,
+        -137.5435513932042
+      ],
+      [
+        3.2884235454834533e-06,
+        2.072977679909274e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8907161234070328,
+        -0.007058239777919627,
+        44.88263986348666
+      ],
+      [
+        0.004616881845232537,
+        0.8611961268106407,
+        118.68964763899803
+      ],
+      [
+        -3.0247588027128855e-06,
+        -1.7829193007152366e-05,
+        0.9973919969663699
+      ]
+    ],
+    "xs": [
+      1,
+      242,
+      539,
+      801,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "306dcd5dbfb47c9aa47d4b7d9858e70e344e3f96476e78a1f34522677484f37f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C12",
+    "date": "2026-10-24T07:06:12.643776+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0390/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 390,
+    "printed_page": 367,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

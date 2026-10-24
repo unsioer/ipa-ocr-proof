@@ -1,0 +1,139 @@
+{
+  "pdf_page": 36,
+  "printed_page": 13,
+  "words": [
+    "露",
+    "冰雹",
+    "地（天地）",
+    "河"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 35,
+  "layout": {
+    "quad": [
+      [
+        78.0,
+        116.0
+      ],
+      [
+        982.0,
+        134.0
+      ],
+      [
+        982.0,
+        1379.0
+      ],
+      [
+        49.0,
+        1357.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1110748656533616,
+        0.02596387679608981,
+        -89.67564922930858
+      ],
+      [
+        -0.023230104070380144,
+        1.1666674488679811,
+        -133.52147595119618
+      ],
+      [
+        2.44630459613615e-06,
+        2.5989866662752483e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.899403469173401,
+        -0.0217480420461681,
+        77.75075934416412
+      ],
+      [
+        0.017604305085718697,
+        0.8541746270327639,
+        115.6293344092698
+      ],
+      [
+        -2.657748382287933e-06,
+        -2.2146682328073364e-05,
+        0.9968046069764636
+      ]
+    ],
+    "xs": [
+      1,
+      247,
+      506,
+      719,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      372,
+      419,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      745,
+      791,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1118,
+      1165,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6d493ecd79597d7e0740f6f6409af1d9403351c0e5f0773c62ed06db6ea9318a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:ZCode-GLM-5.3-Flash",
+    "date": "2026-10-24",
+    "result": "28 data rows and 4 word columns (露、冰雹、地（天地）、河) checked against the overlay; no dialect-label column on this page, row order inherited from verified template p0035; no clipped cell text observed; printed page number 13 visible.",
+    "evidence": "derived/ocr/p0036/overlay.png"
+  },
+  "labeling": {
+    "labeled_by": "agent:ZCode-GLM-5.3-Flash",
+    "labeled_by_model": "GLM-5.3-Flash (provider account:bigmodel-start-plan)",
+    "labeled_at": "2026-10-24T01:26:26+08:00",
+    "labeled_by_review_date": "2026-10-24",
+    "note": "本页整页识别、逐格转写与二读更正均由该 agent 完成，非人工审定；人工逐格审定为 0。"
+  },
+  "summary": {
+    "pdf_page": 36,
+    "printed_page": 13,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 3,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 109,
+    "diacritic_needs_review": 18,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

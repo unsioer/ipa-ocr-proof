@@ -1,0 +1,64 @@
+{
+  "reviewer": "agent:Codex-B8",
+  "review_date": "2026-10-24T06:55:27.030201+08:00",
+  "scope": "Actual original four pages and overlays; all 16 seven-row sheets read; full TSV saved before all 16 sheets actually viewed a second time.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛεʅɿʑʂɣʉɬɷʐɭᴇ",
+    "legacy_glyph_message": "原书旧式元音/卷曲辅音暂按形记录，Unicode对应仍待符号册与人工裁决，非现代音系替换。",
+    "combining_message": "可见附标已对图，附标类别及编码/附着仍需符号册或人工核验；不归一化原串。"
+  },
+  "corrections": [
+    {
+      "page": 356,
+      "row": 19,
+      "column": 4,
+      "new": "p‘[?]⁵⁵du̠⁵⁵",
+      "reason": "二读鼻音状基字仍不能确定；撤回初稿ŋ的确定编码，保留局部问号。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 356,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末上标原印213，按可见三位调保存，不改成两位。"
+    },
+    {
+      "page": 356,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_NASAL_MARK",
+      "message": "ᴀ上波形暂记鼻化，编码与附着待核。"
+    },
+    {
+      "page": 356,
+      "row": 19,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "p‘后鼻音状字形低清，ŋ仅为候选，不能当作已审定。"
+    },
+    {
+      "page": 356,
+      "row": 21,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "首音节后长下伸形暂记ʐɭ，字形组合需符号册裁决。"
+    },
+    {
+      "page": 358,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_NASAL_MARK",
+      "message": "u上短横/波形可见，暂记鼻化附标，附着范围待核。"
+    },
+    {
+      "page": 359,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_DIACRITIC_CHECK",
+      "message": "n下小圈与印点形需核；暂记U+0325，不能视为最终编码。"
+    }
+  ],
+  "tone_needs_review": []
+}

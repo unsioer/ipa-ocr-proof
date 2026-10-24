@@ -1,0 +1,131 @@
+{
+  "pdf_page": 356,
+  "printed_page": 333,
+  "words": [
+    "屯箩（装粮用）",
+    "扁担",
+    "锁",
+    "钥匙"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        124.0
+      ],
+      [
+        940.0,
+        131.0
+      ],
+      [
+        947.0,
+        1379.0
+      ],
+      [
+        28.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1244320119988558,
+        0.015390776331707368,
+        -52.50789680508022
+      ],
+      [
+        -0.009071194765645501,
+        1.1598170450360954,
+        -143.4091098200218
+      ],
+      [
+        4.936439385850325e-06,
+        2.1691717699540605e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8890389675042518,
+        -0.012636728450820924,
+        44.86934438323876
+      ],
+      [
+        0.006393576379050747,
+        0.8598077074419407,
+        123.63997118936908
+      ],
+      [
+        -4.527374628648516e-06,
+        -1.858832562168685e-05,
+        0.9970965418497503
+      ]
+    ],
+    "xs": [
+      1,
+      260,
+      515,
+      741,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      836,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "2271f30c78797e3b9c653e0cbbd9b97023ffb0dea73cc9d1bd2a6607f9c97106",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B8",
+    "date": "2026-10-24T06:55:27.030201+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0356/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 356,
+    "printed_page": 333,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 12,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 100,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 257,
+  "printed_page": 234,
+  "words": [
+    "彝族",
+    "祖先",
+    "后代"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        100.0,
+        119.0
+      ],
+      [
+        958.0,
+        134.0
+      ],
+      [
+        939.0,
+        1375.0
+      ],
+      [
+        54.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1624760439804358,
+        0.04295092210690765,
+        -121.35876412876556
+      ],
+      [
+        -0.020299945359759743,
+        1.161156874578258,
+        -136.14767353883673
+      ],
+      [
+        -4.506151292276013e-06,
+        2.510933031449281e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8600262415448643,
+        -0.0339691379360854,
+        99.7469026900741
+      ],
+      [
+        0.015444352292142307,
+        0.8580720012150618,
+        118.69881420118818
+      ],
+      [
+        3.4876110165318783e-06,
+        -2.1698683386935055e-05,
+        0.9974690269007411
+      ]
+    ],
+    "xs": [
+      3,
+      252,
+      505,
+      753,
+      997
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      329,
+      376,
+      422,
+      469,
+      516,
+      562,
+      609,
+      655,
+      701,
+      748,
+      794,
+      840,
+      887,
+      933,
+      979,
+      1026,
+      1072,
+      1119,
+      1165,
+      1212,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "80e3ff871bc327e94c9f470d002b219b3a3b76cd31a8ef30afc40d4718945a0d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C6-multimodal",
+    "date": "2026-10-24T05:59:47.233576+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0257/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 257,
+    "printed_page": 234,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

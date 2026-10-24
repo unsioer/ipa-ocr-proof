@@ -1,0 +1,162 @@
+{
+  "reviewer": "agent:Codex-C3-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "188": "verified",
+    "189": "verified",
+    "190": "verified",
+    "191": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 189,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "末音节原印213，保留三位调值。"
+    },
+    {
+      "page": 190,
+      "row": 5,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首音节原印34。"
+    },
+    {
+      "page": 191,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "原印34，不照邻行更换。"
+    },
+    {
+      "page": 191,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "末音节原印31，保留。"
+    },
+    {
+      "page": 188,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "第三音节u形带横笔，暂记ɯ，精确Unicode仍需符号册。"
+    },
+    {
+      "page": 188,
+      "row": 23,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首部m下空心圈与后I形均需符号册，暂记m̥ɪ，不当普通m。"
+    },
+    {
+      "page": 188,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "第三音节na下空心圈暂用下圈，附着范围仍需人工核。"
+    },
+    {
+      "page": 189,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原书两个γ形字形暂记ɣɣ，不按音系改为常见元音。"
+    },
+    {
+      "page": 190,
+      "row": 8,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "左部带横竖笔形暂记ɬ，右部D形暂记ᴅ；精确编码待核。"
+    },
+    {
+      "page": 191,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原书括号内呈cts簇及33；括号保留，不作为agent疑问。"
+    },
+    {
+      "page": 191,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "两端ŋ形与中部ɑ形暂记ŋɑŋ，需符号册核对。"
+    },
+    {
+      "page": 188,
+      "row": 10,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "青头菌五音节长串33/22/33/55/21已核，未并入邻列。"
+    },
+    {
+      "page": 189,
+      "row": 7,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "根须四音节及末两组51/51已核。"
+    },
+    {
+      "page": 189,
+      "row": 16,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "根四音节完整保留，与根须后半不同照录。"
+    },
+    {
+      "page": 190,
+      "row": 1,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "原书分号两组叶子读音保留。"
+    },
+    {
+      "page": 190,
+      "row": 1,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书树枝两组读音及分号保留。"
+    },
+    {
+      "page": 190,
+      "row": 1,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "原书芽两组读音及分号保留。"
+    },
+    {
+      "page": 190,
+      "row": 25,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "原书汉字或连接两读，保留。"
+    },
+    {
+      "page": 191,
+      "row": 1,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "原书分号连接花两组读音保留。"
+    },
+    {
+      "page": 191,
+      "row": 27,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书或连接两读及后鼻音附标保留。"
+    }
+  ],
+  "tone_needs_review": []
+}

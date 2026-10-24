@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 308,
+    "printed_page": 285,
+    "words": [
+      "草鞋",
+      "鞋样",
+      "鞋帮",
+      "鞋底"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 309,
+    "printed_page": 286,
+    "words": [
+      "鞋带",
+      "袜子",
+      "被子"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 310,
+    "printed_page": 287,
+    "words": [
+      "被里",
+      "被面",
+      "垫毡（毡子）",
+      "棉絮"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 311,
+    "printed_page": 288,
+    "words": [
+      "席子",
+      "草席",
+      "凉席（滑席）"
+    ],
+    "has_dialect_labels": true
+  }
+]

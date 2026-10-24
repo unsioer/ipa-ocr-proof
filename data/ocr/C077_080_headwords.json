@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 100,
+    "printed_page": 77,
+    "words": [
+      "公山羊",
+      "母山羊（生过儿）",
+      "母山羊（不会生儿）",
+      "母山羊（未生过儿）"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 101
+  },
+  {
+    "pdf_page": 101,
+    "printed_page": 78,
+    "words": [
+      "阉公山羊",
+      "小山羊",
+      "绵羊"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 101
+  },
+  {
+    "pdf_page": 102,
+    "printed_page": 79,
+    "words": [
+      "公绵羊",
+      "母绵羊（生过儿）",
+      "母绵羊（未生过儿）",
+      "阉公绵羊"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 103
+  },
+  {
+    "pdf_page": 103,
+    "printed_page": 80,
+    "words": [
+      "小绵羊",
+      "狗",
+      "公狗"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 103
+  }
+]

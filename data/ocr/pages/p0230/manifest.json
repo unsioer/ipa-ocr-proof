@@ -1,0 +1,131 @@
+{
+  "pdf_page": 230,
+  "printed_page": 207,
+  "words": [
+    "疟疾",
+    "疾病",
+    "胃病",
+    "肺病"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        30.0,
+        128.0
+      ],
+      [
+        932.0,
+        122.0
+      ],
+      [
+        961.0,
+        1369.0
+      ],
+      [
+        37.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1149148893187768,
+        -0.0062837393117805415,
+        -32.6431280476554
+      ],
+      [
+        0.007694486521938086,
+        1.1567378071313568,
+        -148.29327390847178
+      ],
+      [
+        4.62631580354528e-06,
+        1.9556589366679853e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.896775165657671,
+        0.004365682214383118,
+        29.9209478709356
+      ],
+      [
+        -0.006480866374340728,
+        0.862306585434445,
+        127.6627109159918
+      ],
+      [
+        -4.022021478685715e-06,
+        -1.6883972824146933e-05,
+        0.9973649290311863
+      ]
+    ],
+    "xs": [
+      1,
+      243,
+      519,
+      767,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      277,
+      324,
+      370,
+      416,
+      463,
+      509,
+      555,
+      602,
+      648,
+      694,
+      741,
+      787,
+      833,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "affc80c74c81a4b37fa35335c9a7d927d5f6fb42fa2c77d6e73ba64276152468",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A4-multimodal",
+    "date": "2026-10-24T05:37:15.730701+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0230/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 230,
+    "printed_page": 207,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 82,
+    "human_verified": 0
+  }
+}

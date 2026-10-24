@@ -1,0 +1,131 @@
+{
+  "pdf_page": 236,
+  "printed_page": 213,
+  "words": [
+    "妇人",
+    "老人",
+    "长辈",
+    "平辈"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        116.0
+      ],
+      [
+        939.0,
+        125.0
+      ],
+      [
+        949.0,
+        1371.0
+      ],
+      [
+        31.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1258181702331878,
+        0.01538497499514806,
+        -55.82392927063018
+      ],
+      [
+        -0.011735895730693304,
+        1.1618536773386299,
+        -134.21170357620778
+      ],
+      [
+        1.2698245121181877e-06,
+        2.4434687496011556e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8880558430002485,
+        -0.01276597573993125,
+        47.861423216147024
+      ],
+      [
+        0.008815116142162219,
+        0.8581443243528976,
+        115.66510610568865
+      ],
+      [
+        -1.3430696857462775e-06,
+        -2.095227784312336e-05,
+        0.9971129836697298
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      519,
+      766,
+      996
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      184,
+      231,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "9c3c9d5a63884ed916c1d0c91da8b5b0c5e657c2f1bf1927ef780ed4fd579c5f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B5-multimodal",
+    "date": "2026-10-24T05:45:18.679461+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0236/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 236,
+    "printed_page": 213,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 96,
+    "human_verified": 0
+  }
+}

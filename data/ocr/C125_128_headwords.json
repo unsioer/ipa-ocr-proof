@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 148,
+    "printed_page": 125,
+    "words": [
+      "红松",
+      "松子",
+      "松包",
+      "松香"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 149,
+    "printed_page": 126,
+    "words": [
+      "松明子",
+      "松叶（松针）",
+      "杉树"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 150,
+    "printed_page": 127,
+    "words": [
+      "（扁）柏树",
+      "麻栗树",
+      "板栗树",
+      "栗树"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 151,
+    "printed_page": 128,
+    "words": [
+      "柳树",
+      "漆树",
+      "香椿树"
+    ],
+    "has_dialect_labels": true
+  }
+]

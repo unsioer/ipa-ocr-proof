@@ -1,0 +1,131 @@
+{
+  "pdf_page": 352,
+  "printed_page": 329,
+  "words": [
+    "饭箩（装饭的）",
+    "磨（石磨）",
+    "手磨",
+    "腰磨"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        120.0
+      ],
+      [
+        937.0,
+        131.0
+      ],
+      [
+        939.0,
+        1377.0
+      ],
+      [
+        25.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1254257467478943,
+        0.017230531175028204,
+        -51.58639659791075
+      ],
+      [
+        -0.014245031708610655,
+        1.156437574162649,
+        -138.14572750433902
+      ],
+      [
+        3.954554665195734e-06,
+        1.9049701497130943e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8882217314827302,
+        -0.013957227446526624,
+        43.89202716760716
+      ],
+      [
+        0.01049765347171504,
+        0.862596293612095,
+        119.70552863892863
+      ],
+      [
+        -3.712498557019755e-06,
+        -1.6377007286930065e-05,
+        0.9975460719910716
+      ]
+    ],
+    "xs": [
+      1,
+      258,
+      548,
+      813,
+      996
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      604,
+      650,
+      696,
+      742,
+      789,
+      836,
+      882,
+      928,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b4b1f98672d709e1aa157518948289a07f5dde5d86d754b7d7eae8acbc1f3f97",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C10",
+    "date": "2026-10-24T06:51:54.912279+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0352/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 352,
+    "printed_page": 329,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 14,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 46,
+    "unresolved_cells": 74,
+    "human_verified": 0
+  }
+}

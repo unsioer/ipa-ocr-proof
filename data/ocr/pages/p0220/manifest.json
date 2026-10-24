@@ -1,0 +1,131 @@
+{
+  "pdf_page": 220,
+  "printed_page": 197,
+  "words": [
+    "肾",
+    "肠",
+    "大肠",
+    "小肠"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        122.0
+      ],
+      [
+        946.0,
+        132.0
+      ],
+      [
+        953.0,
+        1378.0
+      ],
+      [
+        37.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1239179580491576,
+        0.014467165992587709,
+        -61.33264602770106
+      ],
+      [
+        -0.012960431552563833,
+        1.1573665376439213,
+        -140.51181472027253
+      ],
+      [
+        2.1817709480848093e-06,
+        2.0789856798105036e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8895028800603224,
+        -0.01206837537338147,
+        52.85981595892112
+      ],
+      [
+        0.009700741064786004,
+        0.8617235520759781,
+        121.67731220732786
+      ],
+      [
+        -2.1423685595257762e-06,
+        -1.7888778816433767e-05,
+        0.9973550180928511
+      ]
+    ],
+    "xs": [
+      0,
+      250,
+      521,
+      767,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "a82d2f644f23a5ee43a98cc9921c19e2cefbdd996c8beb8bd406a01d85cefe72",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A4-multimodal",
+    "date": "2026-10-24T05:33:05.481921+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0220/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 220,
+    "printed_page": 197,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 91,
+    "human_verified": 0
+  }
+}

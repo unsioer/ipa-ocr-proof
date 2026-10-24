@@ -1,0 +1,130 @@
+{
+  "pdf_page": 361,
+  "printed_page": 338,
+  "words": [
+    "烟囱",
+    "盖子",
+    "桶（挑水用）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        98.0,
+        117.0
+      ],
+      [
+        987.0,
+        127.0
+      ],
+      [
+        976.0,
+        1367.0
+      ],
+      [
+        61.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1202609480846304,
+        0.03326617582594811,
+        -113.6777154839297
+      ],
+      [
+        -0.013022132523271618,
+        1.1576675813188493,
+        -134.17093802702476
+      ],
+      [
+        -5.79256038004974e-06,
+        2.330034320548645e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8928336951779782,
+        -0.027624232319912623,
+        97.7889256122687
+      ],
+      [
+        0.01061386003382423,
+        0.8611510463056352,
+        116.74800302689225
+      ],
+      [
+        4.924486507138263e-06,
+        -2.0225129964350673e-05,
+        0.9978461797170276
+      ]
+    ],
+    "xs": [
+      2,
+      254,
+      493,
+      757,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      560,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "cc39985347d731fe7e5b405da875f916b0b23967ddf55889dcab81f9dc63c7d0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A10",
+    "date": "2026-10-24T06:55:53.923386+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0361/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 361,
+    "printed_page": 338,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 59,
+    "human_verified": 0
+  }
+}

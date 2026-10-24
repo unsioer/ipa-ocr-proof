@@ -14,16 +14,28 @@ def main():
             for n in range(lo,hi+1):batches[n]=(f'B{seq:03}',lo,hi)
             seq+=1
     controls={337,338,346,399,401}
-    completed={}
+    completed={};actual_cells={}
     for n in batches:
         result=ROOT/f'data/ocr/pages/p{n:04}/manifest.json'
         cells=result.with_name('cells.jsonl')
         if result.exists() and cells.exists():
             m=json.loads(result.read_text(encoding='utf-8'))
             if m.get('stage')=='agent_reviewed_with_open_issues':
-                actual=sum(bool(s.strip()) for s in cells.read_text(encoding='utf-8').splitlines())
+                cell_rows=[json.loads(s) for s in cells.read_text(encoding='utf-8').splitlines() if s.strip()]
+                actual=len(cell_rows)
                 assert actual==m['cell_count']==m['summary']['cells']
-                completed[n]=m
+                completed[n]=m;actual_cells[n]=cell_rows
+    actual_batches={**{n:'B001' for n in range(32,36)},36:'B002-p0036',
+                    **{n:'B002A' for n in range(37,40)},**{n:'B002B' for n in range(40,42)},**{n:'B002C' for n in range(42,44)}}
+    queue=ROOT/'data/ocr/runs/body021-376/queue.json'
+    if queue.exists():
+        for chunk in json.loads(queue.read_text(encoding='utf-8'))['chunks']:
+            for n in range(chunk['pdf_first'],chunk['pdf_last']+1):actual_batches[n]=chunk['batch']
+    pilot={n:[] for n in range(25,32)}
+    for line in (ROOT/'data/cells.jsonl').read_text(encoding='utf-8').splitlines():
+        if line.strip():
+            r=json.loads(line)
+            if r['pdf_page'] in pilot:pilot[r['pdf_page']].append(r)
     next_page=min((n for n in batches if n not in completed),default=None)
     next_batch=batches[next_page][0] if next_page else None
     rows=[]
@@ -49,15 +61,33 @@ def main():
                         cell_count=m['cell_count'] if m else '',
                         open_issue_count=m['summary']['unresolved_cells'] if m else '',
                         result_manifest=f'data/ocr/pages/p{n:04}/manifest.json' if m else '')
+        rows[-1].update(execution_batch_id=actual_batches.get(n,'') if m else '',agent_reviewer='',
+                        diacritic_needs_review='',human_verified=0 if m or n in pilot else '',
+                        source_statement_cells='',result_records=f'data/ocr/pages/p{n:04}/cells.jsonl' if m else '')
         if m:
+            cells=actual_cells[n]
             rows[-1].update(planning_status='first_round_delivered_open_issues',priority='review_pending',
-                            headword_columns=len(m['words']),action='首轮OCR和agent对图已交付；保留疑点，人工审定未完成。')
+                            headword_columns=len(m['words']),action='首轮OCR和agent对图已交付；保留疑点，人工审定未完成。',
+                            agent_reviewer='; '.join(sorted({r['reviewer'] for r in cells})),
+                            diacritic_needs_review=sum(r['diacritic_status']=='needs_review' for r in cells),
+                            source_statement_cells=sum(r.get('dialect_association_status')=='not_asserted_source_position_only' for r in cells))
+            if rows[-1]['source_statement_cells']:
+                rows[-1].update(route='vocabulary_with_source_notes',action='普通调查点读音与来源说明分层交付；说明格只保留来源行，不断言调查点关联；疑点待核。')
+        elif n in pilot:
+            cells=pilot[n]
+            rows[-1].update(execution_status='pilot_done_review_deferred',cell_count=len(cells),
+                            headword_columns=len({r['word_column'] for r in cells}),
+                            open_issue_count=sum(r.get('status')=='needs_review' for r in cells),
+                            diacritic_needs_review=sum(r['diacritic_status']=='needs_review' for r in cells),
+                            result_records='data/cells.jsonl')
     output=ROOT/'data/ocr_page_plan.csv'
     with output.open('w',encoding='utf-8-sig',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
     assert [r['pdf_page'] for r in rows]==list(range(1,840))
     assert len(batches)==799 and sum(r['planning_status']=='pilot_done_review_deferred' for r in rows)==7
     assert not any(r['batch_id'] for r in rows if r['pdf_page'] in [24,400,832])
-    print(json.dumps(dict(pages=len(rows),planned_table_pages=len(batches),first_round_delivered=len(completed),remaining_table_pages=len(batches)-len(completed),next_batch=next_batch,sequential_table_batches=seq-1,pilot_pages_review_deferred=7,appendix_pages=5,csv_bom=output.read_bytes().startswith(b'\xef\xbb\xbf')),ensure_ascii=False))
+    summary=dict(pages=len(rows),planned_table_pages=len(batches),first_round_delivered=len(completed),remaining_table_pages=len(batches)-len(completed),next_batch=next_batch,next_pdf_page=next_page,next_printed_page=next((r['printed_page'] for r in rows if r['pdf_page']==next_page),None),sequential_table_batches=seq-1,pilot_pages_review_deferred=7,appendix_pages=5,csv_bom=output.read_bytes().startswith(b'\xef\xbb\xbf'),counts_basis='页级源manifest/cells；不新增目视核查，附标程序提示和网页人工修订另列')
+    (ROOT/'reports/ocr-page-plan-summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(json.dumps(summary,ensure_ascii=False))
 
 if __name__=='__main__':main()

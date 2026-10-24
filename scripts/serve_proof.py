@@ -124,11 +124,11 @@ def make_server(root=ROOT, port=8765, reviews=None):
                     return self.respond(400, {'error': '未知导出格式'})
                 output = io.StringIO(newline='')
                 writer = csv.writer(output)
-                writer.writerow(['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式', '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint', 'source_conflict', 'stale_review_value', 'stale_revision'])
+                writer.writerow(['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式', '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint', 'source_conflict', 'stale_review_value', 'stale_revision','记录类型','来源行','调查点关联状态'])
                 for r in merged:
                     review = r['current_review'] or {}
                     stale = r['stale_review'] or {}
-                    writer.writerow([r['record_id'], r['book_entry_id'], r['headword_raw'], r.get('dialect_name', r['dialect_id']), r['pdf_page'], r['printed_page'], r['base_value'], r['current_value'], review.get('action', ''), *[review.get(k, r.get(k, 'unreviewed')) for k in ('text_status', 'diacritic_status', 'tone_status')], review.get('reviewer', ''), review.get('note', ''), review.get('revision', ''), r['base_fingerprint'], r['source_conflict'], stale.get('value', ''), stale.get('revision', '')])
+                    writer.writerow([r['record_id'], r['book_entry_id'], r['headword_raw'], r.get('dialect_name', r['dialect_id']), r['pdf_page'], r['printed_page'], r['base_value'], r['current_value'], review.get('action', ''), *[review.get(k, r.get(k, 'unreviewed')) for k in ('text_status', 'diacritic_status', 'tone_status')], review.get('reviewer', ''), review.get('note', ''), review.get('revision', ''), r['base_fingerprint'], r['source_conflict'], stale.get('value', ''), stale.get('revision', ''),r.get('record_type','dialect_reading'),r.get('source_row_number',''),r.get('dialect_association_status','')])
                 return self.respond(200, output.getvalue().encode('utf-8-sig'), 'text/csv; charset=utf-8', 'proof-current.csv')
             relative = unquote(parsed.path).lstrip('/') or 'proof/index.html'
             if relative == 'proof/':

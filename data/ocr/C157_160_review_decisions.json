@@ -1,0 +1,127 @@
+{
+  "reviewer": "agent:Codex-lane_A2-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four original embedded pages, four overlays and all sixteen seven-row review sheets; after preserving all 112 initial TSV rows re-viewed all sixteen sheets for second inspection of tones, marks, blanks, long strings and boundaries. Agent review only; provisional glyph encoding remains open.",
+  "layout": {
+    "180": "verified",
+    "181": "verified",
+    "182": "verified",
+    "183": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂɭɔɛɯʔɚœʅɪãzʉ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 180,
+      "row": 25,
+      "column": 1,
+      "new": "sᴀ²¹mie²¹tç[?]³³",
+      "reason": "二读见末音节元音/尾部竖笔不宜确定为普通t；保留tç基字及局部[?]，不据同点补字。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 180,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "mi之后未见独立上标；保留原串mi不补调值。"
+    },
+    {
+      "page": 180,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "中间调213原印照录。"
+    },
+    {
+      "page": 180,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "中间调213原印照录。"
+    },
+    {
+      "page": 180,
+      "row": 10,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "mi22与i33分开有两套调值，保持两音节不合并。"
+    },
+    {
+      "page": 180,
+      "row": 10,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "mi22与i33分开有两套调值，保持两音节不合并。"
+    },
+    {
+      "page": 180,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "长串逐节复查，kd候选两笔组合、ʔa旧式元音编码待核，未据词义推补。"
+    },
+    {
+      "page": 180,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "长串逐节复看，ʔɒ33、p‘ɒ22、lɒ44按图保留，Unicode旧形待核。"
+    },
+    {
+      "page": 181,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末调213照录，æ与r形附着对应待核。"
+    },
+    {
+      "page": 181,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "首调34原印照录。"
+    },
+    {
+      "page": 181,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "首调34原印照录。"
+    },
+    {
+      "page": 182,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "七音节长串已逐节复看，lu下标和成音节n下点可见，Unicode对应待核。"
+    },
+    {
+      "page": 182,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "a34原印照录，不按临近格改为33。"
+    },
+    {
+      "page": 183,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "首音节ᴀ上波形鼻化可见；pᴀ̃候选编码仍待核。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      180,
+      4,
+      1
+    ]
+  ]
+}

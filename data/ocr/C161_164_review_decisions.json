@@ -1,0 +1,135 @@
+{
+  "reviewer": "agent:Codex-C3-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "184": "verified",
+    "185": "verified",
+    "186": "verified",
+    "187": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 184,
+      "row": 11,
+      "column": 3,
+      "new": "ʂi⁵⁵ mu³³",
+      "reason": "二读见s下卷曲为声母字形，初读误作i下两点；旧式声母编码仍待核。"
+    },
+    {
+      "page": 184,
+      "row": 16,
+      "column": 3,
+      "new": "ʂɿ²¹ buɯ²¹",
+      "reason": "二读末尾为与u连写的u形元音，不是初读误输入的π；双u字形编码待核。"
+    },
+    {
+      "page": 186,
+      "row": 1,
+      "column": 4,
+      "new": "mu³³：mu³³ lu³³",
+      "reason": "二读分隔符呈竖排两点，初读分号更正为冒号；保留原书同格两组读音。"
+    },
+    {
+      "page": 187,
+      "row": 11,
+      "column": 2,
+      "new": "mu³³ lo²² tçuɯ²² ko²² mu³³ lo²² nɪ³³ pᴀ̠³³",
+      "reason": "二读末部鼻音后的字形更近I，去除初读多加的ʑ；压缩字串仍需人工核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 184,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首音节原印34，保留不据音系改值。"
+    },
+    {
+      "page": 185,
+      "row": 12,
+      "column": 1,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首音节原印34。"
+    },
+    {
+      "page": 185,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "末调原印34，倒数第二调35，与邻列不同照录。"
+    },
+    {
+      "page": 186,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "原书印213三位调值，保留。"
+    },
+    {
+      "page": 186,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首音节原印34。"
+    },
+    {
+      "page": 187,
+      "row": 8,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "第二音节原印31，保留。"
+    },
+    {
+      "page": 187,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首音节原印213，末部lm字形仍需核对。"
+    },
+    {
+      "page": 184,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "bie后至nu之间未见上标；不补调值。"
+    },
+    {
+      "page": 187,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "本格八音节压缩长串，逐组调值33/22/22/22/33/22/33/33已二读；中部u形及末部鼻音/I需人工核。"
+    },
+    {
+      "page": 187,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "中部辅音组呈tb形，暂记tb，不能据音系换成常见声母。"
+    },
+    {
+      "page": 187,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "长串五音节及44/44调已核，不并邻格。"
+    },
+    {
+      "page": 184,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首音节斜z/A形和后音节舌尖元音暂记ʑʌ/tʂ‘ɣ，旧式字形待符号册。"
+    }
+  ],
+  "tone_needs_review": []
+}

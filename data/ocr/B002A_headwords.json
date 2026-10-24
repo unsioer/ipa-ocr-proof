@@ -1,0 +1,36 @@
+[
+  {
+    "pdf_page": 37,
+    "printed_page": 14,
+    "words": [
+      "河边",
+      "河水",
+      "江"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 37
+  },
+  {
+    "pdf_page": 38,
+    "printed_page": 15,
+    "words": [
+      "溪",
+      "海",
+      "池塘",
+      "井"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 37
+  },
+  {
+    "pdf_page": 39,
+    "printed_page": 16,
+    "words": [
+      "沟（水渠）",
+      "山",
+      "山峰"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 39
+  }
+]

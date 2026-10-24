@@ -1,0 +1,132 @@
+{
+  "pdf_page": 136,
+  "printed_page": 113,
+  "words": [
+    "虫",
+    "屎壳郎（牛屎虫）",
+    "蛋（鸡蛋）",
+    "蛋白"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 135,
+  "layout": {
+    "quad": [
+      [
+        66.0,
+        119.0
+      ],
+      [
+        960.0,
+        126.0
+      ],
+      [
+        972.0,
+        1369.0
+      ],
+      [
+        53.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1211045959041976,
+        0.011734589168079386,
+        -75.3893194406785
+      ],
+      [
+        -0.00909024655413665,
+        1.1609543456283031,
+        -137.55361085719503
+      ],
+      [
+        5.297081949393907e-07,
+        2.2575269835347832e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.89186286211332,
+        -0.01029460660122909,
+        65.8208738987855
+      ],
+      [
+        0.006908811951441369,
+        0.8589827547526234,
+        118.67703021144655
+      ],
+      [
+        -6.283953608689905e-07,
+        -1.9386314334970542e-05,
+        0.9972859681634167
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      511,
+      732,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      324,
+      371,
+      418,
+      464,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "639299abca0bdb8e84ae4ef6abff226d23484af4d2d3a8a31f71ddddd45276db",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane-A-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0136/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 136,
+    "printed_page": 113,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 94,
+    "human_verified": 0
+  }
+}

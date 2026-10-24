@@ -1,0 +1,131 @@
+{
+  "pdf_page": 298,
+  "printed_page": 275,
+  "words": [
+    "鸡窝（下蛋的）",
+    "鸡罩子（罩鸡笼）",
+    "鸡笼",
+    "鸟笼"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        44.0,
+        120.0
+      ],
+      [
+        941.0,
+        131.0
+      ],
+      [
+        945.0,
+        1376.0
+      ],
+      [
+        24.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1188536780691614,
+        0.018016967440727245,
+        -51.39159792793038
+      ],
+      [
+        -0.014218030652140308,
+        1.1594157722699847,
+        -138.50429932370403
+      ],
+      [
+        2.1059226141629743e-06,
+        2.162654534793084e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8935024799148217,
+        -0.01470328649979664,
+        43.882051800981195
+      ],
+      [
+        0.010704671514062214,
+        0.8601046574068035,
+        119.67832309358509
+      ],
+      [
+        -2.1131521421968917e-06,
+        -1.857012839383232e-05,
+        0.9973193591132088
+      ]
+    ],
+    "xs": [
+      1,
+      246,
+      515,
+      763,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      418,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "9909f820516dd63d6a06e010f51b4e2ed1cb3e26d233103c6912c367dfc5de37",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C7",
+    "date": "2026-10-24T06:22:18.249829+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0298/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 298,
+    "printed_page": 275,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 44,
+    "unresolved_cells": 95,
+    "human_verified": 0
+  }
+}

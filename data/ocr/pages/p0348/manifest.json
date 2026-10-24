@@ -1,0 +1,131 @@
+{
+  "pdf_page": 348,
+  "printed_page": 325,
+  "words": [
+    "棍子",
+    "拐杖",
+    "鞭子（赶牛鞭）",
+    "鞍子"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        119.0
+      ],
+      [
+        936.0,
+        126.0
+      ],
+      [
+        942.0,
+        1372.0
+      ],
+      [
+        27.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.123891643256116,
+        0.012689099198052929,
+        -47.589560178069064
+      ],
+      [
+        -0.009041505290283795,
+        1.1560210335434393,
+        -137.19580127476766
+      ],
+      [
+        5.02013659573714e-06,
+        1.809504268438242e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8894990884382059,
+        -0.010403870219553373,
+        40.90350308643726
+      ],
+      [
+        0.0064132521030960355,
+        0.8631074613449053,
+        118.71992359234228
+      ],
+      [
+        -4.581454996294694e-06,
+        -1.5565737504618537e-05,
+        0.997646416742372
+      ]
+    ],
+    "xs": [
+      1,
+      198,
+      490,
+      807,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "cb6abe081b78ee407f1a9c836e843568e184a4850c2df195fa612ddf367ac7fa",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B8",
+    "date": "2026-10-24T06:51:13.104861+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0348/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 348,
+    "printed_page": 325,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

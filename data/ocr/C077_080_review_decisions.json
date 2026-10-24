@@ -1,0 +1,151 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed all four source pages, four overlays and all16 seven-row sheets; after raw readings independently re-viewed all16 sheets for tone, diacritics, blank and boundary verification. 392 cells; human approval zero.",
+  "layout": {
+    "100": "verified",
+    "101": "verified",
+    "102": "verified",
+    "103": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεh",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 100,
+      "row": 1,
+      "column": 4,
+      "new": "tʂ‘i̠⁵⁵nd[?]‘ɣ̠²¹",
+      "reason": "Second reading: complex affricate base/hook cannot be confidently encoded z plus underbar; retain local uncertainty, aspiration and55/21."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 100,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible over-arc on final source sequence; scope/function/Unicode unresolved, separately retained."
+    },
+    {
+      "page": 100,
+      "row": 13,
+      "column": 4,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible over-arc on final source sequence; scope/function/Unicode unresolved, separately retained."
+    },
+    {
+      "page": 103,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "No visible tone after first source syllable; do not copy33 from dog cell; following33/21 retained."
+    },
+    {
+      "page": 100,
+      "row": 12,
+      "column": 4,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No source aspiration apostrophe visible at the relevant onset; preserve printed candidate, do not supply from neighbors."
+    },
+    {
+      "page": 100,
+      "row": 18,
+      "column": 4,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No source aspiration apostrophe visible at the relevant onset; preserve printed candidate, do not supply from neighbors."
+    },
+    {
+      "page": 101,
+      "row": 14,
+      "column": 1,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No source aspiration apostrophe visible at the relevant onset; preserve printed candidate, do not supply from neighbors."
+    },
+    {
+      "page": 101,
+      "row": 15,
+      "column": 2,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No source aspiration apostrophe visible at the relevant onset; preserve printed candidate, do not supply from neighbors."
+    },
+    {
+      "page": 101,
+      "row": 24,
+      "column": 1,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No source aspiration apostrophe visible at the relevant onset; preserve printed candidate, do not supply from neighbors."
+    },
+    {
+      "page": 103,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No source aspiration apostrophe visible at the relevant onset; preserve printed candidate, do not supply from neighbors."
+    },
+    {
+      "page": 100,
+      "row": 5,
+      "column": 4,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 101,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 102,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 102,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 102,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 102,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 103,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    },
+    {
+      "page": 103,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Printed213/34/35 retained after two source-image readings."
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0103-t01-r15-c03"
+  ]
+}

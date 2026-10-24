@@ -1,0 +1,83 @@
+{
+  "pages": [
+    {
+      "pdf_page": 356,
+      "printed_page": 333,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 12,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 100,
+      "diacritic_needs_review": 47,
+      "unresolved_cells": 79,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 357,
+      "printed_page": 334,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 53,
+      "unresolved_cells": 76,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 358,
+      "printed_page": 335,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 27,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 85,
+      "diacritic_needs_review": 31,
+      "unresolved_cells": 71,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 359,
+      "printed_page": 336,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 15,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 69,
+      "diacritic_needs_review": 20,
+      "unresolved_cells": 48,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 56,
+  "unresolved_cells": 274,
+  "warning_count": 781,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 187,
+    "UNRESOLVED_SYLLABLE": 200,
+    "DIACRITIC_ENCODING_CHECK": 151,
+    "ONSET_NOT_IN_DIALECT": 2,
+    "NO_LOCAL_ANALYSIS": 81,
+    "DIACRITIC_REFERENCE_MISMATCH": 70,
+    "RHYME_NOT_IN_DIALECT": 79,
+    "SOURCE_THREE_DIGIT_TONE": 1,
+    "SOURCE_NASAL_MARK": 2,
+    "SOURCE_GLYPH_CHECK": 2,
+    "UNRESOLVED_GLYPH": 1,
+    "UNCERTAINTY_MARKER": 1,
+    "MISSING_TONE": 2,
+    "TONE_WITHOUT_SEGMENT": 1,
+    "SOURCE_DIACRITIC_CHECK": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "075358225fb0db15b627d4c5564be3d256e3db7291cc891d332a7f286c6aecc8",
+  "decisions_sha256": "4f2effbd138c2dd9b8370447fa4787dc8fe5ad149defb161876af8ef4d353325"
+}

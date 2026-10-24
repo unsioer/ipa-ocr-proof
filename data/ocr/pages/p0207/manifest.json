@@ -1,0 +1,130 @@
+{
+  "pdf_page": 207,
+  "printed_page": 184,
+  "words": [
+    "拳头",
+    "秃手（无手指）",
+    "胳膊"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        83.0,
+        122.0
+      ],
+      [
+        959.0,
+        128.0
+      ],
+      [
+        954.0,
+        1371.0
+      ],
+      [
+        56.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1409255877328262,
+        0.02474296455324201,
+        -97.71546545732011
+      ],
+      [
+        -0.007906638527186528,
+        1.1543692249692346,
+        -140.17679444849014
+      ],
+      [
+        -2.0660081845027016e-06,
+        2.0165424708806997e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8764910868180615,
+        -0.02023347098447054,
+        82.81047141444961
+      ],
+      [
+        0.006208054591622709,
+        0.8640145706464323,
+        121.72141581401027
+      ],
+      [
+        1.6856497015542515e-06,
+        -1.7465023288337648e-05,
+        0.9977165230656578
+      ]
+    ],
+    "xs": [
+      5,
+      252,
+      472,
+      678,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      651,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "bbfbb3de72d905f67cad080586f7a3eb8c610faeb1ce61baa730ba766ae76704",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A3-multimodal",
+    "date": "2026-10-24T05:25:37.435087+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0207/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 207,
+    "printed_page": 184,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 10,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 74,
+    "diacritic_needs_review": 50,
+    "unresolved_cells": 68,
+    "human_verified": 0
+  }
+}

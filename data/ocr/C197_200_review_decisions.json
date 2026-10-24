@@ -1,0 +1,100 @@
+{
+  "reviewer": "agent:Codex-A4-multimodal",
+  "review_date": "2026-10-24T05:33:05.481921+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "220": "verified",
+    "221": "verified",
+    "222": "verified",
+    "223": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 222,
+      "row": 11,
+      "column": 4,
+      "new": "zo²¹nuɯ³³tɕ‘u[?]²¹",
+      "reason": "二读末元音有横笔，不能径认普通u，保留局部疑问。"
+    },
+    {
+      "page": 223,
+      "row": 2,
+      "column": 3,
+      "new": "no³³ nɣ⁵⁵",
+      "reason": "二读末元音为Y形旧字，修正初录v并保留旧字形编码疑点。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 220,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印213照录，未改成常见双数字。"
+    },
+    {
+      "page": 220,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首音节原印213照录。"
+    },
+    {
+      "page": 220,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首音节原印213照录。"
+    },
+    {
+      "page": 221,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调213按原图照录。"
+    },
+    {
+      "page": 221,
+      "row": 12,
+      "column": 1,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "首调34按原图照录。"
+    },
+    {
+      "page": 221,
+      "row": 10,
+      "column": 1,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "首调31按原图照录。"
+    },
+    {
+      "page": 223,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "首音节n下圈可见，暂用n̥，确切Unicode和附着对象待符号册。"
+    },
+    {
+      "page": 222,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "中间元音为ω状旧字，暂录ω且保留编码待核。"
+    },
+    {
+      "page": 220,
+      "row": 10,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "5音节连续串逐节核调，末mo33在裁片边界内。"
+    }
+  ],
+  "tone_needs_review": []
+}

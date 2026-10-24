@@ -1,0 +1,68 @@
+{
+  "reviewer": "agent:Codex-B5-multimodal",
+  "review_date": "2026-10-24T05:45:18.679461+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "236": "verified",
+    "237": "verified",
+    "238": "verified",
+    "239": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 238,
+      "row": 1,
+      "column": 4,
+      "new": "ʔᴀ²¹mo̠³³tɕ‘ɪ⁵⁵ɕɪ⁵⁵；tɕ‘ɪ⁵⁵ɬʌ³³ɕɪ⁵⁵[?]",
+      "reason": "二读长串小字，末变体局部字形难以确定，保留整体候选并附局部疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 236,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_FOUR_DIGIT_TONE",
+      "message": "原图上标连续2122照录；是否排印连写或分段未定，不按音系改写。"
+    },
+    {
+      "page": 236,
+      "row": 16,
+      "column": 4,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "中间t‘ɣ后未见上标调值，保留无调串；是否漏印未定。"
+    },
+    {
+      "page": 238,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_OVERARC",
+      "message": "后部音节上方有弧形连接附标，范围与Unicode未定；另存source_annotations。"
+    },
+    {
+      "page": 238,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_OVERARC",
+      "message": "后部音节上方有弧形连接附标，范围与Unicode未定；另存source_annotations。"
+    },
+    {
+      "page": 238,
+      "row": 1,
+      "column": 4,
+      "code": "SMALL_LONG_READING",
+      "message": "本格长串字号特别小，读音和分隔保留候选，需人工复核。"
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0236-t01-r11-c03",
+    "yndy2016-p0236-t01-r16-c04"
+  ]
+}

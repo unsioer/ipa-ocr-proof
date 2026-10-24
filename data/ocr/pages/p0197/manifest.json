@@ -1,0 +1,130 @@
+{
+  "pdf_page": 197,
+  "printed_page": 174,
+  "words": [
+    "眼屎",
+    "鼻子",
+    "鼻孔"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        88.0,
+        120.0
+      ],
+      [
+        959.0,
+        124.0
+      ],
+      [
+        956.0,
+        1367.0
+      ],
+      [
+        63.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1475515375371033,
+        0.02304320356500206,
+        -103.74971973106531
+      ],
+      [
+        -0.005302263534433351,
+        1.154567884622859,
+        -138.08154696371295
+      ],
+      [
+        -1.9871451762164097e-06,
+        2.0289067784271077e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8714851025282249,
+        -0.018936280150900025,
+        87.80158428012753
+      ],
+      [
+        0.0041991508293875235,
+        0.8639371082578987,
+        119.72943310926483
+      ],
+      [
+        1.6465705618196038e-06,
+        -1.7566107688548994e-05,
+        0.9977452759105403
+      ]
+    ],
+    "xs": [
+      4,
+      254,
+      470,
+      699,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "93aec84a678aa79f2d845d8565bfea748c21f2564ad6acd5073ee59441e8534c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A3-multimodal",
+    "date": "2026-10-24T05:20:41.026582+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0197/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 197,
+    "printed_page": 174,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,7 @@
+# coding: utf-8
+import json,datetime
+from pathlib import Path
+b='C365_368'
+d=dict(reviewer='agent:Codex-C12',review_date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),scope='Actual four source images, four overlays, all 16 seven-row sheets first read; initial TSV saved, then all 16 sheets actually viewed a second time, checking tones, fine marks, long strings and source blanks.',policies=dict(legacy_glyphs='ᴀɪɒɛʅɿʑʂɣʉɬʐɴɷ',legacy_glyph_message='扫描旧式字形暂编码；Unicode对应仍需符号册或人工裁决，不按音系补字。',combining_message='细下横、下点、成音节附标与附着已目视，精确编码仍待符号册或人工核验。'),corrections=[dict(page=389,row=25,column=3,new='ŋɛ⁵⁵ts‘o³³',reason='二读片22确认首音节上标55，初读21误读。'),dict(page=388,row=8,column=2,new='hɪ²¹mɑ³³nɒ²¹ts‘i²¹',reason='二读确认n后为旧式ɒ，与同格眼药对应形保留，修正初读nɒ以外字形。')],specific_issues=[dict(page=389,row=17,column=3,code='SOURCE_ISOLATED_MARK',message='原格只有孤立撇号形印迹，保留‘；其是否重复记号或排印残字未定，不作空白。'),dict(page=388,row=13,column=3,code='LONG_READING_CHECK',message='六组音节细字长串已二读；保留原串及下附标。'),dict(page=390,row=1,column=2,code='SOURCE_HAN_ANNOTATION',message='原书（大）括注保留，勿当agent解释。'),dict(page=388,row=9,column=2,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录，不规整为两位调。'),dict(page=388,row=9,column=4,code='SOURCE_THREE_DIGIT_TONE',message='原印213照录。'),dict(page=391,row=9,column=2,code='SOURCE_THREE_DIGIT_TONE',message='两个213调值按原串保留。')],tone_needs_review=[])
+d['corrections']=d['corrections'][:1]
+Path(f'data/ocr/{b}_review_decisions.json').write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8')

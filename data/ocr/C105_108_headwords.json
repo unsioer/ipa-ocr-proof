@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 128,
+    "printed_page": 105,
+    "words": [
+      "马蜂",
+      "老土蜂",
+      "蜂包",
+      "蝴蝶"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 129,
+    "printed_page": 106,
+    "words": [
+      "蜻蜓",
+      "蟋蟀",
+      "蟑螂"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 130,
+    "printed_page": 107,
+    "words": [
+      "蚂蚱",
+      "蝉",
+      "蚂蚁",
+      "蜈蚣"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 131,
+    "printed_page": 108,
+    "words": [
+      "蜘蛛",
+      "蜘蛛网",
+      "蚕"
+    ],
+    "has_dialect_labels": true
+  }
+]

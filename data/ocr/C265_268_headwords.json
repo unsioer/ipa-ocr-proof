@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 288,
+    "printed_page": 265,
+    "words": [
+      "柱子",
+      "椽子",
+      "门",
+      "门槛"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 289,
+    "printed_page": 266,
+    "words": [
+      "门闩",
+      "门枢",
+      "门板"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 290,
+    "printed_page": 267,
+    "words": [
+      "门扣（铁制的搭扣）",
+      "大门",
+      "土基",
+      "土基模子"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 291,
+    "printed_page": 268,
+    "words": [
+      "瓦",
+      "瓦窑",
+      "木板"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "pdf_page": 296,
+    "field": "words[0]",
+    "old": "坡地",
+    "new": "坟地",
+    "reason": "原页字头另裁放大，右部为文；独立核为坟地。",
+    "evidence": "derived/ocr/p0296/header-detail.png"
+  }
+]

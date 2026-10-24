@@ -1,0 +1,100 @@
+{
+  "reviewer": "agent:Codex-B6-multimodal",
+  "review_date": "2026-10-24T06:05:33.082982+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "272": "verified",
+    "273": "verified",
+    "274": "verified",
+    "275": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 273,
+      "row": 23,
+      "column": 1,
+      "new": "mḁ²¹tsɪ⁵⁵",
+      "reason": "二读m下为空心圈而非实点，改为下圈候选，精确编码待核。"
+    },
+    {
+      "page": 273,
+      "row": 23,
+      "column": 2,
+      "new": "mḁ²¹tsɪ⁵⁵ni̥²¹mo²¹",
+      "reason": "二读m、n下均为空心圈而非实点，保留音节和调值。"
+    },
+    {
+      "page": 273,
+      "row": 23,
+      "column": 3,
+      "new": "ni̥²¹mo²¹",
+      "reason": "二读n下为空心圈而非实点，编码待核。"
+    },
+    {
+      "page": 274,
+      "row": 7,
+      "column": 2,
+      "new": "ʂa⁵⁵vṳ[?]⁵⁵",
+      "reason": "二读u下有双点样附标，存在可见，Unicode未定。"
+    },
+    {
+      "page": 274,
+      "row": 16,
+      "column": 2,
+      "new": "ʔvṳ[?]²¹dʑɑ⁵⁵",
+      "reason": "二读u下双点样附标保留并标记编码疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 275,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_OVERARC",
+      "message": "末两音节上方弧形附标清晰，范围/功能/Unicode未定，另存source_annotations。"
+    },
+    {
+      "page": 272,
+      "row": 21,
+      "column": 1,
+      "code": "OLD_OMEGA_GLYPH",
+      "message": "末元音近omega形，暂记ω；与其他元音编码对应未裁决。"
+    },
+    {
+      "page": 272,
+      "row": 17,
+      "column": 4,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原印34保留，不按参考调类改写。"
+    },
+    {
+      "page": 273,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原印34保留，不按参考调类改写。"
+    },
+    {
+      "page": 274,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原印34保留，不按参考调类改写。"
+    },
+    {
+      "page": 274,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原印34保留，不按参考调类改写。"
+    }
+  ],
+  "tone_needs_review": []
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 200,
+  "printed_page": 177,
+  "words": [
+    "下巴",
+    "牙齿",
+    "犬牙",
+    "臼牙"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        40.0,
+        120.0
+      ],
+      [
+        942.0,
+        124.0
+      ],
+      [
+        966.0,
+        1369.0
+      ],
+      [
+        33.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.113776933687603,
+        0.0062773257132151565,
+        -45.30435643308994
+      ],
+      [
+        -0.005184079864343918,
+        1.169010009409533,
+        -140.07383793457024
+      ],
+      [
+        2.355658102450794e-06,
+        2.773008965816493e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8977347008220811,
+        -0.005766241591227601,
+        39.863593278255735
+      ],
+      [
+        0.00371534460276538,
+        0.8525679048959528,
+        119.5907798347672
+      ],
+      [
+        -2.217782860788438e-06,
+        -2.3628201148713542e-05,
+        0.9965898319563933
+      ]
+    ],
+    "xs": [
+      1,
+      222,
+      499,
+      768,
+      997
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      372,
+      419,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d4e5f50ea7e336871d6ed7faa5c5b8a8ac0adf23b8d01dd26e7fb12d1875b615",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B3-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0200/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 200,
+    "printed_page": 177,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 98,
+    "human_verified": 0
+  }
+}

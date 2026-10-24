@@ -1,0 +1,131 @@
+{
+  "pdf_page": 59,
+  "printed_page": 36,
+  "words": [
+    "右",
+    "右手",
+    "右边"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 59,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        125.0
+      ],
+      [
+        901.0,
+        136.0
+      ],
+      [
+        872.0,
+        1378.0
+      ],
+      [
+        38.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2342629989796858,
+        0.05167606759013177,
+        -117.54317835693821
+      ],
+      [
+        -0.015746297784949213,
+        1.1609315912358005,
+        -143.69928210382963
+      ],
+      [
+        -6.119814438553162e-07,
+        2.286531238333578e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.809762199812399,
+        -0.037812264159859645,
+        89.74842746476328
+      ],
+      [
+        0.011013380445778138,
+        0.8584318874319671,
+        124.65059370106007
+      ],
+      [
+        2.437350559314101e-07,
+        -1.9651453669964458e-05,
+        0.9972047496084807
+      ]
+    ],
+    "xs": [
+      10,
+      247,
+      449,
+      718,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      141,
+      189,
+      237,
+      284,
+      331,
+      378,
+      425,
+      472,
+      519,
+      566,
+      612,
+      659,
+      705,
+      751,
+      797,
+      843,
+      889,
+      936,
+      982,
+      1028,
+      1074,
+      1120,
+      1166,
+      1213,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "31df148fb899b1f9288a5320110a0c45f3cfb36128084127c2ded4eae6228d8f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane-A-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0059/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 59,
+    "printed_page": 36,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "reviewer": "agent:Codex-C4-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "208": "verified",
+    "209": "verified",
+    "210": "verified",
+    "211": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 208,
+      "row": 28,
+      "column": 2,
+      "new": "li̠²¹ṇ⁵⁵ma³¹ko³³",
+      "reason": "二读ma上标为31，初读误输入33。"
+    },
+    {
+      "page": 209,
+      "row": 1,
+      "column": 1,
+      "new": "lᴀ̠⁵⁵tʂɿ³³zo³³：lᴀ̠⁵⁵di²¹zo³³",
+      "reason": "二读分隔符是竖排两点，保留同格两读。"
+    },
+    {
+      "page": 210,
+      "row": 11,
+      "column": 4,
+      "new": "nᴀ⁵⁵ko²²p‘ε³¹lɪ̠²¹",
+      "reason": "二读pε后的调值为31，初读误录33。"
+    },
+    {
+      "page": 210,
+      "row": 12,
+      "column": 2,
+      "new": "pĩ³³ ndɣ̠²¹",
+      "reason": "二读pi上方为短弯鼻化形，非平直长音号；鼻化编码仍待符号册核。"
+    },
+    {
+      "page": 208,
+      "row": 10,
+      "column": 3,
+      "new": "le̠²¹tʂi³³mo³³ni²¹lu⁵⁵ t‘ɯ⁵⁵",
+      "reason": "二读lu后没有额外u形基字，初读误连写为luɯ。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 209,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "原印34照录。"
+    },
+    {
+      "page": 209,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "lie后原图未见独立调值，不补。"
+    },
+    {
+      "page": 210,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "两音节均原印213，保留三位调值。"
+    },
+    {
+      "page": 210,
+      "row": 18,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首调原印34。"
+    },
+    {
+      "page": 211,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "末nI原图未见上标，不补调值。"
+    },
+    {
+      "page": 208,
+      "row": 10,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "中部z形字母及33上标压缩并排，保留z³³并交人工核。"
+    },
+    {
+      "page": 208,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "五音节长串逐组21/33/21/55/22；双u形编码待核。"
+    },
+    {
+      "page": 210,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末ɣɣ呈两个Y形旧元音，保留双字符暂记，精确编码待符号册。"
+    },
+    {
+      "page": 211,
+      "row": 11,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末元音有横穿形，暂记nɯ̟，不据音系改写。"
+    },
+    {
+      "page": 211,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末部同一横穿元音字形暂记ɯ̟，附标与旧式字母区别待核。"
+    }
+  ],
+  "tone_needs_review": []
+}

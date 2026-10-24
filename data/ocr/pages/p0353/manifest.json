@@ -1,0 +1,130 @@
+{
+  "pdf_page": 353,
+  "printed_page": 330,
+  "words": [
+    "磨眼（送粮的眼）",
+    "磨心（中心的木桩）",
+    "磨齿"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        99.0,
+        119.0
+      ],
+      [
+        992.0,
+        136.0
+      ],
+      [
+        971.0,
+        1377.0
+      ],
+      [
+        54.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1173765588207691,
+        0.04041957005380595,
+        -115.43020815965905
+      ],
+      [
+        -0.02201641987960568,
+        1.1565095854404641,
+        -135.44501509933428
+      ],
+      [
+        -3.4442169796876432e-06,
+        2.147475636274472e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8946057305036328,
+        -0.03310035877886094,
+        98.78124709826199
+      ],
+      [
+        0.01734779579820919,
+        0.861859661849863,
+        118.73705459286039
+      ],
+      [
+        2.708676558929291e-06,
+        -1.8622231074843263e-05,
+        0.997790374729919
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      509,
+      776,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      651,
+      698,
+      744,
+      790,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "686b306cd0ea6066ebf4647b6c06a0096287e593f11102a51bd042fa73f6d950",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C10",
+    "date": "2026-10-24T06:51:54.912279+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0353/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 353,
+    "printed_page": 330,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "reviewer": "agent:Codex-C9",
+  "review_date": "2026-10-24T06:38:07.156722+08:00",
+  "scope": "Actual four original pages and overlays; all 16 seven-row sheets initially read, TSV saved then all 16 actually viewed again for second inspection.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬç",
+    "legacy_glyph_message": "原书旧式元音/卷曲辅音暂按形记录，Unicode对应仍待符号册与人工裁决，非现代音系替换。",
+    "combining_message": "可见附标已对图，附标类别及编码/附着仍需符号册或人工核验；不归一化原串。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 325,
+      "row": 2,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印调值333照录，不改成33。"
+    },
+    {
+      "page": 325,
+      "row": 5,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印调值34照录。"
+    },
+    {
+      "page": 327,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "tl连写并卷曲字形暂记tʅ；需符号册核编码。"
+    },
+    {
+      "page": 324,
+      "row": 28,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "点形下附标暂以ḷ保存，基字及附标编码仍需人工。"
+    }
+  ],
+  "tone_needs_review": []
+}

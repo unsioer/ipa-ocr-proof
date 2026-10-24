@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 224,
+    "printed_page": 201,
+    "words": [
+      "清鼻涕",
+      "痰",
+      "口水",
+      "奶水"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 225,
+    "printed_page": 202,
+    "words": [
+      "屎",
+      "尿",
+      "屁"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 226,
+    "printed_page": 203,
+    "words": [
+      "肛门",
+      "男性生殖器",
+      "女性生殖器",
+      "睾丸"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 227,
+    "printed_page": 204,
+    "words": [
+      "精子",
+      "阴毛",
+      "疮（疥疮）"
+    ],
+    "has_dialect_labels": true
+  }
+]

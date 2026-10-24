@@ -1,0 +1,128 @@
+{
+  "reviewer": "agent:Codex-A3-multimodal",
+  "review_date": "2026-10-24T05:20:41.026582+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "196": "verified",
+    "197": "verified",
+    "198": "verified",
+    "199": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 196,
+      "row": 9,
+      "column": 1,
+      "new": "nᴀ³³ mær³³",
+      "reason": "二读将误输入的西里尔ӕ改为拉丁æ，保留旧式元音编码待核。"
+    },
+    {
+      "page": 196,
+      "row": 9,
+      "column": 2,
+      "new": "nᴀ³³ sær³³",
+      "reason": "二读将误输入的西里尔ӕ改为拉丁æ，保留旧式元音编码待核。"
+    },
+    {
+      "page": 196,
+      "row": 21,
+      "column": 1,
+      "new": "kɔ̠³³ ʂæ³³",
+      "reason": "二读将误输入的西里尔ӕ改为拉丁æ，保留旧式元音编码待核。"
+    },
+    {
+      "page": 198,
+      "row": 9,
+      "column": 2,
+      "new": "nu⁴⁴ sær⁴⁴",
+      "reason": "二读将误输入的西里尔ӕ改为拉丁æ，保留旧式元音编码待核。"
+    },
+    {
+      "page": 199,
+      "row": 21,
+      "column": 2,
+      "new": "mv̩⁵³ næ³³",
+      "reason": "二读将误输入的西里尔ӕ改为拉丁æ，保留旧式元音编码待核。"
+    },
+    {
+      "page": 199,
+      "row": 21,
+      "column": 3,
+      "new": "mv̩⁵³ næ³³ be³³",
+      "reason": "二读将误输入的西里尔ӕ改为拉丁æ，保留旧式元音编码待核。"
+    },
+    {
+      "page": 197,
+      "row": 3,
+      "column": 1,
+      "new": "nᴀ²¹tɕ[?]⁵⁵",
+      "reason": "二读末元音呈Y形，无法确定旧式字形Unicode，不径定ɣ。"
+    },
+    {
+      "page": 198,
+      "row": 11,
+      "column": 1,
+      "new": "nu̠³³ q[?]²¹ tʂo²²",
+      "reason": "二读中部元音有横笔，不能确定为普通ɯ，保留q及局部疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 197,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末音节原印213，逐节对图保留。"
+    },
+    {
+      "page": 198,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末音节原印213，逐节对图保留。"
+    },
+    {
+      "page": 196,
+      "row": 11,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节紧排，逐节复查并保留原顺序，未裁掉末调33。"
+    },
+    {
+      "page": 196,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "六音节紧排，mo22后ɬo22buɯ21保留；旧字形编码另待核。"
+    },
+    {
+      "page": 198,
+      "row": 16,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "四音节密排，原格末调21均在裁片内；附标精确编码待核。"
+    },
+    {
+      "page": 198,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "成音节m下有短横/点形，暂记m̠但编码未定，不据音系改成m̩。"
+    },
+    {
+      "page": 199,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末元音下部弯钩/短横可见，暂记ɤ̠，确切Unicode待符号册。"
+    }
+  ],
+  "tone_needs_review": []
+}

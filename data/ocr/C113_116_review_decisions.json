@@ -1,0 +1,93 @@
+{
+  "reviewer": "agent:Codex-lane-A-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four original pages and four overlays PDF136-139, all16 enlarged seven-row sheets; initial TSV saved before independent second viewing of all16 sheets for tones/diacritic positions/blanks/boundaries;392 cells. No independent Windows OCR or human approval.",
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 136,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Printed semicolon and Chinese 或 retained with source alternatives."
+    },
+    {
+      "page": 136,
+      "row": 2,
+      "column": 1,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Printed semicolon retains separate alternatives."
+    },
+    {
+      "page": 136,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Optional za syllable in round brackets retained."
+    },
+    {
+      "page": 136,
+      "row": 20,
+      "column": 3,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Optional za syllable in round brackets retained."
+    },
+    {
+      "page": 136,
+      "row": 20,
+      "column": 4,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Optional za syllable in round brackets retained."
+    },
+    {
+      "page": 137,
+      "row": 20,
+      "column": 1,
+      "code": "SOURCE_SQUARE_BRACKETS",
+      "message": "Printed optional za in square brackets retained; these are original brackets, not uncertainty marker."
+    },
+    {
+      "page": 137,
+      "row": 20,
+      "column": 2,
+      "code": "SOURCE_SQUARE_BRACKETS",
+      "message": "Printed optional za in square brackets retained; not uncertainty marker."
+    },
+    {
+      "page": 138,
+      "row": 25,
+      "column": 4,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Source final parenthesized syllable preserved."
+    },
+    {
+      "page": 138,
+      "row": 11,
+      "column": 4,
+      "code": "LEGACY_CROSSED_U",
+      "message": "Crossed-u style after x; candidate extra mark provisional; exact encoding needs review."
+    },
+    {
+      "page": 139,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "Printed34 retained after second inspection."
+    },
+    {
+      "page": 136,
+      "row": 16,
+      "column": 2,
+      "code": "LONG_CELL_ENCODING_REVIEW",
+      "message": "Medial hooked glyph remains[?]; all upper digit groups and final syllable retained, exact old-glyph code unresolved."
+    }
+  ],
+  "tone_needs_review": []
+}

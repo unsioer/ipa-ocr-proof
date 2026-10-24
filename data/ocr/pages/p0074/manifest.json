@@ -1,0 +1,145 @@
+{
+  "pdf_page": 74,
+  "printed_page": 51,
+  "words": [
+    "六月",
+    "七月",
+    "八月",
+    "九月"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 73,
+  "layout": {
+    "quad": [
+      [
+        70.0,
+        123.0
+      ],
+      [
+        970.0,
+        131.0
+      ],
+      [
+        981.0,
+        1377.0
+      ],
+      [
+        55.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.119431136468684,
+        0.013552435066206825,
+        -80.02712906595131
+      ],
+      [
+        -0.010358795840556339,
+        1.1653645320625508,
+        -142.6147217348548
+      ],
+      [
+        5.709882233603389e-06,
+        2.3408103687784135e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8928459347295842,
+        -0.011784680513551775,
+        69.77122792244002
+      ],
+      [
+        0.007291633030250998,
+        0.8555532334679596,
+        122.59801477800177
+      ],
+      [
+        -5.268728442082851e-06,
+        -1.9959589661543965e-05,
+        0.9967318274634289
+      ]
+    ],
+    "xs": [
+      1,
+      253,
+      505,
+      718,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      183,
+      230,
+      277,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      603,
+      649,
+      696,
+      742,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "cac360cbe30abb9b8ef3a76f3f14f9929d5607b28bb1b1d9c58389c99891f0d7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0074/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 74,
+    "printed_page": 51,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 0,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 112,
+    "diacritic_needs_review": 58,
+    "unresolved_cells": 108,
+    "human_verified": 0
+  },
+  "batch_id": "C049_052",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "printed_page_seen": 51,
+    "series": "body",
+    "status": "visually_verified",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24"
+  }
+}

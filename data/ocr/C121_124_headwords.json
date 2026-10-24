@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 144,
+    "printed_page": 121,
+    "words": [
+      "鸡翅",
+      "树",
+      "树干",
+      "树叶"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 145
+  },
+  {
+    "pdf_page": 145,
+    "printed_page": 122,
+    "words": [
+      "树杈",
+      "树蔸（树桩）",
+      "树梢"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 145
+  },
+  {
+    "pdf_page": 146,
+    "printed_page": 123,
+    "words": [
+      "树皮",
+      "树根",
+      "树林",
+      "森林"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 147
+  },
+  {
+    "pdf_page": 147,
+    "printed_page": 124,
+    "words": [
+      "山林",
+      "树浆",
+      "松树（飞松）"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 147
+  }
+]

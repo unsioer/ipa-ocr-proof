@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 212,
+    "printed_page": 189,
+    "words": [
+      "小肚",
+      "肚脐",
+      "脐带",
+      "腰"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 213,
+    "printed_page": 190,
+    "words": [
+      "腰杆",
+      "脚",
+      "脚背"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 214,
+    "printed_page": 191,
+    "words": [
+      "脚底板",
+      "脚后跟",
+      "脚踝骨",
+      "脚趾"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 215,
+    "printed_page": 192,
+    "words": [
+      "腿",
+      "大腿",
+      "小腿"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 380,
+  "printed_page": 357,
+  "words": [
+    "纸币",
+    "银币",
+    "财产",
+    "房产（指家庭用具）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        48.0,
+        121.0
+      ],
+      [
+        939.0,
+        127.0
+      ],
+      [
+        950.0,
+        1373.0
+      ],
+      [
+        38.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1273192965232637,
+        0.009076644899543183,
+        -55.20960026596138
+      ],
+      [
+        -0.007782402145225008,
+        1.1556867185659112,
+        -139.46453764350446
+      ],
+      [
+        3.286527908648559e-06,
+        1.9018935590002952e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8868670100901582,
+        -0.00775335245368463,
+        47.88225540100571
+      ],
+      [
+        0.005607560096788252,
+        0.8632559672364247,
+        120.70318549003525
+      ],
+      [
+        -3.0213630042188945e-06,
+        -1.639272802933064e-05,
+        0.9975469875209524
+      ]
+    ],
+    "xs": [
+      1,
+      242,
+      487,
+      742,
+      997
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1161,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "1d1db4a128623c9a648928f2c56289023249e700ac5db3b5189bc30d8c5e4cf2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B9",
+    "date": "2026-10-24T07:04:31.575712+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0380/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 380,
+    "printed_page": 357,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 25,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 87,
+    "diacritic_needs_review": 55,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

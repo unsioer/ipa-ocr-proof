@@ -1,0 +1,130 @@
+{
+  "pdf_page": 397,
+  "printed_page": 374,
+  "words": [
+    "香",
+    "生日",
+    "实岁"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        91.0,
+        123.0
+      ],
+      [
+        984.0,
+        131.0
+      ],
+      [
+        974.0,
+        1372.0
+      ],
+      [
+        56.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1164361660409379,
+        0.031360566461824106,
+        -105.45304078452972
+      ],
+      [
+        -0.010361057073327696,
+        1.1565529958102063,
+        -141.31316229098258
+      ],
+      [
+        -4.777445121936581e-06,
+        2.234819399733846e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8958540676081127,
+        -0.02604591535654847,
+        90.78990486466805
+      ],
+      [
+        0.008525227115880756,
+        0.8620358653007386,
+        122.71602525663921
+      ],
+      [
+        4.0893702158043495e-06,
+        -1.938937768167095e-05,
+        0.9976912622490992
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      494,
+      761,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      560,
+      606,
+      652,
+      699,
+      745,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "b049f10fb5e18cb8ae5c8bb57dd778eaefc1e7c693b4a611b5c58f691db029cd",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C12",
+    "date": "2026-10-24T07:21:29.028511+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0397/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 397,
+    "printed_page": 374,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 15,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 69,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 58,
+    "human_verified": 0
+  }
+}

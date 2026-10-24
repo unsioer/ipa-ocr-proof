@@ -1,0 +1,126 @@
+{
+  "reviewer": "agent:Codex-A9",
+  "review_date": "2026-10-24T06:50:24.101798+08:00",
+  "scope": "Actual four source pages and overlays checked; all 16 seven-row review sheets initially viewed; TSV saved then all 16 actually viewed again for cell-by-cell tones, diacritics and source blanks; human verification 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀɒɷʅɿɪɬɦʂʑʐɩᴇ",
+    "legacy_glyph_message": "旧式及卷曲/衬线字形暂记候选编码，待符号册及人工确认。",
+    "combining_message": "可见附标已二读核图；下横/下点/鼻化等具体Unicode和附着仍待人工确认。"
+  },
+  "corrections": [
+    {
+      "page": 344,
+      "row": 1,
+      "column": 2,
+      "new": "tʂᴀ̱²¹",
+      "reason": "二读小型大写元音下横补记。"
+    },
+    {
+      "page": 344,
+      "row": 2,
+      "column": 2,
+      "new": "tʂᴀ̱²¹",
+      "reason": "二读元音下横可见。"
+    },
+    {
+      "page": 344,
+      "row": 3,
+      "column": 2,
+      "new": "tʂᴀ̱²¹",
+      "reason": "二读元音下横可见。"
+    },
+    {
+      "page": 344,
+      "row": 21,
+      "column": 3,
+      "new": "dʑi̱²¹ bɤ²¹ hɪ⁵³",
+      "reason": "二读i下短横补记。"
+    },
+    {
+      "page": 345,
+      "row": 9,
+      "column": 1,
+      "new": "nɪ³³ tʂᴀ̱³³",
+      "reason": "二读元音下横补记。"
+    },
+    {
+      "page": 345,
+      "row": 12,
+      "column": 3,
+      "new": "ndʐe̱³³ p‘o⁵⁵ ni³³",
+      "reason": "二读首元音下横补记。"
+    },
+    {
+      "page": 346,
+      "row": 14,
+      "column": 3,
+      "new": "i̱⁴⁴ ku⁴⁴ ki⁵³",
+      "reason": "二读首元音下横可见。"
+    },
+    {
+      "page": 347,
+      "row": 10,
+      "column": 3,
+      "new": "no²¹ bᴀ̱³³ to²²",
+      "reason": "二读元音下短横补记。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 344,
+      "row": 26,
+      "column": 1,
+      "code": "UPPER_V_MARK",
+      "message": "原印u上小v形符暂记组合caron；符号功能与编码待核。"
+    },
+    {
+      "page": 344,
+      "row": 27,
+      "column": 1,
+      "code": "UPPER_V_MARK",
+      "message": "原印u上小v形符暂记组合caron；不可据语言学删除。"
+    },
+    {
+      "page": 344,
+      "row": 27,
+      "column": 4,
+      "code": "SOURCE_SINGLE_TONE_DIGIT",
+      "message": "原印首调仅可见上标3，照录不补第二位。"
+    },
+    {
+      "page": 345,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_GLOTTAL_ONLY",
+      "message": "末尾原印喉塞样字后仅21，无元音，照录。"
+    },
+    {
+      "page": 345,
+      "row": 25,
+      "column": 2,
+      "code": "SOURCE_OR_VARIANTS",
+      "message": "原书两变体用汉字或连接，原样保存。"
+    },
+    {
+      "page": 346,
+      "row": 11,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书长串多音节按格保留，末音节si候选待核。"
+    },
+    {
+      "page": 346,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "原书长串及下附标保留，留人工核验。"
+    },
+    {
+      "page": 346,
+      "row": 21,
+      "column": 3,
+      "code": "FAINT_PRINT",
+      "message": "首音节极淡，暂读tɑ²¹；需要原图人工复核。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "reviewer": "agent:Codex-C8",
+  "review_date": "2026-10-24T06:33:05.952601+08:00",
+  "scope": "Actual original images, overlays, 16 seven-row sheets first read; TSV saved, then all 16 sheets actually viewed again for second inspection.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬç",
+    "legacy_glyph_message": "原书旧式元音/卷曲辅音暂按形记录，Unicode对应仍待符号册与人工裁决，非现代音系替换。",
+    "combining_message": "可见附标已对图，附标类别及编码/附着仍需符号册或人工核验；不归一化原串。"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 319,
+      "row": 21,
+      "column": 3,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "首音节tʂ‘ʌ后原图未见上标调值；保持原串，不能从其他格推补，须人工复核排印。"
+    },
+    {
+      "page": 316,
+      "row": 13,
+      "column": 4,
+      "code": "LEGACY_VOWEL_SHAPE",
+      "message": "b后旧式圆底元音暂记ɑ，需符号册形码核定。"
+    },
+    {
+      "page": 319,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_ASPIRATION_AFTER_H",
+      "message": "原图h形字母后可见撇号，暂记ɦ‘，独立保留不改成普通h。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      319,
+      21,
+      3
+    ]
+  ]
+}

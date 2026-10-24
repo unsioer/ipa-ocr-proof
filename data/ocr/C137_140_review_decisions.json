@@ -1,0 +1,156 @@
+{
+  "reviewer": "agent:Codex-C2-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际view_image查看PDF160–163四原始嵌图、四overlay及全部16张7行review；初读TSV逐页保存后再view_image全部16张独立二读核调值、附标、空白、边界。Windows OCR未运行。",
+  "layout": {
+    "160": "verified",
+    "161": "verified",
+    "162": "verified",
+    "163": "verified"
+  },
+  "corrections": [
+    {
+      "page": 163,
+      "row": 28,
+      "column": 1,
+      "new": "a⁵⁵ʂa⁵⁵p‘i̠²¹",
+      "reason": "二读可见末音节i下短横，初读漏记；精确附标编码仍needs_review。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 160,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "末调31原印可辨；不据音系或邻列更改。"
+    },
+    {
+      "page": 161,
+      "row": 18,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "单音节34原印可辨；不据音系或邻列更改。"
+    },
+    {
+      "page": 162,
+      "row": 7,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "末调51原印可辨；不据音系或邻列更改。"
+    },
+    {
+      "page": 162,
+      "row": 12,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "末调34原印可辨；不据音系或邻列更改。"
+    },
+    {
+      "page": 162,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "首调35与同页玉米列55不同，照原印保留；不据音系或邻列更改。"
+    },
+    {
+      "page": 163,
+      "row": 20,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "第二调55且末项ts55未见元音，照原串保留并待人工复核；不据音系或邻列更改。"
+    },
+    {
+      "page": 160,
+      "row": 5,
+      "column": 2,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "p后倒转钩形元音暂记ə。"
+    },
+    {
+      "page": 160,
+      "row": 8,
+      "column": 2,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "连续luu的下横范围和u/ɯ界限未定。"
+    },
+    {
+      "page": 160,
+      "row": 22,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "g后γ形元音与送气撇号清楚，字形编码待核。"
+    },
+    {
+      "page": 162,
+      "row": 4,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "ndz后撇号及下逗点形z字形暂记ndz‘，不能据浊音期待删撇号。"
+    },
+    {
+      "page": 162,
+      "row": 5,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "mb后撇号原印保留。"
+    },
+    {
+      "page": 162,
+      "row": 16,
+      "column": 2,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "m下小圈形暂记U+0325，不与邻格下点混同。"
+    },
+    {
+      "page": 162,
+      "row": 24,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "n下齿形附标暂记032A，精确编码待核。"
+    },
+    {
+      "page": 162,
+      "row": 25,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "两个u上波浪线可见，暂记组合鼻化；原基字u/ɯ仍待核。"
+    },
+    {
+      "page": 163,
+      "row": 8,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "末音节声母横杠l形暂记ɬ，待符号册。"
+    },
+    {
+      "page": 163,
+      "row": 27,
+      "column": 1,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "末γ下点/短横细小，暂记下横；附标不可裁定。"
+    },
+    {
+      "page": 163,
+      "row": 28,
+      "column": 3,
+      "code": "GLYPH_ENCODING_UNRESOLVED",
+      "message": "ʔ后m下标存在，具体下点/短横未定。"
+    },
+    {
+      "page": 162,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_VARIANTS",
+      "message": "原格分号隔两读，保留同格完整串，不拆成独立来源格。"
+    }
+  ],
+  "tone_needs_review": [],
+  "policies": {
+    "legacy_glyphs": "γɒɑᴀAɪɿʅɯʂʑɬεə",
+    "legacy_glyph_message": "原图旧式γ、A形/舌尖元音、卷舌下逗点形辅音及u/ɯ的Unicode对应待符号册或人工核定；候选不等于审定转写。",
+    "combining_message": "已对图核查附标存在和大致附着；下横/下点/下圈/齿化/鼻化的精确Unicode对应仍需符号册或人工复核。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

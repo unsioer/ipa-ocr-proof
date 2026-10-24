@@ -1,0 +1,130 @@
+{
+  "pdf_page": 301,
+  "printed_page": 278,
+  "words": [
+    "耳环",
+    "手镯",
+    "戒指（单个的）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        87.0,
+        125.0
+      ],
+      [
+        976.0,
+        131.0
+      ],
+      [
+        973.0,
+        1374.0
+      ],
+      [
+        59.0,
+        1372.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1226905546347519,
+        0.025208769470547773,
+        -100.82517443704191
+      ],
+      [
+        -0.007802811496286484,
+        1.1561165700331197,
+        -143.83572665396306
+      ],
+      [
+        -3.8183935588276514e-06,
+        2.251244411144113e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8908658023030294,
+        -0.021114968010559298,
+        86.78461315012424
+      ],
+      [
+        0.006417829444476331,
+        0.8623967094101076,
+        124.69053613523594
+      ],
+      [
+        3.257195214608181e-06,
+        -1.949528298033216e-05,
+        0.9975242890818876
+      ]
+    ],
+    "xs": [
+      2,
+      254,
+      508,
+      770,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "ca3503952d869e65f2509b5d20854844e7365c9f9aef72ef9f3372492586838a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B7-multimodal",
+    "date": "2026-10-24T06:40:31.329974+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0301/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 301,
+    "printed_page": 278,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 383,
+  "printed_page": 360,
+  "words": [
+    "书",
+    "山歌",
+    "故事"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        124.0
+      ],
+      [
+        980.0,
+        123.0
+      ],
+      [
+        984.0,
+        1364.0
+      ],
+      [
+        68.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1209562443201173,
+        0.019792164827482025,
+        -103.34029042741835
+      ],
+      [
+        0.001301735559885505,
+        1.1585446482981467,
+        -143.77669258935987
+      ],
+      [
+        -4.340358872990912e-06,
+        2.3442657486045222e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8924629025396381,
+        -0.017063059675093206,
+        89.77410525860317
+      ],
+      [
+        -0.0005205336746047463,
+        0.8606579906502522,
+        123.68876724518655
+      ],
+      [
+        3.885811970496854e-06,
+        -2.0250170289902938e-05,
+        0.9974900584289239
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      494,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      515,
+      561,
+      607,
+      654,
+      700,
+      746,
+      793,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6747e0167533348be62b489cc513937278aea23c3430502f4b75bf476174ceaf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B9",
+    "date": "2026-10-24T07:04:31.575712+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0383/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 383,
+    "printed_page": 360,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 11,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 73,
+    "diacritic_needs_review": 45,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

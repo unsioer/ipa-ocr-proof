@@ -1,0 +1,131 @@
+{
+  "pdf_page": 210,
+  "printed_page": 187,
+  "words": [
+    "胸脯",
+    "脊背",
+    "脊梁骨",
+    "背膀子（膀骨）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        114.0
+      ],
+      [
+        951.0,
+        125.0
+      ],
+      [
+        965.0,
+        1371.0
+      ],
+      [
+        32.0,
+        1355.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.11240536870939,
+        0.013445673272071591,
+        -53.815859082357484
+      ],
+      [
+        -0.014198829722032354,
+        1.1668856426106793,
+        -132.35761826068196
+      ],
+      [
+        3.7097924861885865e-06,
+        2.5928897518080577e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8986511591375027,
+        -0.011395996970484754,
+        46.85333712762175
+      ],
+      [
+        0.01052580980299449,
+        0.854335477709497,
+        113.64426452231663
+      ],
+      [
+        -3.6067319615496235e-06,
+        -2.210970026365623e-05,
+        0.9968795133536543
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      521,
+      768,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "e8b675e53ff902e31ca9a41b7281f79da5dff08839c01f0a6f99ce4165a03579",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C4-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0210/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 210,
+    "printed_page": 187,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 14,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 48,
+    "unresolved_cells": 89,
+    "human_verified": 0
+  }
+}

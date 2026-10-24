@@ -1,0 +1,132 @@
+{
+  "pdf_page": 144,
+  "printed_page": 121,
+  "words": [
+    "鸡翅",
+    "树",
+    "树干",
+    "树叶"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 145,
+  "layout": {
+    "quad": [
+      [
+        60.0,
+        116.0
+      ],
+      [
+        955.0,
+        125.0
+      ],
+      [
+        975.0,
+        1359.0
+      ],
+      [
+        53.0,
+        1353.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1162254357464918,
+        0.006316554608104642,
+        -67.70624647932965
+      ],
+      [
+        -0.011746978025272074,
+        1.16817170362432,
+        -134.8030989389048
+      ],
+      [
+        -3.122149404088156e-06,
+        2.448276286531641e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8959795731885214,
+        -0.006098917887842943,
+        59.84126079129145
+      ],
+      [
+        0.009306366359210809,
+        0.8535635008962351,
+        115.6931041964968
+      ],
+      [
+        2.5695365297953864e-06,
+        -2.0916634515780925e-05,
+        0.9973543465215242
+      ]
+    ],
+    "xs": [
+      1,
+      247,
+      510,
+      759,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      372,
+      419,
+      465,
+      512,
+      558,
+      605,
+      651,
+      697,
+      744,
+      790,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "491f7de57c02ef7655a097b78420c5999d99a8df37eeeaa3cf8f6456bdd8e2d6",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0144/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 144,
+    "printed_page": 121,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 72,
+    "unresolved_cells": 103,
+    "human_verified": 0
+  }
+}

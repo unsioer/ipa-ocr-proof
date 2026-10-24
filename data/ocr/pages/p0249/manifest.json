@@ -1,0 +1,130 @@
+{
+  "pdf_page": 249,
+  "printed_page": 226,
+  "words": [
+    "穷人",
+    "富人",
+    "地主（阶级）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        84.0,
+        125.0
+      ],
+      [
+        961.0,
+        127.0
+      ],
+      [
+        955.0,
+        1369.0
+      ],
+      [
+        57.0,
+        1371.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.137809703897255,
+        0.02465558748412993,
+        -98.65796356288567
+      ],
+      [
+        -0.0026271281504939136,
+        1.1519956939915876,
+        -143.77878298430699
+      ],
+      [
+        -3.6691350787582276e-06,
+        1.9160375058024083e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8791052403360442,
+        -0.020209256052677968,
+        83.82507052874305
+      ],
+      [
+        0.0024016343822191857,
+        0.8659326873217221,
+        124.73968828682001
+      ],
+      [
+        3.1795396597215977e-06,
+        -1.6665745554385383e-05,
+        0.99791750629456
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      525,
+      754,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "44af836baff2b3ace6ed41439adb84e50251cf9bae5ff244bf10b4b271892602",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B5-multimodal",
+    "date": "2026-10-24T05:50:00.007436+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0249/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 249,
+    "printed_page": 226,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 71,
+    "human_verified": 0
+  }
+}

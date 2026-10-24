@@ -1,0 +1,130 @@
+{
+  "pdf_page": 235,
+  "printed_page": 212,
+  "words": [
+    "人",
+    "男人",
+    "女人"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        89.0,
+        120.0
+      ],
+      [
+        944.0,
+        131.0
+      ],
+      [
+        930.0,
+        1372.0
+      ],
+      [
+        56.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1661759569380594,
+        0.030910688015225674,
+        -107.49894272931438
+      ],
+      [
+        -0.014798295312769796,
+        1.1502311356743804,
+        -136.71068799808916
+      ],
+      [
+        -4.1347629069628635e-06,
+        1.772592224435996e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8575087365145467,
+        -0.02441337302720787,
+        88.84371353356043
+      ],
+      [
+        0.01142960771271812,
+        0.8672372852895938,
+        119.78927667446351
+      ],
+      [
+        3.3429949785377615e-06,
+        -1.54735241956799e-05,
+        0.9982439722871957
+      ]
+    ],
+    "xs": [
+      4,
+      250,
+      443,
+      701,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1303,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "4f9e8bd20b7087e6f4a3c455738ba2628c56e18eaf075c1350bdff61d4ef2616",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C5-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0235/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 235,
+    "printed_page": 212,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

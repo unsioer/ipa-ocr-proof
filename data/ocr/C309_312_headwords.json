@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 332,
+    "printed_page": 309,
+    "words": [
+      "刀刃",
+      "刀背",
+      "刀鞘",
+      "刀把"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 333,
+    "printed_page": 310,
+    "words": [
+      "镰刀",
+      "锄头",
+      "板锄"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 334,
+    "printed_page": 311,
+    "words": [
+      "条锄",
+      "钉耙",
+      "犁",
+      "犁弯（犁上套千斤处）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 335,
+    "printed_page": 312,
+    "words": [
+      "犁铧",
+      "犁板",
+      "犁箭（犁上架犁板那根）"
+    ],
+    "has_dialect_labels": true
+  }
+]

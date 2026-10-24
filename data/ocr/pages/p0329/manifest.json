@@ -1,0 +1,130 @@
+{
+  "pdf_page": 329,
+  "printed_page": 306,
+  "words": [
+    "荞糠",
+    "荞壳",
+    "食（猪食）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        113.0,
+        105.0
+      ],
+      [
+        1003.0,
+        143.0
+      ],
+      [
+        949.0,
+        1383.0
+      ],
+      [
+        36.0,
+        1348.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1178612601125737,
+        0.06924804266184084,
+        -133.58936687221413
+      ],
+      [
+        -0.04923865327801086,
+        1.15322108993236,
+        -115.5242466224826
+      ],
+      [
+        -4.3771597927440965e-06,
+        2.0396957112293093e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8925584983894778,
+        -0.055591244116750385,
+        112.8141881008704
+      ],
+      [
+        0.038422104405987034,
+        0.862975186930946,
+        104.82734292558753
+      ],
+      [
+        3.1231771560895036e-06,
+        -1.784539963538008e-05,
+        0.9983556469103574
+      ]
+    ],
+    "xs": [
+      4,
+      255,
+      511,
+      742,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      605,
+      652,
+      698,
+      744,
+      791,
+      837,
+      884,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "c2c0987eeb1512a0045c48be78db83fd43893854762e3b0687fd2b186d64818f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A8",
+    "date": "2026-10-24T06:41:15.538835+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0329/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 329,
+    "printed_page": 306,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 16,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

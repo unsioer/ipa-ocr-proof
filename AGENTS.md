@@ -127,7 +127,15 @@
 
 ## 当前完成与下一步
 
+- **2026-10-24 全书执行计划已同步现有产物。** `data/ocr_page_plan.csv`仍839行、UTF-8 BOM；PDF32–399共368页为首轮交付（含GLM的PDF36），PDF25–31另7页为试验完成/人工复核暂缓。剩余正文词表431页；下一待执行为PDF401/正文378，PDF400是下部分隔页，不能当漏页。原有batch_id保留最初规划，新增execution_batch_id记录B001、B002分工及C系列实际批次，agent_reviewer保留GLM/Codex署名。PDF399标为词表与来源说明混排，56说明格不套调查点。此次只是同步状态，没有执行下部OCR；详见reports/ocr-page-plan-summary.json。
+- Git范围见 `reports/version-control.md`：保留逐页OCR/初稿/核查/修订、人工工作CSV及历史、批次视觉原稿和决策、代码/测试/网页源/报告；网页语料、跨页重复汇总、批次导出、缓存/日志/派生图仅本地保留，重建不覆盖来源。`data/proof/reviews.jsonl`不可被忽略，`metadata-status-overrides.jsonl`须保留以供网页导入。用户本次已授权git add；不进行commit。
+
+- **2026-10-24 统一网页最新整合：正文2–376（PDF25–399）已接入 `proof/`，共375页、36,764格、1311个普通词目及2个独立说明栏。** 672格取最新人工工作CSV原值，36,092格来自已交付逐页OCR，含正文13/PDF36的GLM-5.3-Flash署名与核查历史；只读接入，不改GLM源文件。生成器现遍历stage=agent_reviewed_with_open_issues的逐页数据，不再硬编码PDF32–35。旧的1064格/38词统计为历史。所有导入仍不是人工审定。
+- 网页新增按原书页/PDF页定位及“原书独立说明”筛选。PDF399第三/四列56格调查点保持null，显示“来源第N行（非调查点）”，保留10条非空说明和46个原书空白；其bbox/多边形与切片照常联动。独立说明不得按所在行套语言点。21条预组合附标状态提示按候选SHA匹配后仅在网页汇总升为needs_review，原逐页IPA不改。未运行Windows OCR明确显示未运行。
+- 网页修订文件 `data/proof/reviews.jsonl` 继续仅追加；重建语料不改它、不改人工CSV，旧记录指纹算法对既有普通格保持兼容。导出CSV带BOM，新增说明类型、来源行及调查点关联状态列。HTTP模式只读取一次语料，直接HTML仍读取corpus.js只读快照。验证22项通过（含5项本机回环测试），实际浏览器核过页切换、GLM来源及末页页底格的原图高亮。详见 `reports/proof-integration.md`。
+
 - **2026-10-24 最新交付：B001（PDF 32–35，印刷页9–12）已完成首轮OCR和逐格agent多模态对图。** 14词392格，包含18个原书空白；四张整页覆盖图和全部16张7行放大切片已核，布局392格通过。非空374格调值串已对图；304格仍有开放问题（含旧式字形/附标编码或参考规则疑点），人工审定0格，不能称为全量IPA校验版。91格附标待核，其中83格有显式组合标、12格含未定字形（两类重叠4格）。12条初读更正保留旧值及理由，不覆盖初始视觉候选或Windows OCR原串。详见 `reports/ocr/B001.md`。
+- **2026-10-24 最新交付：正文第13页（PDF 36）已由 agent:ZCode-GLM-5.3-Flash（模型 GLM-5.3-Flash，provider account:bigmodel-start-plan）于 2026-10-24T01:26:26+08:00 完成首轮识别与逐格标注**，词目 露、冰雹、地（天地）、河，112格含3个agent核实原书空白，非空109格调值串已对图；45条二读更正保留旧值及理由，86格仍有开放问题，人工审定0格。本页新观察：z系声母分平写/顶卷曲（暂记ʑ）/下逗点形（按B001卷舌折叠暂记ʐ、tʂ、dʐ，dz组与B001的dʑ记法分歧已注issue待符号册裁决）；舌尖/衬线元音四形并存（带点i、衬线小型大写I（U+026A）、上钩ɿ、下钩ʅ）；元音下附标分平直下横线（0320）与逗点形（暂记0326）；ɣu等后有上标小u暂记ᵘ（U+1D48）。详见 `reports/ocr/B002-p0036.md`。全部文件页级命名（`p0036_*`、`batch-B002-p0036*`），未接入统一校对台——另一agent正并行处理正文14页及以后（PDF 37+），proof语料重建待其批次落盘后一并执行，避免互相覆盖；共享脚本未改，`data/ocr_page_plan.csv`仅定点更新第36行。
 - 本批数据在 `data/ocr/pages/p0032/` 至 `p0035/`；候选BOM宽表 `data/ocr/exports/batch-B001.csv`、逐格状态 `batch-B001-status.csv`、告警 `reports/ocr/B001-warnings.log`，坐标和切片在 `derived/ocr/`。`scripts/ocr_pages.py` 从来源清单验证PDF哈希、检测格线并保留逆变换；已核布局或词目关联变化时在改切片前停止，不得默默重排。`scripts/finalize_ocr_batch.py` 重现已有视觉决策，不等于新的校验。
 - 统一校对台为 `proof/index.html`；`proof/启动校对.ps1` 先运行 `scripts/build_proof_corpus.py` 导入最新人工CSV，再启动 `scripts/serve_proof.py`，访问 `http://127.0.0.1:8765/proof/`。直接打开HTML为只读快照。当前统一语料 `data/proof/corpus.jsonl` 共38词1064格，其中672格是人工最新值原样导入，仍为 `human_entered_unverified`；旧Excel/agent结果只作来源及历史，不作当前值。工作表字节快照按SHA保存在 `data/manual_snapshots/`。人工源变动后须重新导入并重启服务，不能对旧快照继续假称最新。
 - 校对台点击格子联动切片和原页多边形高亮，原页局部视窗自动滚到选中格。网页修订仅追加 `data/proof/reviews.jsonl`，含旧新值、理由、署名、时间、来源指纹和修订链；保存草稿与人工确认分开。来源指纹变化时旧修订不作为当前值/已确认状态，只保留历史及冲突提示；修订号变化返回冲突，禁止静默覆盖。BOM CSV、完整JSONL、历史均可导出，不自动回写人工工作CSV。

@@ -1,0 +1,158 @@
+{
+  "reviewer": "agent:Codex-C5-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "232": "verified",
+    "233": "verified",
+    "234": "verified",
+    "235": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 232,
+      "row": 1,
+      "column": 1,
+      "new": "no²¹ ts‘o³³：no²¹be³³",
+      "reason": "二读分隔为竖两点，改冒号。"
+    },
+    {
+      "page": 232,
+      "row": 1,
+      "column": 2,
+      "new": "tsɯ⁵⁵ be³³：tsɯ⁵⁵be³³çe²¹",
+      "reason": "二读分隔为竖两点，改冒号。"
+    },
+    {
+      "page": 234,
+      "row": 1,
+      "column": 1,
+      "new": "s̠ɭ⁵⁵ no²¹：ɬi̠⁵⁵zᴅ²¹",
+      "reason": "二读分隔为竖两点，改冒号；侧擦字形仍待核。"
+    },
+    {
+      "page": 235,
+      "row": 1,
+      "column": 3,
+      "new": "mo²¹ ne³³：ne³³",
+      "reason": "二读两读之间为竖两点。"
+    },
+    {
+      "page": 235,
+      "row": 28,
+      "column": 2,
+      "new": "zụ³³pa²¹",
+      "reason": "二读u下附标，不是初读圆唇滑音ɥ。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 235,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原书pa³³上方有独立上弧，未以猜测Unicode混入原串，见source_annotations。"
+    },
+    {
+      "page": 232,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末调原印213。"
+    },
+    {
+      "page": 232,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调原印34。"
+    },
+    {
+      "page": 233,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印35。"
+    },
+    {
+      "page": 233,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印34。"
+    },
+    {
+      "page": 233,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调原印213。"
+    },
+    {
+      "page": 233,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调原印213。"
+    },
+    {
+      "page": 234,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末调原印34。"
+    },
+    {
+      "page": 234,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "两音节原印213/213。"
+    },
+    {
+      "page": 235,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印213。"
+    },
+    {
+      "page": 235,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印34。"
+    },
+    {
+      "page": 233,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首辅音n带下小圈及dz旧式带折形、后ɬ字形编码待符号册；按可见候选保留。"
+    },
+    {
+      "page": 233,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "du后旧式I样字形，与第三列du不完全同形，暂录duɪ，需人工。"
+    }
+  ],
+  "tone_needs_review": [],
+  "source_annotations": {
+    "yndy2016-p0235-t01-r16-c02": [
+      {
+        "kind": "unencoded_upper_arc",
+        "target": "pa³³",
+        "description": "原书pa³³上方弧形记号，语义及编码未定"
+      }
+    ]
+  }
+}

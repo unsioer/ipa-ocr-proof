@@ -1,0 +1,5 @@
+# coding: utf-8
+import json,pathlib,datetime
+b='C353_356'
+d=dict(reviewer='agent:Codex-C11',review_date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),scope='Actual four original pages and four overlays; all 16 seven-row sheets first read; initial TSV saved before actual second viewing of all 16 sheets to check each tone, fine mark, blank and long reading.',policies=dict(legacy_glyphs='ᴀɪɒɛʅɿʑʂɣʉɬʐᴇɴɷ',legacy_glyph_message='旧式字形按扫描形暂编码，Unicode对应需符号册或人工裁决，不按现代音系替换。',combining_message='细下横、下圈、下点与附着已对图观察，编码仍待符号册或人工核验。'),corrections=[],specific_issues=[dict(page=376,row=7,column=1,code='SOURCE_SINGLE_TONE',message='末音节原印单上标3，照录不补数字；排印疑点待人工。'),dict(page=376,row=1,column=1,code='LONG_READING_CHECK',message='本格含分号和两组长串，二读已核全串与原书分号，不按音系删改。'),dict(page=378,row=20,column=3,code='LONG_READING_CHECK',message='七音节长串已逐节二读，保留原书串及细小字形疑点。'),dict(page=379,row=14,column=1,code='SOURCE_GLYPH_CHECK',message='鼻音与后接细竖笔暂记ŋi，旧字形边界仍须符号册或人工裁决。')],tone_needs_review=[[376,7,1]])
+pathlib.Path(f'data/ocr/{b}_review_decisions.json').write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')

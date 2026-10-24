@@ -1,0 +1,130 @@
+{
+  "pdf_page": 255,
+  "printed_page": 232,
+  "words": [
+    "小偷",
+    "皇帝",
+    "医生"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        99.0,
+        116.0
+      ],
+      [
+        964.0,
+        128.0
+      ],
+      [
+        949.0,
+        1370.0
+      ],
+      [
+        60.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.152979773350357,
+        0.03608845197485065,
+        -118.33125799076802
+      ],
+      [
+        -0.01603499279325503,
+        1.1558557305138002,
+        -132.49180045306858
+      ],
+      [
+        -4.226057787227651e-06,
+        2.213472190110204e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8672770930174755,
+        -0.028970160096471374,
+        98.78768077273908
+      ],
+      [
+        0.012420201997295783,
+        0.8625554441701028,
+        115.75122191553268
+      ],
+      [
+        3.390245395465008e-06,
+        -1.9214854451659698e-05,
+        0.9978553613407989
+      ]
+    ],
+    "xs": [
+      3,
+      253,
+      508,
+      753,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      422,
+      468,
+      515,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1024,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "4291eacfcfceb1e23d777e20d532005568263fad1e329f7b8f1831cf28d800b0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A5-multimodal",
+    "date": "2026-10-24T05:52:17.599487+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0255/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 255,
+    "printed_page": 232,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 74,
+    "human_verified": 0
+  }
+}

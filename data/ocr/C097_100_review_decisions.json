@@ -1,0 +1,78 @@
+{
+  "reviewer": "agent:Codex-lane-A-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four originals/overlays PDF120-123 and all16 enlarged seven-row sheets; initial TSV saved, then all16 independently reread for tones, diacritics, blanks and boundaries;392 cells. Windows OCR not run; no human approval.",
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 120,
+      "row": 6,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "Printed upper34 retained."
+    },
+    {
+      "page": 122,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Two variants separated by printed semicolon retained."
+    },
+    {
+      "page": 122,
+      "row": 16,
+      "column": 4,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Chinese 或 retained between IPA alternatives."
+    },
+    {
+      "page": 123,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Chinese 或 retained between IPA alternatives."
+    },
+    {
+      "page": 122,
+      "row": 13,
+      "column": 4,
+      "code": "SOURCE_LINKING_ARC",
+      "message": "Visible upper arc connects final na/a region; current plain candidate omits arc encoding, needs human decision; inspect crop."
+    },
+    {
+      "page": 123,
+      "row": 15,
+      "column": 1,
+      "code": "SOURCE_LINKING_ARC",
+      "message": "Lower arc under lie visible; U035C provisional representation, exact span/code needs review."
+    },
+    {
+      "page": 123,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_SINGLE_TONE_DIGIT",
+      "message": "Printed po carries single upper3; preserved without adding a second digit."
+    },
+    {
+      "page": 122,
+      "row": 11,
+      "column": 3,
+      "code": "LEGACY_CROSSED_U",
+      "message": "Medial first vowel has crossed-u style; candidateɯ with extra mark provisional, exact code needs review."
+    }
+  ],
+  "tone_needs_review": [
+    [
+      123,
+      27,
+      3
+    ]
+  ]
+}

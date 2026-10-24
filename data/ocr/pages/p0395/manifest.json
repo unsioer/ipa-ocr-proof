@@ -1,0 +1,130 @@
+{
+  "pdf_page": 395,
+  "printed_page": 372,
+  "words": [
+    "土地神",
+    "鬼",
+    "祖先灵牌"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        103.0,
+        114.0
+      ],
+      [
+        998.0,
+        135.0
+      ],
+      [
+        973.0,
+        1376.0
+      ],
+      [
+        53.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1134524292918004,
+        0.04471696503179921,
+        -119.78333423068057
+      ],
+      [
+        -0.027130208790634977,
+        1.1562636603627765,
+        -129.01964577592113
+      ],
+      [
+        -4.530959572820941e-06,
+        2.2217448840328264e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8976318153746732,
+        -0.036689771437603935,
+        102.78763044263788
+      ],
+      [
+        0.021462368773594212,
+        0.861838640446882,
+        113.76495019864775
+      ],
+      [
+        3.5902943865209265e-06,
+        -1.9314095773866494e-05,
+        0.9979381596372608
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      471,
+      690,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      512,
+      559,
+      605,
+      651,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "e55288175b99a4bbf13b9eaf142f845441f212fc2522c87fc868f7b662c3a66d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A11",
+    "date": "2026-10-24T07:09:20.337882+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0395/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 395,
+    "printed_page": 372,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 12,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 72,
+    "diacritic_needs_review": 19,
+    "unresolved_cells": 47,
+    "human_verified": 0
+  }
+}

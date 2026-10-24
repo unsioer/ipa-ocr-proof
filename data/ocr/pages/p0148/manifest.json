@@ -1,0 +1,131 @@
+{
+  "pdf_page": 148,
+  "printed_page": 125,
+  "words": [
+    "红松",
+    "松子",
+    "松包",
+    "松香"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        68.0,
+        120.0
+      ],
+      [
+        965.0,
+        133.0
+      ],
+      [
+        975.0,
+        1379.0
+      ],
+      [
+        51.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1210492623680097,
+        0.015356839210520683,
+        -78.07417054628714
+      ],
+      [
+        -0.016879056155940066,
+        1.1646548747598533,
+        -138.61080915257847
+      ],
+      [
+        3.6779411411877402e-06,
+        2.434888471777422e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8916007235326553,
+        -0.013173565963402373,
+        67.78498831066946
+      ],
+      [
+        0.012495261103710898,
+        0.8559578519596659,
+        119.62056760706382
+      ],
+      [
+        -3.5835006547262546e-06,
+        -2.0793167460406614e-05,
+        0.9968380633921983
+      ]
+    ],
+    "xs": [
+      1,
+      227,
+      490,
+      739,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1258,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "2936934426945903e803174d500bb8893be3499fb046ba00fd0545d805c9ea0e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_A2-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0148/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 148,
+    "printed_page": 125,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 61,
+    "unresolved_cells": 103,
+    "human_verified": 0
+  }
+}

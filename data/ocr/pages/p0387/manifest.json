@@ -1,0 +1,130 @@
+{
+  "pdf_page": 387,
+  "printed_page": 364,
+  "words": [
+    "铃（小串的）",
+    "秋千",
+    "药"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        126.0
+      ],
+      [
+        984.0,
+        133.0
+      ],
+      [
+        977.0,
+        1373.0
+      ],
+      [
+        64.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.120919279807784,
+        0.028764568527545376,
+        -111.23258649601799
+      ],
+      [
+        -0.009110483087142383,
+        1.1557298544832064,
+        -144.74735528851835
+      ],
+      [
+        -6.5121394475642505e-06,
+        2.242249557972897e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8924857576991694,
+        -0.024071197798854287,
+        95.78925701972604
+      ],
+      [
+        0.007741533109189379,
+        0.8626222485262572,
+        125.72339983839043
+      ],
+      [
+        5.638407217180905e-06,
+        -1.9498898551291907e-05,
+        0.9978047606221462
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      494,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "202d66706f1eec5cdd88aed017ff802b71e6ac8859de613e58d11f9ba36375b0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A11",
+    "date": "2026-10-24T07:05:38.035785+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0387/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 387,
+    "printed_page": 364,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 11,
+    "unresolved_cells": 58,
+    "human_verified": 0
+  }
+}

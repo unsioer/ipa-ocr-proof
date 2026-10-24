@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 324,
+    "printed_page": 301,
+    "words": [
+      "腊肉",
+      "菜（下饭菜）",
+      "菜汤",
+      "酒"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 325,
+    "printed_page": 302,
+    "words": [
+      "甜白酒",
+      "酒糟（酒渣）",
+      "酒粮（未烤的）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 326,
+    "printed_page": 303,
+    "words": [
+      "酒药（酒曲）",
+      "茶",
+      "茶叶",
+      "糖"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 327,
+    "printed_page": 304,
+    "words": [
+      "白糖",
+      "红糖",
+      "丁丁糖"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 238,
+  "printed_page": 215,
+  "words": [
+    "青年男子",
+    "青年女子",
+    "小姑娘",
+    "新娘"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        115.0
+      ],
+      [
+        947.0,
+        126.0
+      ],
+      [
+        959.0,
+        1373.0
+      ],
+      [
+        32.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1136027197533729,
+        0.011646689748024013,
+        -51.45149170992453
+      ],
+      [
+        -0.014141855571648128,
+        1.1596321568751358,
+        -132.72131453991642
+      ],
+      [
+        2.9423229612811746e-06,
+        2.235706611596886e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8977422467016282,
+        -0.009881651513248551,
+        44.87867198515414
+      ],
+      [
+        0.010618588502195726,
+        0.8600246139439435,
+        114.68993951761614
+      ],
+      [
+        -2.878848110984206e-06,
+        -1.9198552145162526e-05,
+        0.9973038218923144
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      522,
+      767,
+      997
+    ],
+    "ys": [
+      1,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b34da57ba2f2884584dcc85ca390e5c4cc0e6292f73a55b05c40eaadf7b4246b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B5-multimodal",
+    "date": "2026-10-24T05:45:18.679461+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0238/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 238,
+    "printed_page": 215,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 1,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 111,
+    "diacritic_needs_review": 44,
+    "unresolved_cells": 110,
+    "human_verified": 0
+  }
+}

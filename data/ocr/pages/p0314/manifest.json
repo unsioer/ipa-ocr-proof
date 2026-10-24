@@ -1,0 +1,131 @@
+{
+  "pdf_page": 314,
+  "printed_page": 291,
+  "words": [
+    "缎子",
+    "粮食",
+    "米",
+    "白米"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        123.0
+      ],
+      [
+        935.0,
+        131.0
+      ],
+      [
+        941.0,
+        1378.0
+      ],
+      [
+        24.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1245721771642316,
+        0.015392694856515236,
+        -48.00076073108485
+      ],
+      [
+        -0.010365681847860823,
+        1.1583649464984889,
+        -142.05389546355184
+      ],
+      [
+        4.03390857876196e-06,
+        2.080504265375142e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8889647272050627,
+        -0.012547213164931357,
+        40.88860266165427
+      ],
+      [
+        0.0074960536657893515,
+        0.8609830185044461,
+        122.66580798496285
+      ],
+      [
+        -3.741958155540845e-06,
+        -1.786217411331508e-05,
+        0.9972829917476654
+      ]
+    ],
+    "xs": [
+      1,
+      207,
+      478,
+      726,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d0161e4694eb8b3adbff2ffd8f0730ee8933eb1e1682bed8b8a15f84ea8cfdb0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A7",
+    "date": "2026-10-24T06:30:17.254525+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0314/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 314,
+    "printed_page": 291,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 26,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 86,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "old": "筷子",
+  "new": "篦子",
+  "reason": "头词局部放大逐字核实，原图左字竹头下比/白结构。",
+  "reviewer": "agent:Codex-B9",
+  "evidence": "derived/ocr/p0372/source.png"
+}

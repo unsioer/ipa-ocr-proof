@@ -1,0 +1,53 @@
+[
+  {
+    "pdf_page": 92,
+    "printed_page": 69,
+    "words": [
+      "牛",
+      "水牛",
+      "黄牛",
+      "公水牛"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 93
+  },
+  {
+    "pdf_page": 93,
+    "printed_page": 70,
+    "words": [
+      "公黄牛",
+      "阉牛（指黄牛）",
+      "母牛（生过儿）"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 93,
+    "crop_padding_overrides": {
+      "r01-c01": {
+        "left": 16
+      }
+    }
+  },
+  {
+    "pdf_page": 94,
+    "printed_page": 71,
+    "words": [
+      "母牛（未生过儿）",
+      "生牛（尚未驯）",
+      "小牛",
+      "马"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 95
+  },
+  {
+    "pdf_page": 95,
+    "printed_page": 72,
+    "words": [
+      "公马",
+      "阉马",
+      "母马（生过儿）"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 95
+  }
+]

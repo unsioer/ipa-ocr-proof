@@ -1,0 +1,131 @@
+{
+  "pdf_page": 226,
+  "printed_page": 203,
+  "words": [
+    "肛门",
+    "男性生殖器",
+    "女性生殖器",
+    "睾丸"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        39.0,
+        119.0
+      ],
+      [
+        940.0,
+        125.0
+      ],
+      [
+        949.0,
+        1371.0
+      ],
+      [
+        24.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1159200581419015,
+        0.013488155416703066,
+        -45.125972762121805
+      ],
+      [
+        -0.007727139812254141,
+        1.1603588284735302,
+        -137.7813421356722
+      ],
+      [
+        4.083885247598438e-06,
+        2.1540644946895637e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8959020885446871,
+        -0.011136098965078974,
+        38.894106583631334
+      ],
+      [
+        0.005517496932936429,
+        0.859535152345661,
+        118.67688931928541
+      ],
+      [
+        -3.7776117651282466e-06,
+        -1.8469462985774453e-05,
+        0.9972847841956758
+      ]
+    ],
+    "xs": [
+      1,
+      237,
+      516,
+      766,
+      995
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0be21acc74289142bba26b51902e622e01b1b1822b53191fbc380fd65678fbbe",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B4-multimodal",
+    "date": "2026-10-24T05:36:35.196669+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0226/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 226,
+    "printed_page": 203,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 87,
+    "human_verified": 0
+  }
+}

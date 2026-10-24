@@ -1,0 +1,130 @@
+{
+  "pdf_page": 219,
+  "printed_page": 196,
+  "words": [
+    "血管",
+    "血液",
+    "胃"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        190.0,
+        122.0
+      ],
+      [
+        1030.0,
+        142.0
+      ],
+      [
+        1003.0,
+        1380.0
+      ],
+      [
+        139.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1849348439390768,
+        0.04861760019379961,
+        -231.06896757206815
+      ],
+      [
+        -0.02757873195001912,
+        1.1583067419008044,
+        -136.07346344139452
+      ],
+      [
+        -5.732608026982776e-06,
+        2.2672690960149982e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8439350694542489,
+        -0.03913531354027419,
+        189.6819275403649
+      ],
+      [
+        0.020607148773804703,
+        0.8600801982102931,
+        121.79576399960274
+      ],
+      [
+        4.370729437687385e-06,
+        -1.9724679947505983e-05,
+        0.9983259344229731
+      ]
+    ],
+    "xs": [
+      3,
+      249,
+      441,
+      697,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      185,
+      232,
+      279,
+      326,
+      373,
+      419,
+      466,
+      513,
+      559,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      931,
+      977,
+      1023,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f80af9951f57cd93cd174ce27b8d530016a077d92e8c59f884cde0a48f9563f9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B4-multimodal",
+    "date": "2026-10-24T05:32:19.821757+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0219/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 219,
+    "printed_page": 196,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 9,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 36,
+    "unresolved_cells": 70,
+    "human_verified": 0
+  }
+}

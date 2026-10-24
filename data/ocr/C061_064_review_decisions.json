@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF84–87原页、4overlay、全部16张7行放大图；初读保存后再次逐格看全部16图，核调值/附标/空白。Windows OCR未运行。",
+  "layout": {
+    "84": "verified",
+    "85": "verified",
+    "86": "verified",
+    "87": "verified"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 84,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "初十末调213按原图保留。"
+    },
+    {
+      "page": 85,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "十一首调213按原图保留。"
+    },
+    {
+      "page": 86,
+      "row": 27,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图tɕ后紧接上标321，未见确定元音，不补字。"
+    },
+    {
+      "page": 87,
+      "row": 25,
+      "column": 1,
+      "code": "SOURCE_SINGLE_TONE_DIGIT",
+      "message": "原图dzA后似仅印单个3，保留，不自行增补33。"
+    },
+    {
+      "page": 86,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "bɒ与后续元音上方弧线待核跨度/编码。"
+    },
+    {
+      "page": 87,
+      "row": 18,
+      "column": 3,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "ʑi上方弧线待核跨度/编码。"
+    },
+    {
+      "page": 86,
+      "row": 1,
+      "column": 4,
+      "code": "MULTIPLE_READING",
+      "message": "保留原格分号多读。"
+    },
+    {
+      "page": 87,
+      "row": 19,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串已看原页及裁片，首尾保全，音段/附标仍待核。"
+    }
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

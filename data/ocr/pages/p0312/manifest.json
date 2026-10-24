@@ -1,0 +1,131 @@
+{
+  "pdf_page": 312,
+  "printed_page": 289,
+  "words": [
+    "枕头",
+    "花布",
+    "棉布",
+    "麻布"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        119.0
+      ],
+      [
+        942.0,
+        131.0
+      ],
+      [
+        945.0,
+        1377.0
+      ],
+      [
+        24.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1196952054335363,
+        0.018932044536315834,
+        -52.63919754433073
+      ],
+      [
+        -0.015510434856658541,
+        1.1594050055352014,
+        -137.27122609013932
+      ],
+      [
+        2.934408183404563e-06,
+        2.1642524295743868e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8927690291284827,
+        -0.015415861384584749,
+        44.878491092256965
+      ],
+      [
+        0.011603492235210832,
+        0.860106529874408,
+        118.6786764439684
+      ],
+      [
+        -2.8708776075807915e-06,
+        -1.856964003993367e-05,
+        0.9972998020501547
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      517,
+      764,
+      997
+    ],
+    "ys": [
+      1,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      418,
+      464,
+      510,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6a93b490e7f2ae903a9b5e8c2b77fdfbc66b5f47bea13b439866c4bf7801f796",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A7",
+    "date": "2026-10-24T06:30:17.254525+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0312/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 312,
+    "printed_page": 289,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 29,
+    "unresolved_cells": 68,
+    "human_verified": 0
+  }
+}

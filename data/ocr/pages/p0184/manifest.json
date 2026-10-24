@@ -1,0 +1,131 @@
+{
+  "pdf_page": 184,
+  "printed_page": 161,
+  "words": [
+    "毛栗",
+    "烟（草）",
+    "草（青草）",
+    "草（干草）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        69.0,
+        109.0
+      ],
+      [
+        966.0,
+        129.0
+      ],
+      [
+        965.0,
+        1375.0
+      ],
+      [
+        40.0,
+        1350.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1202680992511371,
+        0.02617870659007493,
+        -80.15197786664663
+      ],
+      [
+        -0.025983752434428155,
+        1.165371296684101,
+        -125.23259242059143
+      ],
+      [
+        3.25651946796985e-06,
+        2.5307533516607158e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8919441045103103,
+        -0.02153045044579275,
+        68.79476999768661
+      ],
+      [
+        0.019522042752462606,
+        0.8552970410846749,
+        108.675796083302
+      ],
+      [
+        -3.3986880919493442e-06,
+        -2.157534420287445e-05,
+        0.9970256521403856
+      ]
+    ],
+    "xs": [
+      1,
+      265,
+      506,
+      769,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      745,
+      791,
+      837,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b38887931b3d822b0ff45bc7741eb742526e08d9879e10cd4370df43eb6a2661",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C3-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0184/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 184,
+    "printed_page": 161,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 21,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 91,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 87,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, all four overlays and all 16 enlarged seven-row sheets; saved initial readings, then independently re-viewed all 16 sheets for tone, diacritics, blank and boundary checks. 392 cells; human approval zero.",
+  "layout": {
+    "92": "verified",
+    "93": "verified",
+    "94": "verified",
+    "95": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεh",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 94,
+      "row": 14,
+      "column": 3,
+      "new": "[?]iu²¹mi⁴⁴",
+      "reason": "Second reading: initial complex n-shaped glyph unresolved; withdraw definite base, keep 21/44."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 92,
+      "row": 13,
+      "column": 4,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible source over-arc; scope, function and Unicode unresolved. Kept separately in source_annotations."
+    },
+    {
+      "page": 92,
+      "row": 18,
+      "column": 2,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible source over-arc; scope, function and Unicode unresolved. Kept separately in source_annotations."
+    },
+    {
+      "page": 92,
+      "row": 18,
+      "column": 4,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible source over-arc; scope, function and Unicode unresolved. Kept separately in source_annotations."
+    },
+    {
+      "page": 93,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible source over-arc; scope, function and Unicode unresolved. Kept separately in source_annotations."
+    },
+    {
+      "page": 92,
+      "row": 6,
+      "column": 4,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "No printed tone visible after medial complex n glyph; do not supply; outer 55/13 visible."
+    },
+    {
+      "page": 93,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Both source 213 sequences retained after visual check."
+    },
+    {
+      "page": 94,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Source n tone22 retained, not changed to neighboring21."
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0092-t01-r06-c04"
+  ]
+}

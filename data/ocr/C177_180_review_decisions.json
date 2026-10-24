@@ -1,0 +1,86 @@
+{
+  "reviewer": "agent:Codex-B3-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "200": "verified",
+    "201": "verified",
+    "202": "verified",
+    "203": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦʉɬɕʐ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 200,
+      "row": 15,
+      "column": 3,
+      "new": "ts‘ɪ³³ dʐεr̠²¹",
+      "reason": "二读末音节ε下短横可见，初读漏下横；精确编码仍待符号册。"
+    },
+    {
+      "page": 202,
+      "row": 12,
+      "column": 3,
+      "new": "ʔi̠³³ ti³³",
+      "reason": "二读首音节i下可见短横，保留附标候选，Unicode对应仍未审定。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 200,
+      "row": 23,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节长串贴近格子右界；已回原页核全串，末su33属于本格，邻格左侧残余数字不重复录入。"
+    },
+    {
+      "page": 201,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "六音节长串逐节调值与边界已二读，全部属于同格。"
+    },
+    {
+      "page": 201,
+      "row": 16,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "六音节长串已逐节二读，末pɪ21属于本格，不拆到相邻行。"
+    },
+    {
+      "page": 201,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_TONE_34",
+      "message": "末音节原印34，已二读确认，照录34不按音系改写。"
+    },
+    {
+      "page": 203,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "第三音节原印34且u下有附标；调值照录，附标编码待符号册。"
+    },
+    {
+      "page": 200,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调值213已二读，按原印保留。"
+    },
+    {
+      "page": 200,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原印三位调值213已二读，按原印保留。"
+    }
+  ],
+  "tone_needs_review": []
+}

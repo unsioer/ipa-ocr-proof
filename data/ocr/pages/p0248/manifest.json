@@ -1,0 +1,131 @@
+{
+  "pdf_page": 248,
+  "printed_page": 225,
+  "words": [
+    "铁匠",
+    "银匠",
+    "长工",
+    "短工"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        40.0,
+        118.0
+      ],
+      [
+        937.0,
+        130.0
+      ],
+      [
+        941.0,
+        1377.0
+      ],
+      [
+        21.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.120492129057793,
+        0.017141183938887333,
+        -46.84234486710042
+      ],
+      [
+        -0.01549218229884093,
+        1.1580406268383772,
+        -136.02910667497486
+      ],
+      [
+        3.83855897003823e-06,
+        2.0743828035236038e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8921358568473159,
+        -0.01391994781554714,
+        39.89621740843696
+      ],
+      [
+        0.011504634455508356,
+        0.8612490382670951,
+        117.69384135488905
+      ],
+      [
+        -3.663166254547324e-06,
+        -1.781216940477521e-05,
+        0.9974054352109241
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      520,
+      767,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "451f9223a5529ec613412f2e4cbd5e5d17fb6a2f606fb0d908445887bf7a77f0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B5-multimodal",
+    "date": "2026-10-24T05:50:00.007436+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0248/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 248,
+    "printed_page": 225,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 25,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 86,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

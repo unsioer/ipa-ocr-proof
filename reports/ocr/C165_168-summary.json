@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 188,
+      "printed_page": 165,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 12,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 100,
+      "diacritic_needs_review": 46,
+      "unresolved_cells": 100,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 189,
+      "printed_page": 166,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 49,
+      "unresolved_cells": 79,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 190,
+      "printed_page": 167,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 109,
+      "diacritic_needs_review": 55,
+      "unresolved_cells": 97,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 191,
+      "printed_page": 168,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 0,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 84,
+      "diacritic_needs_review": 31,
+      "unresolved_cells": 73,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 19,
+  "unresolved_cells": 349,
+  "warning_count": 891,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 316,
+    "DIACRITIC_ENCODING_CHECK": 181,
+    "UNRESOLVED_SYLLABLE": 197,
+    "RHYME_NOT_IN_DIALECT": 61,
+    "NO_LOCAL_ANALYSIS": 63,
+    "ONSET_NOT_IN_DIALECT": 3,
+    "DIACRITIC_REFERENCE_MISMATCH": 50,
+    "LONG_READING_CHECK": 9,
+    "SOURCE_GLYPH_REVIEW": 7,
+    "SOURCE_TONE_NOTE": 4
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "7fa817962cf215412d2214e98846aa648d641930bdb20cbb31330df705ba8494",
+  "decisions_sha256": "d484ec9819fb2ffbbd35b3de3e903defffd741119b9ae8cf78c0f6e24bf356ff"
+}

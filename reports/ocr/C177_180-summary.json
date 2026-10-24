@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 200,
+      "printed_page": 177,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 10,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 102,
+      "diacritic_needs_review": 34,
+      "unresolved_cells": 98,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 201,
+      "printed_page": 178,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 15,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 69,
+      "diacritic_needs_review": 29,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 202,
+      "printed_page": 179,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 109,
+      "diacritic_needs_review": 21,
+      "unresolved_cells": 105,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 203,
+      "printed_page": 180,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 4,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 80,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 75,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 32,
+  "unresolved_cells": 347,
+  "warning_count": 858,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 336,
+    "UNRESOLVED_SYLLABLE": 164,
+    "DIACRITIC_ENCODING_CHECK": 117,
+    "RHYME_NOT_IN_DIALECT": 99,
+    "NO_LOCAL_ANALYSIS": 102,
+    "ONSET_NOT_IN_DIALECT": 3,
+    "SOURCE_THREE_DIGIT_TONE": 2,
+    "DIACRITIC_REFERENCE_MISMATCH": 30,
+    "LONG_READING_CHECK": 3,
+    "SOURCE_TONE_34": 2
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "13d469da097b64511daafe90acb4520a66cb13a130297638f58c4fb3cc02bcb4",
+  "decisions_sha256": "761829afbd1ff8da4a336483ab41b5c0c9a5f14d5566b4614f97cae5037d100f"
+}

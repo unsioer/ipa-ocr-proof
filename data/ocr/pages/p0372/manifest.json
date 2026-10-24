@@ -1,0 +1,138 @@
+{
+  "pdf_page": 372,
+  "printed_page": 349,
+  "words": [
+    "篦子",
+    "毛巾",
+    "剪子",
+    "灯"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        120.0
+      ],
+      [
+        940.0,
+        130.0
+      ],
+      [
+        948.0,
+        1376.0
+      ],
+      [
+        32.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1234360473664897,
+        0.012663530324582005,
+        -53.19768181780836
+      ],
+      [
+        -0.012940364201186525,
+        1.1568685595860964,
+        -138.22897039707698
+      ],
+      [
+        3.085080537105986e-06,
+        1.987669145847989e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8898790395761672,
+        -0.010529314778637026,
+        45.88404566287211
+      ],
+      [
+        0.009603067968542251,
+        0.8622407381625034,
+        119.69751042488377
+      ],
+      [
+        -2.9362257244405262e-06,
+        -1.710600933129539e-05,
+        0.9974792535406982
+      ]
+    ],
+    "xs": [
+      1,
+      238,
+      510,
+      741,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "c9043ab89d89de65da3a07d3c3dd1f592bf588c659da108bd3b64503163053e3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B9",
+    "date": "2026-10-24T06:59:56.449555+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0372/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 372,
+    "printed_page": 349,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 12,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 100,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 80,
+    "human_verified": 0
+  },
+  "headword_revision": {
+    "old": "筷子",
+    "new": "篦子",
+    "reason": "头词局部放大逐字核实，原图左字竹头下比/白结构。",
+    "reviewer": "agent:Codex-B9",
+    "evidence": "derived/ocr/p0372/source.png"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "cells": 196,
+  "unique_ids": 196,
+  "crop_dimensions_valid": 196,
+  "bbox_within_original_image": 196,
+  "review_records": 196,
+  "source_blank": 11,
+  "nonempty_tone_checked": 185,
+  "all_csv_bom": true,
+  "pdf_sha256_unchanged": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "windows_ocr": "not_run",
+  "shared_or_glm_files_written": false
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 349,
+  "printed_page": 326,
+  "words": [
+    "缰绳",
+    "马嚼铁（骑马时套进马嘴的铁链）",
+    "马龙头"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        117.0
+      ],
+      [
+        991.0,
+        130.0
+      ],
+      [
+        973.0,
+        1372.0
+      ],
+      [
+        54.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1142050732366415,
+        0.03755747437876319,
+        -111.35791153303286
+      ],
+      [
+        -0.016771948420605167,
+        1.1546841412647442,
+        -133.487937479597
+      ],
+      [
+        -4.114823393219092e-06,
+        2.1371370650769435e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8973885768444003,
+        -0.030961704815788728,
+        95.79830363428127
+      ],
+      [
+        0.013428402202350719,
+        0.8634399924518853,
+        116.75418255428033
+      ],
+      [
+        3.405612148092882e-06,
+        -1.858029806065676e-05,
+        0.99789899619043
+      ]
+    ],
+    "xs": [
+      3,
+      245,
+      474,
+      753,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      558,
+      605,
+      651,
+      697,
+      744,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "33e9ac1d685ffad00e4d0a096cf8ff8696ce17c537957dab515d302d1bfe507d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B8",
+    "date": "2026-10-24T06:51:13.104861+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0349/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 349,
+    "printed_page": 326,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 25,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 59,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 252,
+  "printed_page": 229,
+  "words": [
+    "猎人",
+    "牧人",
+    "老牧人",
+    "牧童"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        117.0
+      ],
+      [
+        954.0,
+        131.0
+      ],
+      [
+        955.0,
+        1377.0
+      ],
+      [
+        27.0,
+        1357.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1074470336968854,
+        0.016968946484065165,
+        -52.92793028869234
+      ],
+      [
+        -0.017815420529417623,
+        1.1554572743365001,
+        -134.3689917530173
+      ],
+      [
+        4.6803600325618446e-06,
+        1.7871867592447516e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9025591113859878,
+        -0.013964766904999502,
+        45.89415407977098
+      ],
+      [
+        0.013397018986345271,
+        0.8634559596098547,
+        116.73078320289576
+      ],
+      [
+        -4.46373134141298e-06,
+        -1.536621044517083e-05,
+        0.9976990017341519
+      ]
+    ],
+    "xs": [
+      1,
+      243,
+      498,
+      777,
+      996
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      183,
+      230,
+      277,
+      323,
+      369,
+      416,
+      462,
+      509,
+      555,
+      601,
+      648,
+      694,
+      740,
+      787,
+      833,
+      880,
+      926,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0945b937db574819a7b17fd8f2d733f206ae7c94846b201d25ac7a3b9df10a07",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A5-multimodal",
+    "date": "2026-10-24T05:52:17.599487+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0252/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 252,
+    "printed_page": 229,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 17,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 95,
+    "diacritic_needs_review": 49,
+    "unresolved_cells": 94,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 233,
+  "printed_page": 210,
+  "words": [
+    "肝炎",
+    "伤口",
+    "伤痕"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        91.0,
+        116.0
+      ],
+      [
+        952.0,
+        132.0
+      ],
+      [
+        932.0,
+        1373.0
+      ],
+      [
+        50.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1577231172035418,
+        0.03812582153039776,
+        -109.77539896304846
+      ],
+      [
+        -0.021415837535843283,
+        1.152439757397564,
+        -131.73417064235565
+      ],
+      [
+        -4.3645244469099415e-06,
+        1.94170632975469e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8635500380107904,
+        -0.030098957602939947,
+        90.83148873016746
+      ],
+      [
+        0.016441723059123736,
+        0.8652295540407475,
+        115.78519442526836
+      ],
+      [
+        3.449735274668362e-06,
+        -1.6931584654002004e-05,
+        0.9981482278040378
+      ]
+    ],
+    "xs": [
+      4,
+      251,
+      443,
+      699,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      746,
+      792,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "ae125dbf55cb8409c60edd9f77285327c32c0507f12fd00689f13a4a27bf9859",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C5-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0233/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 233,
+    "printed_page": 210,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 26,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 58,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 56,
+    "human_verified": 0
+  }
+}

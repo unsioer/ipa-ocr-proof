@@ -1,0 +1,130 @@
+{
+  "pdf_page": 295,
+  "printed_page": 272,
+  "words": [
+    "村边",
+    "村口",
+    "坟墓"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        120.0
+      ],
+      [
+        979.0,
+        128.0
+      ],
+      [
+        973.0,
+        1371.0
+      ],
+      [
+        66.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1308984815879732,
+        0.02722869538333807,
+        -111.83369767844603
+      ],
+      [
+        -0.010470801731166888,
+        1.1557147410775521,
+        -137.6805719631143
+      ],
+      [
+        -3.0505115385770683e-06,
+        2.177687961960283e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8843014116407233,
+        -0.022638903506605735,
+        95.77775954264447
+      ],
+      [
+        0.00831159053892489,
+        0.8628136986282563,
+        119.72219942830563
+      ],
+      [
+        2.5165711531764192e-06,
+        -1.885845028553945e-05,
+        0.9976849952358797
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      509,
+      772,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      420,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      744,
+      790,
+      837,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "335e20e21c86c9648b566369a9462a5abfb8457a27cc1cdf6f020761869dd483",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A7",
+    "date": "2026-10-24T06:20:00.629742+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0295/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 295,
+    "printed_page": 272,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 5,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 79,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "pdf_page": 44,
+  "printed_page": 21,
+  "words": [
+    "地上",
+    "地方",
+    "地皮",
+    "平原"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 43,
+  "manual_quad": [
+    [
+      78,
+      118
+    ],
+    [
+      983,
+      134
+    ],
+    [
+      984,
+      1379
+    ],
+    [
+      52,
+      1358
+    ]
+  ],
+  "layout_note": "Contour missed the faint upper six rows; manually located original table corners, with all actual horizontal rules still detected and validated.",
+  "layout": {
+    "quad": [
+      [
+        78.0,
+        118.0
+      ],
+      [
+        983.0,
+        134.0
+      ],
+      [
+        984.0,
+        1379.0
+      ],
+      [
+        52.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1108293804260148,
+        0.023291583783126124,
+        -89.39309855963803
+      ],
+      [
+        -0.020598180019337674,
+        1.165084557343778,
+        -135.8733197250575
+      ],
+      [
+        3.4958652839125347e-06,
+        2.4205216317521763e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8996201087574162,
+        -0.0196000323918949,
+        77.75670758057856
+      ],
+      [
+        0.015494380520363957,
+        0.8555531857728659,
+        117.63194223728556
+      ],
+      [
+        -3.519995539116075e-06,
+        -2.064033085997471e-05,
+        0.9968808664176739
+      ]
+    ],
+    "xs": [
+      1,
+      259,
+      503,
+      718,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      325,
+      372,
+      418,
+      465,
+      511,
+      558,
+      604,
+      651,
+      697,
+      744,
+      790,
+      836,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d2f8704e9d6ed59d75f9998f91f4ebdcf0549a845651889116217d44c9bcc739",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane-A-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0044/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 44,
+    "printed_page": 21,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 335,
+  "printed_page": 312,
+  "words": [
+    "犁铧",
+    "犁板",
+    "犁箭（犁上架犁板那根）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        86.0,
+        126.0
+      ],
+      [
+        978.0,
+        128.0
+      ],
+      [
+        975.0,
+        1371.0
+      ],
+      [
+        58.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1191657706130151,
+        0.02512962436019602,
+        -99.41458894210403
+      ],
+      [
+        -0.0025923066522238795,
+        1.1561687668918639,
+        -145.45432625628362
+      ],
+      [
+        -3.6064780086067474e-06,
+        2.2442246875429658e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8937502647644263,
+        -0.021091034086881375,
+        85.78403303529646
+      ],
+      [
+        0.0024026538117433494,
+        0.8624337802244482,
+        125.68358328427153
+      ],
+      [
+        3.1693697250600257e-06,
+        -1.9431016160120223e-05,
+        0.997488756224377
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      464,
+      718,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      559,
+      606,
+      652,
+      699,
+      745,
+      791,
+      837,
+      884,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "e844ddc609a0b24c9bd48730aaa0519e41e39708af85717bd16ce153a81e5fde",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C9",
+    "date": "2026-10-24T06:42:15.960869+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0335/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 335,
+    "printed_page": 312,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 9,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 254,
+  "printed_page": 231,
+  "words": [
+    "陌生人",
+    "乞丐",
+    "毕摩",
+    "土匪"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        54.0,
+        115.0
+      ],
+      [
+        957.0,
+        125.0
+      ],
+      [
+        959.0,
+        1372.0
+      ],
+      [
+        33.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1121629222899503,
+        0.018789558622758627,
+        -62.21759704527457
+      ],
+      [
+        -0.012811384073978084,
+        1.1568679818802095,
+        -132.34800317622927
+      ],
+      [
+        3.033293888869728e-06,
+        2.0589029226475842e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8988227246574153,
+        -0.015557075364341096,
+        53.86364223813819
+      ],
+      [
+        0.009619177919264824,
+        0.8622051228266413,
+        114.70960847010909
+      ],
+      [
+        -2.9244430131949908e-06,
+        -1.770477729146357e-05,
+        0.9974748562618182
+      ]
+    ],
+    "xs": [
+      1,
+      254,
+      484,
+      776,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      602,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "d7dbd05b405f94f33590fc375daf5bcf4a0ed12f0b295c3fcb729d0fe062e4cf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A5-multimodal",
+    "date": "2026-10-24T05:52:17.599487+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0254/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 254,
+    "printed_page": 231,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 12,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 100,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 96,
+    "human_verified": 0
+  }
+}

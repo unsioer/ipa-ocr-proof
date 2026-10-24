@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 104,
+    "printed_page": 81,
+    "words": [
+      "母狗（生过儿）",
+      "母狗（未生过儿）",
+      "阉公狗",
+      "小狗"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 105
+  },
+  {
+    "pdf_page": 105,
+    "printed_page": 82,
+    "words": [
+      "猎狗",
+      "疯狗",
+      "猫"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 105
+  },
+  {
+    "pdf_page": 106,
+    "printed_page": 83,
+    "words": [
+      "公猫",
+      "母猫",
+      "野猫",
+      "野兽"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 107
+  },
+  {
+    "pdf_page": 107,
+    "printed_page": 84,
+    "words": [
+      "兔子",
+      "龙",
+      "大象"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 107
+  }
+]

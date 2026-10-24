@@ -1,0 +1,106 @@
+{
+  "reviewer": "agent:Codex-A8",
+  "review_date": "2026-10-24T06:41:15.538835+08:00",
+  "scope": "Actual source and overlay checked; all 16 seven-row sheets initially read, TSV saved, then all 16 actually viewed again for per-cell tone, diacritic and blank checks; human verification 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀɒɷʅɿɪɬɦʂʑʐ",
+    "legacy_glyph_message": "旧式/衬线及卷曲字形暂按候选编码，待符号册及人工确认。",
+    "combining_message": "可见下横、下圈等附标已二读对图；具体Unicode及附着待人工确认。"
+  },
+  "corrections": [
+    {
+      "page": 330,
+      "row": 3,
+      "column": 1,
+      "new": "xe̱⁵⁵ ɬe̱³³",
+      "reason": "二读元音为e样而非ɛ，保留下横待核。"
+    },
+    {
+      "page": 330,
+      "row": 3,
+      "column": 2,
+      "new": "xe̱⁵⁵ ɬe̱³³ ndz‘u²¹",
+      "reason": "二读与同页第一列一样，元音e样，初读ɛ调整。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 328,
+      "row": 28,
+      "column": 1,
+      "code": "LEGACY_E",
+      "message": "原印小型大写E样元音暂记ᴇ，待符号册核定。"
+    },
+    {
+      "page": 328,
+      "row": 28,
+      "column": 2,
+      "code": "LEGACY_E",
+      "message": "原印小型大写E样元音暂记ᴇ，待符号册核定。"
+    },
+    {
+      "page": 328,
+      "row": 28,
+      "column": 4,
+      "code": "LEGACY_E",
+      "message": "原印小型大写E样元音暂记ᴇ，待符号册核定。"
+    },
+    {
+      "page": 329,
+      "row": 28,
+      "column": 1,
+      "code": "LEGACY_E",
+      "message": "原印小型大写E样元音暂记ᴇ，待符号册核定。"
+    },
+    {
+      "page": 328,
+      "row": 13,
+      "column": 3,
+      "code": "LEGACY_OMEGA",
+      "message": "原印omega样元音暂记ɷ，Unicode待核。"
+    },
+    {
+      "page": 330,
+      "row": 13,
+      "column": 2,
+      "code": "LEGACY_OMEGA",
+      "message": "原印omega样元音暂记ɷ，Unicode待核。"
+    },
+    {
+      "page": 330,
+      "row": 21,
+      "column": 4,
+      "code": "LEGACY_OMEGA",
+      "message": "原印omega样元音暂记ɷ，Unicode待核。"
+    },
+    {
+      "page": 331,
+      "row": 21,
+      "column": 2,
+      "code": "LEGACY_OMEGA",
+      "message": "原印omega样元音暂记ɷ，Unicode待核。"
+    },
+    {
+      "page": 329,
+      "row": 8,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_SEQUENCE",
+      "message": "末音节原印tsb样串；保留初读，具体末字形/元音编码待人工确认。"
+    },
+    {
+      "page": 330,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_NO_VOWEL",
+      "message": "末音节原印t送气后即55，未见元音；照录，不据邻格补字。"
+    },
+    {
+      "page": 328,
+      "row": 23,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长串及35调值已二读，保留原貌。"
+    }
+  ],
+  "tone_needs_review": []
+}

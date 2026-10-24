@@ -1,0 +1,131 @@
+{
+  "pdf_page": 388,
+  "printed_page": 365,
+  "words": [
+    "眼药",
+    "胃痛药",
+    "驱虫药",
+    "毒药"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        122.0
+      ],
+      [
+        936.0,
+        126.0
+      ],
+      [
+        946.0,
+        1373.0
+      ],
+      [
+        31.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1286569440412797,
+        0.012722381011737454,
+        -52.341692965289575
+      ],
+      [
+        -0.005207327551134845,
+        1.1599322120152522,
+        -141.2774001260597
+      ],
+      [
+        4.219007650746018e-06,
+        2.1761320804058672e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8857923682166412,
+        -0.010557401098299326,
+        44.87234998893642
+      ],
+      [
+        0.0035121332054089903,
+        0.8597984924014412,
+        121.65392663667203
+      ],
+      [
+        -3.813593435867934e-06,
+        -1.8665809063988045e-05,
+        0.9971633330874757
+      ]
+    ],
+    "xs": [
+      1,
+      256,
+      538,
+      805,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      650,
+      696,
+      743,
+      789,
+      835,
+      882,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "03985f573fb13d24f70a976f6f2bb73b9de4bb18034c2ca29c791b7311a9890c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C12",
+    "date": "2026-10-24T07:06:12.643776+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0388/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 388,
+    "printed_page": 365,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

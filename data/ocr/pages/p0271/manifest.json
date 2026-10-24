@@ -1,0 +1,130 @@
+{
+  "pdf_page": 271,
+  "printed_page": 248,
+  "words": [
+    "姐姐（弟称姐）",
+    "姐姐（妹称姐）",
+    "嫂子"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        85.0,
+        122.0
+      ],
+      [
+        955.0,
+        124.0
+      ],
+      [
+        954.0,
+        1367.0
+      ],
+      [
+        59.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.147443878236088,
+        0.02392425086939719,
+        -100.45148825613397
+      ],
+      [
+        -0.002659654911307304,
+        1.156949886418686,
+        -140.9218154756186
+      ],
+      [
+        -3.6976752501360043e-06,
+        2.3021175620391028e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8717298584456089,
+        -0.019713399304624055,
+        84.788513618967
+      ],
+      [
+        0.002389896975593011,
+        0.8618707169180438,
+        121.69645484134082
+      ],
+      [
+        3.168355684389122e-06,
+        -1.9914170884947363e-05,
+        0.9975119249290232
+      ]
+    ],
+    "xs": [
+      2,
+      252,
+      528,
+      775,
+      997
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "0de97f19661ad6cfd8492194520d2ff4edbf9d57fe2cae55ef939b8a406a4656",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C6-multimodal",
+    "date": "2026-10-24T06:04:20.436222+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0271/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 271,
+    "printed_page": 248,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 0,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 84,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

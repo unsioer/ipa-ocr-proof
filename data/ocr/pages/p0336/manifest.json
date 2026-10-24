@@ -1,0 +1,131 @@
+{
+  "pdf_page": 336,
+  "printed_page": 313,
+  "words": [
+    "耙",
+    "耙齿",
+    "打谷桶（盆）",
+    "连枷"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        58.0,
+        110.0
+      ],
+      [
+        958.0,
+        132.0
+      ],
+      [
+        945.0,
+        1378.0
+      ],
+      [
+        24.0,
+        1351.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1157210990393396,
+        0.03056770134354354,
+        -68.07427089207147
+      ],
+      [
+        -0.028246689707221117,
+        1.155546397113591,
+        -125.47179567947619
+      ],
+      [
+        3.4672987726092293e-06,
+        1.898207308086868e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8954777278975491,
+        -0.024638683110732855,
+        57.867533613633185
+      ],
+      [
+        0.02150798938813844,
+        0.863019687924226,
+        109.74877064654572
+      ],
+      [
+        -3.5131550532262654e-06,
+        -1.6296473110697586e-05,
+        0.9977160967867793
+      ]
+    ],
+    "xs": [
+      0,
+      251,
+      508,
+      792,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      880,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "752e25ada53c0e0bc3cc41e97a440e23c81acd199fc3d82755f87b90d9a27a54",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A9",
+    "date": "2026-10-24T06:46:06.704876+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0336/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 336,
+    "printed_page": 313,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 14,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 70,
+    "human_verified": 0
+  }
+}

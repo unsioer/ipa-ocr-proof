@@ -1,0 +1,130 @@
+{
+  "pdf_page": 251,
+  "printed_page": 228,
+  "words": [
+    "农民",
+    "商人",
+    "屠夫"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        95.0,
+        118.0
+      ],
+      [
+        973.0,
+        132.0
+      ],
+      [
+        962.0,
+        1374.0
+      ],
+      [
+        64.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1354920835562794,
+        0.028250605610148208,
+        -111.20531939984404
+      ],
+      [
+        -0.01833511240754679,
+        1.1498734781304336,
+        -133.9432347406742
+      ],
+      [
+        -4.15542513296419e-06,
+        1.817532128094188e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8806489314534824,
+        -0.023135158289956506,
+        94.83404776382157
+      ],
+      [
+        0.014437944861388203,
+        0.8674442857018692,
+        117.7938698540099
+      ],
+      [
+        3.397056416587604e-06,
+        -1.58622150041618e-05,
+        0.9982531343560164
+      ]
+    ],
+    "xs": [
+      2,
+      252,
+      509,
+      752,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      325,
+      372,
+      419,
+      465,
+      511,
+      558,
+      604,
+      650,
+      697,
+      743,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "0189a0aae2ec5e6a5dcbfcaf68b04e7e6a5f241e09d33a19b13c0089797da7e3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B5-multimodal",
+    "date": "2026-10-24T05:50:00.007436+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0251/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 251,
+    "printed_page": 228,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 12,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 72,
+    "diacritic_needs_review": 42,
+    "unresolved_cells": 69,
+    "human_verified": 0
+  }
+}

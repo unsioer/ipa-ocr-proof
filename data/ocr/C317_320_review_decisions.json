@@ -1,0 +1,36 @@
+{
+  "reviewer": "agent:Codex-C10",
+  "review_date": "2026-10-24T06:51:54.911282+08:00",
+  "scope": "Actual original four pages and overlays; all 16 seven-row sheets read; full TSV saved before all 16 sheets actually viewed a second time.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬʐ",
+    "legacy_glyph_message": "原书旧式元音/卷曲辅音及叉形元音暂按形编码，须符号册裁决，不作现代音系归一化。",
+    "combining_message": "已对图检查附标；细小下横、下圈类别/附着及Unicode仍需符号册或人工核验。"
+  },
+  "corrections": [
+    {
+      "page": 343,
+      "row": 22,
+      "column": 1,
+      "new": "çi⁴⁴dzi³³dʑi²¹",
+      "reason": "二读比较两处z字形，第一处为平写z，第二处带下卷；更正初稿将两处均记dʑi。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 342,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "中音节双圆弧元音暂记ɒ，可能旧式双圆字形，保留源图待符号册核定。"
+    },
+    {
+      "page": 341,
+      "row": 27,
+      "column": 1,
+      "code": "FAINT_GLYPH_CHECK",
+      "message": "末音节印色淡，基字暂记bɣ̠，源图可见淡笔但精确字形与附标须人工复核。"
+    }
+  ],
+  "tone_needs_review": []
+}

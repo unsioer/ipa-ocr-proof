@@ -1,0 +1,131 @@
+{
+  "pdf_page": 41,
+  "printed_page": 18,
+  "words": [
+    "山梁",
+    "山洪水",
+    "山垭口"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 41,
+  "layout": {
+    "quad": [
+      [
+        86.0,
+        120.0
+      ],
+      [
+        920.0,
+        130.0
+      ],
+      [
+        908.0,
+        1372.0
+      ],
+      [
+        56.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1976539012598821,
+        0.02888232880851806,
+        -106.46411496537203
+      ],
+      [
+        -0.013796963911701987,
+        1.1506667902359409,
+        -136.8934759319065
+      ],
+      [
+        -2.3015822722171765e-06,
+        1.730588414242057e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8348744372624928,
+        -0.022246781886017378,
+        85.8387287696884
+      ],
+      [
+        0.0102180497466323,
+        0.8670034415109696,
+        119.77497037630935
+      ],
+      [
+        1.7446998192539361e-06,
+        -1.505546390867149e-05,
+        0.9981247531359116
+      ]
+    ],
+    "xs": [
+      10,
+      248,
+      461,
+      705,
+      998
+    ],
+    "ys": [
+      3,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      419,
+      465,
+      512,
+      558,
+      604,
+      651,
+      697,
+      743,
+      790,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "41f85ad458cb7c1f0995891b72cbe05bcf38827b38912585f8b667a7e0031829",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-ocr_body17_18-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0041/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 41,
+    "printed_page": 18,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 7,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 77,
+    "diacritic_needs_review": 43,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

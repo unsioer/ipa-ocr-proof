@@ -1,0 +1,130 @@
+{
+  "pdf_page": 85,
+  "printed_page": 62,
+  "words": [
+    "十一（纪日）",
+    "二十（纪日）",
+    "二十一（纪日）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        78.0,
+        122.0
+      ],
+      [
+        872.0,
+        142.0
+      ],
+      [
+        836.0,
+        1381.0
+      ],
+      [
+        17.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.257592629428036,
+        0.06181559258268348,
+        -105.63372739047419
+      ],
+      [
+        -0.02933360773232327,
+        1.1645442269732336,
+        -139.78637428761328
+      ],
+      [
+        -3.2267852088913682e-06,
+        2.5206915105002482e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.7943468495395013,
+        -0.043848592045944094,
+        77.7803828580185
+      ],
+      [
+        0.020255123247836012,
+        0.8549965810814657,
+        121.65649626510584
+      ],
+      [
+        2.0526174926739553e-06,
+        -2.169331622263244e-05,
+        0.9971843956156217
+      ]
+    ],
+    "xs": [
+      11,
+      244,
+      471,
+      744,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      140,
+      188,
+      236,
+      283,
+      331,
+      378,
+      425,
+      472,
+      519,
+      565,
+      612,
+      658,
+      704,
+      751,
+      797,
+      843,
+      889,
+      935,
+      981,
+      1028,
+      1074,
+      1120,
+      1166,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "79e3a80cdd8471475a877e09271bb79f2703e1b4b0ed7a79bc9131b4002e3d2e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0085/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 85,
+    "printed_page": 62,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 48,
+    "human_verified": 0
+  }
+}

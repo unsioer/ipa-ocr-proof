@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 120,
+    "printed_page": 97,
+    "words": [
+      "猫头鹰",
+      "乌鸦",
+      "白颈乌鸦",
+      "喜鹊"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 119
+  },
+  {
+    "pdf_page": 121,
+    "printed_page": 98,
+    "words": [
+      "斑鸠",
+      "布谷鸟",
+      "啄木鸟"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 121
+  },
+  {
+    "pdf_page": 122,
+    "printed_page": 99,
+    "words": [
+      "燕子",
+      "麻雀",
+      "蝙蝠",
+      "青蛙"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 121
+  },
+  {
+    "pdf_page": 123,
+    "printed_page": 100,
+    "words": [
+      "蝌蚪",
+      "石蚌",
+      "田鸡"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 123
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "pdf_page": 45,
+  "printed_page": 22,
+  "words": [
+    "坝子",
+    "土垡",
+    "土地"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 45,
+  "headword_review_note": "Header enlarged separately: character is 垡 (伐 over 土); initial metadata 土垒 corrected before finalization.",
+  "layout": {
+    "quad": [
+      [
+        88.0,
+        125.0
+      ],
+      [
+        916.0,
+        129.0
+      ],
+      [
+        905.0,
+        1371.0
+      ],
+      [
+        47.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2095276059682607,
+        0.039895922642557285,
+        -111.42541965552662
+      ],
+      [
+        -0.00565320665287329,
+        1.1702137771447587,
+        -145.77923995764195
+      ],
+      [
+        -1.2182948955990607e-06,
+        2.92019430169279e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8267154216879989,
+        -0.030373316014727512,
+        87.68931387366071
+      ],
+      [
+        0.004104333170193989,
+        0.851296504699818,
+        124.5586844796316
+      ],
+      [
+        8.873286749970225e-07,
+        -2.4896515676617137e-05,
+        0.9964694758370531
+      ]
+    ],
+    "xs": [
+      7,
+      248,
+      446,
+      762,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      187,
+      234,
+      281,
+      329,
+      375,
+      422,
+      469,
+      516,
+      562,
+      609,
+      655,
+      702,
+      748,
+      794,
+      840,
+      886,
+      933,
+      979,
+      1025,
+      1071,
+      1118,
+      1164,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "1cb2b37e44961f2aea52e57fb9608663ab7738cea3fd1ac8c070e257f98496c0",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane-A-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0045/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 45,
+    "printed_page": 22,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 14,
+    "unresolved_cells": 43,
+    "human_verified": 0
+  }
+}

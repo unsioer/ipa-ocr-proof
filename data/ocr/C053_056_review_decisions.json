@@ -1,0 +1,51 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed all four source pages, all four overlays and all 16 seven-row enlarged review sheets for first reading; after raw transcription re-viewed all 16 sheets independently for tones, diacritics, blanks and clipping. 392 cells; source glyph mappings provisional; human approval zero.",
+  "layout": {
+    "76": "verified",
+    "77": "verified",
+    "78": "verified",
+    "79": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεh",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 78,
+      "row": 11,
+      "column": 1,
+      "new": "x[?]²²",
+      "reason": "二读元音为带横旧式u形，初读ɯ的确定性不足，撤回局部编码并保留22调值。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 77,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原书首音节上标34已二读核对，不按常见调值替换。"
+    },
+    {
+      "page": 79,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_COMPLEX_DIACRITIC",
+      "message": "原书喉塞/舌尖形基字上方可见曲线；初读鼻化候选暂存，附着对象及Unicode需人工核定。"
+    },
+    {
+      "page": 76,
+      "row": 13,
+      "column": 4,
+      "code": "SOURCE_LEGACY_VOWEL_SEQUENCE",
+      "message": "首音节u后旧式竖形元音暂记ɯ，音节构成及Unicode对应需核定，44/33调值对图保留。"
+    }
+  ],
+  "tone_needs_review": []
+}

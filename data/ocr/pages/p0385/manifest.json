@@ -1,0 +1,130 @@
+{
+  "pdf_page": 385,
+  "printed_page": 362,
+  "words": [
+    "口弦（拉的）",
+    "芦笙",
+    "羊角号"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        90.0,
+        125.0
+      ],
+      [
+        982.0,
+        129.0
+      ],
+      [
+        976.0,
+        1371.0
+      ],
+      [
+        61.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1197211071136668,
+        0.026081857113491043,
+        -104.0351317794164
+      ],
+      [
+        -0.005180341303124927,
+        1.1552161105968521,
+        -143.93578310732525
+      ],
+      [
+        -2.8230367410523734e-06,
+        2.0679631813816976e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8932051750203348,
+        -0.021773664953917277,
+        89.79070857303861
+      ],
+      [
+        0.004308479322234576,
+        0.8633091894587542,
+        124.70931746255359
+      ],
+      [
+        2.4324532603192656e-06,
+        -1.7914384035644077e-05,
+        0.9976745397004289
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      492,
+      738,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      559,
+      606,
+      652,
+      698,
+      744,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "bff3a2c727f0958b08432dc5c23e025ae20602c05d3cb32a4e2c1c207f0fbf1d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A11",
+    "date": "2026-10-24T07:05:38.035785+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0385/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 385,
+    "printed_page": 362,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 33,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 50,
+    "diacritic_needs_review": 16,
+    "unresolved_cells": 45,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 296,
+    "printed_page": 273,
+    "words": [
+      "坟地",
+      "粮仓",
+      "打场（打晒粮食的场子）",
+      "菜园"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 297,
+    "printed_page": 274,
+    "words": [
+      "篱笆",
+      "圈（牛圈）",
+      "鸡圈"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 298,
+    "printed_page": 275,
+    "words": [
+      "鸡窝（下蛋的）",
+      "鸡罩子（罩鸡笼）",
+      "鸡笼",
+      "鸟笼"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 299,
+    "printed_page": 276,
+    "words": [
+      "窝（鸟窝）",
+      "头帕（包头）",
+      "帽子"
+    ],
+    "has_dialect_labels": true
+  }
+]

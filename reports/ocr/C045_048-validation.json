@@ -1,0 +1,26 @@
+{
+  "result": "passed",
+  "batch": "C045_048",
+  "pages": [
+    68,
+    69,
+    70,
+    71
+  ],
+  "cells": 392,
+  "unique_ids": 392,
+  "crop_dimensions_checked": 392,
+  "polygon_bounds_checked": 392,
+  "raw_initial_roundtrip": 392,
+  "reviews": 392,
+  "revisions": 18,
+  "source_blank": 99,
+  "tone_verified": 289,
+  "tone_needs_review": 1,
+  "diacritic_needs_review": 168,
+  "explicit_combining_cells": 158,
+  "unknown_glyph_cells": 17,
+  "windows_ocr": "not_run",
+  "human_verified": 0,
+  "export_encoding": "UTF-8 BOM"
+}

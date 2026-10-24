@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 248,
+    "printed_page": 225,
+    "words": [
+      "铁匠",
+      "银匠",
+      "长工",
+      "短工"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 249,
+    "printed_page": 226,
+    "words": [
+      "穷人",
+      "富人",
+      "地主（阶级）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 250,
+    "printed_page": 227,
+    "words": [
+      "地主（土地主人）",
+      "官",
+      "军官",
+      "兵"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 251,
+    "printed_page": 228,
+    "words": [
+      "农民",
+      "商人",
+      "屠夫"
+    ],
+    "has_dialect_labels": true
+  }
+]

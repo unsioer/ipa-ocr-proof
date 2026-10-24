@@ -1,0 +1,86 @@
+{
+  "reviewer": "agent:Codex-ocr_body14_16-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF37–39三张原页、三张整页覆盖图及全部12张七行放大切片；落初读后再查看全部12张切片逐格比对调值、附标和空白；280格覆盖。附标存在及位置已检查，但旧式字形和附标编码保留待核；不是人工审定。",
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 37,
+      "row": 4,
+      "column": 1,
+      "new": "ʑi²¹bo²¹nd‘[?]²¹",
+      "reason": "二读末音节元音/喉形符号仍不可裁决；撤回过度确定的ʔ候选，保留局部[?]。"
+    },
+    {
+      "page": 37,
+      "row": 12,
+      "column": 1,
+      "new": "ʑe̠³³bu̠³³p‘e̠⁵⁵",
+      "reason": "二读末元音下方可见横标；首读漏标，精确编码仍待复核。"
+    },
+    {
+      "page": 38,
+      "row": 12,
+      "column": 3,
+      "new": "ʑe̠³³xɣ̠³³",
+      "reason": "二读发现首轮记录漏整格；原图有两音节及33/33，补回视觉候选。"
+    },
+    {
+      "page": 38,
+      "row": 13,
+      "column": 1,
+      "new": "çi⁴⁴",
+      "reason": "二读首辅音是c下钩形；首读ɕ不符，旧式符号编码仍待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 37,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_SINGLE_DIGIT_TONE",
+      "message": "第一音节上标仅可见1；按图保留，不补为21；原书/弱印可能性待核。"
+    },
+    {
+      "page": 37,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_TONE_34",
+      "message": "中音节调值原图可见34，按图保留；不自动改成33。"
+    },
+    {
+      "page": 37,
+      "row": 27,
+      "column": 2,
+      "code": "LEGACY_INITIAL_CHECK",
+      "message": "第二音节初辅音形似ŋ/带钩鼻音；候选ŋ待核。"
+    },
+    {
+      "page": 38,
+      "row": 5,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节长串靠近边界，整页/切片均可见末mu21；保留完整串。"
+    },
+    {
+      "page": 39,
+      "row": 8,
+      "column": 1,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "末kɒ旁未见调值；不凭相邻行或音系补调。"
+    },
+    {
+      "page": 39,
+      "row": 10,
+      "column": 3,
+      "code": "SOURCE_REPEATED_VARIANT",
+      "message": "原书分号两侧均似lɛ33o55，保留重复两读及分号，不合并。"
+    }
+  ]
+}

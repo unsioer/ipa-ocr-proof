@@ -1,0 +1,132 @@
+{
+  "pdf_page": 106,
+  "printed_page": 83,
+  "words": [
+    "公猫",
+    "母猫",
+    "野猫",
+    "野兽"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 107,
+  "layout": {
+    "quad": [
+      [
+        73.0,
+        120.0
+      ],
+      [
+        971.0,
+        131.0
+      ],
+      [
+        971.0,
+        1377.0
+      ],
+      [
+        49.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1204881540993772,
+        0.021686867498697616,
+        -84.39805934909823
+      ],
+      [
+        -0.014227994253887684,
+        1.161521712726465,
+        -138.34396194664197
+      ],
+      [
+        4.737939052746959e-06,
+        2.1708576074772388e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8919316514370947,
+        -0.018013668414185547,
+        72.78521819571561
+      ],
+      [
+        0.01039545615831665,
+        0.8585092982977619,
+        119.64693402035442
+      ],
+      [
+        -4.451588354569678e-06,
+        -1.855166674993362e-05,
+        0.9970577835029537
+      ]
+    ],
+    "xs": [
+      1,
+      218,
+      478,
+      718,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      183,
+      230,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      556,
+      602,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "4e614baa3831fa408c6b877b536ef10248901e683b5fa61e126a3b7eb9bc7fbf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0106/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 106,
+    "printed_page": 83,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 5,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 107,
+    "diacritic_needs_review": 56,
+    "unresolved_cells": 100,
+    "human_verified": 0
+  }
+}

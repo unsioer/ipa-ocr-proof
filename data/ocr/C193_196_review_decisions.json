@@ -1,0 +1,95 @@
+{
+  "reviewer": "agent:Codex-B4-multimodal",
+  "review_date": "2026-10-24T05:32:19.821757+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "216": "verified",
+    "217": "verified",
+    "218": "verified",
+    "219": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 217,
+      "row": 11,
+      "column": 1,
+      "new": "lu̠⁵⁵ pɛ̃²¹",
+      "reason": "二读附标在ɛ上方呈波形，改为鼻化候选；精确附着和编码仍needs_review。"
+    },
+    {
+      "page": 218,
+      "row": 8,
+      "column": 1,
+      "new": "t[?]u³³",
+      "reason": "二读t与u之间直竖/钩形笔画不能裁定ɫ，保留局部[?]。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 216,
+      "row": 8,
+      "column": 3,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "首音节未见独立调值，照原印不补；末调21可辨。"
+    },
+    {
+      "page": 217,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "首音节调51照原印保留。"
+    },
+    {
+      "page": 218,
+      "row": 7,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节长串含独立下点鼻音，逐节对图，原串33/55/55/33/21保留；附标字码待核。"
+    },
+    {
+      "page": 219,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末音节调213照录。"
+    },
+    {
+      "page": 219,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213及鼻化下横组合原貌保留，m下点独立记录。"
+    },
+    {
+      "page": 216,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_VARIANTS",
+      "message": "两个读音组以原印分号分隔。"
+    },
+    {
+      "page": 217,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_VARIANTS",
+      "message": "原印两读分号保留。"
+    },
+    {
+      "page": 217,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_VARIANTS",
+      "message": "原印两读分号保留。"
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0216-t01-r08-c03"
+  ]
+}

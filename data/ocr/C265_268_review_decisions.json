@@ -1,0 +1,112 @@
+{
+  "reviewer": "agent:Codex-C7",
+  "review_date": "2026-10-24T06:16:25.749639+08:00",
+  "scope": "实际原页、overlay及全部四张七行图初读；初稿保存后再次逐格查看全部四张行图，检查调值、附标、空白与边界。",
+  "policies": {
+    "legacy_glyphs": "ᴀᴇɿɤɒɯʑʐʂɦɕ",
+    "legacy_glyph_message": "原书旧式基字的Unicode对应暂收，需符号册/人工裁决；不依音系改字。",
+    "combining_message": "可见下横、下圈或鼻化附标已对图；具体字形编码及附着仍需人工审定。"
+  },
+  "corrections": [
+    {
+      "page": 289,
+      "row": 9,
+      "column": 1,
+      "new": "hɛ̠̃²¹³gu̠²¹çiᴀo³³",
+      "reason": "二读见独立带下钩c字母，暂记ç而非初读ɕ；其编码仍保留疑点。"
+    },
+    {
+      "page": 291,
+      "row": 12,
+      "column": 3,
+      "new": "çi¹³ tɛ̠²¹",
+      "reason": "二读独立字母为下钩c，改暂记ç；不把ç作为组合附标。"
+    },
+    {
+      "page": 291,
+      "row": 25,
+      "column": 3,
+      "new": "çi̠³³p‘ɤ²¹",
+      "reason": "二读字母见下钩c，保留元音下横，改暂记ç。"
+    },
+    {
+      "page": 291,
+      "row": 26,
+      "column": 3,
+      "new": "çi̠³³p‘e²¹",
+      "reason": "二读字母见下钩c，保留元音下横，改暂记ç。"
+    },
+    {
+      "page": 291,
+      "row": 27,
+      "column": 3,
+      "new": "çi̠³³p‘ie²¹",
+      "reason": "二读字母见下钩c，保留元音下横，改暂记ç。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 288,
+      "row": 21,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "第二音节旧式卷曲元音暂记ɿ，字母与辅音下钩需符号册裁决。"
+    },
+    {
+      "page": 289,
+      "row": 8,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原格t后有横杠/侧音形，暂记tɬ，具体字母待人工。"
+    },
+    {
+      "page": 290,
+      "row": 11,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首组鼻音下圈及后接元音形不够清楚，暂收n̥ɑ，需人工对图。"
+    },
+    {
+      "page": 291,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末音节旧式舌尖元音暂记ɿ，需符号册确认。"
+    },
+    {
+      "page": 289,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "独立下钩c暂记ç，辅音字母身份待符号册。"
+    },
+    {
+      "page": 291,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "独立下钩c暂记ç，需符号册确认。"
+    },
+    {
+      "page": 291,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "独立下钩c暂记ç，需符号册确认。"
+    },
+    {
+      "page": 291,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "独立下钩c暂记ç，需符号册确认。"
+    },
+    {
+      "page": 291,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "独立下钩c暂记ç，需符号册确认。"
+    }
+  ]
+}

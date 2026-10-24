@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 156,
+    "printed_page": 133,
+    "words": [
+      "糯谷",
+      "饭谷",
+      "禾苗（苗稞）",
+      "谷粒"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 157,
+    "printed_page": 134,
+    "words": [
+      "谷穗",
+      "谷芒",
+      "谷秕"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 158,
+    "printed_page": 135,
+    "words": [
+      "谷糠",
+      "谷壳",
+      "稗",
+      "早稻"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 159,
+    "printed_page": 136,
+    "words": [
+      "高粱",
+      "小米",
+      "籼米"
+    ],
+    "has_dialect_labels": true
+  }
+]

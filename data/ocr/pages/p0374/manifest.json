@@ -1,0 +1,131 @@
+{
+  "pdf_page": 374,
+  "printed_page": 351,
+  "words": [
+    "柴堆",
+    "肥料",
+    "粪",
+    "灰（草木灰）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        120.0
+      ],
+      [
+        934.0,
+        123.0
+      ],
+      [
+        951.0,
+        1368.0
+      ],
+      [
+        35.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1250836776437276,
+        0.005439566531718252,
+        -46.78117876719901
+      ],
+      [
+        -0.0038946544978685754,
+        1.1593088221988872,
+        -138.95737782945386
+      ],
+      [
+        3.3899698464077204e-06,
+        2.077668913413903e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8886825948676722,
+        -0.004902624663341174,
+        40.89236347010297
+      ],
+      [
+        0.0026178785157523975,
+        0.8604256979997565,
+        119.68496625395997
+      ],
+      [
+        -3.066998047741507e-06,
+        -1.7860177500588553e-05,
+        0.9973747187829997
+      ]
+    ],
+    "xs": [
+      1,
+      240,
+      510,
+      740,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      139,
+      185,
+      232,
+      279,
+      325,
+      372,
+      418,
+      465,
+      511,
+      558,
+      604,
+      650,
+      697,
+      743,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "617f76356d62c34fea76294b1f01d8f5e675ba727e7b6f4b4aeda84b5b8dfdec",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B9",
+    "date": "2026-10-24T06:59:56.449555+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0374/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 374,
+    "printed_page": 351,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 65,
+    "human_verified": 0
+  }
+}

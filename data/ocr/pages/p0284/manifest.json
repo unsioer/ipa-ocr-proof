@@ -1,0 +1,131 @@
+{
+  "pdf_page": 284,
+  "printed_page": 261,
+  "words": [
+    "木板房",
+    "屋檐",
+    "屋脊",
+    "屋背"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        52.0,
+        112.0
+      ],
+      [
+        951.0,
+        131.0
+      ],
+      [
+        938.0,
+        1379.0
+      ],
+      [
+        18.0,
+        1354.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1180796053069384,
+        0.03060765425155869,
+        -61.56819675213536
+      ],
+      [
+        -0.02440728377984882,
+        1.1548499009517958,
+        -128.07401015004902
+      ],
+      [
+        4.4683267733201925e-06,
+        1.9026516738501462e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8936476849702221,
+        -0.024539557480634768,
+        51.87739696148437
+      ],
+      [
+        0.018405205029650325,
+        0.8635847078024212,
+        111.7359319170433
+      ],
+      [
+        -4.343296818240245e-06,
+        -1.632135813642051e-05,
+        0.9976422492593151
+      ]
+    ],
+    "xs": [
+      0,
+      246,
+      508,
+      758,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "f25b58cc6412d92619925b8e433e6749e0c6a8dbdaebd231ffc7ac8f4c358404",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B7-multimodal",
+    "date": "2026-10-24T06:17:44.700650+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0284/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 284,
+    "printed_page": 261,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 24,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 88,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

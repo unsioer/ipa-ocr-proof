@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 48,
+    "printed_page": 25,
+    "words": [
+      "窟窿",
+      "坑",
+      "金子",
+      "银子"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 49
+  },
+  {
+    "pdf_page": 49,
+    "printed_page": 26,
+    "words": [
+      "铜",
+      "铁",
+      "铁锈"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 49
+  },
+  {
+    "pdf_page": 50,
+    "printed_page": 27,
+    "words": [
+      "锡",
+      "石头",
+      "火石",
+      "磨石"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 49
+  },
+  {
+    "pdf_page": 51,
+    "printed_page": 28,
+    "words": [
+      "碎石",
+      "沙子",
+      "沙石"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 51
+  }
+]

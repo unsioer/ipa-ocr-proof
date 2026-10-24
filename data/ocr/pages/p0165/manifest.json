@@ -1,0 +1,130 @@
+{
+  "pdf_page": 165,
+  "printed_page": 142,
+  "words": [
+    "甘薯（白薯）",
+    "洋芋（马铃薯）",
+    "魔芋"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        114.0
+      ],
+      [
+        918.0,
+        131.0
+      ],
+      [
+        895.0,
+        1371.0
+      ],
+      [
+        50.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2064412438841436,
+        0.040731939102197794,
+        -115.63603549499177
+      ],
+      [
+        -0.023698565700781906,
+        1.1514714864026965,
+        -129.08748140543545
+      ],
+      [
+        -4.5584264103981675e-06,
+        1.828822121618253e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8286267296795131,
+        -0.030770446963401105,
+        91.84703042509415
+      ],
+      [
+        0.017441754051433257,
+        0.866029410725219,
+        113.81045074413838
+      ],
+      [
+        3.4582553124420967e-06,
+        -1.597840226116073e-05,
+        0.9983372872292842
+      ]
+    ],
+    "xs": [
+      6,
+      247,
+      457,
+      687,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      466,
+      513,
+      559,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "b5872b1745d4f85e7c0380762d11a9b68bee499c57b929ace8137480a595b3e4",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B2-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0165/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 165,
+    "printed_page": 142,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 16,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 67,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

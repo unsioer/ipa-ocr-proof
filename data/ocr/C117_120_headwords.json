@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 140,
+    "printed_page": 117,
+    "words": [
+      "蹄（如马蹄为半圆形）",
+      "蹄（如牛羊蹄为叉形）",
+      "角（牛角）",
+      "皮"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 141,
+    "printed_page": 118,
+    "words": [
+      "筋",
+      "牛背峰",
+      "拉皮（牛脖子下）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 142,
+    "printed_page": 119,
+    "words": [
+      "尾巴",
+      "马鬃",
+      "马尾巴（毛）",
+      "鸡冠"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 143,
+    "printed_page": 120,
+    "words": [
+      "鸡脖子",
+      "鸡肫（胃）",
+      "鸡距（后爪）"
+    ],
+    "has_dialect_labels": true
+  }
+]

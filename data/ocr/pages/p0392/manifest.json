@@ -1,0 +1,131 @@
+{
+  "pdf_page": 392,
+  "printed_page": 369,
+  "words": [
+    "生命",
+    "名字",
+    "东西（物品）",
+    "梦"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        39.0,
+        122.0
+      ],
+      [
+        935.0,
+        121.0
+      ],
+      [
+        960.0,
+        1367.0
+      ],
+      [
+        41.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1214490810702638,
+        -0.0018058761369891489,
+        -43.516197273027615
+      ],
+      [
+        0.0012927341957125712,
+        1.15828983935847,
+        -141.3617770353661
+      ],
+      [
+        3.55939588709661e-06,
+        2.0644408009765684e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8915791787542506,
+        0.0006967889535928216,
+        38.896634751892414
+      ],
+      [
+        -0.001378894988706511,
+        0.8611709552624165,
+        121.67665230079163
+      ],
+      [
+        -3.145016791129374e-06,
+        -1.778084471433259e-05,
+        0.9973496090228823
+      ]
+    ],
+    "xs": [
+      1,
+      243,
+      539,
+      802,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      418,
+      464,
+      510,
+      557,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "26b4ffcaf1f6efa3b9f67dba29a290d12842d4e0a32102d188b0763b966d492b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A11",
+    "date": "2026-10-24T07:09:20.337882+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0392/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 392,
+    "printed_page": 369,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

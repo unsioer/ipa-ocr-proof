@@ -1,0 +1,106 @@
+{
+  "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF124–127四张原页、四张overlay、全部16张7行放大图；初读TSV保存后再次逐格查看全部16图，核调值、附标、空白。Windows OCR未运行。",
+  "layout": {
+    "124": "verified",
+    "125": "verified",
+    "126": "verified",
+    "127": "verified"
+  },
+  "corrections": [
+    {
+      "page": 124,
+      "row": 23,
+      "column": 3,
+      "new": "hɯ³³hu²¹ku̠⁵⁵",
+      "reason": "二读原图确认无前导空格，移除录入时意外前导空格；读音字符不变。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 126,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调213按原图保留。"
+    },
+    {
+      "page": 124,
+      "row": 12,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原图34按印刷数字保留，不据音系改调。"
+    },
+    {
+      "page": 124,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原图34按印刷数字保留，不据音系改调。"
+    },
+    {
+      "page": 124,
+      "row": 17,
+      "column": 4,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原图34按印刷数字保留，不据音系改调。"
+    },
+    {
+      "page": 124,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原图34按印刷数字保留，不据音系改调。"
+    },
+    {
+      "page": 126,
+      "row": 1,
+      "column": 1,
+      "code": "MULTIPLE_READING",
+      "message": "原图两组读音以分号分隔，完整保留。"
+    },
+    {
+      "page": 124,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长串按完整原格核读，保留全部调值及末尾，细微附标编码仍待核。"
+    },
+    {
+      "page": 125,
+      "row": 11,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串按完整原格核读，保留全部调值及末尾，细微附标编码仍待核。"
+    },
+    {
+      "page": 125,
+      "row": 13,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长串按完整原格核读，保留全部调值及末尾，细微附标编码仍待核。"
+    },
+    {
+      "page": 125,
+      "row": 18,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串按完整原格核读，保留全部调值及末尾，细微附标编码仍待核。"
+    },
+    {
+      "page": 127,
+      "row": 21,
+      "column": 1,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "末韵原字形似omega，候选暂记ɯ，不能据邻行或音系判定编码。"
+    }
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

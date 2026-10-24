@@ -6,3 +6,26 @@ __pycache__/
 
 *.xlsx
 *.pdf
+
+# Generated proofreading corpus. Keep data/proof/reviews.jsonl under version control.
+/proof/corpus.js
+/data/proof/corpus.jsonl
+/data/proof/manifest.json
+
+# Rebuildable cross-page projections and spreadsheet exports.
+/data/ocr/exports/
+/data/ocr/B002-delegated-cells.jsonl
+/data/ocr/*_warnings.jsonl
+/data/ocr/runs/*/cells.jsonl
+/data/ocr/runs/*/candidates.csv
+/data/ocr/runs/*/source-statements.csv
+/data/ocr/runs/*/progress.json
+/data/ocr/runs/*/validation_cache.json
+/data/ocr/runs/*/queue.lock
+/data/ocr/runs/*/*.coordinator.tmp
+
+# Generated logs, parser diagnostics, HTML previews and UI screenshots.
+/reports/ocr/*-warnings.log
+/reports/ocr/*.png
+/reports/phonology/
+/reports/pilot_review.html

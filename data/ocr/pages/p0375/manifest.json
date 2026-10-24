@@ -1,0 +1,130 @@
+{
+  "pdf_page": 375,
+  "printed_page": 352,
+  "words": [
+    "灰（土灰）",
+    "垃圾（渣渣）",
+    "路"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        122.0
+      ],
+      [
+        984.0,
+        126.0
+      ],
+      [
+        980.0,
+        1365.0
+      ],
+      [
+        63.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1160103692568966,
+        0.025974559156059403,
+        -105.84185018867375
+      ],
+      [
+        -0.005186498601411827,
+        1.1565891881148351,
+        -140.62672307868
+      ],
+      [
+        -6.338758088170774e-06,
+        2.2373550014913914e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8964686305495789,
+        -0.021908673976050255,
+        91.80295346522296
+      ],
+      [
+        0.004698178426981802,
+        0.8621507534904446,
+        121.73869916040431
+      ],
+      [
+        5.577382852672455e-06,
+        -1.9428246787980965e-05,
+        0.9978581898393798
+      ]
+    ],
+    "xs": [
+      2,
+      254,
+      493,
+      758,
+      998
+    ],
+    "ys": [
+      1,
+      91,
+      139,
+      186,
+      233,
+      280,
+      327,
+      373,
+      420,
+      467,
+      513,
+      560,
+      606,
+      653,
+      699,
+      746,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f7a185884ad8392c29253e042b4805bce344b3e9773f4ba9140ac4f4b2643f6b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B9",
+    "date": "2026-10-24T06:59:56.449555+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0375/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 375,
+    "printed_page": 352,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 2,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 82,
+    "diacritic_needs_review": 36,
+    "unresolved_cells": 54,
+    "human_verified": 0
+  }
+}

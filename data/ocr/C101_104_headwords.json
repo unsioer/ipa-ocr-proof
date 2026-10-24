@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 124,
+    "printed_page": 101,
+    "words": [
+      "鱼",
+      "螺蛳",
+      "螺蛳壳",
+      "蛇"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 125,
+    "printed_page": 102,
+    "words": [
+      "萤火虫",
+      "蜜蜂",
+      "蜂皇（蜂王）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 126,
+    "printed_page": 103,
+    "words": [
+      "蜂巢",
+      "蜂桶",
+      "蜂盘",
+      "蜂蛹"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 127,
+    "printed_page": 104,
+    "words": [
+      "蜂蜡",
+      "蜂刺",
+      "黄蜂"
+    ],
+    "has_dialect_labels": true
+  }
+]

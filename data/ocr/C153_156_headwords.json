@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 176,
+    "printed_page": 153,
+    "words": [
+      "茴香",
+      "葱",
+      "芫荽",
+      "蒜"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 177,
+    "printed_page": 154,
+    "words": [
+      "蒜薹",
+      "野蒜",
+      "姜"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 178,
+    "printed_page": 155,
+    "words": [
+      "辣椒",
+      "花椒",
+      "胡椒",
+      "草果"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 179,
+    "printed_page": 156,
+    "words": [
+      "八角",
+      "果子",
+      "核桃"
+    ],
+    "has_dialect_labels": true
+  }
+]

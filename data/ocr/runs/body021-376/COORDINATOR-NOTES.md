@@ -1,0 +1,9 @@
+# 汇总检查与额外抽查记录
+
+主代理负责独占队列、逐页产物结构检查和本运行目录汇总；具体批次的全页初读/二读由各子代理执行，实际范围见逐格review_scope及批报告。结构检查、程序warning和抽查均不能写成人工审定或全书准确率。
+
+2026-10-24：主代理实际查看PDF308的review-01七行片，并对照该页逐格候选。r01c04的e/ne疑漏下横、r01c02有同类疑点，交原负责C8代理重新放大原crop独立复核。C8确认并保存两格更正及旧值；r01c02第二变体e未见独立下标，不补，第二ne附标形另保留issue。原始视觉TSV未改。具体见p0308/revisions.jsonl和reports/ocr/C285_288.md。此项只覆盖所述局部，不代表主代理额外目视全批。
+
+预组合鼻化等字符可能被旧流程误标为diacritic_status=not_applicable。汇总脚本仅作派生NFD检查，排除独立IPA字母ç；状态提示独立记录metadata-status-overrides.jsonl，原IPA和逐页源记录不改。运行汇总保留source_review_status，提示needs_review，不增加视觉修订/人工审定数量。
+
+正文376/PDF399第三、四列为说明混排，必须保留来源行与汉字标签，不能按rXX自动断言调查点。详见CONTROL-OBSERVATIONS.md、WORKER.md末页约定；独立source-statements.csv承载说明格，普通candidates.csv不容纳虚构的调查点对应。

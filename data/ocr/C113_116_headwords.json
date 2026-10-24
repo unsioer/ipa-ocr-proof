@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 136,
+    "printed_page": 113,
+    "words": [
+      "虫",
+      "屎壳郎（牛屎虫）",
+      "蛋（鸡蛋）",
+      "蛋白"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 135
+  },
+  {
+    "pdf_page": 137,
+    "printed_page": 114,
+    "words": [
+      "蛋黄",
+      "蛋壳",
+      "翅膀"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 137
+  },
+  {
+    "pdf_page": 138,
+    "printed_page": 115,
+    "words": [
+      "毛",
+      "眉毛",
+      "睫毛",
+      "羊毛（绵羊）"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 137
+  },
+  {
+    "pdf_page": 139,
+    "printed_page": 116,
+    "words": [
+      "汗毛",
+      "猪毛",
+      "爪"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 139
+  }
+]

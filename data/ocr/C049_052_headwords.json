@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 72,
+    "printed_page": 49,
+    "words": [
+      "冬",
+      "月（月份）",
+      "正月",
+      "二月"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 73
+  },
+  {
+    "pdf_page": 73,
+    "printed_page": 50,
+    "words": [
+      "三月",
+      "四月",
+      "五月"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 73
+  },
+  {
+    "pdf_page": 74,
+    "printed_page": 51,
+    "words": [
+      "六月",
+      "七月",
+      "八月",
+      "九月"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 73
+  },
+  {
+    "pdf_page": 75,
+    "printed_page": 52,
+    "words": [
+      "十月",
+      "十一月",
+      "十二月"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 75
+  }
+]

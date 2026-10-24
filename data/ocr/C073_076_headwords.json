@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 96,
+    "printed_page": 73,
+    "words": [
+      "母马（未生过儿）",
+      "驴",
+      "公驴",
+      "母驴（生过儿）"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 97
+  },
+  {
+    "pdf_page": 97,
+    "printed_page": 74,
+    "words": [
+      "骡",
+      "猪",
+      "公猪"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 97
+  },
+  {
+    "pdf_page": 98,
+    "printed_page": 75,
+    "words": [
+      "母猪（下过儿）",
+      "母猪（未生过儿）",
+      "阉公猪",
+      "阉母猪（生过儿）"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 99
+  },
+  {
+    "pdf_page": 99,
+    "printed_page": 76,
+    "words": [
+      "阉母猪（未生儿）",
+      "羊",
+      "山羊"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 99
+  }
+]

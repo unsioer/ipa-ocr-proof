@@ -1,0 +1,131 @@
+{
+  "pdf_page": 320,
+  "printed_page": 297,
+  "words": [
+    "粑粑",
+    "汤圆",
+    "油（动物）",
+    "油（植物）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        113.0
+      ],
+      [
+        941.0,
+        131.0
+      ],
+      [
+        931.0,
+        1377.0
+      ],
+      [
+        16.0,
+        1354.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1235215907890856,
+        0.028065406377487237,
+        -55.976905687743084
+      ],
+      [
+        -0.023274165941100843,
+        1.1559502417413425,
+        -129.52849151753998
+      ],
+      [
+        3.653286352863149e-06,
+        1.909676672589391e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8894426874292118,
+        -0.022369503004055633,
+        46.89076144876534
+      ],
+      [
+        0.017506674128028123,
+        0.8628016267018267,
+        112.73736263213793
+      ],
+      [
+        -3.5837097036082584e-06,
+        -1.6394999195801537e-05,
+        0.9976757755056455
+      ]
+    ],
+    "xs": [
+      0,
+      247,
+      515,
+      763,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      230,
+      277,
+      323,
+      370,
+      416,
+      463,
+      509,
+      555,
+      602,
+      648,
+      695,
+      741,
+      787,
+      834,
+      880,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5a858020ff6113930d97f6ac477d50e7466ff4bf683462c5832d4b72921c0410",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A8",
+    "date": "2026-10-24T06:35:58.129477+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0320/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 320,
+    "printed_page": 297,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 14,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 98,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 73,
+    "human_verified": 0
+  }
+}

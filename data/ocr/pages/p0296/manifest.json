@@ -1,0 +1,131 @@
+{
+  "pdf_page": 296,
+  "printed_page": 273,
+  "words": [
+    "坟地",
+    "粮仓",
+    "打场（打晒粮食的场子）",
+    "菜园"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        43.0,
+        118.0
+      ],
+      [
+        939.0,
+        129.0
+      ],
+      [
+        940.0,
+        1375.0
+      ],
+      [
+        22.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1216848612927026,
+        0.01898096864395387,
+        -50.472203335572765
+      ],
+      [
+        -0.01421231247985762,
+        1.1576574529047572,
+        -135.99245000612748
+      ],
+      [
+        3.916757042086602e-06,
+        1.9897954898216173e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.891171748267341,
+        -0.01534889909457802,
+        42.8920672926986
+      ],
+      [
+        0.010506130249384387,
+        0.861618016464626,
+        117.7038125706613
+      ],
+      [
+        -3.699553726591771e-06,
+        -1.7084318522486643e-05,
+        0.9974899370395024
+      ]
+    ],
+    "xs": [
+      1,
+      247,
+      516,
+      764,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "f2e972143c5759851f12ed9ed575784d5e5ec545bf714f7d492cd9f99431ead2",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C7",
+    "date": "2026-10-24T06:22:18.249829+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0296/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 296,
+    "printed_page": 273,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 92,
+    "human_verified": 0
+  }
+}

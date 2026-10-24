@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 192,
+    "printed_page": 169,
+    "words": [
+      "身体",
+      "头",
+      "头旋",
+      "头顶"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 193,
+    "printed_page": 170,
+    "words": [
+      "脑门",
+      "额头",
+      "头发"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 194,
+    "printed_page": 171,
+    "words": [
+      "辫子",
+      "脑髓",
+      "脸",
+      "眉毛"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 195,
+    "printed_page": 172,
+    "words": [
+      "眼睛",
+      "眼皮",
+      "前眼角"
+    ],
+    "has_dialect_labels": true
+  }
+]

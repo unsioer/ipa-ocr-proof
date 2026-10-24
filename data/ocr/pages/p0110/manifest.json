@@ -1,0 +1,132 @@
+{
+  "pdf_page": 110,
+  "printed_page": 87,
+  "words": [
+    "狼",
+    "豺（豺狗）",
+    "鹿",
+    "麂"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 111,
+  "layout": {
+    "quad": [
+      [
+        78.0,
+        114.0
+      ],
+      [
+        970.0,
+        131.0
+      ],
+      [
+        966.0,
+        1377.0
+      ],
+      [
+        47.0,
+        1355.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1267973602196018,
+        0.028147234622729767,
+        -91.09897884412013
+      ],
+      [
+        -0.022192827674295184,
+        1.1644707226747852,
+        -131.01862182633053
+      ],
+      [
+        3.4744751877550416e-06,
+        2.4565616099159516e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8867767611969664,
+        -0.02307534553955723,
+        77.76115743698065
+      ],
+      [
+        0.01650816264684505,
+        0.8559626416833265,
+        113.65092240789485
+      ],
+      [
+        -3.4866170399415176e-06,
+        -2.0947074935288966e-05,
+        0.9969379158587264
+      ]
+    ],
+    "xs": [
+      1,
+      249,
+      456,
+      711,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      511,
+      557,
+      604,
+      650,
+      697,
+      743,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b142752399e8bf1f695868adbc60e020578b00d4848893dd4a4604463e99ee40",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0110/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 110,
+    "printed_page": 87,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 19,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 93,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

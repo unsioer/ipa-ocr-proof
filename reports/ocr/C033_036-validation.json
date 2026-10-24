@@ -1,0 +1,38 @@
+{
+  "cells": 392,
+  "words": 14,
+  "pages": [
+    56,
+    57,
+    58,
+    59
+  ],
+  "printed_pages": [
+    33,
+    34,
+    35,
+    36
+  ],
+  "source_blank": 18,
+  "layout_verified": 392,
+  "tone_status": {
+    "verified": 374,
+    "not_applicable": 18
+  },
+  "diacritic_status": {
+    "not_applicable": 255,
+    "needs_review": 137
+  },
+  "revisions": 0,
+  "unique_ids": true,
+  "bbox_crop_sizes": true,
+  "all_sheets_exist": true,
+  "csv_bom": true,
+  "original_hashes_unchanged": [
+    "云南彝语方言词语汇编.pdf",
+    "云南彝语方言词语汇编 -赵小保 20261023.xlsx"
+  ],
+  "windows_ocr_cells": 392,
+  "windows_ocr_nonempty": 345,
+  "excluded_pdf_page": 36
+}

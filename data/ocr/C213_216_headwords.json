@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 236,
+    "printed_page": 213,
+    "words": [
+      "妇人",
+      "老人",
+      "长辈",
+      "平辈"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 237,
+    "printed_page": 214,
+    "words": [
+      "晚辈",
+      "老太太",
+      "成年人"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 238,
+    "printed_page": 215,
+    "words": [
+      "青年男子",
+      "青年女子",
+      "小姑娘",
+      "新娘"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 239,
+    "printed_page": 216,
+    "words": [
+      "新郎",
+      "媒人",
+      "后家（姻亲）"
+    ],
+    "has_dialect_labels": true
+  }
+]

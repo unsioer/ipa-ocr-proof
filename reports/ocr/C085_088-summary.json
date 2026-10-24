@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "pdf_page": 108,
+      "printed_page": 85,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 20,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 92,
+      "diacritic_needs_review": 40,
+      "unresolved_cells": 74,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 109,
+      "printed_page": 86,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 6,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 78,
+      "diacritic_needs_review": 52,
+      "unresolved_cells": 74,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 110,
+      "printed_page": 87,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 19,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 93,
+      "diacritic_needs_review": 38,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 111,
+      "printed_page": 88,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 13,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 70,
+      "diacritic_needs_review": 13,
+      "unresolved_cells": 57,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 58,
+  "unresolved_cells": 272,
+  "warning_count": 724,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 242,
+    "DIACRITIC_ENCODING_CHECK": 118,
+    "UNRESOLVED_SYLLABLE": 91,
+    "DIACRITIC_REFERENCE_MISMATCH": 40,
+    "RHYME_NOT_IN_DIALECT": 46,
+    "NO_LOCAL_ANALYSIS": 47,
+    "SOURCE_GLYPH_REVIEW": 6,
+    "UNRESOLVED_GLYPH": 27,
+    "UNCERTAINTY_MARKER": 27,
+    "MISSING_TONE": 55,
+    "TONE_WITHOUT_SEGMENT": 16,
+    "NO_SYLLABLE": 8,
+    "ONSET_NOT_IN_DIALECT": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "d43443ee1dc57b0337fef93bb5bc93128bafa1d7b27c679cdd6d9d29eed3c2d7",
+  "decisions_sha256": "4c3e32241e97d338cb897c0abecadf3174ae6c109d5965b7c915a996fc413c1e"
+}

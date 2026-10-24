@@ -1,0 +1,131 @@
+{
+  "pdf_page": 290,
+  "printed_page": 267,
+  "words": [
+    "门扣（铁制的搭扣）",
+    "大门",
+    "土基",
+    "土基模子"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        41.0,
+        119.0
+      ],
+      [
+        937.0,
+        130.0
+      ],
+      [
+        934.0,
+        1376.0
+      ],
+      [
+        17.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1206372758663983,
+        0.021654826586790302,
+        -48.523052674350375
+      ],
+      [
+        -0.01418331267373155,
+        1.1552952868784945,
+        -136.89862331891783
+      ],
+      [
+        3.0594942964177996e-06,
+        1.898300499853614e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8920176081502046,
+        -0.01739203705337863,
+        40.90247145740126
+      ],
+      [
+        0.010603864544516556,
+        0.8634301398251535,
+        118.7169293519695
+      ],
+      [
+        -2.9304159980921565e-06,
+        -1.6337287822019747e-05,
+        0.9976212550585674
+      ]
+    ],
+    "xs": [
+      1,
+      242,
+      513,
+      763,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      416,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "4692e3702305cfdb30bc7c065388cf096cd6e9f3076743724517c762e2b7558b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C7",
+    "date": "2026-10-24T06:16:25.749639+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0290/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 290,
+    "printed_page": 267,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 15,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 97,
+    "diacritic_needs_review": 36,
+    "unresolved_cells": 86,
+    "human_verified": 0
+  }
+}

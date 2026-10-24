@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "pdf_page": 172,
+      "printed_page": 149,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 109,
+      "diacritic_needs_review": 45,
+      "unresolved_cells": 94,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 173,
+      "printed_page": 150,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 5,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 78,
+      "diacritic_needs_review": 15,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 174,
+      "printed_page": 151,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 9,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 103,
+      "diacritic_needs_review": 24,
+      "unresolved_cells": 92,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 175,
+      "printed_page": 152,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 11,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 73,
+      "diacritic_needs_review": 15,
+      "unresolved_cells": 66,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 28,
+  "unresolved_cells": 321,
+  "warning_count": 840,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 302,
+    "DIACRITIC_ENCODING_CHECK": 99,
+    "SOURCE_VARIANTS": 1,
+    "UNRESOLVED_SYLLABLE": 314,
+    "RHYME_NOT_IN_DIALECT": 41,
+    "NO_LOCAL_ANALYSIS": 42,
+    "DIACRITIC_REFERENCE_MISMATCH": 19,
+    "SOURCE_UNUSUAL_TONE": 12,
+    "GLYPH_ENCODING_UNRESOLVED": 7,
+    "SOURCE_UNMARKED_TONE": 1,
+    "SOURCE_THREE_DIGIT_TONE": 1,
+    "ONSET_NOT_IN_DIALECT": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "af30012eebdc9c0b015221e1a2287a2a8ef19bea0c61cd0bb32a8f85cace8851",
+  "decisions_sha256": "056906276e2c73baf30818aa1b44b2e391b1bc862bf3e27fba66927f7a4c0336"
+}

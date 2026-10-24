@@ -1,0 +1,78 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all16 seven-row sheets; independently re-viewed all16 sheets after raw initial transcription for tone, diacritics, blanks and boundaries. 392 cells; human approval zero.",
+  "layout": {
+    "112": "verified",
+    "113": "verified",
+    "114": "verified",
+    "115": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεh",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 113,
+      "row": 22,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印末调31，保留。"
+    },
+    {
+      "page": 114,
+      "row": 7,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印首调51，保留。"
+    },
+    {
+      "page": 115,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印首调51，保留。"
+    },
+    {
+      "page": 115,
+      "row": 7,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印51，保留。"
+    },
+    {
+      "page": 115,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印中调34，保留。"
+    },
+    {
+      "page": 114,
+      "row": 23,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印tɕ未见送气撇号，不补。"
+    },
+    {
+      "page": 113,
+      "row": 24,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印t与k未见送气撇号，不补。"
+    },
+    {
+      "page": 114,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "m下圈形附标目视存在，与下点形不同；精确编码待符号册/人工。"
+    }
+  ],
+  "tone_needs_review": []
+}

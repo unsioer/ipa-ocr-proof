@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 152,
+    "printed_page": 129,
+    "words": [
+      "桑树",
+      "棕树",
+      "棕皮",
+      "苦练果树"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 153,
+    "printed_page": 130,
+    "words": [
+      "寄生树",
+      "竹子",
+      "山竹"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 154,
+    "printed_page": 131,
+    "words": [
+      "竹壳",
+      "竹节",
+      "竹笋",
+      "庄稼"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 155,
+    "printed_page": 132,
+    "words": [
+      "粮种（种子）",
+      "稻子",
+      "秧苗"
+    ],
+    "has_dialect_labels": true
+  }
+]

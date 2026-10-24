@@ -1,0 +1,91 @@
+{
+  "reviewer": "agent:Codex-A9",
+  "review_date": "2026-10-24T06:46:06.704876+08:00",
+  "scope": "Actual four source pages and overlays checked; all 16 seven-row review sheets initially viewed; TSV saved then all 16 actually viewed again for cell-by-cell tones, diacritics and source blanks; human verification 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀɒɷʅɿɪɬɦʂʑʐɩᴇ",
+    "legacy_glyph_message": "旧式及卷曲/衬线字形暂记候选编码，待符号册及人工确认。",
+    "combining_message": "可见附标已二读核图；下横/下点/鼻化等具体Unicode和附着仍待人工确认。"
+  },
+  "corrections": [
+    {
+      "page": 336,
+      "row": 1,
+      "column": 4,
+      "new": "ɦᴀ̱⁵⁵ k‘o̱³³",
+      "reason": "二读小型大写元音下横可见，补记。"
+    },
+    {
+      "page": 336,
+      "row": 2,
+      "column": 4,
+      "new": "ɦᴀ̱⁵⁵ k‘o̱³³",
+      "reason": "二读元音下横可见。"
+    },
+    {
+      "page": 336,
+      "row": 3,
+      "column": 4,
+      "new": "ɦᴀ̱⁵⁵ ku²¹",
+      "reason": "二读小型大写元音下横可见。"
+    },
+    {
+      "page": 338,
+      "row": 1,
+      "column": 2,
+      "new": "lo³³ ti³³ li̱²¹",
+      "reason": "二读末音节i下横可见。"
+    },
+    {
+      "page": 338,
+      "row": 28,
+      "column": 2,
+      "new": "ɑ⁵⁵ n̩²¹ uaŋ³³ taŋ̱³³",
+      "reason": "二读末鼻尾下短横可见，编码待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 337,
+      "row": 1,
+      "column": 1,
+      "code": "SMALL_PRINT_VARIANTS",
+      "message": "本格极小字双读按原分号保留；首读第二辅音及调值仍需人工核。"
+    },
+    {
+      "page": 337,
+      "row": 21,
+      "column": 3,
+      "code": "LEGACY_VOWEL",
+      "message": "卷曲长竖形元音暂记ɩ，送气符位置依原印保留。"
+    },
+    {
+      "page": 338,
+      "row": 21,
+      "column": 1,
+      "code": "LEGACY_OMEGA",
+      "message": "omega样元音暂记ɷ，待符号册。"
+    },
+    {
+      "page": 338,
+      "row": 21,
+      "column": 2,
+      "code": "LEGACY_OMEGA",
+      "message": "omega样元音暂记ɷ，待符号册。"
+    },
+    {
+      "page": 336,
+      "row": 26,
+      "column": 3,
+      "code": "NO_VOWEL_SOURCE",
+      "message": "第二音节原印l后为弯钩形，暂记lɕ，不补元音。"
+    },
+    {
+      "page": 336,
+      "row": 27,
+      "column": 3,
+      "code": "NO_VOWEL_SOURCE",
+      "message": "第二音节弯钩形暂记lɕ，候选编码待核。"
+    }
+  ]
+}

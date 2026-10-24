@@ -1,0 +1,139 @@
+{
+  "pdf_page": 399,
+  "printed_page": 376,
+  "words": [
+    "昆明",
+    "北京",
+    "各县城的彝语称谓",
+    "滇池"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        92.0,
+        121.0
+      ],
+      [
+        988.0,
+        132.0
+      ],
+      [
+        973.0,
+        1373.0
+      ],
+      [
+        49.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1126890048744102,
+        0.038399379782985264,
+        -107.01371340218697
+      ],
+      [
+        -0.014244386847872785,
+        1.160270055972182,
+        -139.0821931826297
+      ],
+      [
+        -4.958189320892411e-06,
+        2.4915323680324183e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8987266317734389,
+        -0.031714086700417865,
+        91.76520946643743
+      ],
+      [
+        0.011533179043626699,
+        0.8588949336835259,
+        120.69119940694483
+      ],
+      [
+        4.16870389912558e-06,
+        -2.1556889726115487e-05,
+        0.9974479289830154
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      500,
+      759,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      139,
+      186,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      515,
+      561,
+      607,
+      654,
+      700,
+      746,
+      793,
+      839,
+      885,
+      932,
+      978,
+      1025,
+      1071,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "84d8407c124df934bd21b5a2862c9654fdec4e995aba2b54a2b9f102f3e657a8",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C12",
+    "date": "2026-10-24T07:21:29.028511+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0399/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 399,
+    "printed_page": 376,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 74,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 38,
+    "diacritic_needs_review": 4,
+    "unresolved_cells": 31,
+    "human_verified": 0,
+    "source_statement_grids": 56,
+    "source_statements_nonempty": 10
+  },
+  "column_semantics": {
+    "1": "dialect_reading",
+    "2": "dialect_reading",
+    "3": "source_note_position_only",
+    "4": "labelled_statement_position_only"
+  }
+}

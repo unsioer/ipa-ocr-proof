@@ -1,0 +1,130 @@
+{
+  "pdf_page": 331,
+  "printed_page": 308,
+  "words": [
+    "小刀",
+    "长刀",
+    "剃头刀"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        207.0,
+        119.0
+      ],
+      [
+        1096.0,
+        134.0
+      ],
+      [
+        1072.0,
+        1373.0
+      ],
+      [
+        158.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1243760215640333,
+        0.04443098794890134,
+        -238.03312402967413
+      ],
+      [
+        -0.01960419706347757,
+        1.1618754126287711,
+        -134.2051053106839
+      ],
+      [
+        -1.6387535384769605e-06,
+        2.2642237714965457e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8890202470434317,
+        -0.03802126961123153,
+        206.51361823715945
+      ],
+      [
+        0.015129054821673725,
+        0.857785348618491,
+        118.7203892281255
+      ],
+      [
+        1.1143294199450045e-06,
+        -1.9484487261947183e-05,
+        0.9976503296481134
+      ]
+    ],
+    "xs": [
+      3,
+      244,
+      439,
+      695,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      325,
+      372,
+      419,
+      466,
+      512,
+      559,
+      605,
+      652,
+      698,
+      745,
+      791,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "509df4b3971453c6df4102973855f6b10f0924520b337bca7f00aa54a9ed2157",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A8",
+    "date": "2026-10-24T06:41:15.538835+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0331/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 331,
+    "printed_page": 308,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

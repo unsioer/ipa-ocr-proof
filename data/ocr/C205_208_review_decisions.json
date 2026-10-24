@@ -1,0 +1,114 @@
+{
+  "reviewer": "agent:Codex-A4-multimodal",
+  "review_date": "2026-10-24T05:37:15.730701+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "228": "verified",
+    "229": "verified",
+    "230": "verified",
+    "231": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 228,
+      "row": 28,
+      "column": 2,
+      "new": "z̠ᴇ²¹",
+      "reason": "二读末元音为E形旧字非普通ɛ，保留旧字形待符号册。"
+    },
+    {
+      "page": 229,
+      "row": 8,
+      "column": 2,
+      "new": "tɬɛ̠[?]²¹",
+      "reason": "二读声母中部竖笔有疑，保留局部疑问而不强定tɬ。"
+    },
+    {
+      "page": 230,
+      "row": 15,
+      "column": 1,
+      "new": "mi⁵⁵ xiɛ̃[?]²¹",
+      "reason": "二读末元音上方附标可见，基字及鼻化附着需符号册裁定。"
+    },
+    {
+      "page": 230,
+      "row": 15,
+      "column": 3,
+      "new": "xiɛ̃[?]²¹ no²¹",
+      "reason": "二读首元音上方附标可见，基字及鼻化附着需符号册裁定。"
+    },
+    {
+      "page": 231,
+      "row": 13,
+      "column": 2,
+      "new": "ʔᴅ³³tɯ[?]³³tɯ[?]³³",
+      "reason": "二读两元音横笔连接旧式u形，暂记ɯ并保留疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 228,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "中音节原印213保留。"
+    },
+    {
+      "page": 228,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "中调34按原印保存，不按常见调值替换。"
+    },
+    {
+      "page": 230,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "两个音节均为213，分别对图保存。"
+    },
+    {
+      "page": 230,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末音节213照录。"
+    },
+    {
+      "page": 230,
+      "row": 22,
+      "column": 3,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "末调31按原印保存。"
+    },
+    {
+      "page": 231,
+      "row": 8,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节密排串按原顺序保留，末调33未裁掉。"
+    },
+    {
+      "page": 231,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "末元音ω形旧字保持编码待核，不按邻点补写。"
+    },
+    {
+      "page": 228,
+      "row": 21,
+      "column": 2,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "首音节元音ω形，暂记ω且待符号册。"
+    }
+  ],
+  "tone_needs_review": []
+}

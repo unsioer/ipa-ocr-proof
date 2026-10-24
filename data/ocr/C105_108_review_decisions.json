@@ -1,0 +1,112 @@
+{
+  "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF128–131四原页、四overlay、全部16张7行图；初读保存后独立二读全部16图核调值、附标、空白。PDF131排除IPA下横线伪界后覆盖图实看确认。Windows OCR未运行。",
+  "layout": {
+    "128": "verified",
+    "129": "verified",
+    "130": "verified",
+    "131": "verified"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 128,
+      "row": 1,
+      "column": 1,
+      "code": "SOURCE_MIXED_HAN_IPA",
+      "message": "原格以汉字或连接两组IPA，微字号完整保留，细节编码需人工。"
+    },
+    {
+      "page": 128,
+      "row": 1,
+      "column": 4,
+      "code": "MULTIPLE_READING",
+      "message": "原图分号分隔两组读音，完整保留。"
+    },
+    {
+      "page": 129,
+      "row": 1,
+      "column": 3,
+      "code": "MULTIPLE_READING",
+      "message": "原图分号分隔两组读音，完整保留。"
+    },
+    {
+      "page": 128,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "tɕ后调值213按原图保留。"
+    },
+    {
+      "page": 128,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "piɔ后未见确定调值；不补调，只有末bu53可读，整格tone待核。"
+    },
+    {
+      "page": 128,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "韵母似omega字形，候选ɯ暂定编码，仍需人工。"
+    },
+    {
+      "page": 128,
+      "row": 21,
+      "column": 4,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "韵母似omega字形，候选ɯ暂定编码，仍需人工。"
+    },
+    {
+      "page": 129,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_CHECK",
+      "message": "第三音节起首似卷舌/边音复合旧式字形，暂记ʈɭ，需人工核编码。"
+    },
+    {
+      "page": 130,
+      "row": 13,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串全部调值及括号/末尾按原格保留，不删长读音。"
+    },
+    {
+      "page": 130,
+      "row": 13,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长串全部调值及括号/末尾按原格保留，不删长读音。"
+    },
+    {
+      "page": 131,
+      "row": 10,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长串全部调值及括号/末尾按原格保留，不删长读音。"
+    },
+    {
+      "page": 131,
+      "row": 22,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长串全部调值及括号/末尾按原格保留，不删长读音。"
+    },
+    {
+      "page": 131,
+      "row": 22,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长串全部调值及括号/末尾按原格保留，不删长读音。"
+    }
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

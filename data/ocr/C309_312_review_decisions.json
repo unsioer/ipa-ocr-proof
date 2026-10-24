@@ -1,0 +1,82 @@
+{
+  "reviewer": "agent:Codex-C9",
+  "review_date": "2026-10-24T06:42:15.960869+08:00",
+  "scope": "Actual original four pages and overlays; all 16 seven-row sheets read; full TSV saved before all 16 sheets actually viewed a second time.",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɛʅɿʑʂɣʉɬç",
+    "legacy_glyph_message": "原书旧式元音/卷曲辅音暂按形记录，Unicode对应仍待符号册与人工裁决，非现代音系替换。",
+    "combining_message": "可见附标已对图，附标类别及编码/附着仍需符号册或人工核验；不归一化原串。"
+  },
+  "corrections": [
+    {
+      "page": 332,
+      "row": 20,
+      "column": 2,
+      "new": "ɑ⁵⁵t‘u²¹neŋ⁵⁵",
+      "reason": "二读确认末鼻音为ŋ，初稿误录n；按原图末字右侧下伸笔形更正。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 333,
+      "row": 7,
+      "column": 3,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "末p‘ɒ后原图未见上标调值，保留原串，不按邻格补调。"
+    },
+    {
+      "page": 333,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "首音节旧式带衬线竖形暂记ɪɪ，两基字形与编码须符号册核定。"
+    },
+    {
+      "page": 333,
+      "row": 27,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "下部淡印，首音节per形暂录pɛr，字形与细小附标需人工复核。"
+    },
+    {
+      "page": 333,
+      "row": 28,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "下部淡印，上标22暂按可见笔画保存，需人工复核。"
+    },
+    {
+      "page": 332,
+      "row": 12,
+      "column": 4,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印首音节34照录，待原印调串核定。"
+    },
+    {
+      "page": 332,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印首音节34照录，不能自动改35。"
+    },
+    {
+      "page": 335,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_TONE_CHECK",
+      "message": "原印首音节34照录，不能自动改33。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      333,
+      7,
+      3
+    ],
+    [
+      333,
+      28,
+      2
+    ]
+  ]
+}

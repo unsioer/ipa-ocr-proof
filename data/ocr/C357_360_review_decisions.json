@@ -1,0 +1,1350 @@
+{
+  "reviewer": "agent:Codex-B9",
+  "review_date": "2026-10-24T07:04:31.575712+08:00",
+  "scope": "实际查看四张原页及overlay、全部16张七行片初读；初稿TSV落盘后全部16张再次实际二读查28行/调值/附标/空白/长串。",
+  "policies": {
+    "legacy_glyphs": "ᴀɪɒɿʑʔɦɷ",
+    "legacy_glyph_message": "旧式字形暂定编码，待符号册裁决，不凭音系补写。",
+    "combining_message": "可见附标暂定编码及附着，待符号册复核。"
+  },
+  "corrections": [
+    {
+      "page": 380,
+      "row": 1,
+      "column": 1,
+      "old": "t‘ɔ²¹ ʑi³³ dʑi³³ bo³⁵",
+      "new": "t‘ɔ²¹ ʑi³³ dʑi³³ bo̠³⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 1,
+      "column": 2,
+      "old": "t‘u³³ bo³³",
+      "new": "t‘u³³ bo̠³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 2,
+      "column": 1,
+      "old": "dʑi³³ bo³⁴",
+      "new": "dʑi³³ bo̠³⁴",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 2,
+      "column": 2,
+      "old": "t‘u³³ bo³³",
+      "new": "t‘u³³ bo̠³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 7,
+      "column": 2,
+      "old": "su³³ bə³³",
+      "new": "su̠³³ bə³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 7,
+      "column": 3,
+      "old": "mi³³ k‘a⁵⁵",
+      "new": "mi̠³³ k‘a⁵⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 7,
+      "column": 4,
+      "old": "mi³³ k‘a⁵⁵",
+      "new": "mi̠³³ k‘a⁵⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 9,
+      "column": 2,
+      "old": "t‘ɯ²¹ z̠ɪ²¹ m̩²¹",
+      "new": "t‘ɯ̠²¹ z̠ɪ²¹ m̩²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 12,
+      "column": 3,
+      "old": "me³³ ʑe³³",
+      "new": "me̠³³ ʑe̠³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 16,
+      "column": 2,
+      "old": "tu³⁵ lɑ²¹ bɯ⁵⁵",
+      "new": "tu̠³⁵ lɑ²¹ bɯ⁵⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 20,
+      "column": 4,
+      "old": "hi⁵⁵ k‘u³³ t‘əu¹³ lu⁵⁵",
+      "new": "hi⁵⁵ k‘u̠³³ t‘əu¹³ lu̠⁵⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 380,
+      "row": 23,
+      "column": 4,
+      "old": "dz̠u³³ gu³³ pu³³ lu³³",
+      "new": "dz̠u̠³³ gu³³ pu³³ lu³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 7,
+      "column": 1,
+      "old": "fu²¹",
+      "new": "fu̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 7,
+      "column": 3,
+      "old": "nu³³ z̠a⁵⁵",
+      "new": "nu̠³³ z̠a⁵⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 9,
+      "column": 3,
+      "old": "ᴀ²¹ zɪ³³ bɯ²¹",
+      "new": "ᴀ̠²¹ zɪ³³ bɯ̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 14,
+      "column": 1,
+      "old": "i⁴⁴ p‘o⁴⁴",
+      "new": "i̠⁴⁴ p‘o⁴⁴",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 19,
+      "column": 1,
+      "old": "p‘u²¹",
+      "new": "p‘u̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 19,
+      "column": 2,
+      "old": "xɯ⁵⁵ piɑ³³ bu³³",
+      "new": "xɯ⁵⁵ piɑ³³ bu̠³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 381,
+      "row": 20,
+      "column": 1,
+      "old": "p‘u²¹",
+      "new": "p‘u̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 382,
+      "row": 7,
+      "column": 1,
+      "old": "ʔa²¹ fu²¹",
+      "new": "ʔa̠²¹ fu̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 382,
+      "row": 7,
+      "column": 2,
+      "old": "ʔa²¹ fu²¹",
+      "new": "ʔa̠²¹ fu̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 382,
+      "row": 9,
+      "column": 3,
+      "old": "tu²¹ z̠ɪ³³",
+      "new": "tu̠²¹ z̠ɪ³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 382,
+      "row": 9,
+      "column": 4,
+      "old": "sɪ⁴⁴ su²¹",
+      "new": "sɪ⁴⁴ su̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 382,
+      "row": 23,
+      "column": 4,
+      "old": "bu³³ ma³³",
+      "new": "bu̠³³ ma³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 7,
+      "column": 1,
+      "old": "sɿ²¹ pɯ²¹",
+      "new": "sɿ²¹ pɯ̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 7,
+      "column": 3,
+      "old": "do²¹ k‘u²¹",
+      "new": "do̠²¹ k‘u̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 8,
+      "column": 1,
+      "old": "sɪ⁵⁵ pɯ²¹",
+      "new": "sɪ⁵⁵ pɯ̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 9,
+      "column": 1,
+      "old": "sɪ⁴⁴ su²¹",
+      "new": "sɪ⁴⁴ su̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 9,
+      "column": 2,
+      "old": "bə²¹³ ko³³",
+      "new": "bə̠²¹³ ko³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 9,
+      "column": 3,
+      "old": "ku²¹³ sɪ²¹³",
+      "new": "ku̠²¹³ sɪ²¹³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 11,
+      "column": 2,
+      "old": "sᴀ⁵⁵ mɪ²¹ ᴀ³³ lɯ²¹ li⁵⁵",
+      "new": "sᴀ⁵⁵ mɪ²¹ ᴀ³³ lɯ̠²¹ li⁵⁵",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 12,
+      "column": 2,
+      "old": "lɤ²¹ mɛ³³",
+      "new": "lɤ̠²¹ mɛ̠³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 15,
+      "column": 1,
+      "old": "su³³",
+      "new": "su̠³³",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    },
+    {
+      "page": 383,
+      "row": 16,
+      "column": 2,
+      "old": "ɣɑ³³ c‘ɤ⁵⁵ k‘u²¹",
+      "new": "ɣɑ³³ c‘ɤ⁵⁵ k‘u̠²¹",
+      "reason": "二读可见细下横/下点，暂定编码保留；符号册待核。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 380,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "ɦ样首声母带横字形暂定，非普通h；需符号册裁定。"
+    },
+    {
+      "page": 380,
+      "row": 2,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "ɦ样首声母编码待核。"
+    },
+    {
+      "page": 380,
+      "row": 3,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "ɦ样首声母编码待核。"
+    },
+    {
+      "page": 380,
+      "row": 19,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "z后上升钩形/声门形记作ʔ，精确字形及位置待核。"
+    },
+    {
+      "page": 382,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "带横h样字形暂记ɦ；需符号册裁定。"
+    },
+    {
+      "page": 382,
+      "row": 21,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "闭合圆形元音暂记ɷ，Unicode待核。"
+    },
+    {
+      "page": 383,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "故事首行六音节及分号已对图；末节的塞擦音基字与旧式元音仍待编码。"
+    },
+    {
+      "page": 380,
+      "row": 1,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 2,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 3,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 3,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 4,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 5,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 5,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 6,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 8,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 8,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 9,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 9,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 9,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 9,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 10,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 10,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 10,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 10,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 11,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 11,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 11,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 11,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 12,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 12,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 12,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 13,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 13,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 15,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 15,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 16,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 16,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 18,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 18,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 20,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 22,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 23,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 24,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 25,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 25,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 26,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 26,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 26,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 380,
+      "row": 28,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 1,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 2,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 3,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 4,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 5,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 6,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 8,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 9,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 9,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 11,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 12,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 13,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 13,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 15,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 15,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 17,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 18,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 21,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 22,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 24,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 24,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 381,
+      "row": 25,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 1,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 3,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 4,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 4,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 6,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 7,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 8,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 8,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 8,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 8,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 9,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 9,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 10,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 11,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 11,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 12,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 13,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 13,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 13,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 13,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 14,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 14,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 15,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 16,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 17,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 17,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 17,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 17,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 18,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 18,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 19,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 19,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 20,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 21,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 21,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 22,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 22,
+      "column": 4,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 23,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 24,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 25,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 26,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 382,
+      "row": 27,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 1,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 2,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 3,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 3,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 4,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 4,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 7,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 7,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 8,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 8,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 8,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 9,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 9,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 10,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 10,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 11,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 11,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 13,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 14,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 15,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 15,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 17,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 19,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 19,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 21,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 22,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 22,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 23,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 24,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 24,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 24,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 25,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 25,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 26,
+      "column": 1,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 26,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 26,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 27,
+      "column": 2,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    },
+    {
+      "page": 383,
+      "row": 27,
+      "column": 3,
+      "code": "LEGACY_VOWEL_AND_FINE_MARKS",
+      "message": "旧式元音/辅音及细下横、下点编码和附着待符号册裁定，候选保留。"
+    }
+  ]
+}

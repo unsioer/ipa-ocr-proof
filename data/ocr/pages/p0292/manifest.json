@@ -1,0 +1,131 @@
+{
+  "pdf_page": 292,
+  "printed_page": 269,
+  "words": [
+    "钉子",
+    "锤子",
+    "火钳（铁匠用）",
+    "铁丝"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        50.0,
+        117.0
+      ],
+      [
+        947.0,
+        128.0
+      ],
+      [
+        943.0,
+        1375.0
+      ],
+      [
+        23.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1214081784432814,
+        0.02439808285090136,
+        -58.92498461571952
+      ],
+      [
+        -0.014213303845411472,
+        1.1590303226667367,
+        -134.89588255973763
+      ],
+      [
+        4.764046104606882e-06,
+        2.083704693429181e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8912749562817834,
+        -0.019658218969382982,
+        49.866550289852675
+      ],
+      [
+        0.010410359182263117,
+        0.8604732421850881,
+        116.6877276782553
+      ],
+      [
+        -4.462996126491552e-06,
+        -1.7836068671608327e-05,
+        0.9973310057970538
+      ]
+    ],
+    "xs": [
+      0,
+      247,
+      516,
+      764,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      510,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "51faf068ee4d665f73a02ec5309125b7a2bc902854c8a1e3bb8dcfd775825c6f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A7",
+    "date": "2026-10-24T06:20:00.629742+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0292/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 292,
+    "printed_page": 269,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 23,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 89,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

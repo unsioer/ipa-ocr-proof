@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 372,
+      "printed_page": 349,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 12,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 100,
+      "diacritic_needs_review": 47,
+      "unresolved_cells": 80,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 373,
+      "printed_page": 350,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 9,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 75,
+      "diacritic_needs_review": 50,
+      "unresolved_cells": 68,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 374,
+      "printed_page": 351,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 11,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 101,
+      "diacritic_needs_review": 35,
+      "unresolved_cells": 65,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 375,
+      "printed_page": 352,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 36,
+      "unresolved_cells": 54,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 20,
+  "source_blank": 34,
+  "unresolved_cells": 267,
+  "warning_count": 706,
+  "warning_codes": {
+    "UNRESOLVED_SYLLABLE": 156,
+    "LEGACY_VOWEL_AND_FINE_MARKS": 128,
+    "LEGACY_GLYPH_CHECK": 148,
+    "DIACRITIC_ENCODING_CHECK": 54,
+    "RHYME_NOT_IN_DIALECT": 79,
+    "NO_LOCAL_ANALYSIS": 82,
+    "DIACRITIC_REFERENCE_MISMATCH": 44,
+    "ONSET_NOT_IN_DIALECT": 4,
+    "SOURCE_GLYPH_ENCODING": 6,
+    "REFERENCE_EXTENSION": 5
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "f1efc9ffd4ef1a22655182300a88a2b29911eaa23b5651ebfb1ccb19efde0db5",
+  "decisions_sha256": "761f5e4f5f600d87b5c8b51411fbdba3b3de00ac4c16dd30a875bfbb373098d8"
+}

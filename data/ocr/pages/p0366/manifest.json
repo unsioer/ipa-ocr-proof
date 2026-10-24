@@ -1,0 +1,131 @@
+{
+  "pdf_page": 366,
+  "printed_page": 343,
+  "words": [
+    "大酒瓶",
+    "缸子",
+    "双缸子",
+    "菜刀"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        40.0,
+        127.0
+      ],
+      [
+        935.0,
+        123.0
+      ],
+      [
+        959.0,
+        1370.0
+      ],
+      [
+        42.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1236809698957035,
+        -0.0018094701608626304,
+        -44.7174360853986
+      ],
+      [
+        0.005171267134142448,
+        1.1570710212643651,
+        -147.15487038594011
+      ],
+      [
+        4.576796425797574e-06,
+        1.9748859296984406e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8897665545418141,
+        0.0007105630032886812,
+        39.892641840298886
+      ],
+      [
+        -0.004483257604520065,
+        0.862082357829009,
+        126.65913784294894
+      ],
+      [
+        -3.983741162997394e-06,
+        -1.7028395289391416e-05,
+        0.9973160460074719
+      ]
+    ],
+    "xs": [
+      1,
+      240,
+      512,
+      742,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      138,
+      185,
+      232,
+      278,
+      325,
+      371,
+      418,
+      464,
+      511,
+      557,
+      603,
+      649,
+      696,
+      742,
+      789,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1161,
+      1209,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "1bad619dd314f4804932c9f665eff0644fdd63c614e646a0fcc3f27489666b9f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C11",
+    "date": "2026-10-24T06:57:05.537790+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0366/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 366,
+    "printed_page": 343,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 10,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 102,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 82,
+    "human_verified": 0
+  }
+}

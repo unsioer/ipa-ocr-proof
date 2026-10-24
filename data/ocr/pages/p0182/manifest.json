@@ -1,0 +1,131 @@
+{
+  "pdf_page": 182,
+  "printed_page": 159,
+  "words": [
+    "黑泡儿",
+    "藤子",
+    "芭蕉",
+    "梅子"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        77.0,
+        117.0
+      ],
+      [
+        976.0,
+        143.0
+      ],
+      [
+        968.0,
+        1388.0
+      ],
+      [
+        44.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1163575311823044,
+        0.029685574962946035,
+        -89.43274217170213
+      ],
+      [
+        -0.03357885617266737,
+        1.161053526893383,
+        -133.2576907212304
+      ],
+      [
+        2.211198969836426e-06,
+        2.2548936471874613e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8948852140508378,
+        -0.024371475497494154,
+        76.78435207721193
+      ],
+      [
+        0.025587665576251375,
+        0.858366608823253,
+        116.67232718225705
+      ],
+      [
+        -2.5557439089735276e-06,
+        -1.930136395042053e-05,
+        0.9971993776261289
+      ]
+    ],
+    "xs": [
+      1,
+      267,
+      506,
+      769,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      511,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "ded64d23e6bfef3b40fd774a86b041e3206e808b87adab25a0fb013dafbd1d20",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_A2-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0182/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 182,
+    "printed_page": 159,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 19,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 93,
+    "diacritic_needs_review": 51,
+    "unresolved_cells": 90,
+    "human_verified": 0
+  }
+}

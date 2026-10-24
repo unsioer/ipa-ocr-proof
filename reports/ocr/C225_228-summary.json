@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "pdf_page": 248,
+      "printed_page": 225,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 25,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 86,
+      "diacritic_needs_review": 34,
+      "unresolved_cells": 86,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 249,
+      "printed_page": 226,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 5,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 79,
+      "diacritic_needs_review": 21,
+      "unresolved_cells": 71,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 250,
+      "printed_page": 227,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 13,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 99,
+      "diacritic_needs_review": 25,
+      "unresolved_cells": 88,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 251,
+      "printed_page": 228,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 12,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 72,
+      "diacritic_needs_review": 42,
+      "unresolved_cells": 69,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 2,
+  "source_blank": 55,
+  "unresolved_cells": 314,
+  "warning_count": 794,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 295,
+    "DIACRITIC_ENCODING_CHECK": 121,
+    "UNRESOLVED_SYLLABLE": 143,
+    "RHYME_NOT_IN_DIALECT": 86,
+    "NO_LOCAL_ANALYSIS": 86,
+    "DIACRITIC_REFERENCE_MISMATCH": 48,
+    "SOURCE_TONE_ABSENT": 1,
+    "SOURCE_OVERARC": 3,
+    "UNRESOLVED_GLYPH": 2,
+    "UNCERTAINTY_MARKER": 2,
+    "MISSING_TONE": 4,
+    "TONE_WITHOUT_SEGMENT": 2,
+    "ONSET_NOT_IN_DIALECT": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "ee967ca2ce710a92fa3cd8ff83e93c6cbd3ed59c0650268c902f5d04743ca78b",
+  "decisions_sha256": "4c0ab3ae5c8af894fd1f0215d9b406c4af55edd8cfad7f85d2c2a8e8c4f248b9"
+}

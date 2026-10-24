@@ -1,0 +1,106 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all16 seven-row sheets; independently re-viewed all16 sheets after raw initial transcription for tone, diacritics, blanks and boundaries. 392 cells; human approval zero.",
+  "layout": {
+    "144": "verified",
+    "145": "verified",
+    "146": "verified",
+    "147": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεh",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 145,
+      "row": 20,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "旧式tʂ后基字无法可靠裁决，保留[?]；调值31按原印保留。"
+    },
+    {
+      "page": 145,
+      "row": 21,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末音节旧式弯曲字形无法可靠裁决，保留[?]。"
+    },
+    {
+      "page": 146,
+      "row": 12,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "复杂鼻音基字形不清，保留局部[?]。"
+    },
+    {
+      "page": 147,
+      "row": 7,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "第二音节旧式弯曲基字不清，保留[?]。"
+    },
+    {
+      "page": 144,
+      "row": 26,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末音节旧式基字无法可靠裁决，保留[?]。"
+    },
+    {
+      "page": 145,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "鼻化与下横可见，叠加附标及u/ɯ对应仍待核。"
+    },
+    {
+      "page": 145,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "鼻化附标可见，其编码及基字对应待核。"
+    },
+    {
+      "page": 145,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "鼻化附标可见，其编码及基字对应待核。"
+    },
+    {
+      "page": 147,
+      "row": 24,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印未见送气撇号，保留t与dz原貌。"
+    },
+    {
+      "page": 147,
+      "row": 25,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原书括注变体按原貌保留。"
+    },
+    {
+      "page": 146,
+      "row": 21,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "旧式连写及γ形基字Unicode对应待核。"
+    },
+    {
+      "page": 147,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_HAN_TEXT",
+      "message": "原印IPA后括注（沫），原样保留，未补写IPA；本格含带调IPA。"
+    }
+  ],
+  "tone_needs_review": []
+}

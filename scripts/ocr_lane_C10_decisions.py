@@ -1,0 +1,10 @@
+# coding: utf-8
+import json,pathlib,datetime
+p=pathlib.Path('data/ocr');b='C317_320'
+d=dict(reviewer='agent:Codex-C10',review_date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),scope='Actual original four pages and overlays; all 16 seven-row sheets read; full TSV saved before all 16 sheets actually viewed a second time.',policies=dict(legacy_glyphs='ᴀɪɒɛʅɿʑʂɣʉɬʐ',legacy_glyph_message='原书旧式元音/卷曲辅音及叉形元音暂按形编码，须符号册裁决，不作现代音系归一化。',combining_message='已对图检查附标；细小下横、下圈类别/附着及Unicode仍需符号册或人工核验。'),corrections=[dict(page=343,row=22,column=1,new='çi⁴⁴dzi³³dʑi²¹',reason='二读比较两处z字形，第一处为平写z，第二处带下卷；更正初稿将两处均记dʑi。')],specific_issues=[dict(page=342,row=13,column=3,code='SOURCE_GLYPH_CHECK',message='中音节双圆弧元音暂记ɒ，可能旧式双圆字形，保留源图待符号册核定。'),dict(page=341,row=27,column=1,code='FAINT_GLYPH_CHECK',message='末音节印色淡，基字暂记bɣ̠，源图可见淡笔但精确字形与附标须人工复核。')],tone_needs_review=[])
+(p/f'{b}_review_decisions.json').write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8')
+b='C329_332'
+d=dict(reviewer='agent:Codex-C10',review_date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),scope='Actual four original pages and four overlays checked; all 16 seven-row sheets read; complete initial TSV saved before all 16 sheets actually viewed again for second reading of tones, small under-marks and blanks.',policies=dict(legacy_glyphs='ᴀɪɒɛʅɿʑʂɣʉɬʐɧɷ',legacy_glyph_message='旧式辅音/元音按可见形暂编码；Unicode及字形对应待符号册或人工裁决，不作现代音系归一化。',combining_message='细小下横、下圈/波线可见并检查，但类别、附着和Unicode暂定，保留待人工或符号册核验。'),corrections=[],specific_issues=[dict(page=353,row=6,column=c,code='SOURCE_MISSING_TONE',message='首个lie原图未见调值；忠实保留无调，不按邻词或音系补调。') for c in [1,2]],tone_needs_review=[[353,6,1],[353,6,2]])
+for r in [1,2]: d['specific_issues'].append(dict(page=353,row=r,column=3,code='SOURCE_UNDERRING_GLYPH',message='dz后旧式元音与圈形下部连印，暂以ɑ̰记录候选，基字和下附标编码不能据此确认，需符号册/人工对图裁决。'))
+for c in [2,3,4]:d['specific_issues'].append(dict(page=352,row=3,column=c,code='SOURCE_LEGACY_H_SHAPE',message='原印带顶横、下部卷笔声母暂记ɧ；仅为字形候选，须原图符号册核定，不以音系推定。'))
+(p/f'{b}_review_decisions.json').write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8')

@@ -1,0 +1,295 @@
+{
+  "reviewer": "agent:Codex-A6-multimodal",
+  "review_date": "2026-10-24T06:01:13.118527+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "264": "verified",
+    "265": "verified",
+    "266": "verified",
+    "267": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 264,
+      "row": 27,
+      "column": 2,
+      "new": "ᴀ²¹lεr²¹",
+      "reason": "二读元音为ε形，保留末尾r，不按规则统一。"
+    },
+    {
+      "page": 267,
+      "row": 6,
+      "column": 2,
+      "new": "mo²¹ ɣe³³ 或 mo²¹ n̩e²¹",
+      "reason": "二读前读声母为γ形，改初读y；原书或字保留。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 264,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_READING_NOTE",
+      "message": "原印末调34照录。"
+    },
+    {
+      "page": 264,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_READING_NOTE",
+      "message": "原印末调35照录。"
+    },
+    {
+      "page": 266,
+      "row": 7,
+      "column": 3,
+      "code": "SOURCE_READING_NOTE",
+      "message": "n下圈形清楚，精确符号对应待核；与同页相邻列的下线不同。"
+    },
+    {
+      "page": 267,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_READING_NOTE",
+      "message": "首音节ʔᴅ后未见数字调值，照原貌，不补调。"
+    },
+    {
+      "page": 264,
+      "row": 8,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 8,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 24,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 25,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 264,
+      "row": 26,
+      "column": 4,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 1,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 2,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 3,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 3,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 5,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 6,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 15,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 15,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 24,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 24,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 25,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 25,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 26,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 26,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 27,
+      "column": 2,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    },
+    {
+      "page": 266,
+      "row": 27,
+      "column": 3,
+      "code": "SOURCE_HOOKED_T_GLYPH",
+      "message": "原书带钩t形声母暂码ɬ，Unicode对应未定，不能视为已审定IPA。"
+    }
+  ],
+  "tone_needs_review": [
+    [
+      267,
+      13,
+      2
+    ]
+  ]
+}

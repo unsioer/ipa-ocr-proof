@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 112,
+    "printed_page": 89,
+    "words": [
+      "豪猪刺",
+      "穿山甲",
+      "水獭",
+      "老鼠"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 113
+  },
+  {
+    "pdf_page": 113,
+    "printed_page": 90,
+    "words": [
+      "松鼠",
+      "黄鼠狼",
+      "狐狸"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 113
+  },
+  {
+    "pdf_page": 114,
+    "printed_page": 91,
+    "words": [
+      "鸡",
+      "公鸡",
+      "母鸡（下过蛋）",
+      "母鸡（未下过蛋）"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 115
+  },
+  {
+    "pdf_page": 115,
+    "printed_page": 92,
+    "words": [
+      "阉公鸡",
+      "阉母鸡",
+      "鸭子"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 115
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 362,
+  "printed_page": 339,
+  "words": [
+    "桶（背水用）",
+    "桶底",
+    "桶箍",
+    "水缸（木制、石制）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        52.0,
+        115.0
+      ],
+      [
+        945.0,
+        126.0
+      ],
+      [
+        943.0,
+        1371.0
+      ],
+      [
+        28.0,
+        1356.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1244664607496468,
+        0.021746329619654736,
+        -60.97308386524194
+      ],
+      [
+        -0.014260040970118378,
+        1.1576560533014315,
+        -132.3889239992185
+      ],
+      [
+        3.045064809724071e-06,
+        1.996480938324731e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8889470680826713,
+        -0.0175932775955499,
+        51.87268904347124
+      ],
+      [
+        0.010616277362041928,
+        0.8616365803668162,
+        114.71844692306138
+      ],
+      [
+        -2.918853388618781e-06,
+        -1.7148837414162623e-05,
+        0.9975517123744468
+      ]
+    ],
+    "xs": [
+      1,
+      238,
+      511,
+      767,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "6e8e82c5f89a7d3c33b98ac1090c9db6ce531c56204187e402561c1bcd186798",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A10",
+    "date": "2026-10-24T06:55:53.923386+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0362/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 362,
+    "printed_page": 339,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 18,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 94,
+    "diacritic_needs_review": 28,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

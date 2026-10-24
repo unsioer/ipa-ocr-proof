@@ -1,0 +1,126 @@
+{
+  "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF88–91四张原页、四张overlay、全部16张7行放大图；初读保存后独立再看全部16图核调值、附标、空白。Windows OCR未运行。",
+  "layout": {
+    "88": "verified",
+    "89": "verified",
+    "90": "verified",
+    "91": "verified"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 88,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图上连弧可见，候选暂不强配Unicode，附标需人工核编码。"
+    },
+    {
+      "page": 88,
+      "row": 18,
+      "column": 1,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图上连弧可见，候选暂不强配Unicode，附标需人工核编码。"
+    },
+    {
+      "page": 89,
+      "row": 11,
+      "column": 1,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图上连弧可见，候选暂不强配Unicode，附标需人工核编码。"
+    },
+    {
+      "page": 90,
+      "row": 10,
+      "column": 1,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图上连弧可见，候选暂不强配Unicode，附标需人工核编码。"
+    },
+    {
+      "page": 91,
+      "row": 10,
+      "column": 1,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图上连弧可见，候选暂不强配Unicode，附标需人工核编码。"
+    },
+    {
+      "page": 91,
+      "row": 10,
+      "column": 3,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图上连弧可见，候选暂不强配Unicode，附标需人工核编码。"
+    },
+    {
+      "page": 88,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_MIXED_HAN_IPA",
+      "message": "原格两组IPA间印汉字或，原样保留；字号极小，候选字母及附标仍需人工。"
+    },
+    {
+      "page": 88,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "微字号两组候选完整保留，不裁去右端。"
+    },
+    {
+      "page": 89,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213按原图保留。"
+    },
+    {
+      "page": 90,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调213按原图保留。"
+    },
+    {
+      "page": 90,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调312按原图保留。"
+    },
+    {
+      "page": 91,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调213按原图保留。"
+    },
+    {
+      "page": 91,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调213按原图保留。"
+    },
+    {
+      "page": 89,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原图tɕi后34按印刷数字保留，不据音系改调。"
+    },
+    {
+      "page": 90,
+      "row": 5,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "原图34重复按印刷数字保留，不据音系改调。"
+    }
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

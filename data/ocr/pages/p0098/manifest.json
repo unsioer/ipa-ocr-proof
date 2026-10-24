@@ -1,0 +1,146 @@
+{
+  "pdf_page": 98,
+  "printed_page": 75,
+  "words": [
+    "母猪（下过儿）",
+    "母猪（未生过儿）",
+    "阉公猪",
+    "阉母猪（生过儿）"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 99,
+  "layout": {
+    "quad": [
+      [
+        56.0,
+        119.0
+      ],
+      [
+        953.0,
+        131.0
+      ],
+      [
+        962.0,
+        1374.0
+      ],
+      [
+        41.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1160751923227645,
+        0.013468324927466996,
+        -64.1029414364434
+      ],
+      [
+        -0.015496489802535067,
+        1.1583626127394817,
+        -136.97734748705633
+      ],
+      [
+        -5.697548238954863e-07,
+        2.1575016111338967e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8958664205212372,
+        -0.011456658846592907,
+        55.85836994967864
+      ],
+      [
+        0.012014540885333288,
+        0.8609370154685791,
+        118.69903614306702
+      ],
+      [
+        2.512103014865507e-07,
+        -1.858125746622625e-05,
+        0.9974708919585468
+      ]
+    ],
+    "xs": [
+      1,
+      259,
+      468,
+      718,
+      997
+    ],
+    "ys": [
+      1,
+      90,
+      136,
+      183,
+      230,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "da3fee6d4d8d67934b954391d7404144c129c1a0ab573025aa251905c63f7317",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0098/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 98,
+    "printed_page": 75,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 62,
+    "unresolved_cells": 100,
+    "human_verified": 0
+  },
+  "batch_id": "C073_076",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "status": "visually_verified",
+    "printed_page": 75,
+    "page_series": "body",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "review_date": "2026-10-24",
+    "anomaly": "none_seen"
+  }
+}

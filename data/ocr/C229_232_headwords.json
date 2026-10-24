@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 252,
+    "printed_page": 229,
+    "words": [
+      "猎人",
+      "牧人",
+      "老牧人",
+      "牧童"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 253,
+    "printed_page": 230,
+    "words": [
+      "厨师",
+      "好人",
+      "坏人"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 254,
+    "printed_page": 231,
+    "words": [
+      "陌生人",
+      "乞丐",
+      "毕摩",
+      "土匪"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 255,
+    "printed_page": 232,
+    "words": [
+      "小偷",
+      "皇帝",
+      "医生"
+    ],
+    "has_dialect_labels": true
+  }
+]

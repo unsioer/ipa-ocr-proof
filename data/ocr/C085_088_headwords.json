@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 108,
+    "printed_page": 85,
+    "words": [
+      "象牙",
+      "老虎",
+      "熊",
+      "人熊"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 109
+  },
+  {
+    "pdf_page": 109,
+    "printed_page": 86,
+    "words": [
+      "豹",
+      "野猪",
+      "猴子"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 109
+  },
+  {
+    "pdf_page": 110,
+    "printed_page": 87,
+    "words": [
+      "狼",
+      "豺（豺狗）",
+      "鹿",
+      "麂"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 111
+  },
+  {
+    "pdf_page": 111,
+    "printed_page": 88,
+    "words": [
+      "獐",
+      "麝香",
+      "豪猪（刺猬）"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 111
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 196,
+  "printed_page": 173,
+  "words": [
+    "眼珠",
+    "黑眼球",
+    "白眼球",
+    "眼泪"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        45.0,
+        115.0
+      ],
+      [
+        941.0,
+        128.0
+      ],
+      [
+        949.0,
+        1375.0
+      ],
+      [
+        25.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1212034204485275,
+        0.018040280296838736,
+        -52.52878615432019
+      ],
+      [
+        -0.0168867654821885,
+        1.1638878363108527,
+        -133.0871967290496
+      ],
+      [
+        2.771322246866988e-06,
+        2.524072467523601e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8915651306981535,
+        -0.014792223701500042,
+        44.86417850727018
+      ],
+      [
+        0.012616709960785425,
+        0.8565073348284608,
+        114.65290062969049
+      ],
+      [
+        -2.7892691836621585e-06,
+        -2.157787180210076e-05,
+        0.9969817446060042
+      ]
+    ],
+    "xs": [
+      1,
+      221,
+      500,
+      771,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      560,
+      606,
+      652,
+      699,
+      745,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1071,
+      1117,
+      1164,
+      1211,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "68769d22896b35b63adbd8403741040bd76d9817750554642e290e6e75debb19",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A3-multimodal",
+    "date": "2026-10-24T05:20:41.026582+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0196/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 196,
+    "printed_page": 173,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 41,
+    "unresolved_cells": 96,
+    "human_verified": 0
+  }
+}

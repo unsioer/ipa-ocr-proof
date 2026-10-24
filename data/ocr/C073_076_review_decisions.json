@@ -1,0 +1,72 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, all four overlays and all 16 enlarged seven-row sheets; after saving initial readings independently re-viewed all 16 sheets for tone, diacritic, blank and boundary checks. 392 cells; human approval zero.",
+  "layout": {
+    "96": "verified",
+    "97": "verified",
+    "98": "verified",
+    "99": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεh",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 99,
+      "row": 25,
+      "column": 3,
+      "new": "tɕ[?]i̠²¹",
+      "reason": "Second reading: middle connected base glyph cannot confidently be encoded n; retain local uncertainty and tone21."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 96,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_OVERARC",
+      "message": "Visible over-arc on final source syllables; scope/function/Unicode unresolved; separate source_annotations retained."
+    },
+    {
+      "page": 97,
+      "row": 6,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Source printed34 or35 retained after two visual readings."
+    },
+    {
+      "page": 98,
+      "row": 5,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Source printed34 or35 retained after two visual readings."
+    },
+    {
+      "page": 98,
+      "row": 23,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Source printed34 or35 retained after two visual readings."
+    },
+    {
+      "page": 99,
+      "row": 5,
+      "column": 1,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "Source printed34 or35 retained after two visual readings."
+    },
+    {
+      "page": 99,
+      "row": 22,
+      "column": 2,
+      "code": "SOURCE_ASPIRATION_ABSENT",
+      "message": "No aspiration apostrophe seen in source sheep reading; preserve unaspirated candidate, do not copy neighbors."
+    }
+  ],
+  "tone_needs_review": []
+}

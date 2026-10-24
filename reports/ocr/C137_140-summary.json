@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 160,
+      "printed_page": 137,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 4,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 108,
+      "diacritic_needs_review": 16,
+      "unresolved_cells": 98,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 161,
+      "printed_page": 138,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 3,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 81,
+      "diacritic_needs_review": 18,
+      "unresolved_cells": 60,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 162,
+      "printed_page": 139,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 2,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 110,
+      "diacritic_needs_review": 36,
+      "unresolved_cells": 97,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 163,
+      "printed_page": 140,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 6,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 78,
+      "diacritic_needs_review": 32,
+      "unresolved_cells": 66,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 15,
+  "unresolved_cells": 321,
+  "warning_count": 864,
+  "warning_codes": {
+    "UNRESOLVED_SYLLABLE": 265,
+    "LEGACY_GLYPH_CHECK": 287,
+    "SOURCE_UNUSUAL_TONE": 6,
+    "DIACRITIC_ENCODING_CHECK": 102,
+    "RHYME_NOT_IN_DIALECT": 71,
+    "NO_LOCAL_ANALYSIS": 73,
+    "GLYPH_ENCODING_UNRESOLVED": 11,
+    "DIACRITIC_REFERENCE_MISMATCH": 45,
+    "ONSET_NOT_IN_DIALECT": 3,
+    "SOURCE_VARIANTS": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "95e8554ae1e243e337570f5e935fc91f847f37e558d0af0f845ef68a11972c23",
+  "decisions_sha256": "66185716566ec58e59b9510b36fe9831135704bb68ac9d28ef174a7945301cfa"
+}

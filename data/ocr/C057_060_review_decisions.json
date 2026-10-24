@@ -1,0 +1,77 @@
+{
+  "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF80–83原图、4张overlay和全部16张7行放大表，初读保存TSV后再看全部16张表逐格二读调值、附标与空白。Windows OCR未运行；旧式字形/下标Unicode未决保留。",
+  "layout": {
+    "80": "verified",
+    "81": "verified",
+    "82": "verified",
+    "83": "verified"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 82,
+      "row": 10,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图最后调值可见313，保留；该长串仍须人工再核。"
+    },
+    {
+      "page": 82,
+      "row": 14,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图末调531，二读保留，不改成53或31。"
+    },
+    {
+      "page": 81,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "原图后部元音上方有弧线形；初读未精确编码，必须人工核其跨度和Unicode。"
+    },
+    {
+      "page": 82,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_TIE_MARK_CHECK",
+      "message": "末部元音上方有弧线形；待核附着范围，不能静默忽略。"
+    },
+    {
+      "page": 82,
+      "row": 10,
+      "column": 4,
+      "code": "LONG_READING_CHECK",
+      "message": "长串已核首尾完整，末三位调值及音段仍留疑。"
+    },
+    {
+      "page": 81,
+      "row": 23,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长串首尾已看原格，切片未截。"
+    },
+    {
+      "page": 83,
+      "row": 4,
+      "column": 1,
+      "code": "SOURCE_GLYPH_OR_MARK_CHECK",
+      "message": "t后卷尾形基字编码未定，当前tɿ候选仅定位。"
+    },
+    {
+      "page": 83,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_GLYPH_OR_MARK_CHECK",
+      "message": "t后卷尾形基字编码未定，重复串保留候选。"
+    }
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

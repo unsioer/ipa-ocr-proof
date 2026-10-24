@@ -1,0 +1,168 @@
+{
+  "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "实际查看PDF140–143四原页、四overlay、全部16张7行放大图；保存初读TSV后独立二读全部16图核调值、附标、空白。Windows OCR未运行。",
+  "layout": {
+    "140": "verified",
+    "141": "verified",
+    "142": "verified",
+    "143": "verified"
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 140,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原格213（三位调）按印刷数字保留。"
+    },
+    {
+      "page": 140,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原格213（三位调）按印刷数字保留。"
+    },
+    {
+      "page": 141,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原格213（三位调）按印刷数字保留。"
+    },
+    {
+      "page": 143,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原格213（三位调）按印刷数字保留。"
+    },
+    {
+      "page": 143,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "首调34按原图保留，不据音系自动改调。"
+    },
+    {
+      "page": 143,
+      "row": 11,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "首调32按原图保留，不据音系自动改调。"
+    },
+    {
+      "page": 143,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_UNUSUAL_TONE",
+      "message": "k后调34按原图保留，不据音系自动改调。"
+    },
+    {
+      "page": 140,
+      "row": 1,
+      "column": 4,
+      "code": "SOURCE_VOICED_ASPIRATION_CHECK",
+      "message": "原图浊塞擦音后有撇号形符号，候选U2018保留；不因音系异常删去，待人工。"
+    },
+    {
+      "page": 140,
+      "row": 2,
+      "column": 4,
+      "code": "SOURCE_VOICED_ASPIRATION_CHECK",
+      "message": "原图浊塞擦音后有撇号形符号，候选U2018保留；不因音系异常删去，待人工。"
+    },
+    {
+      "page": 140,
+      "row": 3,
+      "column": 4,
+      "code": "SOURCE_VOICED_ASPIRATION_CHECK",
+      "message": "原图浊塞擦音后有撇号形符号，候选U2018保留；不因音系异常删去，待人工。"
+    },
+    {
+      "page": 140,
+      "row": 4,
+      "column": 4,
+      "code": "SOURCE_VOICED_ASPIRATION_CHECK",
+      "message": "原图浊塞擦音后有撇号形符号，候选U2018保留；不因音系异常删去，待人工。"
+    },
+    {
+      "page": 140,
+      "row": 5,
+      "column": 4,
+      "code": "SOURCE_VOICED_ASPIRATION_CHECK",
+      "message": "原图浊塞擦音后有撇号形符号，候选U2018保留；不因音系异常删去，待人工。"
+    },
+    {
+      "page": 140,
+      "row": 22,
+      "column": 4,
+      "code": "SOURCE_VOICED_ASPIRATION_CHECK",
+      "message": "原图浊塞擦音后有撇号形符号，候选U2018保留；不因音系异常删去，待人工。"
+    },
+    {
+      "page": 141,
+      "row": 17,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 142,
+      "row": 13,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 142,
+      "row": 19,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 142,
+      "row": 20,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 143,
+      "row": 16,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 143,
+      "row": 17,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 143,
+      "row": 22,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "长读音完整核读保留各音节及调值，不截掉尾部。"
+    },
+    {
+      "page": 142,
+      "row": 24,
+      "column": 1,
+      "code": "SOURCE_PARENTHESES",
+      "message": "原图前音节A21括在括号中，保留括号，不当新增独立读音。"
+    }
+  ],
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  }
+}

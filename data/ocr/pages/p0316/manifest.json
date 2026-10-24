@@ -1,0 +1,131 @@
+{
+  "pdf_page": 316,
+  "printed_page": 293,
+  "words": [
+    "米汤",
+    "小麦面",
+    "燕麦面",
+    "玉米面"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        117.0
+      ],
+      [
+        943.0,
+        132.0
+      ],
+      [
+        937.0,
+        1377.0
+      ],
+      [
+        19.0,
+        1358.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1191333241408548,
+        0.024348589646900138,
+        -54.328917899166626
+      ],
+      [
+        -0.019331551942983007,
+        1.1560268061903858,
+        -134.36588493489793
+      ],
+      [
+        2.8914384466149445e-06,
+        1.8988084829885824e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8930920696770925,
+        -0.0195643667545897,
+        45.89194227771221
+      ],
+      [
+        0.014602277645348489,
+        0.8628070409782775,
+        116.72515753244198
+      ],
+      [
+        -2.8595900332706802e-06,
+        -1.632648412370041e-05,
+        0.9976509190807005
+      ]
+    ],
+    "xs": [
+      1,
+      247,
+      516,
+      763,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      230,
+      277,
+      323,
+      370,
+      416,
+      462,
+      509,
+      555,
+      601,
+      648,
+      694,
+      741,
+      787,
+      834,
+      880,
+      927,
+      973,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3c12c9746dc53192dfef730a46d50a8b6c545261be8f899a747a12c044e1eeed",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C8",
+    "date": "2026-10-24T06:33:05.952601+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0316/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 316,
+    "printed_page": 293,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 24,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 88,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

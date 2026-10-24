@@ -1,0 +1,130 @@
+{
+  "pdf_page": 339,
+  "printed_page": 316,
+  "words": [
+    "千斤扣（犁地用）",
+    "锯子",
+    "推刨"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        94.0,
+        116.0
+      ],
+      [
+        987.0,
+        133.0
+      ],
+      [
+        964.0,
+        1373.0
+      ],
+      [
+        48.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.115256426212477,
+        0.04120626153074211,
+        -109.61403040153891
+      ],
+      [
+        -0.021966205836678868,
+        1.1538718713031892,
+        -131.7843137225221
+      ],
+      [
+        -5.164176464115098e-06,
+        2.0444807075315168e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8964259561576604,
+        -0.0336749315012201,
+        93.82303427345317
+      ],
+      [
+        0.017552948419648853,
+        0.8639690424841381,
+        115.78161676298474
+      ],
+      [
+        4.270435180568585e-06,
+        -1.7837583681322268e-05,
+        0.9981173858877996
+      ]
+    ],
+    "xs": [
+      2,
+      254,
+      463,
+      717,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      372,
+      419,
+      465,
+      512,
+      558,
+      605,
+      651,
+      697,
+      744,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "59371ab974c5ec4d4fec67fb32c2a8dab6849aab109d88f7b46c3a88d98589d3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A9",
+    "date": "2026-10-24T06:46:06.704876+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0339/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 339,
+    "printed_page": 316,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 15,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 69,
+    "diacritic_needs_review": 24,
+    "unresolved_cells": 57,
+    "human_verified": 0
+  }
+}

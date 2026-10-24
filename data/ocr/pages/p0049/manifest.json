@@ -1,0 +1,147 @@
+{
+  "pdf_page": 49,
+  "printed_page": 26,
+  "words": [
+    "铜",
+    "铁",
+    "铁锈"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 49,
+  "layout": {
+    "quad": [
+      [
+        91.0,
+        114.0
+      ],
+      [
+        920.0,
+        140.0
+      ],
+      [
+        878.0,
+        1382.0
+      ],
+      [
+        16.0,
+        1356.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2059959623318615,
+        0.07282584313598198,
+        -118.04777868970133
+      ],
+      [
+        -0.03679023055524451,
+        1.173042351165297,
+        -130.37891705231664
+      ],
+      [
+        -1.9722108442329932e-06,
+        3.2008753305922004e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8276954079666853,
+        -0.05386023901826502,
+        90.685364706753
+      ],
+      [
+        0.0260478485403446,
+        0.8477670572810615,
+        113.60584150076753
+      ],
+      [
+        7.986307012358373e-07,
+        -2.7242190344861744e-05,
+        0.996542469304978
+      ]
+    ],
+    "xs": [
+      7,
+      248,
+      454,
+      720,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      236,
+      283,
+      331,
+      379,
+      425,
+      472,
+      519,
+      565,
+      612,
+      658,
+      704,
+      750,
+      796,
+      842,
+      888,
+      934,
+      980,
+      1026,
+      1072,
+      1118,
+      1164,
+      1210,
+      1256,
+      1303,
+      1349,
+      1396
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "6d7a89e76390638cbc455e29a89e11badbe7fc8744a94460afcaeb0d88464ed7",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0049/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 49,
+    "printed_page": 26,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  },
+  "batch_id": "C025_028",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic",
+    "skew",
+    "curved_outer_grid"
+  ],
+  "page_label_review": {
+    "printed_page_seen": 26,
+    "series": "body",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "page_label_status": "visually_verified"
+  },
+  "layout_detection_note": "Default vertical length threshold 0.35 missed curved left outside border; threshold 0.25 recovered five true line peaks, 30 true horizontal peaks. No equal row/column interpolation. Full overlay visually checked."
+}

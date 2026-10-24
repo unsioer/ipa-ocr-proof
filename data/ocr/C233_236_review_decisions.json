@@ -1,0 +1,52 @@
+{
+  "reviewer": "agent:Codex-C6-multimodal",
+  "review_date": "2026-10-24T05:59:47.233576+08:00",
+  "scope": "Actual source, overlay and all four seven-row review sheets visually inspected; initial TSV saved before actual second inspection of every review sheet; tones, blanks, glyphs, diacritics and cell edges checked; unresolved encoding retained; human review 0.",
+  "layout": {
+    "256": "verified",
+    "257": "verified",
+    "258": "verified",
+    "259": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ᴀɒɷɪʌʉʑʅɿ",
+    "legacy_glyph_message": "旧式字形暂用可见候选编码，需符号册/人工核对，未凭音系替换。",
+    "combining_message": "下附标/鼻化等已目视定位；具体字形与Unicode对应仍待符号册或人工复核。NFD仅检测，不改原串。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [],
+  "specific_issues": [
+    {
+      "page": 256,
+      "row": 15,
+      "column": 4,
+      "code": "SOURCE_UPPER_ARC",
+      "message": "原书上弧另存source_annotations，需人工。"
+    },
+    {
+      "page": 257,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_UPPER_ARC",
+      "message": "原书上弧另存source_annotations，需人工。"
+    }
+  ],
+  "tone_needs_review": [],
+  "source_annotations": {
+    "yndy2016-p0256-t01-r15-c04": [
+      {
+        "kind": "unencoded_upper_arc",
+        "target": "ni⁵⁵p‘o²¹",
+        "description": "原书可见独立上弧形记号，语义和Unicode未定，保留图证。"
+      }
+    ],
+    "yndy2016-p0257-t01-r16-c02": [
+      {
+        "kind": "unencoded_upper_arc",
+        "target": "fi²¹",
+        "description": "原书可见独立上弧形记号，语义和Unicode未定，保留图证。"
+      }
+    ]
+  }
+}

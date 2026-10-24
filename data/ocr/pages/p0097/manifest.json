@@ -1,0 +1,145 @@
+{
+  "pdf_page": 97,
+  "printed_page": 74,
+  "words": [
+    "骡",
+    "猪",
+    "公猪"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 97,
+  "layout": {
+    "quad": [
+      [
+        115.0,
+        121.0
+      ],
+      [
+        927.0,
+        129.0
+      ],
+      [
+        914.0,
+        1369.0
+      ],
+      [
+        78.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2298702972755307,
+        0.036609172163471156,
+        -145.86479401846609
+      ],
+      [
+        -0.011440962031061284,
+        1.1612576461527213,
+        -139.19646455090725
+      ],
+      [
+        -3.355237545596878e-06,
+        2.370393389205142e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8131465748842399,
+        -0.027976414638590127,
+        114.71523964380886
+      ],
+      [
+        0.008314704686001003,
+        0.8584094451026772,
+        120.7003825817467
+      ],
+      [
+        2.5312087079162075e-06,
+        -2.0441548255812988e-05,
+        0.997523822989642
+      ]
+    ],
+    "xs": [
+      7,
+      245,
+      467,
+      704,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      140,
+      188,
+      235,
+      283,
+      330,
+      377,
+      424,
+      471,
+      518,
+      564,
+      611,
+      657,
+      704,
+      750,
+      796,
+      842,
+      889,
+      935,
+      981,
+      1027,
+      1073,
+      1120,
+      1166,
+      1213,
+      1259,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "2c5a2f457690b642cd0dc5b6c50c51dcd8fc029b6dafa7c1f220b392b270ac06",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0097/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 97,
+    "printed_page": 74,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 74,
+    "human_verified": 0
+  },
+  "batch_id": "C073_076",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "status": "visually_verified",
+    "printed_page": 74,
+    "page_series": "body",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "review_date": "2026-10-24",
+    "anomaly": "none_seen"
+  }
+}

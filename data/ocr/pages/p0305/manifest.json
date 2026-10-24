@@ -1,0 +1,130 @@
+{
+  "pdf_page": 305,
+  "printed_page": 282,
+  "words": [
+    "蓑衣（棕皮制）",
+    "裤子",
+    "裤腰"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        84.0,
+        125.0
+      ],
+      [
+        972.0,
+        118.0
+      ],
+      [
+        986.0,
+        1358.0
+      ],
+      [
+        73.0,
+        1370.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1236523932319065,
+        0.00992785247032208,
+        -95.62778259027043
+      ],
+      [
+        0.009131230105393478,
+        1.158361761941358,
+        -145.56224357152283
+      ],
+      [
+        -4.0576087483046785e-06,
+        2.2682699057444425e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8903328616953241,
+        -0.009271455012224285,
+        83.79098353842195
+      ],
+      [
+        -0.0065457619740857485,
+        0.860902643618663,
+        124.6889635988422
+      ],
+      [
+        3.7610979574779375e-06,
+        -1.9565215519927574e-05,
+        0.9975117087907374
+      ]
+    ],
+    "xs": [
+      3,
+      254,
+      509,
+      772,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      560,
+      606,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1024,
+      1070,
+      1117,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "351a960b365a8c9b33dca62ab8dc72d375b6a5fccd27b1aa3764624a1c9d1d16",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A7",
+    "date": "2026-10-24T06:25:17.177527+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0305/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 305,
+    "printed_page": 282,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

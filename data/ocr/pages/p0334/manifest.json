@@ -1,0 +1,131 @@
+{
+  "pdf_page": 334,
+  "printed_page": 311,
+  "words": [
+    "条锄",
+    "钉耙",
+    "犁",
+    "犁弯（犁上套千斤处）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        120.0
+      ],
+      [
+        942.0,
+        130.0
+      ],
+      [
+        941.0,
+        1377.0
+      ],
+      [
+        24.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.124893606728143,
+        0.020864962060280077,
+        -55.37379496345634
+      ],
+      [
+        -0.012947590121070171,
+        1.158809315835779,
+        -138.44858116460318
+      ],
+      [
+        5.7304184849364194e-06,
+        1.9987460411901516e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8885407196767771,
+        -0.016807147874487078,
+        46.87494585141738
+      ],
+      [
+        0.009297295975467341,
+        0.8607230586884208,
+        119.68071281212944
+      ],
+      [
+        -5.277539499901897e-06,
+        -1.710735607028658e-05,
+        0.9973392734344121
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      514,
+      760,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "0082146d67a4766f71f5de87ae083b368b7d07f0b55fca6da284ff93704cbc33",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C9",
+    "date": "2026-10-24T06:42:15.960869+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0334/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 334,
+    "printed_page": 311,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 28,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 84,
+    "diacritic_needs_review": 42,
+    "unresolved_cells": 72,
+    "human_verified": 0
+  }
+}

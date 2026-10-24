@@ -1,0 +1,162 @@
+{
+  "reviewer": "agent:Codex-lane_B-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed all four source pages and overlays; all 16 seven-row enlarged sheets for first reading, then independently re-viewed all 16 sheets after raw readings saved for second-pass tone/diacritic/blank checking. 392 source cells. Legacy glyph mappings remain provisional. No human approval.",
+  "layout": {
+    "48": "verified",
+    "49": "verified",
+    "50": "verified",
+    "51": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔε",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 48,
+      "row": 1,
+      "column": 2,
+      "new": "mi⁵⁵du³³或lɔ²¹[?]ɣ²¹tʂɣ²¹",
+      "reason": "二读见第二读中声母为复杂h/f形，不能确认初读h；局部保留[?]，调值不改。"
+    },
+    {
+      "page": 48,
+      "row": 12,
+      "column": 1,
+      "new": "vɣ¹³n[?]ᴀ³³",
+      "reason": "二读见第二音节鼻音下伸形与A形，不能支持初读额外ɒ元音；撤回该确定性字形，保留局部[?]。"
+    },
+    {
+      "page": 48,
+      "row": 22,
+      "column": 1,
+      "new": "[?]ε³³du³³",
+      "reason": "二读不能确认首音节鼻音的复杂下伸形，不将其猜作nɒ；保留可辨ε与调值。"
+    },
+    {
+      "page": 50,
+      "row": 1,
+      "column": 3,
+      "new": "mo³³nd‘ə̠²¹lo̠²¹",
+      "reason": "二读可见ə形元音下方短横，初读漏记；下横精确编码仍待核。"
+    },
+    {
+      "page": 50,
+      "row": 27,
+      "column": 3,
+      "new": "tsε̠r²¹lu³³",
+      "reason": "二读下横位置在ε形元音下，初读误附到r；修订附着位置，编码仍待核。"
+    },
+    {
+      "page": 50,
+      "row": 28,
+      "column": 4,
+      "new": "ɑ⁵⁵t‘ɑ²¹çε̠²¹ka⁵⁵lo³³",
+      "reason": "二读见ç后ε形元音下方短横，补记下横候选，编码仍待核。"
+    },
+    {
+      "page": 51,
+      "row": 1,
+      "column": 2,
+      "new": "xɔ̠²¹[?]ɯ²¹",
+      "reason": "二读第二音节鼻音下伸形与ɯ连印，不能确认初读nɒ分割，保留局部[?]而不补造音节。"
+    },
+    {
+      "page": 51,
+      "row": 14,
+      "column": 1,
+      "new": "lu⁴⁴mɑ¹³[?]ε⁴⁴",
+      "reason": "二读最后辅音下伸形不能确认dʑ/ɖ的Unicode对应；保留ε与调值44，局部记[?]。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 48,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图调值为213，保留三位数字，不按常见调值缩写。"
+    },
+    {
+      "page": 48,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图调值为213，保留三位数字，不按常见调值缩写。"
+    },
+    {
+      "page": 49,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图调值为213，保留三位数字，不按常见调值缩写。"
+    },
+    {
+      "page": 49,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原图调值为213，保留三位数字，不按常见调值缩写。"
+    },
+    {
+      "page": 48,
+      "row": 1,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "原书或字连接两读，完整保留。"
+    },
+    {
+      "page": 48,
+      "row": 1,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书或字连接两读，长串首尾均在切片内。"
+    },
+    {
+      "page": 50,
+      "row": 1,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书分号连接两读，完整保留。"
+    },
+    {
+      "page": 50,
+      "row": 10,
+      "column": 2,
+      "code": "LONG_READING_CHECK",
+      "message": "原书或字连接两读，完整保留。"
+    },
+    {
+      "page": 50,
+      "row": 19,
+      "column": 4,
+      "code": "LONG_READING_CHECK",
+      "message": "长串接近右格边；对图确认当前切片包含首尾，附标编码仍需复核。"
+    },
+    {
+      "page": 51,
+      "row": 23,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "首调原图为34，忠实保留不改成33/35。"
+    },
+    {
+      "page": 51,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_P_WITH_TONE",
+      "message": "末段原图为p形后接44，未凭音系增补元音；字形/排印疑点保留。"
+    },
+    {
+      "page": 48,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_SEGMENT_CHECK",
+      "message": "末鼻音n/ŋ旧形仍待核，候选n不作最终编码。"
+    }
+  ]
+}

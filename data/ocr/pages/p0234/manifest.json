@@ -1,0 +1,131 @@
+{
+  "pdf_page": 234,
+  "printed_page": 211,
+  "words": [
+    "扭伤",
+    "瘿袋",
+    "老茧",
+    "尸体"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        38.0,
+        119.0
+      ],
+      [
+        935.0,
+        126.0
+      ],
+      [
+        947.0,
+        1372.0
+      ],
+      [
+        26.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1199630333282249,
+        0.010820898872736467,
+        -43.846282232328186
+      ],
+      [
+        -0.009048692999013683,
+        1.1595253743021856,
+        -137.63966920799757
+      ],
+      [
+        3.1731671764846688e-06,
+        2.1598128198227752e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8927062252589852,
+        -0.009036809744891308,
+        37.89802559927936
+      ],
+      [
+        0.006613285320192478,
+        0.8601494890255196,
+        118.68065911353274
+      ],
+      [
+        -2.9755406763923155e-06,
+        -1.854894362555064e-05,
+        0.9973164631389305
+      ]
+    ],
+    "xs": [
+      1,
+      245,
+      520,
+      767,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1115,
+      1161,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "a719e0d9976987f120b6ef04370234abf5cc5ae96a5fe253d13306fa31c74a71",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C5-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0234/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 234,
+    "printed_page": 211,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 40,
+    "unresolved_cells": 84,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 247,
+  "printed_page": 224,
+  "words": [
+    "麻子",
+    "木匠",
+    "石匠"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        202.0,
+        124.0
+      ],
+      [
+        1058.0,
+        135.0
+      ],
+      [
+        1051.0,
+        1368.0
+      ],
+      [
+        171.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.158195913823216,
+        0.02888501474538995,
+        -237.53731642071804
+      ],
+      [
+        -0.014874877434624931,
+        1.1575359167308155,
+        -140.52972843282691
+      ],
+      [
+        -9.717591744056304e-06,
+        2.227685647142449e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.864778229851717,
+        -0.025463972426301995,
+        201.83865488814652
+      ],
+      [
+        0.012100306769750062,
+        0.8612176470965552,
+        123.90095646599093
+      ],
+      [
+        8.134004989676743e-06,
+        -1.943267040324858e-05,
+        0.9992012618225073
+      ]
+    ],
+    "xs": [
+      4,
+      251,
+      520,
+      746,
+      998
+    ],
+    "ys": [
+      0,
+      88,
+      135,
+      182,
+      230,
+      277,
+      324,
+      372,
+      418,
+      466,
+      512,
+      559,
+      605,
+      652,
+      699,
+      745,
+      791,
+      838,
+      884,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1211,
+      1257,
+      1305,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "26a263f6e3ff6525ba7c910f18e5e84e13b401c4a9acc72b0511cfd7d225952d",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C5-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0247/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 247,
+    "printed_page": 224,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 11,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 73,
+    "diacritic_needs_review": 50,
+    "unresolved_cells": 73,
+    "human_verified": 0
+  }
+}

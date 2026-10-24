@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 84,
+    "printed_page": 61,
+    "words": [
+      "初二",
+      "初三",
+      "初七",
+      "初十"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 85,
+    "printed_page": 62,
+    "words": [
+      "十一（纪日）",
+      "二十（纪日）",
+      "二十一（纪日）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 86,
+    "printed_page": 63,
+    "words": [
+      "三十（纪日）",
+      "白天",
+      "早晨",
+      "中午"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 87,
+    "printed_page": 64,
+    "words": [
+      "上午",
+      "下午",
+      "夜里"
+    ],
+    "has_dialect_labels": true
+  }
+]

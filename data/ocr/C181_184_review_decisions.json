@@ -1,0 +1,107 @@
+{
+  "reviewer": "agent:Codex-A3-multimodal",
+  "review_date": "2026-10-24T05:25:37.435087+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "204": "verified",
+    "205": "verified",
+    "206": "verified",
+    "207": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 204,
+      "row": 21,
+      "column": 2,
+      "new": "k[?]⁵⁵ kæ⁵³",
+      "reason": "二读首音节为双环ω形元音，不能径定ɑ，保留k与局部疑问。"
+    },
+    {
+      "page": 206,
+      "row": 11,
+      "column": 1,
+      "new": "lɪ̣²¹ k[?]³³k‘o²¹",
+      "reason": "二读中元音有横笔，不能径作ɯ，保留可辨部分与调值。"
+    },
+    {
+      "page": 207,
+      "row": 16,
+      "column": 3,
+      "new": "lɪ²¹wɑ²¹v[?]²¹zɑ²¹du̠⁵⁵ŋɯ³³",
+      "reason": "二读密排中v之后字形仍不清，保留局部[?]而不凭音系补元音。"
+    },
+    {
+      "page": 207,
+      "row": 23,
+      "column": 2,
+      "new": "lo⁵⁵ d[?]³³",
+      "reason": "二读d后直竖为旧式舌尖元音或l形，不能确定字码。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 204,
+      "row": 9,
+      "column": 4,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末调213原印照录。"
+    },
+    {
+      "page": 204,
+      "row": 20,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "末调34原印照录，不按常见调改成33。"
+    },
+    {
+      "page": 204,
+      "row": 21,
+      "column": 1,
+      "code": "LONG_READING_CHECK",
+      "message": "六音节长串逐节核查，53/33/33/21/33原顺序保留，字符旧式编码待核。"
+    },
+    {
+      "page": 205,
+      "row": 10,
+      "column": 1,
+      "code": "SOURCE_ALTERNATIVE",
+      "message": "原印汉字或，保留两读及各调值，不与agent疑问混同。"
+    },
+    {
+      "page": 206,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "ku后ᴀ上可见波形鼻化，记ᴀ̃候选，精确字形仍需符号册核定。"
+    },
+    {
+      "page": 207,
+      "row": 4,
+      "column": 3,
+      "code": "SOURCE_TONE_NOTE",
+      "message": "末调35原印照录。"
+    },
+    {
+      "page": 207,
+      "row": 16,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "胳膊为六音节密排候选，完整来源格保留，下附标及中部旧字形待核。"
+    },
+    {
+      "page": 204,
+      "row": 28,
+      "column": 3,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "首元音为小型大写E形，暂记ᴇ；n下点可见，Unicode对应待核。"
+    }
+  ],
+  "tone_needs_review": []
+}

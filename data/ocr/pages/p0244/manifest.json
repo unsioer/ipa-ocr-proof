@@ -1,0 +1,131 @@
+{
+  "pdf_page": 244,
+  "printed_page": 221,
+  "words": [
+    "主人",
+    "客人",
+    "瞎子",
+    "结膜炎"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        124.0
+      ],
+      [
+        944.0,
+        131.0
+      ],
+      [
+        953.0,
+        1376.0
+      ],
+      [
+        32.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.116890782316113,
+        0.012579622648773596,
+        -52.93684919498913
+      ],
+      [
+        -0.009020844265551714,
+        1.1572454500664886,
+        -143.0834769720292
+      ],
+      [
+        1.4333435116909371e-06,
+        2.066384460529161e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8951986014240142,
+        -0.010550316488685369,
+        45.87941739679179
+      ],
+      [
+        0.00680213632578637,
+        0.8618386286681451,
+        123.67495124352567
+      ],
+      [
+        -1.4236853950459711e-06,
+        -1.779377726995083e-05,
+        0.997378639060691
+      ]
+    ],
+    "xs": [
+      1,
+      246,
+      520,
+      767,
+      996
+    ],
+    "ys": [
+      2,
+      90,
+      138,
+      184,
+      231,
+      277,
+      324,
+      371,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "041b22f96874659b59525822a6771040e624bf2fe7cab1877c02b10ceccccc4f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C5-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0244/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 244,
+    "printed_page": 221,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 7,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 105,
+    "diacritic_needs_review": 47,
+    "unresolved_cells": 95,
+    "human_verified": 0
+  }
+}

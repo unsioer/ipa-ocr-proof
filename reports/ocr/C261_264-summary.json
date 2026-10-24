@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 284,
+      "printed_page": 261,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 24,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 88,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 285,
+      "printed_page": 262,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 7,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 77,
+      "diacritic_needs_review": 25,
+      "unresolved_cells": 72,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 286,
+      "printed_page": 263,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 23,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 88,
+      "diacritic_needs_review": 23,
+      "unresolved_cells": 83,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 287,
+      "printed_page": 264,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 14,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 70,
+      "diacritic_needs_review": 32,
+      "unresolved_cells": 55,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 68,
+  "unresolved_cells": 287,
+  "warning_count": 722,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 258,
+    "DIACRITIC_ENCODING_CHECK": 113,
+    "UNRESOLVED_SYLLABLE": 198,
+    "RHYME_NOT_IN_DIALECT": 61,
+    "NO_LOCAL_ANALYSIS": 67,
+    "ONSET_NOT_IN_DIALECT": 9,
+    "DIACRITIC_REFERENCE_MISMATCH": 12,
+    "SOURCE_TONE_34": 2,
+    "SOURCE_SINGLE_DIGIT_TONE": 1,
+    "TONE_LENGTH": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "228a79be49e09fa56a6c04538e8d19322d40ff85bc6076e8ce0a12ef9281b54e",
+  "decisions_sha256": "8c31d9a31ef72976a030ac4087ca04d990c41f08a685c0cc7cf51fcaa00673d7"
+}

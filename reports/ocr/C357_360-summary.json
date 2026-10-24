@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 380,
+      "printed_page": 357,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 25,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 87,
+      "diacritic_needs_review": 55,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 381,
+      "printed_page": 358,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 15,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 69,
+      "diacritic_needs_review": 31,
+      "unresolved_cells": 38,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 382,
+      "printed_page": 359,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 16,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 96,
+      "diacritic_needs_review": 46,
+      "unresolved_cells": 49,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 383,
+      "printed_page": 360,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 11,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 73,
+      "diacritic_needs_review": 45,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 34,
+  "source_blank": 67,
+  "unresolved_cells": 210,
+  "warning_count": 592,
+  "warning_codes": {
+    "LEGACY_VOWEL_AND_FINE_MARKS": 145,
+    "LEGACY_GLYPH_CHECK": 154,
+    "DIACRITIC_ENCODING_CHECK": 59,
+    "SOURCE_GLYPH_ENCODING": 7,
+    "UNRESOLVED_SYLLABLE": 72,
+    "RHYME_NOT_IN_DIALECT": 53,
+    "NO_LOCAL_ANALYSIS": 56,
+    "ONSET_NOT_IN_DIALECT": 5,
+    "DIACRITIC_REFERENCE_MISMATCH": 40,
+    "REFERENCE_EXTENSION": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "012c70d284f072d53cab01567e84b79ee1544fd7eb46068ff4730a2bf7275a51",
+  "decisions_sha256": "da2f47d09002eabde2776eda17412f7206470f22e76e439e2fc619abf8077f01"
+}

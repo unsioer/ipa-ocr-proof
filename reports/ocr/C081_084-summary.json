@@ -1,0 +1,79 @@
+{
+  "pages": [
+    {
+      "pdf_page": 104,
+      "printed_page": 81,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 7,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 105,
+      "diacritic_needs_review": 33,
+      "unresolved_cells": 100,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 105,
+      "printed_page": 82,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 2,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 82,
+      "diacritic_needs_review": 25,
+      "unresolved_cells": 77,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 106,
+      "printed_page": 83,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 5,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 107,
+      "diacritic_needs_review": 56,
+      "unresolved_cells": 100,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 107,
+      "printed_page": 84,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 7,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 77,
+      "diacritic_needs_review": 21,
+      "unresolved_cells": 61,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 1,
+  "source_blank": 21,
+  "unresolved_cells": 338,
+  "warning_count": 870,
+  "warning_codes": {
+    "DIACRITIC_ENCODING_CHECK": 110,
+    "LEGACY_GLYPH_CHECK": 321,
+    "UNRESOLVED_SYLLABLE": 153,
+    "SOURCE_GLYPH_REVIEW": 6,
+    "RHYME_NOT_IN_DIALECT": 67,
+    "NO_LOCAL_ANALYSIS": 69,
+    "DIACRITIC_REFERENCE_MISMATCH": 39,
+    "ONSET_NOT_IN_DIALECT": 2,
+    "UNRESOLVED_GLYPH": 26,
+    "UNCERTAINTY_MARKER": 26,
+    "MISSING_TONE": 51
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "dfec297492465fe8270c4ce7c70b73474d9e1e41969ed2ddc11e4eb4bcb46e06",
+  "decisions_sha256": "2505b93fa46d28ec04b463361a4713fc9113240c2ec9fad81de866a60e23681d"
+}

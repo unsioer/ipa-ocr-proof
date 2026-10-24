@@ -1,0 +1,26 @@
+{
+  "result": "passed",
+  "batch": "C357_360",
+  "pages": [
+    380,
+    381,
+    382,
+    383
+  ],
+  "cells": 392,
+  "unique_ids": 392,
+  "crop_dimensions_checked": 392,
+  "polygon_bounds_checked": 392,
+  "raw_initial_roundtrip": 392,
+  "reviews": 392,
+  "revisions": 34,
+  "source_blank": 67,
+  "tone_verified": 325,
+  "tone_needs_review": 0,
+  "diacritic_needs_review": 177,
+  "explicit_combining_cells": 59,
+  "unknown_glyph_cells": 0,
+  "windows_ocr": "not_run",
+  "human_verified": 0,
+  "export_encoding": "UTF-8 BOM"
+}

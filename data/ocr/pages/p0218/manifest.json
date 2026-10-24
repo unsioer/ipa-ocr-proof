@@ -1,0 +1,131 @@
+{
+  "pdf_page": 218,
+  "printed_page": 195,
+  "words": [
+    "骨髓",
+    "锁骨",
+    "筋",
+    "血"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        123.0
+      ],
+      [
+        943.0,
+        127.0
+      ],
+      [
+        956.0,
+        1374.0
+      ],
+      [
+        37.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1204181581585506,
+        0.009006576834071946,
+        -53.767462384042716
+      ],
+      [
+        -0.005162739451789156,
+        1.156453637200665,
+        -142.00114862144773
+      ],
+      [
+        2.448568274934996e-06,
+        2.068213988805353e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8923855849489827,
+        -0.007788312285538477,
+        46.875359080437384
+      ],
+      [
+        0.003706147450087932,
+        0.8624897974906907,
+        122.67381206157025
+      ],
+      [
+        -2.26171809232386e-06,
+        -1.7819064429343767e-05,
+        0.9973480655412214
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      521,
+      768,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "88607b08a52024e5a587b56c3cb657d58c5ee60ba5ba9c36fc9c461c4672fe64",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B4-multimodal",
+    "date": "2026-10-24T05:32:19.821757+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0218/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 218,
+    "printed_page": 195,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 11,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 101,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 96,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 378,
+  "printed_page": 355,
+  "words": [
+    "木桥",
+    "轿子",
+    "牛车",
+    "船"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        47.0,
+        118.0
+      ],
+      [
+        940.0,
+        135.0
+      ],
+      [
+        934.0,
+        1381.0
+      ],
+      [
+        19.0,
+        1360.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1241541788276426,
+        0.025343250408352645,
+        -55.82574995308481
+      ],
+      [
+        -0.022017269559402475,
+        1.1565542186203783,
+        -135.43858612791274
+      ],
+      [
+        2.7774208690108955e-06,
+        1.9963312266142914e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8890444560893683,
+        -0.02029063973726525,
+        46.883437945175324
+      ],
+      [
+        0.016596736249523528,
+        0.8622419425058347,
+        117.70735484107848
+      ],
+      [
+        -2.8005764541691045e-06,
+        -1.715684950095776e-05,
+        0.9975199562803261
+      ]
+    ],
+    "xs": [
+      0,
+      239,
+      462,
+      743,
+      996
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      649,
+      696,
+      742,
+      788,
+      835,
+      881,
+      928,
+      974,
+      1021,
+      1068,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "7973a7930bbdd7e4f5b75e886d5432316b6bccaf4e0cfa91ad11f7d021da166e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C11",
+    "date": "2026-10-24T07:01:26.444971+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0378/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 378,
+    "printed_page": 355,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 17,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 95,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 85,
+    "human_verified": 0
+  }
+}

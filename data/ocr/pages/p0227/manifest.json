@@ -1,0 +1,130 @@
+{
+  "pdf_page": 227,
+  "printed_page": 204,
+  "words": [
+    "精子",
+    "阴毛",
+    "疮（疥疮）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        194.0,
+        123.0
+      ],
+      [
+        1052.0,
+        127.0
+      ],
+      [
+        1052.0,
+        1369.0
+      ],
+      [
+        170.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1639452403419563,
+        0.02243749860900158,
+        -228.56518895524675
+      ],
+      [
+        -0.005396522096430717,
+        1.1575539896843865,
+        -141.33221544447198
+      ],
+      [
+        -2.9447661687434716e-06,
+        2.2459958567569155e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8595420304416906,
+        -0.02041691204190073,
+        193.57581919146472
+      ],
+      [
+        0.004304427328316581,
+        0.8614258114674855,
+        122.73106062139257
+      ],
+      [
+        2.434473032406659e-06,
+        -1.940771106644556e-05,
+        0.9978135009869314
+      ]
+    ],
+    "xs": [
+      2,
+      251,
+      444,
+      698,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      187,
+      234,
+      281,
+      328,
+      375,
+      421,
+      468,
+      514,
+      561,
+      608,
+      654,
+      700,
+      747,
+      793,
+      839,
+      886,
+      932,
+      978,
+      1025,
+      1071,
+      1118,
+      1164,
+      1211,
+      1258,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "0f8f65f56d40c677b788fe98d1550a4eae2dae8caa6c44cee17a8855dac712f9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B4-multimodal",
+    "date": "2026-10-24T05:36:35.196669+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0227/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 227,
+    "printed_page": 204,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 8,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 33,
+    "unresolved_cells": 71,
+    "human_verified": 0
+  }
+}

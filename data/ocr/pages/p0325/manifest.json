@@ -1,0 +1,130 @@
+{
+  "pdf_page": 325,
+  "printed_page": 302,
+  "words": [
+    "甜白酒",
+    "酒糟（酒渣）",
+    "酒粮（未烤的）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        121.0
+      ],
+      [
+        986.0,
+        136.0
+      ],
+      [
+        967.0,
+        1378.0
+      ],
+      [
+        51.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1215744785464714,
+        0.040538836573968826,
+        -112.57634916591145
+      ],
+      [
+        -0.019527610733388767,
+        1.158638236847733,
+        -138.32057602817036
+      ],
+      [
+        -3.414533776135764e-06,
+        2.3352264234348282e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8913186995562448,
+        -0.033115819519193714,
+        95.76080590781012
+      ],
+      [
+        0.015342783799266835,
+        0.860112678891987,
+        120.69851577963571
+      ],
+      [
+        2.685149063565245e-06,
+        -2.019865363307154e-05,
+        0.9975083948730225
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      510,
+      742,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      234,
+      280,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      607,
+      653,
+      699,
+      746,
+      792,
+      838,
+      885,
+      931,
+      977,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "9d934f4928cd710ac7774cb99354ddc1657c6184cce869546a00d5208d75727c",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C9",
+    "date": "2026-10-24T06:38:07.156722+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0325/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 325,
+    "printed_page": 302,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 28,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 56,
+    "diacritic_needs_review": 22,
+    "unresolved_cells": 51,
+    "human_verified": 0
+  }
+}

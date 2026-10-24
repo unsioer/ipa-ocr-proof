@@ -1,0 +1,130 @@
+{
+  "pdf_page": 311,
+  "printed_page": 288,
+  "words": [
+    "席子",
+    "草席",
+    "凉席（滑席）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        120.0
+      ],
+      [
+        987.0,
+        131.0
+      ],
+      [
+        976.0,
+        1373.0
+      ],
+      [
+        62.0,
+        1365.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.120387716729082,
+        0.030596933629549246,
+        -111.22885284153782
+      ],
+      [
+        -0.014256616240092147,
+        1.1547859154474627,
+        -137.20567469464666
+      ],
+      [
+        -3.146638974697591e-06,
+        2.066684096994527e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8924944769892833,
+        -0.025361670014012128,
+        95.79137179727071
+      ],
+      [
+        0.011324317691217304,
+        0.8635183941499457,
+        119.73921474658837
+      ],
+      [
+        2.574320033179295e-06,
+        -1.792600134584896e-05,
+        0.9978267895549032
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      510,
+      740,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      186,
+      232,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      651,
+      698,
+      744,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "43e94092c1d34c9ae341dc10ef5c3d36adc6e025b90711f221ec8a394033d261",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C8",
+    "date": "2026-10-24T06:27:35.436323+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0311/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 311,
+    "printed_page": 288,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 19,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 65,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 62,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 216,
+    "printed_page": 193,
+    "words": [
+      "小腿肚",
+      "膝盖",
+      "腿弯（后方）",
+      "腋下"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 217,
+    "printed_page": 194,
+    "words": [
+      "皮肤",
+      "鸡皮疙瘩",
+      "骨头"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 218,
+    "printed_page": 195,
+    "words": [
+      "骨髓",
+      "锁骨",
+      "筋",
+      "血"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 219,
+    "printed_page": 196,
+    "words": [
+      "血管",
+      "血液",
+      "胃"
+    ],
+    "has_dialect_labels": true
+  }
+]

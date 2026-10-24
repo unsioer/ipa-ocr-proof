@@ -1,0 +1,94 @@
+{
+  "reviewer": "agent:Codex-lane-A-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed originals and overlays for PDF60-63, all16 seven-row enlarged sheets, then after initial TSV read all16 again for tone, diacritic position, blank and complete cell boundary;392 cells. Independent Windows OCR not run. Legacy symbols unresolved kept [?]; no human approval.",
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçu",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 60,
+      "row": 23,
+      "column": 4,
+      "new": "ɔ³³m̥u̠³³",
+      "reason": "Second pass locates round lower mark beneath m and a separate lower mark beneath u; initial assignment to u alone retracted, exact code still provisional."
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 60,
+      "row": 6,
+      "column": 2,
+      "code": "SOURCE_TONE_34",
+      "message": "Tone34 visible in source and retained, not regularized."
+    },
+    {
+      "page": 60,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "Tone34 visible in source and retained, not regularized."
+    },
+    {
+      "page": 60,
+      "row": 20,
+      "column": 4,
+      "code": "SOURCE_TONE_34",
+      "message": "Tone34 visible in source and retained, not regularized."
+    },
+    {
+      "page": 62,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_TONE_34",
+      "message": "Tone34 visible in source and retained, not regularized."
+    },
+    {
+      "page": 62,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "Tone34 visible in source and retained, not regularized."
+    },
+    {
+      "page": 60,
+      "row": 10,
+      "column": 2,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Parenthesized optional material retained in source order."
+    },
+    {
+      "page": 60,
+      "row": 10,
+      "column": 3,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Parenthesized optional material retained in source order."
+    },
+    {
+      "page": 60,
+      "row": 26,
+      "column": 2,
+      "code": "SOURCE_PARENTHESES",
+      "message": "Parenthesized optional material retained in source order."
+    },
+    {
+      "page": 60,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Source Chinese 或 is connective between IPA alternatives, preserved."
+    },
+    {
+      "page": 63,
+      "row": 28,
+      "column": 1,
+      "code": "SOURCE_ALTERNATIVES",
+      "message": "Source Chinese 或 is connective between IPA alternatives, preserved."
+    }
+  ],
+  "tone_needs_review": []
+}

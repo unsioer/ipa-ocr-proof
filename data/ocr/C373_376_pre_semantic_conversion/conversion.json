@@ -1,0 +1,7 @@
+{
+  "operation": "Source-position-only semantic projection; source strings and geometry unchanged",
+  "affected_grids": 56,
+  "nonempty": 10,
+  "source_rows": "Original record_id rXX retained",
+  "pre_projection_files_preserved": true
+}

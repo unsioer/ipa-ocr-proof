@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 52,
+    "printed_page": 29,
+    "words": [
+      "尘土",
+      "火",
+      "火星",
+      "火花"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 53,
+    "printed_page": 30,
+    "words": [
+      "火焰",
+      "火炭",
+      "火灰"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 54,
+    "printed_page": 31,
+    "words": [
+      "火柴头",
+      "火药",
+      "火塘",
+      "木炭"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 55,
+    "printed_page": 32,
+    "words": [
+      "烟（炊烟）",
+      "锅烟",
+      "东"
+    ],
+    "has_dialect_labels": true
+  }
+]

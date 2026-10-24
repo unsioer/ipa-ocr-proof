@@ -1,0 +1,100 @@
+{
+  "reviewer": "agent:Codex-A5-multimodal",
+  "review_date": "2026-10-24T05:46:56.376782+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "240": "verified",
+    "241": "verified",
+    "242": "verified",
+    "243": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 240,
+      "row": 24,
+      "column": 2,
+      "new": "zo³³[?]ɛ²¹",
+      "reason": "二读声母为带钩旧t形而非已确定ɬ，保留局部疑问。"
+    },
+    {
+      "page": 242,
+      "row": 21,
+      "column": 1,
+      "new": "k‘uɑ⁵³ ni[?]³³",
+      "reason": "二读末元音双环ω形与ɷ对应未定，保留局部疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 240,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_SUPRASEGMENTAL_MARK",
+      "message": "原图dzɑ调21上有上弧，独立保留此说明；Unicode附着未定。"
+    },
+    {
+      "page": 240,
+      "row": 13,
+      "column": 4,
+      "code": "SOURCE_SUPRASEGMENTAL_MARK",
+      "message": "原图dzɷ调21上有上弧，独立保存未编码符号。"
+    },
+    {
+      "page": 243,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_SUPRASEGMENTAL_MARK",
+      "message": "原图ga21 a44之间上弧，尚未确定编码与附着。"
+    },
+    {
+      "page": 240,
+      "row": 12,
+      "column": 3,
+      "code": "SOURCE_NONSTANDARD_TONE",
+      "message": "原印首调34照录。"
+    },
+    {
+      "page": 241,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "含原书“或”多读；第二音节旧式t形暂记t，编码待符号册。"
+    },
+    {
+      "page": 243,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213原印保留。"
+    },
+    {
+      "page": 243,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "首调213原印保留。"
+    },
+    {
+      "page": 242,
+      "row": 11,
+      "column": 4,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "ʉ为横笔穿u旧字暂码，待符号册裁定。"
+    },
+    {
+      "page": 243,
+      "row": 11,
+      "column": 1,
+      "code": "SOURCE_DETAIL_CHECK",
+      "message": "ʉ为横笔穿u旧字暂码，待符号册裁定。"
+    }
+  ],
+  "tone_needs_review": []
+}

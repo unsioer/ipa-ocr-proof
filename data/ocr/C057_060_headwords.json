@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 80,
+    "printed_page": 57,
+    "words": [
+      "今晚",
+      "今晨",
+      "昨天",
+      "昨晚"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 81,
+    "printed_page": 58,
+    "words": [
+      "昨天早晨",
+      "前天",
+      "明天"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 82,
+    "printed_page": 59,
+    "words": [
+      "明晚",
+      "明天早晨",
+      "后天",
+      "大前天"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 83,
+    "printed_page": 60,
+    "words": [
+      "大后天",
+      "大大后天",
+      "初一"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "reviewer": "agent:Codex-C5-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "244": "verified",
+    "245": "verified",
+    "246": "verified",
+    "247": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 246,
+      "row": 6,
+      "column": 4,
+      "new": "ko²¹to²¹ku¹³ 或 dze̠²¹gu³¹ku¹³",
+      "reason": "二读gu后原印31，初读33更正，非典型值照录。"
+    },
+    {
+      "page": 247,
+      "row": 24,
+      "column": 1,
+      "new": "[?]ᴀ²¹dze²¹",
+      "reason": "二读首辅音有侧向横穿笔画，不能把猜测ɬ当确定字形，局部保留疑问。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 244,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "tɯ³³上方独立弧形，未定编码。"
+    },
+    {
+      "page": 246,
+      "row": 15,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末go下方有弧形线，字母与附标关系未定。"
+    },
+    {
+      "page": 244,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调213。"
+    },
+    {
+      "page": 244,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调213。"
+    },
+    {
+      "page": 244,
+      "row": 12,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "末调34。"
+    },
+    {
+      "page": 244,
+      "row": 14,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调34。"
+    },
+    {
+      "page": 244,
+      "row": 23,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调35。"
+    },
+    {
+      "page": 246,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印34。"
+    },
+    {
+      "page": 246,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原印34。"
+    },
+    {
+      "page": 246,
+      "row": 6,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调34。"
+    },
+    {
+      "page": 246,
+      "row": 9,
+      "column": 2,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调213。"
+    },
+    {
+      "page": 246,
+      "row": 20,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调34。"
+    },
+    {
+      "page": 246,
+      "row": 21,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首调31。"
+    },
+    {
+      "page": 247,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "中间dæ原印213。"
+    },
+    {
+      "page": 246,
+      "row": 6,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "原书两种读法间汉字或照录，长串保留；末段gu调值31照原印。"
+    },
+    {
+      "page": 246,
+      "row": 16,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "两读间原书或保留，不拆去多读证据。"
+    },
+    {
+      "page": 247,
+      "row": 14,
+      "column": 1,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "首旧式元音ɔ与邻行不同，按原图保留，不据邻行统一。"
+    },
+    {
+      "page": 244,
+      "row": 8,
+      "column": 4,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "长串中t及侧擦连字暂录tɬ，字形编码仍待符号册。"
+    },
+    {
+      "page": 247,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_GLYPH_REVIEW",
+      "message": "右边缘有纸张弯曲但完整长串与调值可见，附标仍待编码核定。"
+    }
+  ],
+  "tone_needs_review": [],
+  "source_annotations": {
+    "yndy2016-p0244-t01-r13-c03": [
+      {
+        "kind": "unencoded_upper_arc",
+        "target": "tɯ³³",
+        "description": "tɯ³³上方独立弧形，未定编码。"
+      }
+    ],
+    "yndy2016-p0246-t01-r15-c01": [
+      {
+        "kind": "unencoded_lower_arc",
+        "target": "go²¹",
+        "description": "末go下方有弧形线，字母与附标关系未定。"
+      }
+    ]
+  }
+}

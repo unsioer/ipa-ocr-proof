@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 284,
+    "printed_page": 261,
+    "words": [
+      "木板房",
+      "屋檐",
+      "屋脊",
+      "屋背"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 285,
+    "printed_page": 262,
+    "words": [
+      "楼",
+      "楼板",
+      "楼梯"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 286,
+    "printed_page": 263,
+    "words": [
+      "商店",
+      "厕所",
+      "家",
+      "三脚架"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 287,
+    "printed_page": 264,
+    "words": [
+      "锅庄",
+      "吹火筒",
+      "墙壁"
+    ],
+    "has_dialect_labels": true
+  }
+]

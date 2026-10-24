@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 240,
+    "printed_page": 217,
+    "words": [
+      "儿童",
+      "养子",
+      "养女",
+      "双胞胎"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 241,
+    "printed_page": 218,
+    "words": [
+      "鳏夫",
+      "寡妇",
+      "孤儿"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 242,
+    "printed_page": 219,
+    "words": [
+      "孤女",
+      "独生子",
+      "独女",
+      "朋友"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 243,
+    "printed_page": 220,
+    "words": [
+      "伙伴",
+      "邻居",
+      "熟人"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "pdf_page": 260,
+  "printed_page": 237,
+  "words": [
+    "父母",
+    "干妈",
+    "伯父",
+    "大伯父"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        53.0,
+        119.0
+      ],
+      [
+        955.0,
+        127.0
+      ],
+      [
+        957.0,
+        1374.0
+      ],
+      [
+        33.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1144106242455163,
+        0.017945420680282053,
+        -61.19926814596591
+      ],
+      [
+        -0.010258668516312788,
+        1.1566648752142716,
+        -137.09941071913372
+      ],
+      [
+        4.021511882991805e-06,
+        1.974606993204952e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8970081188180535,
+        -0.014819378344584442,
+        52.86451235438809
+      ],
+      [
+        0.007510571170983355,
+        0.8624118062275353,
+        118.69579189004118
+      ],
+      [
+        -3.7556330725388e-06,
+        -1.696964752988275e-05,
+        0.9974436293280774
+      ]
+    ],
+    "xs": [
+      1,
+      255,
+      486,
+      735,
+      997
+    ],
+    "ys": [
+      1,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      416,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      787,
+      834,
+      880,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "3f440ebdca6452ea21f191452925e8a5cfb26b48c6e09554fa7c127f7cbdd651",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B6-multimodal",
+    "date": "2026-10-24T06:00:40.008194+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0260/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 260,
+    "printed_page": 237,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 6,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 106,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 98,
+    "human_verified": 0
+  }
+}

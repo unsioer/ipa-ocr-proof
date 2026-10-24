@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 264,
+    "printed_page": 241,
+    "words": [
+      "四叔",
+      "叔母",
+      "姑父（父之姐夫）",
+      "姑父（父之妹夫）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 265,
+    "printed_page": 242,
+    "words": [
+      "姑母（父之姐）",
+      "姑母（父之妹）",
+      "舅父（母之兄）"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 266,
+    "printed_page": 243,
+    "words": [
+      "舅父（母之弟）",
+      "舅母（母兄之妻）",
+      "舅母（母弟之妻）",
+      "姨父（母之姐夫）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 267,
+    "printed_page": 244,
+    "words": [
+      "姨父（母之妹夫）",
+      "姨母（母之姐）",
+      "姨母（母之妹）"
+    ],
+    "has_dialect_labels": true
+  }
+]

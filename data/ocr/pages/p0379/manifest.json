@@ -1,0 +1,130 @@
+{
+  "pdf_page": 379,
+  "printed_page": 356,
+  "words": [
+    "集市",
+    "生意",
+    "钱"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        96.0,
+        125.0
+      ],
+      [
+        987.0,
+        131.0
+      ],
+      [
+        982.0,
+        1373.0
+      ],
+      [
+        65.0,
+        1372.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1192561241334273,
+        0.027824330271159808,
+        -110.92662920070403
+      ],
+      [
+        -0.0077929697762233055,
+        1.1572560117691613,
+        -143.90887637262773
+      ],
+      [
+        -4.693745283028413e-06,
+        2.3322914152820094e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8936891028630334,
+        -0.02341728641015884,
+        95.76396435901559
+      ],
+      [
+        0.006520828034566751,
+        0.8614432380899977,
+        124.69266192580152
+      ],
+      [
+        4.042664298601754e-06,
+        -2.0201281467129384e-05,
+        0.9975412954064121
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      494,
+      761,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      931,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "0b36de82a73f7dd4444e903cee6fb17b837b42f16d72a0757adbaf30b82488b4",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C11",
+    "date": "2026-10-24T07:01:26.444971+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0379/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 379,
+    "printed_page": 356,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 35,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  }
+}

@@ -76,8 +76,34 @@ class OutputEvidenceTest(unittest.TestCase):
         # Preserve visibly printed three-digit 213, rather than a whitelist repair.
         self.assertEqual(current['yndy2016-p0034-t01-r09-c01']['agent_candidate'],'ɕi²¹³ɔ³³')
         corpus=jl('data/proof/corpus.jsonl')
-        self.assertEqual(len(corpus),1064)
-        self.assertEqual(len({r['record_id'] for r in corpus}),1064)
+        manifest=json.loads((ROOT/'data/proof/manifest.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(corpus),manifest['records'])
+        self.assertEqual(len({r['record_id'] for r in corpus}),manifest['records'])
+
+    def test_integrated_pages_labels_and_diacritic_warnings(self):
+        corpus=jl('data/proof/corpus.jsonl'); by_id={r['record_id']:r for r in corpus}
+        self.assertEqual({r['pdf_page'] for r in corpus},set(range(25,400)))
+        expected=set()
+        for folder in (ROOT/'data/ocr/pages').glob('p[0-9][0-9][0-9][0-9]'):
+            manifest=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
+            if manifest.get('stage')!='agent_reviewed_with_open_issues': continue
+            for line in (folder/'cells.jsonl').read_text(encoding='utf-8').splitlines():
+                ref=json.loads(line);expected.add(ref['record_id'])
+                r=by_id[ref['record_id']]
+                self.assertEqual(r['base_value'],ref['agent_candidate'])
+                self.assertEqual(r['historical_review']['reviewer'],ref['reviewer'])
+        self.assertEqual(expected,{r['record_id'] for r in corpus if r['base_provenance']!='human_entered_unverified'})
+        glm=by_id['yndy2016-p0036-t01-r01-c01']
+        self.assertIn('GLM-5.3',glm['historical_review']['reviewer'])
+        notes=[r for r in corpus if r.get('dialect_association_status')=='not_asserted_source_position_only']
+        self.assertEqual(len(notes),56)
+        self.assertEqual(sum(bool(r['base_value']) for r in notes),10)
+        self.assertTrue(all(r['dialect_id'] is None and r['dialect_name'] is None for r in notes))
+        self.assertEqual({r['source_row_number'] for r in notes},set(range(1,29)))
+        for override in jl('data/ocr/runs/body021-376/metadata-status-overrides.jsonl'):
+            r=by_id[override['record_id']]
+            self.assertEqual(r['diacritic_status'],'needs_review')
+            self.assertIn(override['code'],[i['code'] for i in r['issues']])
 
 
 if __name__=='__main__': unittest.main()

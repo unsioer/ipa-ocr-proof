@@ -1,0 +1,130 @@
+{
+  "pdf_page": 321,
+  "printed_page": 298,
+  "words": [
+    "猪油",
+    "腌菜（酸菜）",
+    "盐"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        217.0,
+        115.0
+      ],
+      [
+        1104.0,
+        142.0
+      ],
+      [
+        1065.0,
+        1381.0
+      ],
+      [
+        153.0,
+        1356.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1242173555835888,
+        0.057977365638476754,
+        -250.62256321006353
+      ],
+      [
+        -0.03529098590874749,
+        1.1593742407799636,
+        -125.66989374749761
+      ],
+      [
+        -3.1260353847059603e-06,
+        2.2514593442263227e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8885830074351581,
+        -0.04864180076524357,
+        216.58614101445116
+      ],
+      [
+        0.027282696108335485,
+        0.8589409234039311,
+        114.78067380950179
+      ],
+      [
+        2.1634831126027527e-06,
+        -1.9490761671729643e-05,
+        0.9980928157347982
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      511,
+      744,
+      998
+    ],
+    "ys": [
+      0,
+      89,
+      136,
+      183,
+      230,
+      277,
+      324,
+      371,
+      418,
+      464,
+      511,
+      558,
+      604,
+      651,
+      697,
+      743,
+      790,
+      836,
+      883,
+      929,
+      975,
+      1022,
+      1069,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "96abfd09920cc825d58fd239372ef1d566ef1905a5aea627dea8a6ffc46d668a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A8",
+    "date": "2026-10-24T06:35:58.129477+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0321/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 321,
+    "printed_page": 298,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 16,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 68,
+    "diacritic_needs_review": 21,
+    "unresolved_cells": 46,
+    "human_verified": 0
+  }
+}

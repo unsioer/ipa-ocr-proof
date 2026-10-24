@@ -1,0 +1,124 @@
+# coding: utf-8
+import csv,pathlib
+P=pathlib.Path('data/ocr');batch='C341_344'
+rows={364:'''lᴀ̠⁵⁵ȵi³³no²¹pɔ³³|lᴀ̠⁵⁵ȵe³³t‘ɔ²|t‘ɔ⁵⁵tsi³³fə̠²¹|ʑi²¹pu³³t‘ɣ²¹
+lᴀ̠⁵⁵ȵi³³no²¹pɔ³³|lᴀ̠⁵⁵ȵi³³t‘ᴀ²¹|t‘ᴀ²¹tɕ‘i³³fə̠²¹|vᴀ⁵⁵ts‘i³³fə̠²¹
+||t‘ʊ⁵⁵ts‘i³³fə̠²¹|
+lɑ̠²¹ni³³no³³po³³|lɑ̠²¹ni³³t‘o³³|tɬ‘o⁵⁵ts‘i³³fɛ̠³³|fɛ̠³³
+la̠¹³ȵe³³no³³pɑ⁵⁵|la̠¹³ȵe³³t‘o²¹|t‘o⁵⁵ts‘i̠³³fə³³|si̠³³fə³³
+la²¹ȵi³³lo²¹bo¹³|lɑ²¹ȵi³³t‘o²¹ 或 ȵi²¹t‘o²¹|t‘o⁵⁵ts‘i³³fi³³|lo²¹gu²¹mo²¹
+nu⁵⁵dzɯ³³na²¹pu̠³³|nu⁵⁵dzɯ³³t‘u³³|ʐʅ³³lo̠²¹lo²¹|ʂʅ⁵¹ʐʅ³³lo̠²¹
+ȵy⁵⁵zɪ²¹nʊ⁵⁵po³³|ȵɣ⁵⁵ts‘i̠²¹|ɬo²¹ne³³ts‘i²¹quɯ²¹|ts‘i²¹ quɯ²¹
+sᴀ⁵⁵ȵɪ³³no⁴⁴po⁴⁴|sᴀ⁵⁵ȵɪ³³tɕ‘ɪ̠²¹pᴀ³³|ȵɪ⁵⁵nᴀ³³ts‘ei³³k‘æ⁵⁵|sei³³ k‘æ⁵⁵
+sɛ̠³³po⁵⁵no³³pᴀ³³|sɛ̠³³po⁵⁵i³³t‘u²²|t‘u²¹ne̠³³ts‘i²¹sɛ⁵⁵|tso̠⁵⁵p‘o²²
+sɪ⁵⁵po⁵⁵no⁵⁵puɯ³³|sɪ⁵⁵t‘ɯ²²|ɬu²¹ts‘i²¹k‘ᴀ²²|si̠³³k‘ᴀ²²
+so¹³go̠²¹no³³pɔ³³|so¹³go̠²¹t‘ʊ̠²¹|p‘iᴀ¹³ts‘ɛ¹³lʊ¹³|çi¹³lʊ¹³
+dzʊ²¹pu⁵⁵dʑi⁴⁴du²¹|ni⁵⁵t‘uɯ³³|k‘uɯ⁴⁴tɕ‘i⁴⁴k‘e⁴⁴|k‘uɯ⁴⁴tɕ‘i⁴⁴k‘e⁴⁴
+|mu⁴⁴poŋ²¹ta¹³|k‘i¹³ʔdei²²p‘ɛ⁴⁴|si⁵³p‘ɛ²¹
+|sɪ²¹nie³³t‘ᴀ²¹|t‘ᴀ²¹ȵi⁵⁵ts‘ɪ³³k‘ɛ̠²¹|sɪ³³k‘ɛ̠²¹
+ʔmɪ̠³³ɴɪ̠²¹ʔnɑ²¹pu⁵⁵|ʔmɪ̠³³ɴɪ̠²¹ti³³|p‘u²¹tʂ‘ʅ²¹lu̠²¹|lu̠²¹
+||p‘ᴀ²¹ts‘ɪ³³lᴀ²¹|sɪ⁵⁵lᴀ³³
+mi²¹ni⁵⁵no⁵⁵pɑ³³|mi²¹ni⁵⁵t‘ɑ³³|p‘ɑ²¹mɛ̠³³ts‘i²¹si⁵⁵|t‘u²¹
+mi²¹ʔi̠²¹tʂi⁵⁵du̠⁵⁵|mi²¹ʔi̠²¹dɑ⁵⁵ku⁵⁵|p‘iɑ²¹bu²¹ts‘ɪ²¹lɑ²¹|
+ȵ²¹me²¹pa⁵⁵pa⁵⁵|ȵ²¹me²¹ti²¹tsi³³|p‘iɑ²¹bu²¹ts‘ɪ²¹lɑ²¹|si̠³³p‘eŋ²¹
+my⁵³ȵi⁵⁵nɑ⁵⁵po²¹|my⁵³ȵi⁵⁵dɑ²¹|ʑi²¹zy⁵⁵pɑ⁵³|sɪ⁵³pɑ⁵³
+li⁵⁵ȵi³³na²¹po³³|li⁵⁵ȵi³³xa⁵⁵|zɪ⁴⁴tsi³³p‘i²¹|lo⁴⁴p‘i⁴⁴
+ȵi⁵⁵ȵi³³nɑ̥²¹po³³|ȵi⁵⁵ȵi³³p‘ɪ³³ya⁵⁵|ʑi³⁵ts‘ɪ³³p‘i²¹|k‘a³³t‘i³⁵
+se̠³³lo³³pa⁵⁵|se²¹t‘ᴀ²¹|ɬa³³ne³³tɕ‘i³³k‘ᴀ²¹|si³³k‘ᴀ²¹
+çe̠²¹nie³³lo⁵⁵pᴀ⁵⁵|nie³³t‘ᴀ²¹|t‘ᴀ²¹tɕ‘i³³k‘ᴀ²¹|ɣᴀ²¹tɕ‘i³³k‘ᴀ²¹
+çi²¹lo⁵⁵pᴀ⁵⁵|çie²¹t‘ᴀ²¹|k‘ɛ²¹po³³|ɣᴀ²¹tɕ‘i³³k‘ɛ²¹
+ȵi³³bo³³lo⁵⁵pᴀ⁵⁵|ni³³tɕ‘i²¹|t‘ᴀ²¹ni³³tɕ‘i³³k‘ɛr²¹|çi³³k‘ɛr²¹
+|mi̠³³ɣo²¹t‘u³³|p‘u²¹ts‘i²¹lu²¹|'''}
+def save():
+ with (P/f'{batch}_visual_readings.tsv').open('w',encoding='utf8',newline='') as f:
+  w=csv.writer(f,delimiter='\t');w.writerow(['pdf_page','dialect_id','c1','c2','c3','c4'])
+  for n,t in rows.items():
+   ls=t.splitlines();assert len(ls)==28,(n,len(ls))
+   for i,l in enumerate(ls,1):
+    vs=l.split('|');w.writerow([n,f'{i:02}']+vs+['']*(4-len(vs)))
+save()
+rows[365]='''fə̠²¹|xə̠²¹；xə̠²¹t‘o̠²¹|t‘u³³xu²¹；ndʐ‘i²¹mb‘ə³³
+sə³³mo̠²¹|sə³³zo³³|tçi³³xu²¹
+fə̠²¹||ɣo⁵⁵xo³³
+fɛ³³|fɛ³³|t‘o³³
+si̠³³fə³³|si̠³³fə³³|t‘o⁵⁵zɑ³³
+lo²¹gu²¹mo²¹|lo²¹gu²¹bɑ⁵⁵|ndʑi²¹ko⁵⁵bɑ⁵⁵
+ʂʅ⁵¹ʐʅ³³lo̠²¹|ʂʅ⁵¹lo̠²¹|dʐʅ³³vṵ⁵⁵
+ɬʊ³³li³³|si̠³³quɯ²¹|tʂi²¹pɛ²¹zʊ²¹
+tɕ‘ɪ̠²¹ʂær⁴⁴k‘ær⁴⁴|sei³³k‘ær⁵⁵|dʑɪ²¹³buɯ⁵⁵zɪ³³
+lo²¹kᴀ̠³³|vu̠²¹duɯ²¹|tçi²²t‘ᴀ³³pᴀ²²zo²¹
+si̠³³k‘ᴀ³³mo²²|si̠³³k‘ᴀ²²|dʑi²²bɛ²²zo²¹
+dzo³³ndɣ⁵⁵lʊ¹³|ze̠³³tu³³lʊ¹³|dzɛ³³bʊ²¹zo¹³
+çi³³tɕ‘i⁴⁴k‘e⁴⁴|çi³³tɕ‘i⁴⁴k‘e⁴⁴|lo²¹ts‘u²¹
+si⁵³p‘ɛ²¹|xɑŋ²¹ze¹³p‘ɛ²¹|bɑŋ⁴⁴
+sɪ³³k‘ɛ̠²¹|sɪ³³k‘ɛ̠²¹|dʐʅ²¹ber²¹
+lu³³|lṵ²¹|dʐʅ⁵⁵bɛ⁵⁵
+lᴀ²¹||dʐʅ¹³bɛ³³
+si⁵⁵k‘u²¹|si⁵⁵k‘u²¹|dʑɛ̠³³ko̠³³
+dzu⁵⁵my³³guᴀ³³lɑ²¹|za²¹tçi²¹lɑ²¹|dʐʅ⁵⁵biɑ⁵⁵ʔiɑ⁵⁵
+sɪ̠³³p‘eŋ¹³|sɪ̠³³p‘eŋ¹³|
+sɪ⁵³pɑ³³|sɪ⁵³ki⁵⁵|gɔ³³za³³
+lo³³p‘i²¹|da⁵⁵pu³³|ʐʅ²¹zɣ³³
+k‘a³³t‘i³⁵|k‘a³³t‘i³⁵|zɪ²¹zɣ³³
+si³³k‘ᴀ²¹zo³³|si³³k‘ᴀ²¹zo³³|dʐʅ²¹bɛ²¹zo³³
+go³³zɪ²¹k‘ᴀ²¹|ɣᴀ²¹tçi²¹ʑi²¹k‘ᴀ²¹|dʑi²¹bɛ²¹
+tɕ‘i³³k‘ɛ²¹||dʐʅ²¹bɛ²¹
+ᴀ⁵⁵sɣ³³sɣ³³k‘ɛr²¹|çi³³k‘ɛr²¹|tsɪ̠²¹ber²¹
+lu²¹||dʐʅ⁵⁵bɛ⁵⁵'''
+rows[366]='''bu̠ɯ⁵⁵ʔɔ³³；mb‘ə²¹|bu̠⁵⁵tsi³³；bu̠⁵⁵mo̠²¹|bu⁵⁵tsi³³p‘ᴀ̠⁵⁵tɣ̠²¹|so̠³³çe³³
+bə²¹|bu̠⁵⁵mo̠²¹|bu̠⁵⁵p‘ᴀ̠⁵⁵tɣ²¹|
+|bɣ⁵⁵|bɣ⁵⁵|bɛ̠⁵⁵tɛ̠³³
+bu̠²¹|bu̠²¹|p‘u̠²¹kʊ³³|ɣo³⁵çɪ³³bɑ̠³³tɪ³³
+t‘o⁵⁵mu²¹|bu̠ɯ¹³|bu̠ɯ¹³|xɔ²¹bɔ²¹
+ndʑi²¹ko⁵⁵|tso²¹|tso²¹le²¹di¹³|pe²¹tʊ³³
+dʐʅ³³vṵ⁵⁵|dʐʅ³³vṵ⁵⁵mʊ³³||vi³³t‘a²¹
+tʂi²¹pɛ²¹mɑ³³|bu²¹tsi⁵⁵|lɛ²¹bɛ²¹bu²¹tsi⁵⁵|pɪ³³tɪ³³
+dʑɪ²¹³buɯ⁵⁵|dʑɪ²¹³buɯ⁵⁵tuɯ³³||bᴀ³³tei⁴⁴
+tçi²²t‘ᴀ³³pᴀ²²bi²¹|bu²¹tsi⁵⁵|lᴀ²¹luɯ²²bu²¹tuɯ³³|bɛ̠³³ti³³
+dʑi²²bɛ²²mo²²|dʑi²²bu̠ɯ²¹|dʑi²²bu̠ɯ²¹mo²²|bᴀ²²tɪ³³
+dzɛ³³bʊ⁵³ʑi¹³|ᴀ³³bɣ̠³³|ᴀ³³bɣ̠³³zo³⁴|ts‘ɣ³⁴my³³pɛ̠⁵⁵
+lo²¹ts‘u²¹de²¹mʊ³³|bo⁴⁴du⁴⁴|ɣuɯ⁴⁴tçi³³bo⁴⁴du⁴⁴|ʔʊ⁵⁵mu⁵⁵pa²¹tɛ³⁵mʊ³³
+xu⁵³|t‘ɑŋ²¹|p‘u²¹t‘ɑŋ²¹|ɣɑŋ²¹ɣui¹³t‘ɑŋ⁴⁴
+dʑɪ²¹ber²¹|tʂᴀ⁵⁵bu²¹|ɣᴀ²¹tçe⁵⁵bu²¹|po⁵⁵to⁵⁵
+dʐʅ³⁵t‘a⁵⁵|ʔṵ⁵⁵tsi⁵⁵|ʔṵ⁵⁵tsi⁵⁵|ɑ⁵⁵t‘ɑ²¹bɑ²¹mɑ³³
+dʐʅ³⁴t‘ᴀ³³|||ᴀ³³t‘o²¹bo³³
+kə²¹fu̠²¹|vu⁵⁵du²¹|vu⁵⁵du²¹tɕ‘ɪ²¹n̥²¹tə³³|ɑ⁵⁵to²¹bo³³n̥²¹dɑ³³lɑ̠³³
+dʐʅ⁵⁵biɑ⁵⁵uᴀ²¹|ʔõ⁵⁵ty³³||ɑ⁵⁵t‘u²¹
+dʐʅ⁵⁵p‘ɑ²¹biɑ⁵⁵ɣuɑ²¹|||zɑ²¹ɣuɯ⁵⁵ɑ⁵⁵t‘u²¹
+gɔ³³ɣæ³³||zɔ²¹|ɣo³³tçi³³my̠³³t‘ɑ³³
+ʐʅ²¹zɣ³³|t‘a³³|t‘a³³lɛ²¹ga³³|ts‘i⁵⁵tʊ³³
+zɪ²¹zɣ³³|ʂɪ̠²¹zɣ³³|ʂɪ̠²¹zɣ³³|ts‘i⁵⁵to³⁵
+bɛ²¹|ᴀ⁵⁵bu²¹|dʐʅ³³bu²¹|fa⁵⁵tɛ⁵⁵ba³³lᴀ²¹mo²¹
+dʑi²¹ɣo⁵⁵|ᴀ⁵⁵bu²¹|ɣᴀ²¹tçe⁵⁵bu²¹|po⁵⁵to³³
+dʐʅ²¹bu̠²¹|ᴀ⁵⁵bu²¹|ɣᴀ²¹tçie⁵⁵bu²¹|po⁵⁵to⁵⁵
+ᴀ⁵⁵t‘ᴀ⁵⁵bu²¹|ᴀ⁵⁵t‘ᴀ⁵⁵bu²¹|ᴀ⁵⁵bu̠²¹nie̠²¹tɣ³³|po⁵⁵to⁵⁵
+dʐʅ⁵⁵bᴇ⁵⁵|ʔu⁵⁵tsɪ̠⁵⁵|ʂuɑŋ³³k‘əu²¹t‘ɑŋ²¹|ɑ⁵⁵t‘ɑ²¹bɑ²¹'''
+rows[367]='''ti²¹bo³³；tɛ²¹|ɣo̠⁵⁵pᴀ̠²¹；sᴀ²¹pᴀ̠²¹|ɣo⁵⁵pᴀ²¹mo²¹ 或 ŋg‘ɔ²¹lʊ³³
+ti²¹bo³³|xə̠²¹|xə²¹mo²¹
+|ɣo⁵⁵pᴀ̠²¹|ɣo⁵⁵pᴀ̠²¹mo²¹
+tɪ²¹bu³³|sɑ̠³³pɑ̠²¹|tɑ²¹ɣo³³
+t‘o³³ti²¹|pa³³|pa̠²¹pɔ²¹
+t‘ɣ²¹|lie³³ndi¹³|lie³³ndi¹³mo⁵⁵
+ʔo̠²¹ʂo⁵¹t‘i̠²¹|çi̠²¹|çi̠²¹mʊ³³
+ɣi²¹ts‘i²¹|si⁵⁵pe³³|ʂo⁵⁵ɣo²¹zɛ̠²¹mɑ³³
+dzei³³tɪ̠²¹|sei⁴⁴pᴀ³³|sei⁴⁴pᴀ³³m̥²¹
+ɣuɯ²¹t‘i²²|sɛ⁵⁵pe̠³³|tᴀ̠⁵⁵ɣo̠²¹
+ɣuɯ²²ts‘i²²|pɪ̠⁵⁵çɪ̠⁵⁵|pɪ̠⁵⁵çɪ̠⁵⁵mo²²
+ndzɛ⁵⁵tçɛ¹³|sᴀ̠³³po¹³|sᴀ̠³³po¹³ʑi¹³
+ɣɑ²¹t‘uɯ²¹|çe⁵⁵pa³³|çe⁵⁵pa³³de²¹mʊ³³
+ɣɑŋ²¹lɑŋ¹³|ti⁴⁴|ti⁴⁴du¹³
+dzɪ³³tʂo̥²¹p‘ie²¹|pie³³ʂer³³|pie³³mo²¹
+|ɑ⁵⁵ce²¹|ka²¹pa²¹
+|ᴀ³³kɛi²¹|po³³t‘u³³
+t‘i³³du³³|si⁵⁵|si⁵⁵do²¹pa³³
+|go³³sɪ²¹|go³³sɪ²¹uɑ²¹
+tʂeŋ³³pan²¹|sɪ²¹|go³³lo²¹
+t‘o⁵³pɑ²¹|ki⁵⁵|ki⁵⁵ɣæ³³
+ti⁵⁵pʊ³³|lʊ³³k‘ʊ³³|lʊ³³k‘ʊ³³mo²¹
+tɛ³⁵pu̠³³|lɪ̠³³tʂɣ²¹|lɪ̠³³tʂɣ²¹
+iᴀ³³be³³|ɣu³³k‘ᴀ̠²¹|ɣu³³k‘ᴀ̠²¹mo²¹
+tsɣ³³pᴀ²¹|pie̠³³k‘u̠³³|pie̠³³k‘u̠³³mo²¹
+ɣuɯ²¹p‘ie²¹|k‘ɛ²¹sɛ³³|ʔũ³³k‘ɛ²¹
+tsɣ³³pᴀ²¹p‘ie²¹|pᴀ³³|pᴀ³³mo²¹
+tʂeŋ³³paŋ²¹|dzɑ⁵⁵p‘i²¹|ka²¹pa²¹'''
+save()

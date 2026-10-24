@@ -1,0 +1,130 @@
+{
+  "pdf_page": 231,
+  "printed_page": 208,
+  "words": [
+    "痢疾",
+    "麻疹",
+    "麻风"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        86.0,
+        125.0
+      ],
+      [
+        946.0,
+        128.0
+      ],
+      [
+        946.0,
+        1372.0
+      ],
+      [
+        64.0,
+        1373.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1604436259231266,
+        0.020456538277491033,
+        -102.3552191140753
+      ],
+      [
+        -0.004019190597484745,
+        1.1521679712789656,
+        -143.67534601848703
+      ],
+      [
+        -3.783433529509912e-06,
+        2.0477015292783818e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8619608817144103,
+        -0.01682899869726287,
+        85.8082827046661
+      ],
+      [
+        0.0034048142580915663,
+        0.865651930395003,
+        124.721341140503
+      ],
+      [
+        3.1914512673721983e-06,
+        -1.7789639214865614e-05,
+        0.997770729124024
+      ]
+    ],
+    "xs": [
+      3,
+      251,
+      444,
+      698,
+      998
+    ],
+    "ys": [
+      3,
+      93,
+      140,
+      187,
+      234,
+      281,
+      328,
+      374,
+      421,
+      467,
+      514,
+      560,
+      606,
+      652,
+      699,
+      745,
+      792,
+      838,
+      884,
+      930,
+      976,
+      1023,
+      1070,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d23b2e28024740dec5d3ca1f54e99e777b124898b5fc5f0b7aed2cbebcb8a8a3",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A4-multimodal",
+    "date": "2026-10-24T05:37:15.730701+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0231/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 231,
+    "printed_page": 208,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 14,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 70,
+    "diacritic_needs_review": 20,
+    "unresolved_cells": 62,
+    "human_verified": 0
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "reviewer": "agent:Codex-B5-multimodal",
+  "review_date": "2026-10-24T05:50:00.007436+08:00",
+  "scope": "Actually viewed all four source pages, overlays and sixteen seven-row sheets for first reading; saved primary TSV before independently re-viewing all sixteen sheets to inspect every tone, diacritic, blank and boundary. Human approval zero.",
+  "layout": {
+    "248": "verified",
+    "249": "verified",
+    "250": "verified",
+    "251": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦɟɯᴅᴇʏǫӕæωǫœø",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 250,
+      "row": 11,
+      "column": 2,
+      "new": "vʉ[?]⁵⁵bu̠²¹",
+      "reason": "二读首音节元音中横穿过竖笔，初读vu̠不足表达字形，暂记ʉ并保留疑问。"
+    },
+    {
+      "page": 251,
+      "row": 11,
+      "column": 1,
+      "new": "nʉ[?]²¹mo²²lᴀ̠²¹p‘o²¹",
+      "reason": "二读首音节元音有横穿笔，暂记ʉ并保留编码疑问；不以本点音系裁决。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 249,
+      "row": 13,
+      "column": 1,
+      "code": "SOURCE_OVERARC",
+      "message": "后部音节上方弧形连接附标，范围与Unicode未定；另存source_annotations。"
+    },
+    {
+      "page": 249,
+      "row": 13,
+      "column": 2,
+      "code": "SOURCE_OVERARC",
+      "message": "后部音节上方弧形连接附标，范围与Unicode未定；另存source_annotations。"
+    },
+    {
+      "page": 249,
+      "row": 13,
+      "column": 3,
+      "code": "SOURCE_OVERARC",
+      "message": "后部音节上方弧形连接附标，范围与Unicode未定；另存source_annotations。"
+    },
+    {
+      "page": 248,
+      "row": 4,
+      "column": 2,
+      "code": "SOURCE_TONE_ABSENT",
+      "message": "t‘udε³³zu³³首段未见独立调值，原貌连写，不补调。"
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0248-t01-r04-c02"
+  ]
+}

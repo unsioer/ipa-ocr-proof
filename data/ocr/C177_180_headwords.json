@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 200,
+    "printed_page": 177,
+    "words": [
+      "下巴",
+      "牙齿",
+      "犬牙",
+      "臼牙"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 201,
+    "printed_page": 178,
+    "words": [
+      "大牙",
+      "门牙",
+      "龅牙"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 202,
+    "printed_page": 179,
+    "words": [
+      "舌头",
+      "小舌",
+      "舌尖",
+      "舌根"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 203,
+    "printed_page": 180,
+    "words": [
+      "胡子",
+      "脖子（整个）",
+      "前脖"
+    ],
+    "has_dialect_labels": true
+  }
+]

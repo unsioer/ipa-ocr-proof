@@ -1,0 +1,131 @@
+{
+  "pdf_page": 270,
+  "printed_page": 247,
+  "words": [
+    "亲戚",
+    "家门（宗族）",
+    "哥哥（弟称哥）",
+    "哥哥（妹称哥）"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        51.0,
+        121.0
+      ],
+      [
+        950.0,
+        123.0
+      ],
+      [
+        963.0,
+        1369.0
+      ],
+      [
+        42.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1165948698650978,
+        0.008084757706183332,
+        -57.92459404556818
+      ],
+      [
+        -0.0025715021854804325,
+        1.1558902323735847,
+        -139.73157150574426
+      ],
+      [
+        2.540282896788632e-06,
+        1.9727874548842723e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8954478114300459,
+        -0.007131364456776151,
+        50.871974203552355
+      ],
+      [
+        0.0017130326706501617,
+        0.8630621161743807,
+        120.69625252215363
+      ],
+      [
+        -2.308485253967213e-06,
+        -1.7008265472586592e-05,
+        0.9974896902657323
+      ]
+    ],
+    "xs": [
+      1,
+      257,
+      487,
+      734,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      556,
+      603,
+      649,
+      695,
+      742,
+      788,
+      835,
+      881,
+      927,
+      974,
+      1021,
+      1068,
+      1114,
+      1162,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "58f0930ddbc85564688768d801a586cc1f6bce28e291ed65a97e35a5d14703da",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C6-multimodal",
+    "date": "2026-10-24T06:04:20.436222+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0270/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 270,
+    "printed_page": 247,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 8,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 104,
+    "diacritic_needs_review": 38,
+    "unresolved_cells": 81,
+    "human_verified": 0
+  }
+}

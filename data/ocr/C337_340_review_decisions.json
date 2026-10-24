@@ -1,0 +1,64 @@
+{
+  "reviewer": "agent:Codex-A10",
+  "review_date": "2026-10-24T06:55:53.923386+08:00",
+  "scope": "Actual source pages and overlays checked; all seven-row sheets viewed for initial transcription, TSV saved, then all sheets viewed again cell by cell for tones, diacritics, long readings and source blanks. Human verified 0.",
+  "policies": {
+    "legacy_glyphs": "ᴀɒɷʅɿɪɬɦʂʑʐɩᴇɴ",
+    "legacy_glyph_message": "旧式及卷曲/衬线字形暂记候选编码，待符号册及人工确认。",
+    "combining_message": "可见附标已二读核图；下横/齿化/鼻化等Unicode与附着仍待人工确认。"
+  },
+  "corrections": [
+    {
+      "page": 361,
+      "row": 8,
+      "column": 2,
+      "new": "sɪ³³se⁵⁵puɯ²¹",
+      "reason": "二读首音节元音为衬线大写I形，保留旧式字形疑点。"
+    },
+    {
+      "page": 363,
+      "row": 26,
+      "column": 2,
+      "new": "çie̱²¹pi²¹",
+      "reason": "二读首音节e下横可见，补记附标。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 360,
+      "row": 12,
+      "column": 4,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "末音节n与小型大写元音组合字形不确定，暂录候选待符号册。"
+    },
+    {
+      "page": 362,
+      "row": 11,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "末音节元音横划贯穿u样字形，暂记ʉ，需原字形编码确认。"
+    },
+    {
+      "page": 363,
+      "row": 16,
+      "column": 1,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "小型大写N样字形及下横编码待符号册。"
+    },
+    {
+      "page": 363,
+      "row": 16,
+      "column": 2,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "小型大写N样字形及下横编码待符号册。"
+    },
+    {
+      "page": 363,
+      "row": 16,
+      "column": 3,
+      "code": "SOURCE_GLYPH_ENCODING",
+      "message": "小型大写N样字形编码待符号册。"
+    }
+  ],
+  "tone_needs_review": []
+}

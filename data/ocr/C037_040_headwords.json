@@ -1,0 +1,48 @@
+[
+  {
+    "pdf_page": 60,
+    "printed_page": 37,
+    "words": [
+      "旁边",
+      "边（水边）",
+      "边（衣服）",
+      "顶端"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 59
+  },
+  {
+    "pdf_page": 61,
+    "printed_page": 38,
+    "words": [
+      "两端",
+      "中间（两物中间）",
+      "中间（范围中间）"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 61
+  },
+  {
+    "pdf_page": 62,
+    "printed_page": 39,
+    "words": [
+      "半路",
+      "附近",
+      "周围",
+      "角落"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 61
+  },
+  {
+    "pdf_page": 63,
+    "printed_page": 40,
+    "words": [
+      "上面",
+      "下面",
+      "里面"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 63
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 377,
+  "printed_page": 354,
+  "words": [
+    "桥",
+    "铁桥",
+    "石桥"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        98.0,
+        122.0
+      ],
+      [
+        994.0,
+        134.0
+      ],
+      [
+        979.0,
+        1375.0
+      ],
+      [
+        56.0,
+        1366.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1144477038249085,
+        0.03762604787833291,
+        -113.80625281599765
+      ],
+      [
+        -0.015548472417985753,
+        1.1609526072096024,
+        -140.1124677826089
+      ],
+      [
+        -3.2577204726519493e-06,
+        2.414049256214707e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8971571478321144,
+        -0.031108978853715125,
+        97.74333738446997
+      ],
+      [
+        0.012332299719122785,
+        0.858431732147536,
+        121.68048123372793
+      ],
+      [
+        2.624979418035059e-06,
+        -2.0824309202313665e-05,
+        0.9973809937190814
+      ]
+    ],
+    "xs": [
+      3,
+      256,
+      494,
+      759,
+      998
+    ],
+    "ys": [
+      1,
+      92,
+      139,
+      186,
+      233,
+      281,
+      327,
+      374,
+      421,
+      468,
+      514,
+      561,
+      607,
+      653,
+      700,
+      746,
+      792,
+      839,
+      885,
+      931,
+      978,
+      1024,
+      1070,
+      1117,
+      1164,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f8c4743aa62f417762c4b8617c5d2377a4de31ddf2760a7c9669a9ec9f3a9f63",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C11",
+    "date": "2026-10-24T07:01:26.444971+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0377/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 377,
+    "printed_page": 354,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 4,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 80,
+    "diacritic_needs_review": 13,
+    "unresolved_cells": 64,
+    "human_verified": 0
+  }
+}

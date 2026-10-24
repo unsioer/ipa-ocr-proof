@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 316,
+    "printed_page": 293,
+    "words": [
+      "米汤",
+      "小麦面",
+      "燕麦面",
+      "玉米面"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 317,
+    "printed_page": 294,
+    "words": [
+      "荞粑（蒸的）",
+      "食物",
+      "食品"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 318,
+    "printed_page": 295,
+    "words": [
+      "饭",
+      "早饭",
+      "午饭",
+      "晚饭"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 319,
+    "printed_page": 296,
+    "words": [
+      "宵夜",
+      "粥",
+      "锅巴"
+    ],
+    "has_dialect_labels": true
+  }
+]

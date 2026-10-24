@@ -1,0 +1,150 @@
+{
+  "pdf_page": 93,
+  "printed_page": 70,
+  "words": [
+    "公黄牛",
+    "阉牛（指黄牛）",
+    "母牛（生过儿）"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 93,
+  "crop_padding_overrides": {
+    "r01-c01": {
+      "left": 16
+    }
+  },
+  "layout": {
+    "quad": [
+      [
+        113.0,
+        124.0
+      ],
+      [
+        943.0,
+        139.0
+      ],
+      [
+        922.0,
+        1379.0
+      ],
+      [
+        69.0,
+        1367.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2024351245446037,
+        0.0425640752051187,
+        -141.15311439897494
+      ],
+      [
+        -0.020938121177244504,
+        1.158576038474196,
+        -141.2974210777717
+      ],
+      [
+        -3.6279006758413096e-06,
+        2.2161036771151906e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8314164102862275,
+        -0.03270119984836141,
+        112.73642046959466
+      ],
+      [
+        0.01535196676959891,
+        0.8601981793895687,
+        123.71076228521895
+      ],
+      [
+        2.6760806566923772e-06,
+        -1.9181520188960847e-05,
+        0.9976674377840237
+      ]
+    ],
+    "xs": [
+      6,
+      249,
+      443,
+      677,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      141,
+      189,
+      236,
+      284,
+      331,
+      378,
+      425,
+      472,
+      518,
+      565,
+      612,
+      658,
+      704,
+      751,
+      797,
+      843,
+      889,
+      935,
+      981,
+      1028,
+      1074,
+      1120,
+      1167,
+      1213,
+      1260,
+      1306,
+      1353,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "9430a887341f1f79d1b709b295cf473afa6b5234d149a0b56ee78707e6441a5a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0093/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 93,
+    "printed_page": 70,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 3,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 81,
+    "diacritic_needs_review": 54,
+    "unresolved_cells": 79,
+    "human_verified": 0
+  },
+  "batch_id": "C069_072",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "status": "visually_verified",
+    "printed_page": 70,
+    "page_series": "body",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "review_date": "2026-10-24",
+    "anomaly": "none_seen"
+  }
+}

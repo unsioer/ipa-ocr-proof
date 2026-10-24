@@ -1,0 +1,186 @@
+{
+  "reviewer": "agent:Codex-lane_D-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed all four original embedded source pages, all four grid overlays and all sixteen enlarged seven-row crop sheets. Preserved 112 initial TSV rows, then independently re-viewed ALL sixteen crop sheets for a second check of 392 cells: tones, mark positions, source blanks, full strings and grid boundaries. Agent review only; legacy glyph and diacritic Unicode mappings remain provisional.",
+  "layout": {
+    "116": "verified",
+    "117": "verified",
+    "118": "verified",
+    "119": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂɭɔɛɯʔɚœ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 117,
+      "row": 3,
+      "column": 2,
+      "new": "ɣᴀ²¹çɣ²¹pɣ³³",
+      "reason": "第二遍放大图见c形下钩，初读ɕ不符；改为ç候选，精确旧式编码仍needs_review。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 116,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_MARK_SHAPE",
+      "message": "元音下方短横与旧式字形本身笔画的界线不明，bɔ̠为候选，附标编码待核。"
+    },
+    {
+      "page": 116,
+      "row": 3,
+      "column": 4,
+      "code": "UNRESOLVED_SOURCE_VOWEL",
+      "message": "声门塞音后元音字形未定，保留[?]，不据鹅的常见读音补字。"
+    },
+    {
+      "page": 116,
+      "row": 7,
+      "column": 4,
+      "code": "SOURCE_NASAL_MARK",
+      "message": "第二音节上方鼻化形可见；元音和首音节是否另有下标仍待符号册核对。"
+    },
+    {
+      "page": 116,
+      "row": 6,
+      "column": 1,
+      "code": "SOURCE_TONE_34",
+      "message": "原书pi上标34，照录不改。"
+    },
+    {
+      "page": 116,
+      "row": 17,
+      "column": 4,
+      "code": "SOURCE_TONE_34",
+      "message": "原书末调34，照录不改。"
+    },
+    {
+      "page": 116,
+      "row": 19,
+      "column": 4,
+      "code": "SOURCE_NASAL_MARK",
+      "message": "o上方波形可见，保留鼻化候选；旧式元音编码待核。"
+    },
+    {
+      "page": 117,
+      "row": 3,
+      "column": 2,
+      "code": "LEGACY_CEDILLA_SHAPE",
+      "message": "c形下钩可见，二读更正首读ɕ；ç的精确编码仍未人工审定。"
+    },
+    {
+      "page": 117,
+      "row": 5,
+      "column": 1,
+      "code": "LEGACY_INITIAL_F_H",
+      "message": "末音节首字母h/f旧式印形待核；hi候选不等于已裁决。"
+    },
+    {
+      "page": 117,
+      "row": 10,
+      "column": 3,
+      "code": "SOURCE_VARIANT_OR",
+      "message": "原格含汉字或及两串读音，整格保留，不拆成别的词。"
+    },
+    {
+      "page": 117,
+      "row": 17,
+      "column": 1,
+      "code": "SOURCE_TONE_34",
+      "message": "中调原书34；ɯ与多竖笔画旧式元音的对应仍待核。"
+    },
+    {
+      "page": 117,
+      "row": 17,
+      "column": 2,
+      "code": "SOURCE_TONE_34",
+      "message": "末调34照录。"
+    },
+    {
+      "page": 117,
+      "row": 17,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "首调34照录。"
+    },
+    {
+      "page": 117,
+      "row": 18,
+      "column": 3,
+      "code": "SOURCE_UPPER_MARK",
+      "message": "两个元音上方尖角形并有下标；暂存circumflex和下横候选，不改成鼻化。"
+    },
+    {
+      "page": 118,
+      "row": 1,
+      "column": 3,
+      "code": "SOURCE_FOUR_DIGIT_TONE",
+      "message": "原格首音节上标可见2133四位连排；照录保留，是否重复排印或其他结构待人工裁决。"
+    },
+    {
+      "page": 118,
+      "row": 9,
+      "column": 3,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "原格末调213清晰，保留不简化。"
+    },
+    {
+      "page": 118,
+      "row": 19,
+      "column": 3,
+      "code": "UNRESOLVED_SOURCE_RHOTIC",
+      "message": "送气后卷曲形字母未定，保留[?]，不根据鸟笼释义补音。"
+    },
+    {
+      "page": 118,
+      "row": 20,
+      "column": 3,
+      "code": "UNRESOLVED_SOURCE_RHOTIC",
+      "message": "送气后卷曲形字母未定，保留[?]；其后调55可见。"
+    },
+    {
+      "page": 119,
+      "row": 4,
+      "column": 2,
+      "code": "LEGACY_LATERAL_SEQUENCE",
+      "message": "t后连接长钩/侧音形，tɬɑ为候选，精确辅音串及元音下标仍待核。"
+    },
+    {
+      "page": 119,
+      "row": 4,
+      "column": 3,
+      "code": "LEGACY_LATERAL_SEQUENCE",
+      "message": "t后长钩/侧音形与同页老鹰对应；原样候选保留待核。"
+    },
+    {
+      "page": 119,
+      "row": 5,
+      "column": 3,
+      "code": "SOURCE_VARIANT_OR",
+      "message": "原格有或与两串读音，均保留。"
+    },
+    {
+      "page": 119,
+      "row": 22,
+      "column": 3,
+      "code": "LEGACY_LATERAL_SEQUENCE",
+      "message": "首侧音和末卷曲形组合未裁定；ɬɣ/tʂɭ只是候选，不冒充最终IPA。"
+    },
+    {
+      "page": 119,
+      "row": 23,
+      "column": 3,
+      "code": "LEGACY_LATERAL_SEQUENCE",
+      "message": "首侧音和末卷曲形组合未裁定；ɬɣ/tʂɭ只是候选，不冒充最终IPA。"
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0118-t01-r01-c03"
+  ]
+}

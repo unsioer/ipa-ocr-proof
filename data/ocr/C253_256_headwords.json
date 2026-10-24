@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 276,
+    "printed_page": 253,
+    "words": [
+      "三儿子",
+      "四儿子",
+      "幺儿子",
+      "女儿"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 277,
+    "printed_page": 254,
+    "words": [
+      "大女儿",
+      "二女儿",
+      "三女儿"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 278,
+    "printed_page": 255,
+    "words": [
+      "四女儿",
+      "幺女儿",
+      "儿女",
+      "干儿子"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 279,
+    "printed_page": 256,
+    "words": [
+      "干女儿",
+      "儿媳",
+      "女婿"
+    ],
+    "has_dialect_labels": true
+  }
+]

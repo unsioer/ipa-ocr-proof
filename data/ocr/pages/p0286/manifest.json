@@ -1,0 +1,131 @@
+{
+  "pdf_page": 286,
+  "printed_page": 263,
+  "words": [
+    "商店",
+    "厕所",
+    "家",
+    "三脚架"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        42.0,
+        114.0
+      ],
+      [
+        939.0,
+        126.0
+      ],
+      [
+        941.0,
+        1372.0
+      ],
+      [
+        22.0,
+        1356.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1193798055769517,
+        0.01802543970333255,
+        -49.06885196041188
+      ],
+      [
+        -0.0154720205192958,
+        1.1565335338173628,
+        -131.19499799336893
+      ],
+      [
+        2.9880762345815968e-06,
+        1.9837242784670453e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8930376672945854,
+        -0.01463734197515572,
+        41.89998704049076
+      ],
+      [
+        0.011618142273048603,
+        0.8625210494323026,
+        113.72853625276063
+      ],
+      [
+        -2.898936539206446e-06,
+        -1.7066301970783924e-05,
+        0.9976187390593039
+      ]
+    ],
+    "xs": [
+      1,
+      244,
+      514,
+      810,
+      996
+    ],
+    "ys": [
+      1,
+      91,
+      137,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      602,
+      649,
+      695,
+      741,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "b0998eae12171ae353cc1206b5ee511bfd5492ffaaf05b7188332028fda991c4",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B7-multimodal",
+    "date": "2026-10-24T06:17:44.700650+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0286/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 286,
+    "printed_page": 263,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 23,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 88,
+    "diacritic_needs_review": 23,
+    "unresolved_cells": 83,
+    "human_verified": 0
+  }
+}

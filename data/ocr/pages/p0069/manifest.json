@@ -1,0 +1,150 @@
+{
+  "pdf_page": 69,
+  "printed_page": 46,
+  "words": [
+    "除夕",
+    "闰年",
+    "闰月"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 69,
+  "crop_padding_overrides": {
+    "r01-c01": {
+      "left": 16
+    }
+  },
+  "layout": {
+    "quad": [
+      [
+        68.0,
+        126.0
+      ],
+      [
+        881.0,
+        127.0
+      ],
+      [
+        878.0,
+        1369.0
+      ],
+      [
+        45.0,
+        1369.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2307467174079456,
+        0.022773269911812347,
+        -86.56020879262866
+      ],
+      [
+        -0.0014218457429942455,
+        1.1559605890543148,
+        -145.55434871032006
+      ],
+      [
+        -1.0163300521759504e-06,
+        1.98178171223402e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8125510429168191,
+        -0.017170820512269532,
+        67.83530033306283
+      ],
+      [
+        0.0011006853940703398,
+        0.8629047964607476,
+        125.69482120538116
+      ],
+      [
+        8.040068619943567e-07,
+        -1.7118340671156427e-05,
+        0.9975779460744534
+      ]
+    ],
+    "xs": [
+      11,
+      247,
+      498,
+      700,
+      998
+    ],
+    "ys": [
+      2,
+      93,
+      140,
+      188,
+      235,
+      282,
+      330,
+      377,
+      424,
+      471,
+      517,
+      564,
+      610,
+      657,
+      703,
+      749,
+      796,
+      842,
+      888,
+      934,
+      980,
+      1027,
+      1073,
+      1119,
+      1166,
+      1212,
+      1259,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "1535af5f20c31d42b948d764a248e5fbcb3bd058fbe468f2e72ec90c30f54014",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0069/overlay.png",
+    "crop_padding_note": "r01c01 left expanded 16 source pixels because long source reading extends across left grid line; final crop re-viewed complete."
+  },
+  "summary": {
+    "pdf_page": 69,
+    "printed_page": 46,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 23,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 61,
+    "diacritic_needs_review": 37,
+    "unresolved_cells": 61,
+    "human_verified": 0
+  },
+  "batch_id": "C045_048",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "printed_page_seen": 46,
+    "series": "body",
+    "status": "visually_verified",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24"
+  }
+}

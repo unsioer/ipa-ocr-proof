@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "pdf_page": 352,
+      "printed_page": 329,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 14,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 98,
+      "diacritic_needs_review": 46,
+      "unresolved_cells": 74,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 353,
+      "printed_page": 330,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 7,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 75,
+      "diacritic_needs_review": 47,
+      "unresolved_cells": 72,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 354,
+      "printed_page": 331,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 11,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 101,
+      "diacritic_needs_review": 25,
+      "unresolved_cells": 67,
+      "human_verified": 0
+    },
+    {
+      "pdf_page": 355,
+      "printed_page": 332,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 12,
+      "agent_visual_checked": 84,
+      "layout_verified": 84,
+      "tone_verified": 72,
+      "diacritic_needs_review": 37,
+      "unresolved_cells": 56,
+      "human_verified": 0
+    }
+  ],
+  "cells": 392,
+  "words": 14,
+  "revisions": 0,
+  "source_blank": 44,
+  "unresolved_cells": 269,
+  "warning_count": 691,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 183,
+    "RHYME_NOT_IN_DIALECT": 43,
+    "NO_LOCAL_ANALYSIS": 45,
+    "DIACRITIC_ENCODING_CHECK": 155,
+    "UNRESOLVED_SYLLABLE": 167,
+    "DIACRITIC_REFERENCE_MISMATCH": 89,
+    "SOURCE_LEGACY_H_SHAPE": 3,
+    "SOURCE_UNDERRING_GLYPH": 2,
+    "SOURCE_MISSING_TONE": 2,
+    "ONSET_NOT_IN_DIALECT": 2
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "visual_readings_sha256": "71281c45b95f085b965e981bfcc3e7a925a5d636892b9d62079b1d87b37ea7a9",
+  "decisions_sha256": "924419b3c1ec06efba57e801a8391135bad3ec2036078eee27baa63df1316acb"
+}

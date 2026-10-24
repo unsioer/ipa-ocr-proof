@@ -1,0 +1,145 @@
+{
+  "pdf_page": 71,
+  "printed_page": 48,
+  "words": [
+    "春天",
+    "夏",
+    "秋"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 71,
+  "layout": {
+    "quad": [
+      [
+        74.0,
+        123.0
+      ],
+      [
+        883.0,
+        127.0
+      ],
+      [
+        885.0,
+        1367.0
+      ],
+      [
+        52.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2382566400551467,
+        0.021969069420333248,
+        -94.33318690278185
+      ],
+      [
+        -0.005760207648369899,
+        1.165001996882773,
+        -142.8689902506017
+      ],
+      [
+        -2.3382893176906704e-07,
+        2.3990624940690098e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8075230549389973,
+        -0.016747304850268326,
+        73.78355273648896
+      ],
+      [
+        0.004004073218738975,
+        0.8557666177014068,
+        122.6402295484884
+      ],
+      [
+        9.276203448945083e-08,
+        -2.0534291966440523e-05,
+        0.9970750369795804
+      ]
+    ],
+    "xs": [
+      10,
+      247,
+      457,
+      727,
+      998
+    ],
+    "ys": [
+      3,
+      96,
+      144,
+      192,
+      241,
+      288,
+      336,
+      384,
+      431,
+      478,
+      525,
+      573,
+      619,
+      666,
+      712,
+      758,
+      805,
+      851,
+      897,
+      942,
+      988,
+      1034,
+      1081,
+      1126,
+      1173,
+      1218,
+      1265,
+      1310,
+      1356,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "effe5999cd76b4a5b6b37ec3fc90de9b2a6ee016cc8fc5017c888a2b15a9c02a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0071/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 71,
+    "printed_page": 48,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 32,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 49,
+    "diacritic_needs_review": 17,
+    "unresolved_cells": 50,
+    "human_verified": 0
+  },
+  "batch_id": "C045_048",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "printed_page_seen": 48,
+    "series": "body",
+    "status": "visually_verified",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24"
+  },
+  "layout_detection_note": "29 long horizontal peaks plus true bottom-border short peak at rectified y1398 detected from edge pixels; no equal subdivision. Full overlay re-viewed."
+}

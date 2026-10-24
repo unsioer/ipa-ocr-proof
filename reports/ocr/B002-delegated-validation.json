@@ -1,0 +1,115 @@
+{
+  "pdf_pages": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "excluded_pdf_pages": [
+    36
+  ],
+  "pages": [
+    {
+      "pdf_page": 37,
+      "printed_page": 14,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 3,
+      "open_issues": 59,
+      "warning_cells": 59,
+      "diacritic_needs_review": 20,
+      "manifest_sha256": "6194b414af439e716a9742046d5a001f76e0485ff4ea9f50ea93891f27ce1744"
+    },
+    {
+      "pdf_page": 38,
+      "printed_page": 15,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 7,
+      "open_issues": 83,
+      "warning_cells": 83,
+      "diacritic_needs_review": 26,
+      "manifest_sha256": "e2ecbfa5574d74d34e0ab6309f90244b8de52aa3b259fc9bffc3cc9544bb5205"
+    },
+    {
+      "pdf_page": 39,
+      "printed_page": 16,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 1,
+      "open_issues": 59,
+      "warning_cells": 59,
+      "diacritic_needs_review": 14,
+      "manifest_sha256": "89a5e949dfbf71c8602ae1eee585cb93e8cff5e68f5d2b81ea9c8cf7c5c6f7e2"
+    },
+    {
+      "pdf_page": 40,
+      "printed_page": 17,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 10,
+      "open_issues": 89,
+      "warning_cells": 89,
+      "diacritic_needs_review": 35,
+      "manifest_sha256": "5549306b8e971f7924ca704b0751b92d09381c9160f89d66dadcf95b4636c2f1"
+    },
+    {
+      "pdf_page": 41,
+      "printed_page": 18,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 7,
+      "open_issues": 72,
+      "warning_cells": 72,
+      "diacritic_needs_review": 43,
+      "manifest_sha256": "d0d2c602b8a9334fae15397de04ee6a46ba7ed1af07741cdb523d05bf6c6450e"
+    },
+    {
+      "pdf_page": 42,
+      "printed_page": 19,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 5,
+      "open_issues": 74,
+      "warning_cells": 75,
+      "diacritic_needs_review": 25,
+      "manifest_sha256": "f99b34c9f1b0f0a3479e77997d12592b23c3a8f018d5b7ffe88d7c2052c5d1e2"
+    },
+    {
+      "pdf_page": 43,
+      "printed_page": 20,
+      "words": 3,
+      "cells": 84,
+      "source_blank": 6,
+      "open_issues": 78,
+      "warning_cells": 78,
+      "diacritic_needs_review": 26,
+      "manifest_sha256": "b03786818dfe532ab79c6dc28a34673d62ab17582f35457e21966f75578390fc"
+    }
+  ],
+  "cells": 672,
+  "words": 24,
+  "csv_bom_verified": [
+    "data/ocr/exports/batch-B002A-status.csv",
+    "data/ocr/exports/batch-B002A.csv",
+    "data/ocr/exports/batch-B002B-status.csv",
+    "data/ocr/exports/batch-B002B.csv",
+    "data/ocr/exports/batch-B002C-status.csv",
+    "data/ocr/exports/batch-B002C.csv"
+  ],
+  "human_verified": 0,
+  "source_blank": 39,
+  "open_issues": 514,
+  "diacritic_needs_review": 189,
+  "revisions": 11,
+  "tone_status": {
+    "verified": 631,
+    "not_applicable": 39,
+    "needs_review": 2
+  },
+  "export_sha256": "5d9d25b88566e5b23892caa8199760c5a9609e4c416cdab138b02524e9c1f3fa",
+  "aggregation_policy": "Only PDFs37--43; no writes to PDF36, manual CSV, shared proof corpus or page plan."
+}

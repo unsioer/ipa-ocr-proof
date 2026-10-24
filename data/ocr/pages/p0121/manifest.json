@@ -1,0 +1,131 @@
+{
+  "pdf_page": 121,
+  "printed_page": 98,
+  "words": [
+    "斑鸠",
+    "布谷鸟",
+    "啄木鸟"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 121,
+  "layout": {
+    "quad": [
+      [
+        143.0,
+        119.0
+      ],
+      [
+        955.0,
+        139.0
+      ],
+      [
+        916.0,
+        1382.0
+      ],
+      [
+        81.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2325217047826535,
+        0.061526848386895774,
+        -183.5722987419601
+      ],
+      [
+        -0.02857232092593354,
+        1.1600362295929014,
+        -133.95846942914676
+      ],
+      [
+        -1.4479192976513942e-07,
+        2.2873947817497725e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8103000020505287,
+        -0.04578940424033783,
+        142.61475553892242
+      ],
+      [
+        0.019919061669540713,
+        0.8586454033303783,
+        118.67941195197035
+      ],
+      [
+        -3.38302676217001e-07,
+        -1.964724008571612e-05,
+        0.997305982789667
+      ]
+    ],
+    "xs": [
+      8,
+      245,
+      466,
+      704,
+      998
+    ],
+    "ys": [
+      3,
+      94,
+      141,
+      189,
+      236,
+      283,
+      330,
+      377,
+      424,
+      471,
+      518,
+      564,
+      611,
+      657,
+      703,
+      750,
+      796,
+      842,
+      888,
+      934,
+      980,
+      1027,
+      1073,
+      1119,
+      1166,
+      1212,
+      1259,
+      1305,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "f8254b958bc48ae1a0290597272ab286ab920547abe56a06e22240517b58b478",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane-A-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0121/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 121,
+    "printed_page": 98,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 8,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 76,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 63,
+    "human_verified": 0
+  }
+}

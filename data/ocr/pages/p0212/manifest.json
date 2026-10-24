@@ -1,0 +1,131 @@
+{
+  "pdf_page": 212,
+  "printed_page": 189,
+  "words": [
+    "小肚",
+    "肚脐",
+    "脐带",
+    "腰"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        116.0
+      ],
+      [
+        954.0,
+        132.0
+      ],
+      [
+        961.0,
+        1378.0
+      ],
+      [
+        33.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1085943503754503,
+        0.014269919232507805,
+        -55.97643379936797
+      ],
+      [
+        -0.020449552245755166,
+        1.1566777989005141,
+        -133.17259661241766
+      ],
+      [
+        1.8906468669219601e-06,
+        2.0507874264949002e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.9017386461684659,
+        -0.011991365265579075,
+        48.8791923822357
+      ],
+      [
+        0.015708961611994806,
+        0.8622995851044821,
+        115.71400645590494
+      ],
+      [
+        -2.02702675573256e-06,
+        -1.7661260032870927e-05,
+        0.9975345384129736
+      ]
+    ],
+    "xs": [
+      1,
+      250,
+      523,
+      769,
+      997
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      184,
+      231,
+      277,
+      324,
+      370,
+      417,
+      463,
+      510,
+      556,
+      603,
+      649,
+      696,
+      742,
+      788,
+      834,
+      881,
+      927,
+      974,
+      1021,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "ab51bed45c5163e119f3e474d9b7be351367ba09df2c8766b2d9fc23d9f3ace9",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-C4-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0212/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 212,
+    "printed_page": 189,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 9,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 103,
+    "diacritic_needs_review": 64,
+    "unresolved_cells": 100,
+    "human_verified": 0
+  }
+}

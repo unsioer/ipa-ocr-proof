@@ -1,0 +1,130 @@
+{
+  "pdf_page": 149,
+  "printed_page": 126,
+  "words": [
+    "松明子",
+    "松叶（松针）",
+    "杉树"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        89.0,
+        121.0
+      ],
+      [
+        916.0,
+        138.0
+      ],
+      [
+        884.0,
+        1381.0
+      ],
+      [
+        40.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2090121524766182,
+        0.04766017334783128,
+        -113.36896254550658
+      ],
+      [
+        -0.023638099414829923,
+        1.1499240127096682,
+        -137.03701468994998
+      ],
+      [
+        -6.733692781992825e-07,
+        1.653437856441875e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.82647631847589,
+        -0.03553166424817358,
+        88.827609598506
+      ],
+      [
+        0.017022015944188607,
+        0.8671807286056544,
+        120.76562653280034
+      ],
+      [
+        2.750753064701241e-07,
+        -1.4362220381642378e-05,
+        0.998063029196697
+      ]
+    ],
+    "xs": [
+      5,
+      248,
+      457,
+      711,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      279,
+      326,
+      373,
+      419,
+      466,
+      512,
+      558,
+      605,
+      651,
+      697,
+      743,
+      790,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1302,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "c31a8d703bcae6bb900ba3e9f15be377f5c75b1c57afcdfb60d8919b7dc63cef",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_A2-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0149/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 149,
+    "printed_page": 126,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 31,
+    "unresolved_cells": 77,
+    "human_verified": 0
+  }
+}

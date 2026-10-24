@@ -1,0 +1,146 @@
+{
+  "pdf_page": 94,
+  "printed_page": 71,
+  "words": [
+    "母牛（未生过儿）",
+    "生牛（尚未驯）",
+    "小牛",
+    "马"
+  ],
+  "has_dialect_labels": false,
+  "dialect_template_pdf_page": 95,
+  "layout": {
+    "quad": [
+      [
+        62.0,
+        120.0
+      ],
+      [
+        964.0,
+        137.0
+      ],
+      [
+        959.0,
+        1382.0
+      ],
+      [
+        35.0,
+        1361.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1130303652354416,
+        0.024215809719062772,
+        -71.91377981088489
+      ],
+      [
+        -0.021811526642411178,
+        1.1572939430267593,
+        -137.52295851138163
+      ],
+      [
+        2.7604006715651995e-06,
+        1.9776659772551983e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8979058162819663,
+        -0.01984505112100862,
+        61.84265102104347
+      ],
+      [
+        0.016589317184169092,
+        0.8616921448509538,
+        119.69545358911647
+      ],
+      [
+        -2.8066611000773003e-06,
+        -1.698661208495622e-05,
+        0.9974621132426369
+      ]
+    ],
+    "xs": [
+      1,
+      237,
+      518,
+      733,
+      997
+    ],
+    "ys": [
+      1,
+      89,
+      135,
+      182,
+      229,
+      275,
+      322,
+      368,
+      415,
+      461,
+      508,
+      554,
+      601,
+      647,
+      694,
+      740,
+      786,
+      833,
+      880,
+      926,
+      973,
+      1020,
+      1066,
+      1113,
+      1160,
+      1207,
+      1255,
+      1302,
+      1349,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "5b36274ae99a827771726b187b0be3d3c82930aada03be8d9d7a8eff6ee1203a",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0094/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 94,
+    "printed_page": 71,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 4,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 108,
+    "diacritic_needs_review": 58,
+    "unresolved_cells": 97,
+    "human_verified": 0
+  },
+  "batch_id": "C069_072",
+  "quality_flags": [
+    "perspective",
+    "bleed_through",
+    "faint_diacritic"
+  ],
+  "page_label_review": {
+    "status": "visually_verified",
+    "printed_page": 71,
+    "page_series": "body",
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "review_date": "2026-10-24",
+    "anomaly": "none_seen"
+  }
+}

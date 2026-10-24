@@ -1,0 +1,131 @@
+{
+  "pdf_page": 135,
+  "printed_page": 112,
+  "words": [
+    "蛔虫",
+    "水蛭",
+    "蛆"
+  ],
+  "has_dialect_labels": true,
+  "dialect_template_pdf_page": 135,
+  "layout": {
+    "quad": [
+      [
+        126.0,
+        135.0
+      ],
+      [
+        937.0,
+        122.0
+      ],
+      [
+        951.0,
+        1363.0
+      ],
+      [
+        120.0,
+        1377.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2345075052156447,
+        0.00596380437302247,
+        -156.35305924752927
+      ],
+      [
+        0.018551704833990455,
+        1.1573409707973794,
+        -158.578545866729
+      ],
+      [
+        -3.408529433258576e-07,
+        1.9914316789961027e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8101695578115361,
+        -0.006337178329344431,
+        125.66754834868611
+      ],
+      [
+        -0.012913613745157667,
+        0.8617993314935104,
+        134.6438018021637
+      ],
+      [
+        5.333144733973355e-07,
+        -1.7164304942624337e-05,
+        0.997361494830842
+      ]
+    ],
+    "xs": [
+      7,
+      247,
+      450,
+      701,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      140,
+      188,
+      235,
+      282,
+      330,
+      376,
+      424,
+      470,
+      517,
+      563,
+      610,
+      656,
+      703,
+      749,
+      795,
+      841,
+      888,
+      934,
+      980,
+      1027,
+      1073,
+      1119,
+      1166,
+      1212,
+      1259,
+      1306,
+      1352,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "18915e767065cbb218279b2c519b57ece7cfc08705f17e5d0369175c45f50adf",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_B-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0135/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 135,
+    "printed_page": 112,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 8,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 76,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 67,
+    "human_verified": 0
+  }
+}

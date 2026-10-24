@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 180,
+    "printed_page": 157,
+    "words": [
+      "铁核桃",
+      "泡核桃",
+      "果仁",
+      "桃子"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 181,
+    "printed_page": 158,
+    "words": [
+      "柿子",
+      "野柿子",
+      "黄泡儿"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 182,
+    "printed_page": 159,
+    "words": [
+      "黑泡儿",
+      "藤子",
+      "芭蕉",
+      "梅子"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 183,
+    "printed_page": 160,
+    "words": [
+      "梨子",
+      "李子",
+      "板栗"
+    ],
+    "has_dialect_labels": true
+  }
+]

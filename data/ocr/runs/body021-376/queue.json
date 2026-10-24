@@ -1,0 +1,1436 @@
+{
+  "scope": "body21-376",
+  "created_at": "2026-10-24T00:45:36+08:00",
+  "excluded_pdf_pages": [
+    36
+  ],
+  "policy": "Only coordinator edits queue; lanes own disjoint pages; no shared proof/manual/source writes.",
+  "chunks": [
+    {
+      "batch": "C021_024",
+      "body_first": 21,
+      "body_last": 24,
+      "pdf_first": 44,
+      "pdf_last": 47,
+      "owner": "A",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:45:36+08:00",
+      "validated_pdf_pages": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "batch": "C025_028",
+      "body_first": 25,
+      "body_last": 28,
+      "pdf_first": 48,
+      "pdf_last": 51,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:45:48+08:00",
+      "validated_pdf_pages": [
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "batch": "C029_032",
+      "body_first": 29,
+      "body_last": 32,
+      "pdf_first": 52,
+      "pdf_last": 55,
+      "owner": "C",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:45:48+08:00",
+      "validated_pdf_pages": [
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "batch": "C033_036",
+      "body_first": 33,
+      "body_last": 36,
+      "pdf_first": 56,
+      "pdf_last": 59,
+      "owner": "A",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:51:02+08:00",
+      "validated_pdf_pages": [
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "batch": "C037_040",
+      "body_first": 37,
+      "body_last": 40,
+      "pdf_first": 60,
+      "pdf_last": 63,
+      "owner": "A",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:51:03+08:00",
+      "validated_pdf_pages": [
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "batch": "C041_044",
+      "body_first": 41,
+      "body_last": 44,
+      "pdf_first": 64,
+      "pdf_last": 67,
+      "owner": "A",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:51:04+08:00",
+      "validated_pdf_pages": [
+        64,
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "batch": "C045_048",
+      "body_first": 45,
+      "body_last": 48,
+      "pdf_first": 68,
+      "pdf_last": 71,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:50:15+08:00",
+      "validated_pdf_pages": [
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "batch": "C049_052",
+      "body_first": 49,
+      "body_last": 52,
+      "pdf_first": 72,
+      "pdf_last": 75,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:50:16+08:00",
+      "validated_pdf_pages": [
+        72,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "batch": "C053_056",
+      "body_first": 53,
+      "body_last": 56,
+      "pdf_first": 76,
+      "pdf_last": 79,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:50:17+08:00",
+      "validated_pdf_pages": [
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    {
+      "batch": "C057_060",
+      "body_first": 57,
+      "body_last": 60,
+      "pdf_first": 80,
+      "pdf_last": 83,
+      "owner": "C",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:49:36+08:00",
+      "validated_pdf_pages": [
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "batch": "C061_064",
+      "body_first": 61,
+      "body_last": 64,
+      "pdf_first": 84,
+      "pdf_last": 87,
+      "owner": "C",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:49:40+08:00",
+      "validated_pdf_pages": [
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "batch": "C065_068",
+      "body_first": 65,
+      "body_last": 68,
+      "pdf_first": 88,
+      "pdf_last": 91,
+      "owner": "C",
+      "state": "validated",
+      "claimed_at": "2026-10-24T00:49:41+08:00",
+      "validated_pdf_pages": [
+        88,
+        89,
+        90,
+        91
+      ]
+    },
+    {
+      "batch": "C069_072",
+      "body_first": 69,
+      "body_last": 72,
+      "pdf_first": 92,
+      "pdf_last": 95,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T01:15:20+08:00",
+      "validated_pdf_pages": [
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "batch": "C073_076",
+      "body_first": 73,
+      "body_last": 76,
+      "pdf_first": 96,
+      "pdf_last": 99,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T01:15:20+08:00",
+      "validated_pdf_pages": [
+        96,
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "batch": "C077_080",
+      "body_first": 77,
+      "body_last": 80,
+      "pdf_first": 100,
+      "pdf_last": 103,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T01:15:20+08:00",
+      "validated_pdf_pages": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    {
+      "batch": "C081_084",
+      "body_first": 81,
+      "body_last": 84,
+      "pdf_first": 104,
+      "pdf_last": 107,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T01:34:56+08:00",
+      "validated_pdf_pages": [
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "batch": "C085_088",
+      "body_first": 85,
+      "body_last": 88,
+      "pdf_first": 108,
+      "pdf_last": 111,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T01:34:56+08:00",
+      "validated_pdf_pages": [
+        108,
+        109,
+        110,
+        111
+      ]
+    },
+    {
+      "batch": "C089_092",
+      "body_first": 89,
+      "body_last": 92,
+      "pdf_first": 112,
+      "pdf_last": 115,
+      "owner": "B",
+      "state": "validated",
+      "claimed_at": "2026-10-24T01:34:56+08:00",
+      "validated_pdf_pages": [
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "batch": "C093_096",
+      "body_first": 93,
+      "body_last": 96,
+      "pdf_first": 116,
+      "pdf_last": 119,
+      "owner": "D",
+      "state": "validated",
+      "validated_pdf_pages": [
+        116,
+        117,
+        118,
+        119
+      ],
+      "claimed_at": "2026-10-24T01:48:55+08:00"
+    },
+    {
+      "batch": "C097_100",
+      "body_first": 97,
+      "body_last": 100,
+      "pdf_first": 120,
+      "pdf_last": 123,
+      "owner": "A",
+      "state": "validated",
+      "validated_pdf_pages": [
+        120,
+        121,
+        122,
+        123
+      ],
+      "claimed_at": "2026-10-24T02:24:06+08:00"
+    },
+    {
+      "batch": "C101_104",
+      "body_first": 101,
+      "body_last": 104,
+      "pdf_first": 124,
+      "pdf_last": 127,
+      "owner": "C",
+      "state": "validated",
+      "validated_pdf_pages": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "claimed_at": "2026-10-24T02:30:32+08:00"
+    },
+    {
+      "batch": "C105_108",
+      "body_first": 105,
+      "body_last": 108,
+      "pdf_first": 128,
+      "pdf_last": 131,
+      "owner": "C",
+      "state": "validated",
+      "validated_pdf_pages": [
+        128,
+        129,
+        130,
+        131
+      ],
+      "claimed_at": "2026-10-24T02:48:22+08:00"
+    },
+    {
+      "batch": "C109_112",
+      "body_first": 109,
+      "body_last": 112,
+      "pdf_first": 132,
+      "pdf_last": 135,
+      "owner": "B",
+      "state": "validated",
+      "validated_pdf_pages": [
+        132,
+        133,
+        134,
+        135
+      ],
+      "claimed_at": "2026-10-24T02:53:10+08:00"
+    },
+    {
+      "batch": "C113_116",
+      "body_first": 113,
+      "body_last": 116,
+      "pdf_first": 136,
+      "pdf_last": 139,
+      "owner": "A",
+      "state": "validated",
+      "validated_pdf_pages": [
+        136,
+        137,
+        138,
+        139
+      ],
+      "claimed_at": "2026-10-24T02:59:05+08:00"
+    },
+    {
+      "batch": "C117_120",
+      "body_first": 117,
+      "body_last": 120,
+      "pdf_first": 140,
+      "pdf_last": 143,
+      "owner": "C",
+      "state": "validated",
+      "validated_pdf_pages": [
+        140,
+        141,
+        142,
+        143
+      ],
+      "claimed_at": "2026-10-24T03:25:55+08:00"
+    },
+    {
+      "batch": "C121_124",
+      "body_first": 121,
+      "body_last": 124,
+      "pdf_first": 144,
+      "pdf_last": 147,
+      "owner": "B",
+      "state": "validated",
+      "validated_pdf_pages": [
+        144,
+        145,
+        146,
+        147
+      ],
+      "claimed_at": "2026-10-24T03:28:42+08:00"
+    },
+    {
+      "batch": "C125_128",
+      "body_first": 125,
+      "body_last": 128,
+      "pdf_first": 148,
+      "pdf_last": 151,
+      "owner": "A2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        148,
+        149,
+        150,
+        151
+      ],
+      "claimed_at": "2026-10-24T04:01:25+08:00"
+    },
+    {
+      "batch": "C129_132",
+      "body_first": 129,
+      "body_last": 132,
+      "pdf_first": 152,
+      "pdf_last": 155,
+      "owner": "A2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        152,
+        153,
+        154,
+        155
+      ],
+      "claimed_at": "2026-10-24T04:08:19+08:00"
+    },
+    {
+      "batch": "C133_136",
+      "body_first": 133,
+      "body_last": 136,
+      "pdf_first": 156,
+      "pdf_last": 159,
+      "owner": "B2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        156,
+        157,
+        158,
+        159
+      ],
+      "claimed_at": "2026-10-24T04:21:03+08:00"
+    },
+    {
+      "batch": "C137_140",
+      "body_first": 137,
+      "body_last": 140,
+      "pdf_first": 160,
+      "pdf_last": 163,
+      "owner": "C2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        160,
+        161,
+        162,
+        163
+      ],
+      "claimed_at": "2026-10-24T04:22:48+08:00"
+    },
+    {
+      "batch": "C141_144",
+      "body_first": 141,
+      "body_last": 144,
+      "pdf_first": 164,
+      "pdf_last": 167,
+      "owner": "B2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        164,
+        165,
+        166,
+        167
+      ],
+      "claimed_at": "2026-10-24T04:26:05+08:00"
+    },
+    {
+      "batch": "C145_148",
+      "body_first": 145,
+      "body_last": 148,
+      "pdf_first": 168,
+      "pdf_last": 171,
+      "owner": "C2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        168,
+        169,
+        170,
+        171
+      ],
+      "claimed_at": "2026-10-24T04:28:35+08:00"
+    },
+    {
+      "batch": "C149_152",
+      "body_first": 149,
+      "body_last": 152,
+      "pdf_first": 172,
+      "pdf_last": 175,
+      "owner": "C2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        172,
+        173,
+        174,
+        175
+      ],
+      "claimed_at": "2026-10-24T04:33:47+08:00"
+    },
+    {
+      "batch": "C153_156",
+      "body_first": 153,
+      "body_last": 156,
+      "pdf_first": 176,
+      "pdf_last": 179,
+      "owner": "B2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        176,
+        177,
+        178,
+        179
+      ],
+      "claimed_at": "2026-10-24T04:38:06+08:00"
+    },
+    {
+      "batch": "C157_160",
+      "body_first": 157,
+      "body_last": 160,
+      "pdf_first": 180,
+      "pdf_last": 183,
+      "owner": "A2",
+      "state": "validated",
+      "validated_pdf_pages": [
+        180,
+        181,
+        182,
+        183
+      ],
+      "claimed_at": "2026-10-24T04:41:02+08:00"
+    },
+    {
+      "batch": "C161_164",
+      "body_first": 161,
+      "body_last": 164,
+      "pdf_first": 184,
+      "pdf_last": 187,
+      "owner": "C3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        184,
+        185,
+        186,
+        187
+      ],
+      "claimed_at": "2026-10-24T05:05:23+08:00"
+    },
+    {
+      "batch": "C165_168",
+      "body_first": 165,
+      "body_last": 168,
+      "pdf_first": 188,
+      "pdf_last": 191,
+      "owner": "C3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        188,
+        189,
+        190,
+        191
+      ],
+      "claimed_at": "2026-10-24T05:10:04+08:00"
+    },
+    {
+      "batch": "C169_172",
+      "body_first": 169,
+      "body_last": 172,
+      "pdf_first": 192,
+      "pdf_last": 195,
+      "owner": "B3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        192,
+        193,
+        194,
+        195
+      ],
+      "claimed_at": "2026-10-24T05:14:42+08:00"
+    },
+    {
+      "batch": "C173_176",
+      "body_first": 173,
+      "body_last": 176,
+      "pdf_first": 196,
+      "pdf_last": 199,
+      "owner": "A3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        196,
+        197,
+        198,
+        199
+      ],
+      "claimed_at": "2026-10-24T05:16:04+08:00"
+    },
+    {
+      "batch": "C177_180",
+      "body_first": 177,
+      "body_last": 180,
+      "pdf_first": 200,
+      "pdf_last": 203,
+      "owner": "B3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        200,
+        201,
+        202,
+        203
+      ],
+      "claimed_at": "2026-10-24T05:18:55+08:00"
+    },
+    {
+      "batch": "C181_184",
+      "body_first": 181,
+      "body_last": 184,
+      "pdf_first": 204,
+      "pdf_last": 207,
+      "owner": "A3",
+      "state": "validated",
+      "validated_pdf_pages": [
+        204,
+        205,
+        206,
+        207
+      ],
+      "claimed_at": "2026-10-24T05:20:53+08:00"
+    },
+    {
+      "batch": "C185_188",
+      "body_first": 185,
+      "body_last": 188,
+      "pdf_first": 208,
+      "pdf_last": 211,
+      "owner": "C4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        208,
+        209,
+        210,
+        211
+      ],
+      "claimed_at": "2026-10-24T05:21:03+08:00"
+    },
+    {
+      "batch": "C189_192",
+      "body_first": 189,
+      "body_last": 192,
+      "pdf_first": 212,
+      "pdf_last": 215,
+      "owner": "C4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        212,
+        213,
+        214,
+        215
+      ],
+      "claimed_at": "2026-10-24T05:25:49+08:00"
+    },
+    {
+      "batch": "C193_196",
+      "body_first": 193,
+      "body_last": 196,
+      "pdf_first": 216,
+      "pdf_last": 219,
+      "owner": "B4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        216,
+        217,
+        218,
+        219
+      ],
+      "claimed_at": "2026-10-24T05:28:12+08:00"
+    },
+    {
+      "batch": "C197_200",
+      "body_first": 197,
+      "body_last": 200,
+      "pdf_first": 220,
+      "pdf_last": 223,
+      "owner": "A4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        220,
+        221,
+        222,
+        223
+      ],
+      "claimed_at": "2026-10-24T05:29:48+08:00"
+    },
+    {
+      "batch": "C201_204",
+      "body_first": 201,
+      "body_last": 204,
+      "pdf_first": 224,
+      "pdf_last": 227,
+      "owner": "B4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        224,
+        225,
+        226,
+        227
+      ],
+      "claimed_at": "2026-10-24T05:32:38+08:00"
+    },
+    {
+      "batch": "C205_208",
+      "body_first": 205,
+      "body_last": 208,
+      "pdf_first": 228,
+      "pdf_last": 231,
+      "owner": "A4",
+      "state": "validated",
+      "validated_pdf_pages": [
+        228,
+        229,
+        230,
+        231
+      ],
+      "claimed_at": "2026-10-24T05:33:18+08:00"
+    },
+    {
+      "batch": "C209_212",
+      "body_first": 209,
+      "body_last": 212,
+      "pdf_first": 232,
+      "pdf_last": 235,
+      "owner": "C5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        232,
+        233,
+        234,
+        235
+      ],
+      "claimed_at": "2026-10-24T05:40:01+08:00"
+    },
+    {
+      "batch": "C213_216",
+      "body_first": 213,
+      "body_last": 216,
+      "pdf_first": 236,
+      "pdf_last": 239,
+      "owner": "B5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        236,
+        237,
+        238,
+        239
+      ],
+      "claimed_at": "2026-10-24T05:41:35+08:00"
+    },
+    {
+      "batch": "C217_220",
+      "body_first": 217,
+      "body_last": 220,
+      "pdf_first": 240,
+      "pdf_last": 243,
+      "owner": "A5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        240,
+        241,
+        242,
+        243
+      ],
+      "claimed_at": "2026-10-24T05:42:49+08:00"
+    },
+    {
+      "batch": "C221_224",
+      "body_first": 221,
+      "body_last": 224,
+      "pdf_first": 244,
+      "pdf_last": 247,
+      "owner": "C5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        244,
+        245,
+        246,
+        247
+      ],
+      "claimed_at": "2026-10-24T05:44:08+08:00"
+    },
+    {
+      "batch": "C225_228",
+      "body_first": 225,
+      "body_last": 228,
+      "pdf_first": 248,
+      "pdf_last": 251,
+      "owner": "B5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        248,
+        249,
+        250,
+        251
+      ],
+      "claimed_at": "2026-10-24T05:45:30+08:00"
+    },
+    {
+      "batch": "C229_232",
+      "body_first": 229,
+      "body_last": 232,
+      "pdf_first": 252,
+      "pdf_last": 255,
+      "owner": "A5",
+      "state": "validated",
+      "validated_pdf_pages": [
+        252,
+        253,
+        254,
+        255
+      ],
+      "claimed_at": "2026-10-24T05:47:09+08:00"
+    },
+    {
+      "batch": "C233_236",
+      "body_first": 233,
+      "body_last": 236,
+      "pdf_first": 256,
+      "pdf_last": 259,
+      "owner": "C6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        256,
+        257,
+        258,
+        259
+      ],
+      "claimed_at": "2026-10-24T05:55:08+08:00"
+    },
+    {
+      "batch": "C237_240",
+      "body_first": 237,
+      "body_last": 240,
+      "pdf_first": 260,
+      "pdf_last": 263,
+      "owner": "B6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        260,
+        261,
+        262,
+        263
+      ],
+      "claimed_at": "2026-10-24T05:56:38+08:00"
+    },
+    {
+      "batch": "C241_244",
+      "body_first": 241,
+      "body_last": 244,
+      "pdf_first": 264,
+      "pdf_last": 267,
+      "owner": "A6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        264,
+        265,
+        266,
+        267
+      ],
+      "claimed_at": "2026-10-24T05:57:59+08:00"
+    },
+    {
+      "batch": "C245_248",
+      "body_first": 245,
+      "body_last": 248,
+      "pdf_first": 268,
+      "pdf_last": 271,
+      "owner": "C6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        268,
+        269,
+        270,
+        271
+      ],
+      "claimed_at": "2026-10-24T06:00:04+08:00"
+    },
+    {
+      "batch": "C249_252",
+      "body_first": 249,
+      "body_last": 252,
+      "pdf_first": 272,
+      "pdf_last": 275,
+      "owner": "B6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        272,
+        273,
+        274,
+        275
+      ],
+      "claimed_at": "2026-10-24T06:01:12+08:00"
+    },
+    {
+      "batch": "C253_256",
+      "body_first": 253,
+      "body_last": 256,
+      "pdf_first": 276,
+      "pdf_last": 279,
+      "owner": "A6",
+      "state": "validated",
+      "validated_pdf_pages": [
+        276,
+        277,
+        278,
+        279
+      ],
+      "claimed_at": "2026-10-24T06:01:25+08:00"
+    },
+    {
+      "batch": "C257_260",
+      "body_first": 257,
+      "body_last": 260,
+      "pdf_first": 280,
+      "pdf_last": 283,
+      "owner": "A7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        280,
+        281,
+        282,
+        283
+      ],
+      "claimed_at": "2026-10-24T06:11:14+08:00"
+    },
+    {
+      "batch": "C261_264",
+      "body_first": 261,
+      "body_last": 264,
+      "pdf_first": 284,
+      "pdf_last": 287,
+      "owner": "B7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        284,
+        285,
+        286,
+        287
+      ],
+      "claimed_at": "2026-10-24T06:11:22+08:00"
+    },
+    {
+      "batch": "C265_268",
+      "body_first": 265,
+      "body_last": 268,
+      "pdf_first": 288,
+      "pdf_last": 291,
+      "owner": "C7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        288,
+        289,
+        290,
+        291
+      ],
+      "claimed_at": "2026-10-24T06:11:31+08:00"
+    },
+    {
+      "batch": "C269_272",
+      "body_first": 269,
+      "body_last": 272,
+      "pdf_first": 292,
+      "pdf_last": 295,
+      "owner": "A7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        292,
+        293,
+        294,
+        295
+      ],
+      "claimed_at": "2026-10-24T06:15:46+08:00"
+    },
+    {
+      "batch": "C273_276",
+      "body_first": 273,
+      "body_last": 276,
+      "pdf_first": 296,
+      "pdf_last": 299,
+      "owner": "C7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        296,
+        297,
+        298,
+        299
+      ],
+      "claimed_at": "2026-10-24T06:16:39+08:00"
+    },
+    {
+      "batch": "C277_280",
+      "body_first": 277,
+      "body_last": 280,
+      "pdf_first": 300,
+      "pdf_last": 303,
+      "owner": "B7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        300,
+        301,
+        302,
+        303
+      ],
+      "claimed_at": "2026-10-24T06:20:07+08:00"
+    },
+    {
+      "batch": "C281_284",
+      "body_first": 281,
+      "body_last": 284,
+      "pdf_first": 304,
+      "pdf_last": 307,
+      "owner": "A7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        304,
+        305,
+        306,
+        307
+      ],
+      "claimed_at": "2026-10-24T06:20:56+08:00"
+    },
+    {
+      "batch": "C285_288",
+      "body_first": 285,
+      "body_last": 288,
+      "pdf_first": 308,
+      "pdf_last": 311,
+      "owner": "C8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        308,
+        309,
+        310,
+        311
+      ],
+      "claimed_at": "2026-10-24T06:23:27+08:00"
+    },
+    {
+      "batch": "C289_292",
+      "body_first": 289,
+      "body_last": 292,
+      "pdf_first": 312,
+      "pdf_last": 315,
+      "owner": "A7",
+      "state": "validated",
+      "validated_pdf_pages": [
+        312,
+        313,
+        314,
+        315
+      ],
+      "claimed_at": "2026-10-24T06:25:36+08:00"
+    },
+    {
+      "batch": "C293_296",
+      "body_first": 293,
+      "body_last": 296,
+      "pdf_first": 316,
+      "pdf_last": 319,
+      "owner": "C8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        316,
+        317,
+        318,
+        319
+      ],
+      "claimed_at": "2026-10-24T06:27:48+08:00"
+    },
+    {
+      "batch": "C297_300",
+      "body_first": 297,
+      "body_last": 300,
+      "pdf_first": 320,
+      "pdf_last": 323,
+      "owner": "A8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        320,
+        321,
+        322,
+        323
+      ],
+      "claimed_at": "2026-10-24T06:31:32+08:00"
+    },
+    {
+      "batch": "C301_304",
+      "body_first": 301,
+      "body_last": 304,
+      "pdf_first": 324,
+      "pdf_last": 327,
+      "owner": "C9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        324,
+        325,
+        326,
+        327
+      ],
+      "claimed_at": "2026-10-24T06:34:17+08:00"
+    },
+    {
+      "batch": "C305_308",
+      "body_first": 305,
+      "body_last": 308,
+      "pdf_first": 328,
+      "pdf_last": 331,
+      "owner": "A8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        328,
+        329,
+        330,
+        331
+      ],
+      "claimed_at": "2026-10-24T06:36:14+08:00"
+    },
+    {
+      "batch": "C309_312",
+      "body_first": 309,
+      "body_last": 312,
+      "pdf_first": 332,
+      "pdf_last": 335,
+      "owner": "C9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        332,
+        333,
+        334,
+        335
+      ],
+      "claimed_at": "2026-10-24T06:38:18+08:00"
+    },
+    {
+      "batch": "C313_316",
+      "body_first": 313,
+      "body_last": 316,
+      "pdf_first": 336,
+      "pdf_last": 339,
+      "owner": "A9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        336,
+        337,
+        338,
+        339
+      ],
+      "claimed_at": "2026-10-24T06:42:25+08:00"
+    },
+    {
+      "batch": "C317_320",
+      "body_first": 317,
+      "body_last": 320,
+      "pdf_first": 340,
+      "pdf_last": 343,
+      "owner": "C10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        340,
+        341,
+        342,
+        343
+      ],
+      "claimed_at": "2026-10-24T06:43:17+08:00"
+    },
+    {
+      "batch": "C321_324",
+      "body_first": 321,
+      "body_last": 324,
+      "pdf_first": 344,
+      "pdf_last": 347,
+      "owner": "A9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        344,
+        345,
+        346,
+        347
+      ],
+      "claimed_at": "2026-10-24T06:46:19+08:00"
+    },
+    {
+      "batch": "C325_328",
+      "body_first": 325,
+      "body_last": 328,
+      "pdf_first": 348,
+      "pdf_last": 351,
+      "owner": "B8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        348,
+        349,
+        350,
+        351
+      ],
+      "claimed_at": "2026-10-24T06:47:15+08:00"
+    },
+    {
+      "batch": "C329_332",
+      "body_first": 329,
+      "body_last": 332,
+      "pdf_first": 352,
+      "pdf_last": 355,
+      "owner": "C10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        352,
+        353,
+        354,
+        355
+      ],
+      "claimed_at": "2026-10-24T06:47:31+08:00"
+    },
+    {
+      "batch": "C333_336",
+      "body_first": 333,
+      "body_last": 336,
+      "pdf_first": 356,
+      "pdf_last": 359,
+      "owner": "B8",
+      "state": "validated",
+      "validated_pdf_pages": [
+        356,
+        357,
+        358,
+        359
+      ],
+      "claimed_at": "2026-10-24T06:51:23+08:00"
+    },
+    {
+      "batch": "C337_340",
+      "body_first": 337,
+      "body_last": 340,
+      "pdf_first": 360,
+      "pdf_last": 363,
+      "owner": "A10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        360,
+        361,
+        362,
+        363
+      ],
+      "claimed_at": "2026-10-24T06:51:39+08:00"
+    },
+    {
+      "batch": "C341_344",
+      "body_first": 341,
+      "body_last": 344,
+      "pdf_first": 364,
+      "pdf_last": 367,
+      "owner": "C11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        364,
+        365,
+        366,
+        367
+      ],
+      "claimed_at": "2026-10-24T06:53:12+08:00"
+    },
+    {
+      "batch": "C345_348",
+      "body_first": 345,
+      "body_last": 348,
+      "pdf_first": 368,
+      "pdf_last": 371,
+      "owner": "A10",
+      "state": "validated",
+      "validated_pdf_pages": [
+        368,
+        369,
+        370,
+        371
+      ],
+      "claimed_at": "2026-10-24T06:56:05+08:00"
+    },
+    {
+      "batch": "C349_352",
+      "body_first": 349,
+      "body_last": 352,
+      "pdf_first": 372,
+      "pdf_last": 375,
+      "owner": "B9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        372,
+        373,
+        374,
+        375
+      ],
+      "claimed_at": "2026-10-24T06:56:10+08:00"
+    },
+    {
+      "batch": "C353_356",
+      "body_first": 353,
+      "body_last": 356,
+      "pdf_first": 376,
+      "pdf_last": 379,
+      "owner": "C11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        376,
+        377,
+        378,
+        379
+      ],
+      "claimed_at": "2026-10-24T06:57:17+08:00"
+    },
+    {
+      "batch": "C357_360",
+      "body_first": 357,
+      "body_last": 360,
+      "pdf_first": 380,
+      "pdf_last": 383,
+      "owner": "B9",
+      "state": "validated",
+      "validated_pdf_pages": [
+        380,
+        381,
+        382,
+        383
+      ],
+      "claimed_at": "2026-10-24T07:00:21+08:00"
+    },
+    {
+      "batch": "C361_364",
+      "body_first": 361,
+      "body_last": 364,
+      "pdf_first": 384,
+      "pdf_last": 387,
+      "owner": "A11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        384,
+        385,
+        386,
+        387
+      ],
+      "claimed_at": "2026-10-24T07:01:56+08:00"
+    },
+    {
+      "batch": "C365_368",
+      "body_first": 365,
+      "body_last": 368,
+      "pdf_first": 388,
+      "pdf_last": 391,
+      "owner": "C12",
+      "state": "validated",
+      "validated_pdf_pages": [
+        388,
+        389,
+        390,
+        391
+      ],
+      "claimed_at": "2026-10-24T07:02:29+08:00"
+    },
+    {
+      "batch": "C369_372",
+      "body_first": 369,
+      "body_last": 372,
+      "pdf_first": 392,
+      "pdf_last": 395,
+      "owner": "A11",
+      "state": "validated",
+      "validated_pdf_pages": [
+        392,
+        393,
+        394,
+        395
+      ],
+      "claimed_at": "2026-10-24T07:05:52+08:00"
+    },
+    {
+      "batch": "C373_376",
+      "body_first": 373,
+      "body_last": 376,
+      "pdf_first": 396,
+      "pdf_last": 399,
+      "owner": "C12",
+      "state": "validated",
+      "special_layout_warning": "PDF399/body376 contains labelled Chinese+IPA notes; see CONTROL-OBSERVATIONS.md; do not assume all notes belong to the dialect at that row.",
+      "validated_pdf_pages": [
+        396,
+        397,
+        398,
+        399
+      ],
+      "claimed_at": "2026-10-24T07:07:58+08:00"
+    }
+  ],
+  "updated_at": "2026-10-24T07:28:58+08:00"
+}

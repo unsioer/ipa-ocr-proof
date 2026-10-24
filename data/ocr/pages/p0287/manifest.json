@@ -1,0 +1,130 @@
+{
+  "pdf_page": 287,
+  "printed_page": 264,
+  "words": [
+    "锅庄",
+    "吹火筒",
+    "墙壁"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        105.0,
+        118.0
+      ],
+      [
+        984.0,
+        129.0
+      ],
+      [
+        970.0,
+        1371.0
+      ],
+      [
+        66.0,
+        1363.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.135793574778036,
+        0.03557907583642039,
+        -123.45665630039139
+      ],
+      [
+        -0.014489766823572605,
+        1.1578640943563936,
+        -135.10653761757933
+      ],
+      [
+        -3.234449509067151e-06,
+        2.276258958725866e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8803686033555658,
+        -0.029111515342968828,
+        104.75420803933413
+      ],
+      [
+        0.011319326331250936,
+        0.8609970511017146,
+        117.72377665372791
+      ],
+      [
+        2.5898506172390283e-06,
+        -1.969268223657757e-05,
+        0.9976591241841347
+      ]
+    ],
+    "xs": [
+      4,
+      256,
+      487,
+      750,
+      997
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      421,
+      467,
+      514,
+      560,
+      606,
+      653,
+      699,
+      745,
+      792,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "d29b11fbf812dc9d85b06065445f24bec12fe43edd9b021ddd62c1f604164c8b",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B7-multimodal",
+    "date": "2026-10-24T06:17:44.700650+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0287/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 287,
+    "printed_page": 264,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 14,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 70,
+    "diacritic_needs_review": 32,
+    "unresolved_cells": 55,
+    "human_verified": 0
+  }
+}

@@ -1,3 +1,0 @@
-{"code": "REFERENCE_COLUMN_MISMATCH", "dialect_id": "16", "inventory_cell": "AF18", "symbol": "ʈ", "header": "ʈ‘", "message": "声母格内容与列标题不同，保留格内值，不自行修正。"}
-{"code": "REFERENCE_COLUMN_MISMATCH", "dialect_id": "22", "inventory_cell": "F24", "symbol": "b‘", "header": "mb‘", "message": "声母格内容与列标题不同，保留格内值，不自行修正。"}
-{"code": "REFERENCE_COLUMN_MISMATCH", "dialect_id": "28", "inventory_cell": "Q30", "symbol": "ʂ", "header": "ndz‘", "message": "声母格内容与列标题不同，保留格内值，不自行修正。"}

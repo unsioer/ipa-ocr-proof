@@ -1,0 +1,44 @@
+[
+  {
+    "pdf_page": 208,
+    "printed_page": 185,
+    "words": [
+      "手指",
+      "拇指",
+      "食指",
+      "中指"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 209,
+    "printed_page": 186,
+    "words": [
+      "小指",
+      "叉指",
+      "指甲"
+    ],
+    "has_dialect_labels": true
+  },
+  {
+    "pdf_page": 210,
+    "printed_page": 187,
+    "words": [
+      "胸脯",
+      "脊背",
+      "脊梁骨",
+      "背膀子（膀骨）"
+    ],
+    "has_dialect_labels": false
+  },
+  {
+    "pdf_page": 211,
+    "printed_page": 188,
+    "words": [
+      "乳房",
+      "奶头",
+      "肚子"
+    ],
+    "has_dialect_labels": true
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "pdf_page": 44,
+    "printed_page": 21,
+    "words": [
+      "地上",
+      "地方",
+      "地皮",
+      "平原"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 43,
+    "manual_quad": [
+      [
+        78,
+        118
+      ],
+      [
+        983,
+        134
+      ],
+      [
+        984,
+        1379
+      ],
+      [
+        52,
+        1358
+      ]
+    ],
+    "layout_note": "Contour missed the faint upper six rows; manually located original table corners, with all actual horizontal rules still detected and validated."
+  },
+  {
+    "pdf_page": 45,
+    "printed_page": 22,
+    "words": [
+      "坝子",
+      "土垡",
+      "土地"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 45,
+    "headword_review_note": "Header enlarged separately: character is 垡 (伐 over 土); initial metadata 土垒 corrected before finalization."
+  },
+  {
+    "pdf_page": 46,
+    "printed_page": 23,
+    "words": [
+      "土块",
+      "稀泥",
+      "泥土",
+      "山洞"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 45
+  },
+  {
+    "pdf_page": 47,
+    "printed_page": 24,
+    "words": [
+      "地洞",
+      "岩",
+      "岩洞"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 47
+  }
+]

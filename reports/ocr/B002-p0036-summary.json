@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "pdf_page": 36,
+      "printed_page": 13,
+      "words": 4,
+      "cells": 112,
+      "source_blank": 3,
+      "agent_visual_checked": 112,
+      "layout_verified": 112,
+      "tone_verified": 109,
+      "diacritic_needs_review": 18,
+      "unresolved_cells": 86,
+      "human_verified": 0
+    }
+  ],
+  "cells": 112,
+  "words": 4,
+  "revisions": 45,
+  "source_blank": 3,
+  "unresolved_cells": 86,
+  "warning_count": 185,
+  "warning_codes": {
+    "LEGACY_GLYPH_CHECK": 81,
+    "DIACRITIC_ENCODING_CHECK": 18,
+    "UNRESOLVED_SYLLABLE": 29,
+    "FAINT_MARK_UNCONFIRMED": 3,
+    "RHYME_NOT_IN_DIALECT": 14,
+    "NO_LOCAL_ANALYSIS": 21,
+    "GLYPH_NOTE": 1,
+    "ONSET_NOT_IN_DIALECT": 10,
+    "DIACRITIC_REFERENCE_MISMATCH": 6,
+    "PAGE_ARTIFACT": 1,
+    "ODD_SEQUENCE": 1
+  },
+  "reference_warning_count": 3,
+  "human_verified": 0,
+  "labeled_by": "agent:ZCode-GLM-5.3-Flash",
+  "labeled_by_model": "GLM-5.3-Flash (provider account:bigmodel-start-plan)",
+  "labeled_at": "2026-10-24T01:26:26+08:00",
+  "visual_readings_sha256": "8b5de00a24fb0423bfbd8c3819364aebb3d394f3ffbaf5a7843e8b54525be9ce",
+  "decisions_sha256": "4534d8a3b906ca059b0be8af0c5fc06dd1278b6af48e9dbd8952ebf8df671c01"
+}

@@ -1,0 +1,130 @@
+{
+  "pdf_page": 141,
+  "printed_page": 118,
+  "words": [
+    "筋",
+    "牛背峰",
+    "拉皮（牛脖子下）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        146.0,
+        124.0
+      ],
+      [
+        966.0,
+        129.0
+      ],
+      [
+        961.0,
+        1369.0
+      ],
+      [
+        118.0,
+        1368.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.2168421787827293,
+        0.027388730712151494,
+        -181.0551607105853
+      ],
+      [
+        -0.00706397966464942,
+        1.1584926650025063,
+        -142.62174942927197
+      ],
+      [
+        -4.093673971352237e-06,
+        2.248810688726422e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8221601015744963,
+        -0.022265145563174816,
+        145.68083530888418
+      ],
+      [
+        0.005412531744350743,
+        0.8606608901158699,
+        123.72892861850434
+      ],
+      [
+        3.2439378157021573e-06,
+        -1.9445780337473987e-05,
+        0.9978139404718093
+      ]
+    ],
+    "xs": [
+      5,
+      246,
+      458,
+      711,
+      998
+    ],
+    "ys": [
+      2,
+      91,
+      138,
+      185,
+      232,
+      279,
+      326,
+      373,
+      419,
+      466,
+      513,
+      559,
+      606,
+      652,
+      698,
+      745,
+      791,
+      837,
+      883,
+      930,
+      976,
+      1023,
+      1069,
+      1116,
+      1163,
+      1210,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "8635af6f060bf1c46cd444a8a3b96a3d3ad81daf75f5dfec8cff09d7fc1782f5",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0141/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 141,
+    "printed_page": 118,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 13,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 71,
+    "diacritic_needs_review": 30,
+    "unresolved_cells": 64,
+    "human_verified": 0
+  }
+}

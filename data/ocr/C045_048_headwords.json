@@ -1,0 +1,53 @@
+[
+  {
+    "pdf_page": 68,
+    "printed_page": 45,
+    "words": [
+      "大后年",
+      "往年",
+      "新年",
+      "春节"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 69
+  },
+  {
+    "pdf_page": 69,
+    "printed_page": 46,
+    "words": [
+      "除夕",
+      "闰年",
+      "闰月"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 69,
+    "crop_padding_overrides": {
+      "r01-c01": {
+        "left": 16
+      }
+    }
+  },
+  {
+    "pdf_page": 70,
+    "printed_page": 47,
+    "words": [
+      "端午节",
+      "火把节",
+      "七月半",
+      "春"
+    ],
+    "has_dialect_labels": false,
+    "dialect_template_pdf_page": 69
+  },
+  {
+    "pdf_page": 71,
+    "printed_page": 48,
+    "words": [
+      "春天",
+      "夏",
+      "秋"
+    ],
+    "has_dialect_labels": true,
+    "dialect_template_pdf_page": 71
+  }
+]

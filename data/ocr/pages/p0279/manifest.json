@@ -1,0 +1,130 @@
+{
+  "pdf_page": 279,
+  "printed_page": 256,
+  "words": [
+    "干女儿",
+    "儿媳",
+    "女婿"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        101.0,
+        118.0
+      ],
+      [
+        983.0,
+        136.0
+      ],
+      [
+        956.0,
+        1379.0
+      ],
+      [
+        49.0,
+        1364.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1311912647222104,
+        0.04720862420991568,
+        -119.82093539371331
+      ],
+      [
+        -0.023595843692943055,
+        1.1561963409542086,
+        -134.04798801960936
+      ],
+      [
+        -3.5719135156841456e-06,
+        2.2582365569243332e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8835484128930938,
+        -0.038044300550909085,
+        100.76783535401866
+      ],
+      [
+        0.01834945620024304,
+        0.8618563459050105,
+        117.72875813637825
+      ],
+      [
+        2.7415843898634118e-06,
+        -1.959864602273172e-05,
+        0.9977013401387986
+      ]
+    ],
+    "xs": [
+      3,
+      255,
+      487,
+      748,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      327,
+      374,
+      420,
+      467,
+      513,
+      560,
+      606,
+      653,
+      699,
+      745,
+      791,
+      838,
+      884,
+      930,
+      977,
+      1023,
+      1070,
+      1116,
+      1163,
+      1209,
+      1256,
+      1303,
+      1350,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "7abb38d314683a3a161dde76b8b3690464203944f7c4d512749e2c5eec2ca472",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-A6-multimodal",
+    "date": "2026-10-24T06:05:24.124651+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0279/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 279,
+    "printed_page": 256,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 9,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 75,
+    "diacritic_needs_review": 34,
+    "unresolved_cells": 73,
+    "human_verified": 0
+  }
+}

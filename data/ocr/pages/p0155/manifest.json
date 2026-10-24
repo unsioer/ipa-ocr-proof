@@ -1,0 +1,130 @@
+{
+  "pdf_page": 155,
+  "printed_page": 132,
+  "words": [
+    "粮种（种子）",
+    "稻子",
+    "秧苗"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        152.0,
+        119.0
+      ],
+      [
+        975.0,
+        136.0
+      ],
+      [
+        950.0,
+        1378.0
+      ],
+      [
+        107.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.21408794700024,
+        0.04395330459775605,
+        -189.77181119116943
+      ],
+      [
+        -0.023843785956940436,
+        1.1543197554448197,
+        -133.73979543247856
+      ],
+      [
+        -1.7532178365140481e-06,
+        1.94993858753601e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8232166747747688,
+        -0.033908216958871674,
+        151.68844137522012
+      ],
+      [
+        0.017132987342212077,
+        0.8636526172324688,
+        118.75608239244202
+      ],
+      [
+        1.1091954261474553e-06,
+        -1.6900144136457267e-05,
+        0.9979502722053957
+      ]
+    ],
+    "xs": [
+      7,
+      248,
+      461,
+      689,
+      998
+    ],
+    "ys": [
+      2,
+      92,
+      139,
+      186,
+      233,
+      280,
+      326,
+      373,
+      419,
+      466,
+      512,
+      559,
+      605,
+      651,
+      698,
+      744,
+      790,
+      836,
+      883,
+      929,
+      976,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1257,
+      1304,
+      1351,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "b3b5f620746358b1c7b64db0e867fd7af652e4fe103e24d897ec09e678e970ce",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-lane_A2-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0155/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 155,
+    "printed_page": 132,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 1,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 83,
+    "diacritic_needs_review": 48,
+    "unresolved_cells": 81,
+    "human_verified": 0
+  }
+}

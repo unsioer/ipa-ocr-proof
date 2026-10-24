@@ -1,0 +1,131 @@
+{
+  "pdf_page": 128,
+  "printed_page": 105,
+  "words": [
+    "马蜂",
+    "老土蜂",
+    "蜂包",
+    "蝴蝶"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        46.0,
+        118.0
+      ],
+      [
+        941.0,
+        126.0
+      ],
+      [
+        965.0,
+        1371.0
+      ],
+      [
+        44.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1227306737626959,
+        0.0018093967345087748,
+        -51.85911980775603
+      ],
+      [
+        -0.0103984594707343,
+        1.1633276532884156,
+        -136.79433395237925
+      ],
+      [
+        3.096550133939841e-06,
+        2.3416181015358163e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8905376788179599,
+        -0.002308343360410509,
+        45.8667318866208
+      ],
+      [
+        0.007614883580866757,
+        0.8572229109922979,
+        117.65813831785339
+      ],
+      [
+        -2.935906060962684e-06,
+        -2.0065738953366045e-05,
+        0.9971028671004523
+      ]
+    ],
+    "xs": [
+      1,
+      248,
+      486,
+      748,
+      998
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      231,
+      277,
+      324,
+      371,
+      418,
+      464,
+      510,
+      557,
+      604,
+      650,
+      696,
+      743,
+      789,
+      836,
+      882,
+      929,
+      975,
+      1022,
+      1069,
+      1116,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "06342341acfbc52b8289a31ab6f0ef7adc1a42c8b48a161ed18bc19375aa9a58",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0128/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 128,
+    "printed_page": 105,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 14,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 97,
+    "diacritic_needs_review": 39,
+    "unresolved_cells": 85,
+    "human_verified": 0
+  }
+}

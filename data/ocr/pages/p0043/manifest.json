@@ -1,0 +1,130 @@
+{
+  "pdf_page": 43,
+  "printed_page": 20,
+  "words": [
+    "田埂",
+    "田边地角",
+    "地（旱地）"
+  ],
+  "has_dialect_labels": true,
+  "layout": {
+    "quad": [
+      [
+        103.0,
+        121.0
+      ],
+      [
+        906.0,
+        133.0
+      ],
+      [
+        889.0,
+        1375.0
+      ],
+      [
+        61.0,
+        1362.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.24788477238553,
+        0.042233005995320115,
+        -133.64232528114331
+      ],
+      [
+        -0.017415784209072145,
+        1.1654062266570802,
+        -139.2203276519723
+      ],
+      [
+        2.3485331673671903e-07,
+        2.5180849794651134e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8009006879086789,
+        -0.03124243668709754,
+        102.68464797915938
+      ],
+      [
+        0.01191033033977531,
+        0.8550318454454838,
+        120.62953791726495
+      ],
+      [
+        -4.880064222226315e-07,
+        -2.152309107992719e-05,
+        0.9969383298947514
+      ]
+    ],
+    "xs": [
+      7,
+      243,
+      439,
+      777,
+      998
+    ],
+    "ys": [
+      2,
+      90,
+      137,
+      184,
+      231,
+      278,
+      324,
+      371,
+      417,
+      464,
+      510,
+      557,
+      603,
+      650,
+      696,
+      742,
+      789,
+      835,
+      882,
+      928,
+      975,
+      1021,
+      1068,
+      1115,
+      1162,
+      1209,
+      1256,
+      1303,
+      1351,
+      1397
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 84,
+  "source_image_sha256": "ea161cc812149d1969f54a48200f95cf019d94897d77f8880a9391ac9a1e352e",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex/ocr_body19_20-multimodal",
+    "date": "2026-10-24",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0043/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 43,
+    "printed_page": 20,
+    "words": 3,
+    "cells": 84,
+    "source_blank": 6,
+    "agent_visual_checked": 84,
+    "layout_verified": 84,
+    "tone_verified": 78,
+    "diacritic_needs_review": 26,
+    "unresolved_cells": 78,
+    "human_verified": 0
+  }
+}

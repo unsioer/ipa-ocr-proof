@@ -1,0 +1,131 @@
+{
+  "pdf_page": 250,
+  "printed_page": 227,
+  "words": [
+    "地主（土地主人）",
+    "官",
+    "军官",
+    "兵"
+  ],
+  "has_dialect_labels": false,
+  "layout": {
+    "quad": [
+      [
+        49.0,
+        119.0
+      ],
+      [
+        941.0,
+        130.0
+      ],
+      [
+        937.0,
+        1377.0
+      ],
+      [
+        23.0,
+        1359.0
+      ]
+    ],
+    "matrix": [
+      [
+        1.1285971338880716,
+        0.023664133452491815,
+        -58.11729144136202
+      ],
+      [
+        -0.014290942117326844,
+        1.1588654880595932,
+        -137.20473691534255
+      ],
+      [
+        5.70268654452224e-06,
+        2.0082290642797517e-05,
+        1.0
+      ]
+    ],
+    "inverse": [
+      [
+        0.8855691289748165,
+        -0.018930271810341546,
+        48.869556196628686
+      ],
+      [
+        0.0102982966450858,
+        0.8606459328841267,
+        118.68320790609823
+      ],
+      [
+        -5.256936542401325e-06,
+        -1.7175788358383658e-05,
+        0.997337881563851
+      ]
+    ],
+    "xs": [
+      1,
+      234,
+      515,
+      766,
+      996
+    ],
+    "ys": [
+      1,
+      90,
+      137,
+      184,
+      230,
+      277,
+      324,
+      370,
+      417,
+      463,
+      509,
+      556,
+      602,
+      648,
+      695,
+      741,
+      787,
+      834,
+      880,
+      927,
+      974,
+      1020,
+      1067,
+      1114,
+      1161,
+      1208,
+      1255,
+      1303,
+      1350,
+      1398
+    ],
+    "rectified_size": [
+      1000,
+      1400
+    ]
+  },
+  "stage": "agent_reviewed_with_open_issues",
+  "cell_count": 112,
+  "source_image_sha256": "224f4c8b4b6a4970b38c46d16ff5f4e6f3a053019989c799f8635e731a2c725f",
+  "source_pdf_sha256": "be62339cc9c009bff654dda74da5ea98ef4128ca84938cad044c708610d11915",
+  "layout_review": {
+    "reviewer": "agent:Codex-B5-multimodal",
+    "date": "2026-10-24T05:50:00.007436+08:00",
+    "result": "28 data rows and actual word columns checked; no clipped current-cell text observed",
+    "evidence": "derived/ocr/p0250/overlay.png"
+  },
+  "summary": {
+    "pdf_page": 250,
+    "printed_page": 227,
+    "words": 4,
+    "cells": 112,
+    "source_blank": 13,
+    "agent_visual_checked": 112,
+    "layout_verified": 112,
+    "tone_verified": 99,
+    "diacritic_needs_review": 25,
+    "unresolved_cells": 88,
+    "human_verified": 0
+  }
+}

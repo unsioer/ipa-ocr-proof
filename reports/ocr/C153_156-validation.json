@@ -1,0 +1,26 @@
+{
+  "result": "passed",
+  "batch": "C153_156",
+  "pages": [
+    176,
+    177,
+    178,
+    179
+  ],
+  "cells": 392,
+  "unique_ids": 392,
+  "crop_dimensions_checked": 392,
+  "polygon_bounds_checked": 392,
+  "raw_initial_roundtrip": 392,
+  "reviews": 392,
+  "revisions": 0,
+  "source_blank": 73,
+  "tone_verified": 319,
+  "tone_needs_review": 0,
+  "diacritic_needs_review": 141,
+  "explicit_combining_cells": 141,
+  "unknown_glyph_cells": 0,
+  "windows_ocr": "not_run",
+  "human_verified": 0,
+  "export_encoding": "UTF-8 BOM"
+}

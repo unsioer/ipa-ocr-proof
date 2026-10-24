@@ -1,0 +1,81 @@
+{
+  "reviewer": "agent:Codex-B3-multimodal",
+  "review_date": "2026-10-24",
+  "scope": "Actually viewed four source pages, four overlays and all sixteen seven-row sheets. Initial 392 cell readings saved before independently re-viewing all sixteen sheets for tones, diacritics, blanks and boundaries; human approval zero.",
+  "layout": {
+    "192": "verified",
+    "193": "verified",
+    "194": "verified",
+    "195": "verified"
+  },
+  "policies": {
+    "legacy_glyphs": "ɣɒɑᴀɿɷʌȵɬçuʂzɭɔεhɯɪæʑɚʅɦʉɬɕ",
+    "legacy_glyph_message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+    "combining_message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+    "tone_status_nonempty": "verified",
+    "human_verified_cells": 0
+  },
+  "corrections": [
+    {
+      "page": 194,
+      "row": 24,
+      "column": 1,
+      "new": "ʔu³³tɕ‘[?]³³bo³³",
+      "reason": "二读送气符与调值间未能辨认元音，保留局部[?]而不推补。"
+    },
+    {
+      "page": 194,
+      "row": 4,
+      "column": 1,
+      "new": "kɔ²¹pi³³ [?]‘i⁵⁵tsɑ̠²¹",
+      "reason": "二读中部声母呈复合竖钩形，不能确定Unicode；初读候选另存，改局部[?]。"
+    },
+    {
+      "page": 194,
+      "row": 4,
+      "column": 3,
+      "new": "[?]‘o⁵⁵ nɑ̠²¹",
+      "reason": "二读复合竖钩声母形未定，不按音系补字。"
+    }
+  ],
+  "specific_issues": [
+    {
+      "page": 194,
+      "row": 2,
+      "column": 2,
+      "code": "SOURCE_MISSING_TONE",
+      "message": "分号后原印ʔu旁未见上标调值；保留无调串，不推补，tone needs_review。"
+    },
+    {
+      "page": 194,
+      "row": 24,
+      "column": 1,
+      "code": "SOURCE_MISSING_VOWEL",
+      "message": "送气后与33之间字形缺失/不清，局部[?]；原书排印与扫描原因未决。"
+    },
+    {
+      "page": 195,
+      "row": 28,
+      "column": 3,
+      "code": "SOURCE_TONE_34",
+      "message": "原印中间音节上标34，已二读确认，不按常见调值修改。"
+    },
+    {
+      "page": 192,
+      "row": 9,
+      "column": 1,
+      "code": "SOURCE_THREE_DIGIT_TONE",
+      "message": "末音节原印213，已二读保留。"
+    },
+    {
+      "page": 195,
+      "row": 11,
+      "column": 3,
+      "code": "LONG_READING_CHECK",
+      "message": "五音节长串全部在同格内，已核调值、边界，无跨行拼接。"
+    }
+  ],
+  "tone_needs_review": [
+    "yndy2016-p0194-t01-r02-c02"
+  ]
+}

@@ -17,7 +17,10 @@ def digest(value):
 
 
 def fingerprint(r):
-    return digest(json.dumps([r['record_id'], r['base_value'], r['base_provenance'], r.get('bbox_image')], ensure_ascii=False).encode('utf-8'))
+    parts=[r['record_id'], r['base_value'], r['base_provenance'], r.get('bbox_image')]
+    if r.get('dialect_association_status')=='not_asserted_source_position_only':
+        parts.append([r.get('record_type'),r.get('source_row_number'),r['dialect_association_status']])
+    return digest(json.dumps(parts, ensure_ascii=False).encode('utf-8'))
 
 
 def main():
@@ -78,22 +81,37 @@ def main():
             r['issues'].extend(dict(w,origin='phonology_reference_check') for w in parsed['warnings'])
             r['base_fingerprint'] = fingerprint(r); records.append(r)
     manual_count = len(records)
-    for page in range(32,36):
+    imported_pages=[]
+    status_overrides={r['record_id']:r for r in read_jsonl(ROOT/'data/ocr/runs/body021-376/metadata-status-overrides.jsonl')}
+    for page_dir in sorted((ROOT/'data/ocr/pages').glob('p[0-9][0-9][0-9][0-9]')):
+        page_manifest=json.loads((page_dir/'manifest.json').read_text(encoding='utf-8-sig'))
+        if page_manifest.get('stage')!='agent_reviewed_with_open_issues': continue
+        page=page_manifest['pdf_page']; imported_pages.append(page)
         page_history=collections.defaultdict(list)
         for e in read_jsonl(ROOT/f'data/ocr/pages/p{page:04}/revisions.jsonl'):
             page_history[e['record_id']].append(dict(old_value=e['old_value'],new_value=e['new_value'],
                 reason=e['reason'],reviewer=e['reviewer'],date=e['review_date'],layer='本批agent视觉候选修订；非人工审定'))
         for ref in read_jsonl(ROOT/f'data/ocr/pages/p{page:04}/cells.jsonl'):
+            override=status_overrides.get(ref['record_id'])
+            if override and ref['diacritic_status']==override['old'] and digest(ref['agent_candidate'].encode('utf-8'))==override['candidate_sha256']:
+                ref=dict(ref,source_review_status={k:ref.get(k) for k in ['diacritic_status','status','transcription_diplomatic']},
+                         diacritic_status=override['new'],status='needs_review',transcription_diplomatic=None,
+                         issues=ref['issues']+[dict(code=override['code'],message=override['reason'],origin='pipeline_metadata_status_check')],
+                         pipeline_metadata_override=override)
             r = {k:ref[k] for k in ['record_id','book_entry_id','headword_raw','dialect_id','dialect_name','pdf_page','printed_page','page_series','word_column','bbox_image','polygon_image','image_size','bbox_pdf','crop_path','page_image','layout_status','text_status','diacritic_status','tone_status','blank_status','issues']}
+            for key in ['record_type','source_row_number','dialect_association_status','source_annotations','source_review_status','pipeline_metadata_override','ocr_evidence']:
+                if key in ref: r[key]=ref[key]
+            if 'labeling' in page_manifest: r['page_labeling']=page_manifest['labeling']
+            windows_run=ref.get('ocr_evidence',{}).get('status')!='not_run'
             r.update(base_value=ref['agent_candidate'],base_provenance='agent_multimodal_ocr_reviewed_with_open_issues',
                      sources=[dict(method='agent多模态初读（原始候选）',raw=ref['ocr_raw_by_method']['agent_visual_initial'],provenance='agent_visual_initial'),
-                              dict(method='本机Windows OCR（独立对照）',raw=ref['ocr_raw_by_method']['Windows.Media.Ocr/en-US'],provenance='local_ocr'),
+                              dict(method='本机Windows OCR（独立对照）' if windows_run else '本机Windows OCR（未运行）',raw=ref['ocr_raw_by_method'].get('Windows.Media.Ocr/en-US',''),provenance='local_ocr' if windows_run else 'not_run'),
                               dict(method='agent放大对图复核候选',raw=ref['agent_candidate'],reviewer=ref['reviewer'],date=ref['review_date'],provenance='agent_reviewed_candidate')],
                      historical_review={k:ref[k] for k in ['reviewer','review_date','review_scope','comparison_sheet','tone_sequence_checked']})
             r['historical_revisions']=page_history[ref['record_id']]
             r['base_fingerprint'] = fingerprint(r); records.append(r)
     assert len(records) == len({r['record_id'] for r in records})
-    assert len(records) == len({(r['book_entry_id'],r['dialect_id']) for r in records})
+    assert len(records) == len({(r['book_entry_id'],r['dialect_id'],r.get('source_row_number') if r['dialect_id'] is None else None) for r in records})
     for r in records:
         for pathkey in ['page_image','crop_path']: assert (ROOT/r[pathkey]).is_file(), (r['record_id'],pathkey)
         w,h = r['image_size']; x0,y0,x1,y1 = r['bbox_image']
@@ -103,13 +121,15 @@ def main():
                     manual_snapshot=snapshot.relative_to(ROOT).as_posix(), manual_cells=manual_count,
                     ocr_cells=len(records)-manual_count,records=len(records),words=len({r['book_entry_id'] for r in records}),
                     pdf_pages=sorted({r['pdf_page'] for r in records}),
+                    ocr_pdf_pages=imported_pages,source_statement_cells=sum(r.get('dialect_association_status')=='not_asserted_source_position_only' for r in records),
+                    ordinary_words=len({r['book_entry_id'] for r in records if r['dialect_id'] is not None}),
                     coordinate_system='original page image pixels, top-left origin; bbox [left,top,right,bottom), polygon vertices; bbox_pdf in PDF points',
                     human_verified=0,manual_import_is_not_review=True,
                     revision_policy='append-only data/proof/reviews.jsonl; no automatic writes to manual CSV; base fingerprint conflicts require review')
     write_jsonl(out/'corpus.jsonl', records)
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     proof = ROOT/'proof'; proof.mkdir(exist_ok=True)
-    payload = json.dumps(dict(manifest=manifest,records=records),ensure_ascii=False).replace('\u2028','\\u2028').replace('\u2029','\\u2029')
+    payload = json.dumps(dict(manifest=manifest,records=records),ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')
     (proof/'corpus.js').write_text('window.PROOF_DATA = '+payload+';\n',encoding='utf-8')
     assert working.read_bytes() == before, '人工工作CSV在导入中变化，请重跑以取得最新快照'
     print(json.dumps(manifest,ensure_ascii=False))
