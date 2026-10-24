@@ -1,0 +1,126 @@
+import sys
+import unittest
+from unittest.mock import patch
+from pathlib import Path
+
+sys.path.insert(0,str(Path(__file__).absolute().parents[1]/'scripts'))
+from postprocess_ipa import postprocess
+
+
+class PostprocessingTests(unittest.TestCase):
+    def test_rhyme_onset_and_adjacent_syllables(self):
+        self.assertEqual(postprocess('bɣ²¹ɣo³³ɣɣ³³')['value'], 'bɤ²¹ɣo³³ɣɤ³³')
+        self.assertEqual(postprocess('ɣ³³')['value'],'ɤ³³')
+
+    def test_preserve_marks_tones_alternatives_annotations(self):
+        raw='k‘ɣ̠³³或ɣu²¹（ɣ声母说明）;gɣ⁵⁵'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'k‘ɤ̠³³或ɣu²¹（ɣ声母说明）;ɡɤ⁵⁵')
+        self.assertEqual(len(r['changes']),3)
+        self.assertTrue(r['warnings'])
+
+    def test_idempotence_and_unresolved_fragments(self):
+        raw='bɣ²¹;xyzɣ;?ɣ³³'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'bɤ²¹;xyzɣ;?ɣ³³')
+        self.assertEqual(postprocess(r['value'])['value'],r['value'])
+        self.assertEqual({w['code'] for w in r['warnings']}, {'GAMMA_WITHOUT_TONED_SYLLABLE','GAMMA_POSITION_UNRESOLVED'})
+
+    def test_onset_remains_and_empty(self):
+        for raw in ('ɣa³³','ɣo̠²¹','ɣu³³','ɣɯ³³','mu³³',''):
+            self.assertEqual(postprocess(raw)['value'],raw)
+
+    def test_reference_is_not_a_whitelist(self):
+        self.assertEqual(postprocess('çɣ²¹tɕɣu²¹')['value'],'ɕɤ²¹tɕɤu²¹')
+        self.assertEqual(postprocess('ɣε³³')['value'],'ɣε³³')
+        self.assertEqual(postprocess('ɣε³³')['warnings'],[])
+
+    def test_ascii_g_rule_and_pipeline_idempotence(self):
+        raw='ŋg‘a̠³³gɣ²¹G/?'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'ŋɡ‘a̠³³ɡɤ²¹G/?')
+        gchanges=[c for c in r['changes'] if c['rule_id']=='ascii_g_to_ipa_g_v1']
+        self.assertEqual(len(gchanges),2)
+        for change in gchanges:
+            self.assertEqual(raw[change['span'][0]:change['span'][1]],'g')
+        self.assertEqual(postprocess(r['value'])['value'],r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_new_letter_rules_preserve_all_marks_and_manual_doubt(self):
+        raw='çA̠³³ E̠²¹ gɣ³³ /? o̧; a e Ç'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'ɕᴀ̠³³ ᴇ̠²¹ ɡɤ³³ /? o̧; a e Ç')
+        for c in r['changes']:
+            i,j=c['span']; self.assertEqual(raw[i:j],c['old'])
+            self.assertEqual(r['value'][i:j],c['new'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_letter_rules_precede_positional_gamma_rule(self):
+        r=postprocess('tɣA³³çɣE²¹')
+        self.assertEqual(r['value'],'tɤᴀ³³ɕɤᴇ²¹')
+        self.assertEqual(postprocess(r['value'])['value'],r['value'])
+
+    def test_retracted_u_back_unrounded_sequence(self):
+        raw='mu̠ɯ̠³³gɣ²¹/?'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'mɯ̠³³ɡɤ²¹/?')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_sequence_mapping_is_exact_and_repeated_prefix_is_idempotent(self):
+        for raw in ('u̠ ɯ̠','uɯ̠','u̠ɯ','ɯ̠','u̠ɯ̠̃'):
+            expected={'u̠ɯ̠̃':'ɯ̠̃','uɯ̠':'ɯ̠'}.get(raw,raw)
+            self.assertEqual(postprocess(raw)['value'],expected)
+        self.assertEqual(postprocess('u̠u̠ɯ̠³³')['value'],'ɯ̠³³')
+
+    def test_sequence_mapping_disabled_if_reference_lists_it(self):
+        reference=({}, {'01':{'rhymes':{'u̠ɯ̠'}}}, set(), set())
+        with patch('postprocess_ipa.context',return_value=reference):
+            self.assertEqual(postprocess('mu̠ɯ̠³³')['value'],'mu̠ɯ̠³³')
+
+    def test_retracted_s_and_multiple_shortening_rules_keep_source_spans(self):
+        raw='mu̠ɯ̠³³s̠ɣ²¹ts̠‘a̠⁵⁵/?'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'mɯ̠³³ʂɤ²¹tʂ‘a̠⁵⁵/?')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_retracted_s_mapping_does_not_strip_other_marks(self):
+        self.assertEqual(postprocess('s̠̃²¹s̪³³s_⁵⁵S̠³³')['value'],'ʂ̃²¹s̪³³s_⁵⁵S̠³³')
+
+    def test_iota_mapping_is_conditional_and_character_exact(self):
+        raw='tʂɩ̠²¹ɩ‘⁵³/? ɪɿιi'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'tʂʅ̠²¹ʅ‘⁵³/? ɪɿιi')
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+        with patch('postprocess_ipa.reference_has_rhyme_text',return_value=True):
+            self.assertEqual(postprocess(raw)['value'],raw)
+
+    def test_iota_mapping_source_spans_after_shortening(self):
+        raw='mu̠ɯ̠³³s̠ɩ²¹'
+        r=postprocess(raw);self.assertEqual(r['value'],'mɯ̠³³ʂʅ²¹')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+
+    def test_plain_u_mapping_and_combined_retracted_prefixes(self):
+        for raw,expected in [('uɯ³³','ɯ³³'),('uɯ̠²¹','ɯ̠²¹'),('uuɯ³³','ɯ³³'),
+                             ('u̠uɯ̠³³','ɯ̠³³'),('uu̠ɯ̠³³','ɯ̠³³'),('uɯ̪̃³³/?','ɯ̪̃³³/?'),
+                             ('u ɯ³³','u ɯ³³'),('u̠ɯ³³','u̠ɯ³³')]:
+            r=postprocess(raw);self.assertEqual(r['value'],expected)
+            self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_plain_u_mapping_revision_spans_remain_original(self):
+        raw='guɯ³³s̠ɩ²¹mu̠ɯ̠³³/?'
+        r=postprocess(raw);self.assertEqual(r['value'],'ɡɯ³³ʂʅ²¹mɯ̠³³/?')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])

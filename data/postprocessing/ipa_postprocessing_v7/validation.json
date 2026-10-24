@@ -1,0 +1,7 @@
+{
+  "records": 78876,
+  "all_values_and_change_spans_match_current_rules": true,
+  "all_revisions_replay_correctly": true,
+  "new_rule_cells": 1058,
+  "new_rule_occurrences": 1154
+}

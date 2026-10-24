@@ -1,0 +1,15 @@
+{
+  "records": 78876,
+  "source_value_fingerprint_sha256": "3f24571840bfc20f7759e180ec0ed223d4bf0b6667164aeac2211c16ea121619",
+  "source_values_and_fingerprints_unchanged": true,
+  "protected_sha256": {
+    "data\\proof\\reviews.jsonl": "026ee04f37886e68b4f7e276579b5182715f69a606f0c9086fbb2c6d73ea0ab1",
+    "data\\excel_csv\\词汇表.csv": "318ee213a95618eba64fb202beebdcfca2648cd3fa1d995c91b6562c515ee8f4",
+    "data\\ocr\\snapshots\\current.json": "0cc9b1b2becfba0b1955b9f2811116c16716c5b1351ec071028b0f185f0fa328"
+  },
+  "protected_files_unchanged": true,
+  "changed_source_defaults": 4119,
+  "human_review_defaults_preserved": 0,
+  "effective_default_changes": 4119,
+  "human_confirmed_defaults_preserved": 0
+}

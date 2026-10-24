@@ -162,6 +162,8 @@ def parse_cell(raw, did, inventories, rules):
     all_rhymes = set().union(*(v['rhymes'] for v in inventories.values()))
     if '?' in raw or '？' in raw:
         warn(warnings, 'UNCERTAINTY_MARKER', '含原有疑问标记；保留，不能视为已确定读音。')
+    for marker in re.finditer(re.escape('/?'),raw):
+        warn(warnings, 'MANUAL_UNCERTAINTY', '/?表示人工存疑；审核完成仍可人工确认，疑问标记原样保留。', list(marker.span()))
     for i, ch in enumerate(raw):
         if ud.category(ch) in ['Cf', 'Cc'] and ch not in '\r\n\t':
             warn(warnings, 'INVISIBLE_CHARACTER', '含零宽/控制字符。', [i, i+1], codepoint=f'U+{ord(ch):04X}')

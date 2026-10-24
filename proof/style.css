@@ -8,3 +8,51 @@ td:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overfl
 #page-view .page-stage{min-height:0}
 #page-position{margin:0 0 6px;font-size:11px;color:var(--muted)}
 #page-position[hidden]{display:none}
+/* Keep the everyday editing controls together; evidence expands below them. */
+.inspector{padding:12px 16px}
+.inspector label{margin:6px 0 3px}
+.image-tabs{margin:7px 0 5px}
+.image-view{min-height:75px;padding:6px}
+#crop{min-height:52px;max-height:clamp(80px,16vh,150px)}
+.inspector textarea#value{line-height:1.4;min-height:68px;height:76px;resize:vertical;padding:5px 8px}
+#symbols{gap:3px;margin-top:3px;max-height:64px;overflow:auto}
+#symbols button{padding:0 6px}
+.status-grid{gap:6px}
+.status-grid select{padding:4px}
+.note-reviewer{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:10px;align-items:start}
+#note{height:54px;min-height:42px;padding:5px;resize:vertical}
+#reviewer{padding:5px}
+.save-dock{position:sticky;bottom:-12px;background:#fff;padding:5px 0;z-index:2;border-bottom:1px solid var(--line)}
+.save-row{margin-top:2px;flex-wrap:wrap}
+#save-message{margin:3px 0;min-height:18px}
+.inspector .footnote{margin:5px 0}
+.inspector details{padding:6px 0}
+#issues{max-height:110px;overflow:auto}
+#sources,#history{max-height:240px;overflow:auto}
+@media(min-width:851px){header{height:76px;padding:10px 22px}h1{font-size:22px}#connection{padding:5px 22px}#page-view{height:clamp(120px,22vh,220px);max-height:220px}}
+@media(max-width:500px){.note-reviewer{grid-template-columns:1fr}.save-dock{bottom:0}}
+
+.status-grid[hidden]{display:none}
+#symbols{max-height:none;overflow:visible}
+#ipa-toggle{font:12px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+#ipa-palette{width:min(430px,calc(100vw - 24px));margin:auto 14px auto auto;padding:12px;border:1px solid #bdc9bc;border-radius:5px;background:#fff;color:var(--ink);box-shadow:0 6px 25px #213e3533;max-height:70vh;overflow:auto}
+.ipa-palette-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.ipa-palette-tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:9px}
+.ipa-palette-tabs button{padding:4px 8px;font-size:12px}
+.ipa-palette-tabs button[aria-pressed="true"]{background:var(--ink);color:white}
+.ipa-palette-grid{display:flex;gap:5px;flex-wrap:wrap;max-height:32vh;overflow:auto;padding:2px}
+.ipa-palette-grid button{font:23px/1.6 "Doulos SIL","Charis SIL","Segoe UI",sans-serif;padding:1px 9px;min-width:39px}
+#ipa-palette p{font-size:11px;color:var(--muted);margin:8px 0 0}
+.ipa-symbol-button{position:relative}
+.ipa-palette-grid{padding:6px;gap:5px}
+#ipa-tooltip{position:fixed;inset:auto;left:0;top:0;margin:0;width:max-content;max-width:min(340px,calc(100vw - 16px));padding:10px 14px;border:1px solid #bdc9bc;border-radius:5px;background:#fff;color:var(--ink);box-shadow:0 4px 18px #213e3540;pointer-events:none}
+.ipa-tooltip-glyph{font:48px/1.6 "Doulos SIL","Charis SIL","Segoe UI",sans-serif;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere}
+.ipa-tooltip-description{font:11px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--muted);overflow-wrap:anywhere}
+.blank-filter{display:flex;align-items:center;gap:6px;font-size:12px;margin:5px 0 9px;cursor:pointer}
+aside .blank-filter input{width:auto;margin:0;accent-color:var(--ink)}
+#review-progress{display:flex;align-items:center;gap:12px;padding:6px 22px;background:#edf2e9;border-bottom:1px solid var(--line);flex-shrink:0;font-size:12px;flex-wrap:wrap}
+#review-progress-text{font-weight:600;font-variant-numeric:tabular-nums}
+#review-progress-bar{width:120px;height:8px;accent-color:var(--ink)}
+#review-progress-scope{color:var(--muted);font-size:11px}
+@media(max-width:850px){#review-progress{padding:5px 12px;gap:5px 10px}#review-progress-bar{width:70px}}
+@media(min-width:650px) and (max-width:850px){body{height:100vh;overflow:hidden;display:flex;flex-direction:column}header{padding:8px 12px;flex-shrink:0}h1{font-size:19px}#connection{padding:4px 12px;flex-shrink:0}main{grid-template-columns:120px minmax(210px,.8fr) minmax(300px,1fr);height:auto;flex:1;min-height:0;overflow:hidden}aside,.entries{max-height:none;min-height:0}.entries{overflow:hidden}.table-scroll{flex:1;min-height:0;overflow:auto}.inspector{grid-column:auto;min-height:0;padding:8px 10px}.word-heading{padding:8px;min-height:58px;flex-shrink:0}td{padding:7px}#crop{max-height:95px}.inspector textarea#value{height:68px}.note-reviewer{grid-template-columns:minmax(0,1fr) 85px}#symbols{max-height:none}#page-view{height:150px;max-height:150px}}

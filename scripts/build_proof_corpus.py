@@ -139,6 +139,9 @@ def main():
                     coordinate_system='original page image pixels, top-left origin; bbox [left,top,right,bottom), polygon vertices; bbox_pdf in PDF points',
                     human_verified=0,manual_import_is_not_review=True,
                     revision_policy='append-only data/proof/reviews.jsonl; no automatic writes to manual CSV; base fingerprint conflicts require review')
+    from postprocess_ipa import attach, write_report
+    attach(records)
+    manifest['postprocessing'] = write_report(records)
     write_jsonl(out/'corpus.jsonl', records)
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     proof = ROOT/'proof'; proof.mkdir(exist_ok=True)
@@ -147,6 +150,8 @@ def main():
     assert working.read_bytes() == before, '人工工作CSV在导入中变化，请重跑以取得最新快照'
     from freeze_ocr_results import freeze
     freeze(ROOT)
+    from build_ipa_palette import write_palette
+    write_palette(ROOT)
     print(json.dumps(manifest,ensure_ascii=False))
 
 

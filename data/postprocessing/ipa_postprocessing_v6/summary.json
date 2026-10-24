@@ -1,0 +1,33 @@
+{
+  "rule_id": "ipa_postprocessing_v6",
+  "rule_ids": [
+    "rhyme_gamma_to_rams_horn_v1",
+    "ascii_g_to_ipa_g_v1",
+    "c_cedilla_to_ipa_curl_c_v1",
+    "ascii_A_to_small_capital_A_v1",
+    "ascii_E_to_small_capital_E_v1",
+    "retracted_u_back_unrounded_to_back_unrounded_v1",
+    "retracted_s_to_retroflex_s_v1",
+    "latin_iota_to_retroflex_hook_v1"
+  ],
+  "records": 78876,
+  "changed_cells": 11383,
+  "replacements": 12696,
+  "warnings": 29,
+  "replacements_by_rule": {
+    "ascii_g_to_ipa_g_v1": 3133,
+    "rhyme_gamma_to_rams_horn_v1": 4483,
+    "c_cedilla_to_ipa_curl_c_v1": 2815,
+    "retracted_s_to_retroflex_s_v1": 1833,
+    "retracted_u_back_unrounded_to_back_unrounded_v1": 54,
+    "ascii_A_to_small_capital_A_v1": 233,
+    "ascii_E_to_small_capital_E_v1": 4,
+    "latin_iota_to_retroflex_hook_v1": 141
+  },
+  "warning_codes": {
+    "GAMMA_POSITION_UNRESOLVED": 28,
+    "GAMMA_WITHOUT_TONED_SYLLABLE": 1
+  },
+  "reference_sha256": "6c9e2c894f1fc9ac0e781585580e5cbe0d55c8401026d0569798d6351687cb29",
+  "policy": "derived defaults only; source base_value/fingerprint and all human revisions unchanged"
+}

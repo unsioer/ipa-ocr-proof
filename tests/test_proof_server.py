@@ -73,6 +73,18 @@ class ProofServerTest(unittest.TestCase):
         self.assertEqual(current['current_value'], 'changed manually')
         self.assertEqual(current['base_value'], self.record['base_value'])
 
+    def test_postprocessed_default_yields_to_human_review(self):
+        stored=self.server.review_store.records['r1']
+        stored['postprocessed_value']='derived default'
+        stored['postprocessing']={'rule_id':'test', 'changes':[{'old':'x','new':'y'}]}
+        current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertEqual(current['current_value'], 'derived default')
+        event=json.load(self.post(value='human keeps own spelling'))
+        self.assertEqual(event['old_value'],'derived default')
+        self.assertEqual(event['source_base_value'],self.record['base_value'])
+        current=json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertEqual(current['current_value'],'human keeps own spelling')
+
     def test_export_unicode_bom_and_provenance(self):
         self.post().close()
         raw = urlopen(self.url+'/api/export?format=csv').read()
@@ -85,17 +97,46 @@ class ProofServerTest(unittest.TestCase):
         self.assertEqual(len(urlopen(self.url+'/api/export?format=history').read().splitlines()), 1)
 
     def test_confirmation_and_static_boundaries(self):
+        event = json.load(self.post(action='confirm', reviewer=''))
+        self.assertEqual(event['reviewer'], '未署名')
+        self.assertEqual(event['reviewed_by'], 'human')
+        self.assertEqual(event['confirmation_scope'], 'whole_cell')
+        self.assertEqual(event['text_status'], 'verified')
+        self.assertEqual(event['diacritic_status'], 'verified')
+        self.assertEqual(event['tone_status'], 'verified')
+        info = json.load(urlopen(self.url+'/api/server-info'))
+        self.assertEqual(info['confirmation_scope'], 'whole_cell')
+        self.assertFalse(info['reviewer_required'])
         with self.assertRaises(HTTPError) as error:
-            self.post(action='confirm')
-        self.assertEqual(error.exception.code, 400)
-        with self.assertRaises(HTTPError) as error:
-            self.post(text_status='assumed')
+            self.post(text_status='assumed', expected_revision=event['revision'])
         self.assertEqual(error.exception.code, 400)
         self.assertEqual(urlopen(self.url+'/proof/').read(), b'proof')
         for path in ('/.git/config','/data/proof/corpus.jsonl','/proof/%2e%2e/data/proof/corpus.jsonl'):
             with self.assertRaises(HTTPError) as error:
                 urlopen(self.url+path)
             self.assertEqual(error.exception.code, 404)
+
+    def test_manual_doubt_still_counts_as_human_confirmation(self):
+        event=json.load(self.post(value='mu/?³³',action='confirm'))
+        self.assertEqual(event['action'],'confirm')
+        self.assertEqual(event['reviewed_by'],'human')
+        self.assertTrue(event['manual_uncertainty'])
+        self.assertEqual(event['text_status'],'needs_review')
+        current=json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
+        self.assertTrue(current['manual_uncertainty'])
+        self.assertEqual(current['current_value'],'mu/?³³')
+        self.assertEqual(current['current_review']['action'],'confirm')
+        raw=urlopen(self.url+'/api/export?format=csv').read()
+        self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
+        self.assertIn('mu/?³³',raw.decode('utf-8-sig'))
+        second=json.load(self.post(value='mu³³',action='confirm',expected_revision=event['revision']))
+        self.assertFalse(second['manual_uncertainty'])
+        self.assertEqual(second['text_status'],'verified')
+        self.assertEqual(self.server.review_store.events[0]['value'],'mu/?³³')
+
+    def test_duplicate_listener_is_rejected(self):
+        with self.assertRaises(OSError):
+            MODULE.make_server(self.root, self.server.server_port)
 
     def test_cross_origin_write_is_rejected(self):
         body = dict(record_id='r1', expected_revision=None, base_fingerprint='hash1', value='x')

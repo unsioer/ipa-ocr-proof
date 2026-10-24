@@ -79,6 +79,11 @@ class ParserTests(unittest.TestCase):
         self.assertIn('RHYME_NOT_IN_DIALECT',self.codes(r))
         self.assertEqual(r['syllables'][0]['reference_match'],'outside_dialect_inventory')
 
+    def test_manual_doubt_marker_is_preserved_and_named(self):
+        result=self.parse('mu/?³³')
+        self.assertEqual(result['raw'],'mu/?³³')
+        self.assertIn('MANUAL_UNCERTAINTY',self.codes(result))
+
     def test_tone_inventory_only_when_configured(self):
         self.assertFalse(self.parse('mu²¹')['syllables'][0]['tone_inventory_checked'])
         self.rules['tone_inventory_by_dialect']['01']=['33']

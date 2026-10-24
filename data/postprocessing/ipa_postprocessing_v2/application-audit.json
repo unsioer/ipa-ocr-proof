@@ -1,0 +1,16 @@
+{
+  "source_values_and_fingerprints_unchanged": true,
+  "source_value_fingerprint_sha256": "32766741e4cb4502798781f261515bdbb735871a137b05fd288c28fb68371c98",
+  "protected_sha256_before": {
+    "data/proof/reviews.jsonl": "4d16dcfa37ec78fe2d6990a94cede8db3f59416d1f99bdb0384fbf66884c8870",
+    "data/excel_csv/词汇表.csv": "318ee213a95618eba64fb202beebdcfca2648cd3fa1d995c91b6562c515ee8f4",
+    "data/ocr/snapshots/current.json": "0cc9b1b2becfba0b1955b9f2811116c16716c5b1351ec071028b0f185f0fa328"
+  },
+  "protected_sha256_after": {
+    "data/proof/reviews.jsonl": "707167e862862320b74ec0e01efbd50d480680d7e40a4aa3f3fe5c8a1cc36a6c",
+    "data/excel_csv/词汇表.csv": "318ee213a95618eba64fb202beebdcfca2648cd3fa1d995c91b6562c515ee8f4",
+    "data/ocr/snapshots/current.json": "0cc9b1b2becfba0b1955b9f2811116c16716c5b1351ec071028b0f185f0fa328"
+  },
+  "review_log_changed_during_rebuild": true,
+  "review_policy": "Review log is never written by the build; live saved reviews remain authoritative and are reloaded on service restart."
+}

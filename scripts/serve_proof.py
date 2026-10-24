@@ -4,6 +4,8 @@ import csv
 import io
 import json
 import mimetypes
+import os
+import socket
 import threading
 import uuid
 from datetime import datetime, timezone
@@ -52,14 +54,23 @@ class ReviewStore:
             statuses = {key: body.get(key, 'unreviewed') for key in ('text_status', 'diacritic_status', 'tone_status')}
             if any(v not in STATES for v in statuses.values()):
                 raise ValueError('未知校验状态')
-            if action == 'confirm' and (not reviewer or any(v not in ('verified', 'not_applicable') for v in statuses.values())):
-                raise ValueError('确认校对须填写校对者，并逐项确认文字、附标和调值。')
+            if action == 'confirm':
+                statuses = {key: 'not_applicable' if record.get(key) == 'not_applicable' else 'verified'
+                            for key in statuses}
+            manual_uncertainty = '/?' in value
+            if manual_uncertainty:
+                statuses = {key: 'not_applicable' if status=='not_applicable' else 'needs_review'
+                            for key,status in statuses.items()}
             event = dict(record_id=rid, revision=str(uuid.uuid4()), previous_revision=revision,
                          base_fingerprint=record['base_fingerprint'],
-                         old_value=latest['value'] if latest and latest['base_fingerprint'] == record['base_fingerprint'] else record['base_value'],
+                         old_value=latest['value'] if latest and latest['base_fingerprint'] == record['base_fingerprint'] else record.get('postprocessed_value', record['base_value']),
+                         source_base_value=record['base_value'],
+                         postprocessing=record.get('postprocessing'),
                          previous_review_value=latest['value'] if latest else None,
                          value=value, note=note, reviewer=reviewer or '未署名', action=action,
                          reviewed_by='human' if action == 'confirm' else None,
+                         manual_uncertainty=manual_uncertainty,
+                         confirmation_scope='whole_cell' if action == 'confirm' else None,
                          timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open('a', encoding='utf-8', newline='\n') as handle:
@@ -72,6 +83,16 @@ class ReviewStore:
 
 class Conflict(Exception):
     pass
+
+
+class ProofHTTPServer(ThreadingHTTPServer):
+    # Windows SO_REUSEADDR can allow a second listener to steal requests.
+    allow_reuse_address = False
+
+    def server_bind(self):
+        if hasattr(socket, 'SO_EXCLUSIVEADDRUSE'):
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
 
 
 def make_server(root=ROOT, port=8765, reviews=None):
@@ -100,6 +121,11 @@ def make_server(root=ROOT, port=8765, reviews=None):
 
         def do_GET(self):
             parsed = urlsplit(self.path)
+            if parsed.path == '/api/server-info':
+                return self.respond(200, {'pid': os.getpid(), 'confirmation_scope': 'whole_cell',
+                                          'reviewer_required': False, 'manual_uncertainty_marker': '/?',
+                                          'confirmed_may_be_uncertain': True,
+                                          'postprocessing_rules': manifest.get('postprocessing',{}).get('rule_ids',[])})
             if parsed.path == '/api/corpus':
                 return self.respond(200, {'records': records, 'manifest': manifest, 'reviews': store.latest})
             if parsed.path == '/api/reviews':
@@ -128,7 +154,8 @@ def make_server(root=ROOT, port=8765, reviews=None):
                     current = None if conflict else latest
                     merged.append(dict(r, current_review=current, stale_review=latest if conflict else None,
                                        source_conflict=conflict,
-                                       current_value=current['value'] if current else r['base_value']))
+                                       manual_uncertainty='/?' in (current['value'] if current else r.get('postprocessed_value', r['base_value'])),
+                                       current_value=current['value'] if current else r.get('postprocessed_value', r['base_value'])))
                 if fmt == 'jsonl':
                     raw = ''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in merged).encode('utf-8')
                     return self.respond(200, raw, 'application/x-ndjson', 'proof-current.jsonl')
@@ -136,11 +163,11 @@ def make_server(root=ROOT, port=8765, reviews=None):
                     return self.respond(400, {'error': '未知导出格式'})
                 output = io.StringIO(newline='')
                 writer = csv.writer(output)
-                writer.writerow(['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式', '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint', 'source_conflict', 'stale_review_value', 'stale_revision','记录类型','来源行','调查点关联状态'])
+                writer.writerow(['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式', '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint', 'source_conflict', 'stale_review_value', 'stale_revision','记录类型','来源行','调查点关联状态', '人工存疑'])
                 for r in merged:
                     review = r['current_review'] or {}
                     stale = r['stale_review'] or {}
-                    writer.writerow([r['record_id'], r['book_entry_id'], r['headword_raw'], r.get('dialect_name', r['dialect_id']), r['pdf_page'], r['printed_page'], r['base_value'], r['current_value'], review.get('action', ''), *[review.get(k, r.get(k, 'unreviewed')) for k in ('text_status', 'diacritic_status', 'tone_status')], review.get('reviewer', ''), review.get('note', ''), review.get('revision', ''), r['base_fingerprint'], r['source_conflict'], stale.get('value', ''), stale.get('revision', ''),r.get('record_type','dialect_reading'),r.get('source_row_number',''),r.get('dialect_association_status','')])
+                    writer.writerow([r['record_id'], r['book_entry_id'], r['headword_raw'], r.get('dialect_name', r['dialect_id']), r['pdf_page'], r['printed_page'], r['base_value'], r['current_value'], review.get('action', ''), *[review.get(k, r.get(k, 'unreviewed')) for k in ('text_status', 'diacritic_status', 'tone_status')], review.get('reviewer', ''), review.get('note', ''), review.get('revision', ''), r['base_fingerprint'], r['source_conflict'], stale.get('value', ''), stale.get('revision', ''),r.get('record_type','dialect_reading'),r.get('source_row_number',''),r.get('dialect_association_status',''), '人工存疑'])
                 return self.respond(200, output.getvalue().encode('utf-8-sig'), 'text/csv; charset=utf-8', 'proof-current.csv')
             relative = unquote(parsed.path).lstrip('/') or 'proof/index.html'
             if relative == 'proof/':
@@ -175,7 +202,7 @@ def make_server(root=ROOT, port=8765, reviews=None):
             except (ValueError, TypeError, AttributeError) as error:
                 self.respond(400, {'error': str(error)})
 
-    server = ThreadingHTTPServer(('127.0.0.1', port), Handler)
+    server = ProofHTTPServer(('127.0.0.1', port), Handler)
     server.review_store = store
     return server
 

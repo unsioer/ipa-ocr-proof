@@ -1,0 +1,171 @@
+{
+  "source_path": "data/excel_csv/音系.csv",
+  "source_sha256": "6c9e2c894f1fc9ac0e781585580e5cbe0d55c8401026d0569798d6351687cb29",
+  "queried_symbol": "u̠ɯ̠",
+  "matching_rhyme_entries": [],
+  "matching_rhyme_headers": [],
+  "replacement_symbol": "ɯ̠",
+  "replacement_entries": [
+    {
+      "dialect_id": "01",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU3",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "02",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU4",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "03",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU5",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "04",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU6",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "05",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU7",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "07",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU9",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "08",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU10",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "09",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU11",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "10",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU12",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "11",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU13",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "13",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU15",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "18",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU20",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "24",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU26",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "25",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU27",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "26",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU28",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    },
+    {
+      "dialect_id": "28",
+      "kind": "rhymes",
+      "symbol": "ɯ̠",
+      "inventory_cell": "CU30",
+      "column_header": "ɯ ɯ̠",
+      "raw": "ɯ ɯ̠",
+      "optional": false,
+      "reference_status": "unverified_reference_table"
+    }
+  ],
+  "scope": "Existing maintained CSV only; not a new visual audit of scanned original rhyme tables"
+}
