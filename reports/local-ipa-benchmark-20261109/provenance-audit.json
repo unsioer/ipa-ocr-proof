@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "reference_sha256": "1fcf91c93e960c6415ee624b302eaad2da41125a905f8ad3db47059302709c56",
+  "weight_files": 29,
+  "checked_original_and_derived_images": 5215,
+  "outputs": [
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\idiotikon-ensemble-binary.jsonl",
+      "rows": 1043,
+      "sha256": "455895cb68ce64748e0931eabdafa35140c6e4a73b586690192f4994fb35995c"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\idiotikon-ensemble-interior.jsonl",
+      "rows": 1043,
+      "sha256": "2440408fb4c87dd46ef6d4bca451071ce3d710002d8ec2ac80a1e46e4432a210"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\idiotikon-ensemble.jsonl",
+      "rows": 1043,
+      "sha256": "80b0b760008bdee0e1bf4632b13b85878eb328bea71c5cf3e0026d8147b30016"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\ocr-ipa-binary.jsonl",
+      "rows": 1043,
+      "sha256": "d2a2edba1fd4fcebbc9ec5b01c48e851924241ae09baf4ab85a02e9ee0cc00ff"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\ocr-ipa-grid-long.jsonl",
+      "rows": 1043,
+      "sha256": "1cd7b1d761e580ef557d70a6a7ac2bf52d3579b2013ca342e7f93fd0f6bfcf23"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\ocr-ipa-grid.jsonl",
+      "rows": 1043,
+      "sha256": "935f56b80ac42b132a74d4073e92582518d3dd1f4f6e2810f8d6e59691c2bda9"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\ocr-ipa-interior.jsonl",
+      "rows": 1043,
+      "sha256": "411460ef7b36e6e52ca4ecc827e90adb0bd353fe520e0605dd955b62c2d380a7"
+    },
+    {
+      "file": "data\\local_ocr_benchmarks\\calamari-20261109\\ocr-ipa.jsonl",
+      "rows": 1043,
+      "sha256": "1706406188ed08505d8da1adb023f18e3ca506611ea9c72493237284334bd59c"
+    }
+  ],
+  "local_predictions": 8344,
+  "api_raw_human_status_unchanged_rows": 8344,
+  "scope": "byte hashes and coverage only; not IPA or crop-boundary certification"
+}

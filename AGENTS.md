@@ -1,5 +1,33 @@
 # YiCorpus 工作约定与《云南彝语方言词语汇编》OCR 计划
 
+- **2026-11-09 IPA专用本机OCR评测**：公开OCR-IPA Calamari（commit `2ea1f92394947adb5e7e5b4cab68d6a588fbad32`）及Idiotikon 0–4五模型投票，固定1043格CPU盲识别，无微调；8组原图/裁边/二值化输入对照均1043输出，共8344候选。1035确定格上原图CER后115.57%/99.76%，二值化裁边84.14%/82.93%，整格0%/0.29%，当前输入管线不适用；不得据此概括专用模型本身能力。格线残留、灰度/低清字体、单行归一化和运行库兼容警告均保留，裁边未全量目视校验。原图及权重不改，控制图证明基本加载/解码正常；29模型文件、5215原/派生图、8组输出及旧API原串/人工/状态8344行审计通过。CPU峰值工作集约0.7GiB（OCR-IPA）及1.7–1.9GiB（五模型），不用显存。报告`reports/local-ipa-benchmark-20261109/README.md`，脚本`fetch_ipa_models.py`、`run_calamari_blind.py`、`prepare_calamari_interior.py`、`benchmark_local_ipa.py`、`verify_local_ipa_benchmark.py`。模型/环境/原始输出忽略Git；Chinese–IPA Transkribus尚未取得可运行权重，不计作已评测。
+
+- **2026-11-09 后处理v10**：用户授权读音位置ASCII 0–9转上标，保留数值，不补漏字、不改汉字说明/独立编号；混合上标与ASCII可统一。沿用已有A→ᴀ、E→ᴇ及v9规则。21项后处理测试、7项评分测试、8项本机mock API测试通过。`scripts/rescore_saved_ocr.py`离线重评八组旧API输出，无新API请求；最终报告`reports/api-benchmark-20261109-v10-final/README.md`，共同确定成功1025格，264候选派生值变化；MiMo Pro CER后25.39%→19.64%，MiMo Flash22.40%→19.94%，GLM20.59%→19.50%。v9原报告和正式run不改，v10初次窄字母范围试算保留在`reports/api-benchmark-20261109-v10/`，以final目录为准。网页语料未重建，原书/OCR/人工值和修订不回写，无git add/commit。
+
+- **2026-11-09 八组API实验最终完成**：固定1043格×8组=8344组合，8334可用候选；Claude1037/1043、v-api Gemini1039/1043，其余均1043/1043。八组共同成功且人工确定1025格；NFD CER前→后：GLM低档21.86%→20.59%、DeepSeek15.77%→13.18%、MiMo Flash23.87%→22.40%、MiMo Pro26.81%→25.39%、v-api Claude13.47%→11.25%、v-api Gemini11.89%→9.04%、清风阁Gemini11.81%→9.06%、官方OpenAI API GPT-6.1-sol11.70%→9.98%。历史agent混合来源工作流另列，CER3.63%→2.88%，不与裸API身份混同。报告入口`reports/api-benchmark-20261109/README.md`；统一8344行BOM结果CSV，分类指标、CER S/D/I、失败、疑点、图片/响应链接完整保留。8444条请求哈希、8334成功响应、1043图片审计通过。v-api Gemini临时原生协议已恢复auto并读回确认，HY4暂缓，无原书/OCR/人工修订回写，无git add/commit。
+
+- **2026-11-09 第8组OpenAI API**：用户补测`openai/gpt-6.1-sol`，已确认Magpie openai提供方指向官方`https://api.openai.com/v1`，不走codex/auto订阅路由。独立ID`openai-gpt-6_1-sol-api`，Responses、low档、同1043切片与固定提示，已启动完整实验；历史agent候选另作混合来源复核工作流基线，不能混为新API结果。8路示例配置见`config/ocr_api.magpie.example.json`。正式完成的5组（GLM低档、DeepSeek none、MiMo两款关闭推理、v-api Claude low）已审计5287条请求哈希和5209条成功响应、1043张图片；Claude6格尚无明确结果。两源Gemini和OpenAI API仍运行中，最终需统一8组共同成功样本。Gemini临时API协议仍须恢复auto。
+
+- **2026-11-09 实验范围扩展**：按用户新增要求加入v-api `gemini-3.8-flash`、`claude-sonnet-5-5`及清风阁`qfg/gemini-3.8-flash`，共7组来源/模型，HY4仍暂缓。v-api Gemini自动Responses上游404，经临时将该模型Magpie协议改为gemini后试通；实验结束须恢复原auto，其他代理默认模型未改。两源Gemini均验证`reasoning_effort=none`，为公平来源比较另建`gemini-none-full-20261109`，低档探索不并入。Claude解释文字包围JSON时，`decode_transcription`仅恢复唯一text或明确最终答案；冲突不猜选，离线reparse追加留痕。暂停/续跑时通过`reparse_api_run.py --prepare-resume`重现所有已存请求哈希后显式记录client迁移，不能静默换请求参数。新CER和解析更改只离线处理已存响应，不改人工参考。
+
+- **2026-11-09 NFD CER**：用户新增指标；在NFD码位序列上无权重Levenshtein，(S+D+I)/参考字符总数，微平均，忽略空白与零宽空格、不做兼容折叠；与基字附标分类编辑数独立计算。`evaluate_confirmed.py`、API评分和跨run比较均增加CER及S/D/I计数。已启动API请求参数保持各run清单不变，CER为离线评分新增，不改变模型识别结果；完成后重新evaluate生成最新报告。旧候选1035格CER3.66%→2.92%，当前DeepSeek正式1043格全部成功，1035确定格CER15.84%→13.22%；其他模型仍进行中，不能称全实验完成。
+
+- **2026-11-09 用户授权实际API实验**：ZCode GLM-5.3-Flash、DeepSeek Flash、MiMo v2.6 Flash/Pro；HY4暂缓。采用本机Magpie显式提供方路由，不改用户代理默认模型，不读取/输出解密密钥。DeepSeek提供方配置为官方`https://api.deepseek.com/v1`。默认推理空回复/截断探索保留，DeepSeek`reasoning_effort=none`、MiMo`thinking.type=disabled`各另建run，正式运行仍用原1043格快照；不得混入配置不同的探索响应。实验当前进行中，产物在忽略的`data/api_benchmarks/`；不以部分完成声称全量完成。`benchmark_ocr_api.py`新增workers 1–8，写日志有锁；多run公平比较脚本`compare_ocr_api_runs.py`。
+
+- **多模型OpenAI格式API实验脚本**：`scripts/benchmark_ocr_api.py`及`config/ocr_api.example.json`，说明见`reports/api-ocr-benchmark.md`。默认dry run，用户本轮要求暂不调用付费API；只有人工加`--execute`才联网。逐格图像盲识别，不发送人工/旧OCR答案；独立保存每模型原始响应、成功/失败、用量、前后处理值及评估。固定样本/图像/来源/配置/代码哈希，成功跳过、失败有限重试、run锁；密钥仅环境变量，local配置及`data/api_benchmarks/`忽略Git。评估比较共同成功且人工确定的样本并单报覆盖率/端到端一致率，不把失败当空白。未真实调用时不报告模型准确率。
+
+- **2026-11-02 已确认样本评估**：`scripts/evaluate_confirmed.py`评估1043格导出快照，8格人工存疑留在明细但不进主分母。1035格严格整格一致789→827（76.23%→79.90%）；字母260→199错，附标121→100错，调值数字3→3错。NFD仅作评估，按基字及附着附标对齐，字母/附标/调值数字分别记S/D/I；原串不改。前24词615个确定格曾参考人工录入，后续420格独立OCR须分报（整格61.19%→70.00%），两组都不是盲测随机样本。2格后处理变差（ts下横线与uɯ说明栏反例），未据本次统计新增自动替换。报告及BOM明细见`reports/confirmed-evaluation/`；4项对齐测试通过。
+
+- **已确认非空数据导出**：运行`& 'D:\Users\unsio\miniconda3\python.exe' -X utf8 scripts/export_confirmed.py`，在`deliverables/人工确认_时间戳/`新建BOM CSV、`图片/`切片、说明和清单，不覆盖旧导出。按最新有效来源指纹和confirm动作筛选，剔除空白/草稿/过期确认，人工存疑保留。“ChatGPT识别结果_后处理前”来自独立OCR的agent_candidate，识别者单列；后处理列直接对该候选运行当前规则，不能拿人工工作表冒充OCR。人工结果原样保留，附编号/调查点/页码/bbox/修订号及图片相对链接。`--output`可指定不存在的新目录；此脚本不重建网页语料，人工CSV来源变动须先按既有流程导入。
+
+- **启动端口自动顺延**：命令行启动从`--port`指定端口（默认8765）尝试绑定；占用或Windows保留/不可用端口自动递增，其他错误直接报错。以绑定成功后的实际地址显示并打开网页；CMD/PS1均适用，不关闭现有服务。`make_server`供测试调用时默认保持严格绑定，启动入口显式启用顺延。
+
+- **2026-10-28 用户改回U+0320**：最新后处理`ipa_postprocessing_v9`统一U+0331→U+0320，取代v8反向约定。前端快捷按钮和声韵组合使用U+0320；读音框输入/粘贴的U+0331自动转为U+0320并保持光标。原始来源与已有人工修订历史不回写，既有人工值仍优先；v8报告作为历史保留，当前审计见`data/postprocessing/ipa_postprocessing_v9/`。
+
+- **2026-10-28 下横线编码统一**：后处理`ipa_postprocessing_v8`新增U+0320→U+0331（◌̠→◌̱），前端快捷附标、声韵组合及新输入/粘贴同步使用U+0331。既有s下横线→ʂ、u/ɯ合并规则兼容两种编码，输出统一U+0331；原始OCR、人工CSV、来源指纹和已保存人工历史不回写，既有人工结果仍优先。转换轨迹与应用审计在`data/postprocessing/ipa_postprocessing_v8/`。此为用户指定编码约定，不代表新增原图或附标校验。
+
+- **2026-10-26 校对前端按需加载**：启动仅取页码、进度、每组100项词目索引及当前词目轻量格子；搜索/过滤在服务端执行。来源与历史按单格展开读取（详情缓存上限60），原页图定位时再载。旧全量读取接口及corpus.js返回410，完整导出保留。直接HTML不再自动载入全量快照，须使用本机HTTP服务。草稿绑定原来源指纹/修订号，延迟响应不覆盖输入，过期保存报冲突；Ctrl+S、整格确认、存疑进度、空白过滤及首个待确认定位保留。服务器启动仍读取完整基础语料；来源、独立OCR及人工追加历史不重写。实测首屏数据接口约78KB，原基础语料约188MB；不含脚本、样式和当前切片图。
+
 ## 环境与本次范围
 
 - Windows 11 简体中文版，常用终端 PowerShell；Miniconda Python：`D:\Users\unsio\miniconda3\python.exe`。
@@ -185,6 +213,9 @@ PDF824/830（正文801/807）的最右外框超出扫描域，但28行和词列�
 - 可再生图片在 `derived/`，旧检查材料在 `tmp/inspection/`；忽略规则仅排除派生图片、临时与 Python 缓存，不忽略或删除原 PDF/XLSX。本目录尚未初始化 Git。
 - 重现顺序见报告。脚本重跑只重现图像/OCR/已保存决策，不能替代新的视觉审查。人工意见另存决策文件再合并，避免在可再生表中直接修改后被覆盖。
 # OCR独立保存（2026-10-24）
+
+- 2026-10-26 已按用户要求整理交付目录 `deliverables/YiCorpus_交付_20261026_195449/`，不生成压缩包。主数据仅 `词汇数据.csv` 一份：78,876行、46列，人工原录/OCR/后处理/当前审核值分列，含图片链接、bbox、多边形、疑点与JSON修订历史；原件和完整记录归入附件。OCR候选状态区分“未形成候选”（49格）、“空串”（5855格）与“有候选”，不把缺失当成原书空白。
+- 交付快照截至2026-10-26 20:07:48+08:00，人工确认517格（其中存疑4格），含78,876张逐格图和2张上下文图。78,905项文件SHA-256及主表/人工原录/OCR/审核历史一致性、后处理倒序回放均通过；核验报告 `reports/delivery-check-20261026-195449.json`。原工程数据不变，之后新增审核须另行生成快照。构建脚本 `scripts/build_delivery_package.py`，主表合并 `scripts/consolidate_delivery_csv.py`，独立核验 `scripts/verify_delivery_package.py`；输出目录为可再生交付副本，已忽略，不擅自stage/commit。
 
 - 2026-10-24 后处理新增无条件精确串 `uɯ → ɯ`，当前组合版本 `ipa_postprocessing_v7`。目标ɯ上的附标、调值和/?原样保留，不跨空格替换；与原有 `u̠ɯ̠ → ɯ̠` 条件规则联合定位，混合或重复u前缀按两条已授权规则折叠，保持重跑幂等及原始span可回放。原串与人工修订优先策略不变，当前逐格记录在 `data/postprocessing/ipa_postprocessing_v7/`。
 

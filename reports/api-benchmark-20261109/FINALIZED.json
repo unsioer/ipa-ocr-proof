@@ -1,0 +1,128 @@
+{
+  "completed_at": "2026-11-08T17:52:38.652092+00:00",
+  "comparison": {
+    "cells": 1043,
+    "common_certain": 1025,
+    "coverage": [
+      {
+        "model_id": "zcode-glm-5_3-flash",
+        "requested": "zcode/GLM-5.3-Flash",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\glm53flash-low-full-20261109",
+        "calls": 1044,
+        "offline_reparses": 0,
+        "reported_total_tokens": 225390,
+        "calls_without_reported_usage": 1,
+        "reported_elapsed_seconds": 4843.836000000003,
+        "selected_cells": 1043,
+        "success_cells": 1043,
+        "failed_or_unrun_cells": 0,
+        "end_to_end_exact_after": 0.2396135265700483
+      },
+      {
+        "model_id": "deepseek-flash",
+        "requested": "deepseek/deepseek-flash",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\deepseek-flash-none-full-20261109",
+        "calls": 1043,
+        "offline_reparses": 0,
+        "reported_total_tokens": 388669,
+        "calls_without_reported_usage": 0,
+        "reported_elapsed_seconds": 958.9710000000001,
+        "selected_cells": 1043,
+        "success_cells": 1043,
+        "failed_or_unrun_cells": 0,
+        "end_to_end_exact_after": 0.3111111111111111
+      },
+      {
+        "model_id": "mimo-v2_6-flash",
+        "requested": "xiaomi/mimo-v2.6-flash",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\mimo-v26-none-full-20261109",
+        "calls": 1044,
+        "offline_reparses": 0,
+        "reported_total_tokens": 211051,
+        "calls_without_reported_usage": 0,
+        "reported_elapsed_seconds": 3356.3620000000037,
+        "selected_cells": 1043,
+        "success_cells": 1043,
+        "failed_or_unrun_cells": 0,
+        "end_to_end_exact_after": 0.19806763285024154
+      },
+      {
+        "model_id": "mimo-v2_6-pro",
+        "requested": "xiaomi/mimo-v2.6-pro",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\mimo-v26-none-full-20261109",
+        "calls": 1043,
+        "offline_reparses": 0,
+        "reported_total_tokens": 210500,
+        "calls_without_reported_usage": 0,
+        "reported_elapsed_seconds": 1230.4580000000003,
+        "selected_cells": 1043,
+        "success_cells": 1043,
+        "failed_or_unrun_cells": 0,
+        "end_to_end_exact_after": 0.17391304347826086
+      },
+      {
+        "model_id": "vapi-claude-sonnet-5_5",
+        "requested": "v-api/claude-sonnet-5-5",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\vapi-claude55-full-20261109",
+        "calls": 1091,
+        "offline_reparses": 22,
+        "reported_total_tokens": 437731,
+        "calls_without_reported_usage": 0,
+        "reported_elapsed_seconds": 2332.639999999999,
+        "selected_cells": 1043,
+        "success_cells": 1037,
+        "failed_or_unrun_cells": 6,
+        "end_to_end_exact_after": 0.37874396135265703
+      },
+      {
+        "model_id": "vapi-gemini-3_8-flash",
+        "requested": "v-api/gemini-3.8-flash",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\gemini-none-full-20261109",
+        "calls": 1070,
+        "offline_reparses": 0,
+        "reported_total_tokens": 2464757,
+        "calls_without_reported_usage": 25,
+        "reported_elapsed_seconds": 15810.83499999998,
+        "selected_cells": 1043,
+        "success_cells": 1039,
+        "failed_or_unrun_cells": 4,
+        "end_to_end_exact_after": 0.48985507246376814
+      },
+      {
+        "model_id": "qfg-gemini-3_8-flash",
+        "requested": "qfg/gemini-3.8-flash",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\gemini-none-full-20261109",
+        "calls": 1044,
+        "offline_reparses": 0,
+        "reported_total_tokens": 1645703,
+        "calls_without_reported_usage": 1,
+        "reported_elapsed_seconds": 7337.3949999999995,
+        "selected_cells": 1043,
+        "success_cells": 1043,
+        "failed_or_unrun_cells": 0,
+        "end_to_end_exact_after": 0.49371980676328503
+      },
+      {
+        "model_id": "openai-gpt-6_1-sol-api",
+        "requested": "openai/gpt-6.1-sol",
+        "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\openai-gpt61sol-full-20261109",
+        "calls": 1043,
+        "offline_reparses": 0,
+        "reported_total_tokens": 440877,
+        "calls_without_reported_usage": 0,
+        "reported_elapsed_seconds": 7128.008999999989,
+        "selected_cells": 1043,
+        "success_cells": 1043,
+        "failed_or_unrun_cells": 0,
+        "end_to_end_exact_after": 0.3719806763285024
+      }
+    ]
+  },
+  "audit": {
+    "source_rows": 1043,
+    "unique_images": 1043,
+    "runs": 6,
+    "request_hash_checks": 8444,
+    "success_response_checks": 8334
+  }
+}

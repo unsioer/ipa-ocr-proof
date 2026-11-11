@@ -1,0 +1,67 @@
+{
+  "gateway": "http://127.0.0.1:3425/v1",
+  "magpie_version": "magpie 0.1.3190",
+  "providers": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "preset": "deepseek",
+      "endpoint_origins": {
+        "chat": "https://api.deepseek.com",
+        "responses": "https://api.deepseek.com",
+        "anthropic": "https://api.deepseek.com"
+      }
+    },
+    {
+      "id": "v-api",
+      "name": "V-API",
+      "preset": null,
+      "endpoint_origins": {
+        "responses": "https://api1.v3.cm",
+        "anthropic": "https://api1.v3.cm",
+        "gemini": "https://api1.v3.cm"
+      }
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi MiMo",
+      "preset": "xiaomi",
+      "endpoint_origins": {
+        "chat": "https://api.xiaomimimo.com",
+        "responses": "https://api.xiaomimimo.com",
+        "anthropic": "https://api.xiaomimimo.com"
+      }
+    },
+    {
+      "id": "qfg",
+      "name": "清风阁",
+      "preset": null,
+      "endpoint_origins": {
+        "responses": "https://api.qfgapi.com",
+        "anthropic": "https://api.qfgapi.com",
+        "gemini": "https://api.qfgapi.com"
+      }
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "preset": "openai",
+      "endpoint_origins": {
+        "chat": "https://api.openai.com",
+        "responses": "https://api.openai.com"
+      }
+    }
+  ],
+  "zcode_route": "zcode/GLM-5.3-Flash (existing local signed-in account)",
+  "temporary_override": {
+    "model": "v-api/gemini-3.8-flash",
+    "before": "auto",
+    "during": "gemini",
+    "restore_required": false,
+    "restored_to": "auto",
+    "readback": "v-api/gemini-3.8-flash · auto: each API the provider has, as it answers\n  · v-api has responses, anthropic, gemini · magpie model api v-api/gemini-3.8-flash <api> to pick one",
+    "restore_exit_code": 0,
+    "restore_checked_at": "2026-11-08T17:52:40.160525+00:00"
+  },
+  "note": "Only gateway input prompt/image are fixed. Upstream protocol conversion and third-party model identity are not independently verified. No keys exported."
+}

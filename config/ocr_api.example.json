@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "id": "model-a",
+      "base_url": "https://api.openai.com/v1",
+      "model": "REPLACE_WITH_VISION_MODEL",
+      "api_key_env": "OPENAI_API_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {"max_completion_tokens": 1024}
+    },
+    {
+      "id": "model-b",
+      "base_url": "https://REPLACE_WITH_PROVIDER/v1",
+      "model": "REPLACE_WITH_VISION_MODEL",
+      "api_key_env": "OCR_PROVIDER_API_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {"max_tokens": 1024}
+    }
+  ],
+  "timeout_seconds": 120,
+  "max_attempts": 1,
+  "request_interval_seconds": 1
+}

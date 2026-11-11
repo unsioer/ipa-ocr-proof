@@ -1,0 +1,9 @@
+﻿model_id,requested,run,calls,offline_reparses,reported_total_tokens,calls_without_reported_usage,reported_elapsed_seconds,selected_cells,success_cells,failed_or_unrun_cells,end_to_end_exact_after
+zcode-glm-5_3-flash,zcode/GLM-5.3-Flash,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\glm53flash-low-full-20261109,1044,0,225390,1,4843.836000000003,1043,1043,0,0.2396135265700483
+deepseek-flash,deepseek/deepseek-flash,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\deepseek-flash-none-full-20261109,1043,0,388669,0,958.9710000000001,1043,1043,0,0.3111111111111111
+mimo-v2_6-flash,xiaomi/mimo-v2.6-flash,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\mimo-v26-none-full-20261109,1044,0,211051,0,3356.3620000000037,1043,1043,0,0.19806763285024154
+mimo-v2_6-pro,xiaomi/mimo-v2.6-pro,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\mimo-v26-none-full-20261109,1043,0,210500,0,1230.4580000000003,1043,1043,0,0.17391304347826086
+vapi-claude-sonnet-5_5,v-api/claude-sonnet-5-5,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\vapi-claude55-full-20261109,1091,22,437731,0,2332.639999999999,1043,1037,6,0.37874396135265703
+vapi-gemini-3_8-flash,v-api/gemini-3.8-flash,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\gemini-none-full-20261109,1070,0,2464757,25,15810.83499999998,1043,1039,4,0.48985507246376814
+qfg-gemini-3_8-flash,qfg/gemini-3.8-flash,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\gemini-none-full-20261109,1044,0,1645703,1,7337.3949999999995,1043,1043,0,0.49371980676328503
+openai-gpt-6_1-sol-api,openai/gpt-6.1-sol,E:\Users\unsio\Documents\Code\YiCorpus\data\api_benchmarks\openai-gpt61sol-full-20261109,1043,0,440877,0,7128.008999999989,1043,1043,0,0.3719806763285024

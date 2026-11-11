@@ -1,0 +1,1 @@
+COMPLETED: eight formal API/source groups; 8344 model-cell combinations, 8334 valid candidates. See README.md and FINALIZED.json. v-api Gemini API restored to auto and read back. HY4 deferred. No live benchmark workers remain.

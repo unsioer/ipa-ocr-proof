@@ -1,4 +1,6 @@
 import importlib.util
+import csv
+import io
 import json
 import tempfile
 import threading
@@ -90,6 +92,7 @@ class ProofServerTest(unittest.TestCase):
         raw = urlopen(self.url+'/api/export?format=csv').read()
         self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
         self.assertIn('ṃ³³', raw.decode('utf-8-sig'))
+        self.assertEqual(next(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))['人工存疑'],'False')
         current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
         self.assertEqual(current['sources'], self.record['sources'])
         self.assertEqual(current['base_value'], 'm̩³³')
@@ -129,6 +132,7 @@ class ProofServerTest(unittest.TestCase):
         raw=urlopen(self.url+'/api/export?format=csv').read()
         self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
         self.assertIn('mu/?³³',raw.decode('utf-8-sig'))
+        self.assertEqual(next(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))['人工存疑'],'True')
         second=json.load(self.post(value='mu³³',action='confirm',expected_revision=event['revision']))
         self.assertFalse(second['manual_uncertainty'])
         self.assertEqual(second['text_status'],'verified')
@@ -137,6 +141,20 @@ class ProofServerTest(unittest.TestCase):
     def test_duplicate_listener_is_rejected(self):
         with self.assertRaises(OSError):
             MODULE.make_server(self.root, self.server.server_port)
+
+    def test_auto_port_skips_occupied_listener(self):
+        server = MODULE.make_server(self.root, self.server.server_port, auto_port=True)
+        try:
+            self.assertGreater(server.server_port, self.server.server_port)
+            self.assertEqual(server.server_address[0], '127.0.0.1')
+        finally:
+            server.server_close()
+
+    def test_auto_port_keeps_available_port_and_validates_range(self):
+        server = MODULE.make_server(self.root, 0, auto_port=True)
+        server.server_close()
+        with self.assertRaises(ValueError):
+            MODULE.make_server(self.root, 65536, auto_port=True)
 
     def test_cross_origin_write_is_rejected(self):
         body = dict(record_id='r1', expected_revision=None, base_fingerprint='hash1', value='x')

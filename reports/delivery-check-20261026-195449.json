@@ -1,0 +1,16 @@
+{
+  "folder": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\deliverables\\YiCorpus_交付_20261026_195449",
+  "verified_file_hashes": 78905,
+  "records": 78876,
+  "human_confirmed": 517,
+  "human_confirmed_with_doubt": 4,
+  "csv_ocr_manual_and_review_history_agree": true,
+  "postprocessing_replay_verified": true,
+  "all_csv_utf8_bom": true,
+  "primary_csv_fields": 46,
+  "files": 78906,
+  "bytes": 1140938097,
+  "max_csv_cell_characters": 3172,
+  "within_excel_cell_text_limit": true,
+  "no_archive_created": true
+}

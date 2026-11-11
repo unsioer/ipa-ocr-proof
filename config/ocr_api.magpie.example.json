@@ -1,0 +1,112 @@
+{
+  "models": [
+    {
+      "id": "zcode-glm-5_3-flash",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "zcode/GLM-5.3-Flash",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {
+        "max_tokens": 4096,
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "id": "deepseek-flash",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "deepseek/deepseek-flash",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {
+        "max_tokens": 4096,
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "id": "mimo-v2_6-flash",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "xiaomi/mimo-v2.6-flash",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {
+        "max_tokens": 4096,
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2_6-pro",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "xiaomi/mimo-v2.6-pro",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {
+        "max_tokens": 4096,
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    {
+      "id": "vapi-claude-sonnet-5_5",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "v-api/claude-sonnet-5-5",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "responses",
+      "detail": "high",
+      "parameters": {
+        "max_output_tokens": 4096,
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "vapi-gemini-3_8-flash",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "v-api/gemini-3.8-flash",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {
+        "max_tokens": 4096,
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "id": "qfg-gemini-3_8-flash",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "qfg/gemini-3.8-flash",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "chat_completions",
+      "detail": "high",
+      "parameters": {
+        "max_tokens": 4096,
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "id": "openai-gpt-6_1-sol-api",
+      "base_url": "http://127.0.0.1:3425/v1",
+      "model": "openai/gpt-6.1-sol",
+      "api_key_env": "YICORPUS_MAGPIE_KEY",
+      "api": "responses",
+      "detail": "high",
+      "parameters": {
+        "max_output_tokens": 4096,
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    }
+  ],
+  "timeout_seconds": 180,
+  "max_attempts": 2,
+  "request_interval_seconds": 0.5,
+  "workers": 8
+}

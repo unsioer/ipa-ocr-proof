@@ -1,0 +1,305 @@
+{
+  "source": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\deliverables\\人工确认_20261102_091841_951185\\已确认词汇.csv",
+  "source_sha256": "1fcf91c93e960c6415ee624b302eaad2da41125a905f8ad3db47059302709c56",
+  "total_cells": 1043,
+  "excluded_uncertain_cells": 8,
+  "scope": {
+    "pilot_manual_reference": 623,
+    "later_independent_ocr": 420
+  },
+  "metrics": {
+    "before:all_certain": {
+      "cells": 1035,
+      "exact_cells": 789,
+      "canonical_cells": 789,
+      "reference_units": {
+        "letter": 5270,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 28
+      },
+      "errors": {
+        "letter": 260,
+        "diacritic": 121,
+        "tone": 3,
+        "other": 30
+      },
+      "operations": {
+        "letter:substitution": 230,
+        "letter:insertion": 17,
+        "diacritic:insertion": 51,
+        "diacritic:deletion": 59,
+        "tone:substitution": 1,
+        "diacritic:substitution": 11,
+        "other:insertion": 30,
+        "letter:deletion": 13,
+        "tone:deletion": 2
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10966,
+        "substitutions": 251,
+        "deletions": 63,
+        "insertions": 87,
+        "errors": 401
+      },
+      "exact_cell_accuracy": 0.7623188405797101,
+      "canonical_cell_accuracy": 0.7623188405797101,
+      "unit_accuracy": {
+        "letter": 0.9506641366223909,
+        "diacritic": 0.8228404099560761,
+        "tone": 0.9993952832090305,
+        "other": -0.0714285714285714
+      },
+      "nfd_cer": 0.0366477791994151
+    },
+    "before:pilot_manual_reference": {
+      "cells": 615,
+      "exact_cells": 532,
+      "canonical_cells": 532,
+      "reference_units": {
+        "letter": 3581,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 11
+      },
+      "errors": {
+        "letter": 65,
+        "diacritic": 30,
+        "tone": 1
+      },
+      "operations": {
+        "letter:substitution": 63,
+        "letter:insertion": 2,
+        "diacritic:insertion": 5,
+        "diacritic:deletion": 23,
+        "tone:substitution": 1,
+        "diacritic:substitution": 2
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7429,
+        "substitutions": 66,
+        "deletions": 23,
+        "insertions": 7,
+        "errors": 96
+      },
+      "exact_cell_accuracy": 0.865040650406504,
+      "canonical_cell_accuracy": 0.865040650406504,
+      "unit_accuracy": {
+        "letter": 0.9818486456297124,
+        "diacritic": 0.9367088607594937,
+        "tone": 0.9997040544539805,
+        "other": 1.0
+      },
+      "nfd_cer": 0.012894560107454668
+    },
+    "after:all_certain": {
+      "cells": 1035,
+      "exact_cells": 827,
+      "canonical_cells": 827,
+      "reference_units": {
+        "letter": 5270,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 28
+      },
+      "errors": {
+        "letter": 199,
+        "diacritic": 100,
+        "tone": 3,
+        "other": 30
+      },
+      "operations": {
+        "letter:substitution": 183,
+        "letter:insertion": 2,
+        "diacritic:insertion": 29,
+        "diacritic:deletion": 60,
+        "tone:substitution": 1,
+        "diacritic:substitution": 11,
+        "other:insertion": 30,
+        "letter:deletion": 14,
+        "tone:deletion": 2
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10927,
+        "substitutions": 204,
+        "deletions": 65,
+        "insertions": 50,
+        "errors": 319
+      },
+      "exact_cell_accuracy": 0.7990338164251207,
+      "canonical_cell_accuracy": 0.7990338164251207,
+      "unit_accuracy": {
+        "letter": 0.9622390891840608,
+        "diacritic": 0.8535871156661786,
+        "tone": 0.9993952832090305,
+        "other": -0.0714285714285714
+      },
+      "nfd_cer": 0.029153719612502283
+    },
+    "after:pilot_manual_reference": {
+      "cells": 615,
+      "exact_cells": 533,
+      "canonical_cells": 533,
+      "reference_units": {
+        "letter": 3581,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 11
+      },
+      "errors": {
+        "letter": 64,
+        "diacritic": 30,
+        "tone": 1
+      },
+      "operations": {
+        "letter:substitution": 62,
+        "letter:insertion": 2,
+        "diacritic:insertion": 5,
+        "diacritic:deletion": 23,
+        "tone:substitution": 1,
+        "diacritic:substitution": 2
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7429,
+        "substitutions": 65,
+        "deletions": 23,
+        "insertions": 7,
+        "errors": 95
+      },
+      "exact_cell_accuracy": 0.8666666666666667,
+      "canonical_cell_accuracy": 0.8666666666666667,
+      "unit_accuracy": {
+        "letter": 0.982127897235409,
+        "diacritic": 0.9367088607594937,
+        "tone": 0.9997040544539805,
+        "other": 1.0
+      },
+      "nfd_cer": 0.012760241773002015
+    },
+    "before:later_independent_ocr": {
+      "cells": 420,
+      "exact_cells": 257,
+      "canonical_cells": 257,
+      "reference_units": {
+        "letter": 1689,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 17
+      },
+      "errors": {
+        "other": 30,
+        "letter": 195,
+        "diacritic": 91,
+        "tone": 2
+      },
+      "operations": {
+        "other:insertion": 30,
+        "letter:deletion": 13,
+        "letter:substitution": 167,
+        "diacritic:insertion": 46,
+        "diacritic:deletion": 36,
+        "diacritic:substitution": 9,
+        "tone:deletion": 2,
+        "letter:insertion": 15
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3537,
+        "substitutions": 185,
+        "deletions": 40,
+        "insertions": 80,
+        "errors": 305
+      },
+      "exact_cell_accuracy": 0.611904761904762,
+      "canonical_cell_accuracy": 0.611904761904762,
+      "unit_accuracy": {
+        "letter": 0.8845470692717584,
+        "diacritic": 0.5645933014354068,
+        "tone": 0.9987357774968394,
+        "other": -0.7647058823529411
+      },
+      "nfd_cer": 0.08721761509865598
+    },
+    "after:later_independent_ocr": {
+      "cells": 420,
+      "exact_cells": 294,
+      "canonical_cells": 294,
+      "reference_units": {
+        "letter": 1689,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 17
+      },
+      "errors": {
+        "other": 30,
+        "letter": 135,
+        "diacritic": 70,
+        "tone": 2
+      },
+      "operations": {
+        "other:insertion": 30,
+        "letter:deletion": 14,
+        "diacritic:insertion": 24,
+        "diacritic:deletion": 37,
+        "letter:substitution": 121,
+        "diacritic:substitution": 9,
+        "tone:deletion": 2
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3498,
+        "substitutions": 139,
+        "deletions": 42,
+        "insertions": 43,
+        "errors": 224
+      },
+      "exact_cell_accuracy": 0.7,
+      "canonical_cell_accuracy": 0.7,
+      "unit_accuracy": {
+        "letter": 0.9200710479573713,
+        "diacritic": 0.6650717703349283,
+        "tone": 0.9987357774968394,
+        "other": -0.7647058823529411
+      },
+      "nfd_cer": 0.06405490420360309
+    }
+  },
+  "method": "NFD evaluation only; ignore whitespace/ZWSP; retain 0320 vs 0331 and exact letters. Align base+attached marks (letter cost4, tone digit2, marks/other1); attached marks compared inside aligned bases. Reference -> hypothesis S/D/I; accuracy=1-(S+D+I)/reference_units. Aspiration/erhua/superscript u counted as diacritics. Tones measured per digit, not syllable contour. Uncertain references excluded from main metrics; all retained in details.",
+  "effect": {
+    "improved_cells": 53,
+    "worsened_cells": 2,
+    "fixed_cells": 39,
+    "newly_wrong_cells": 1
+  },
+  "regressions": [
+    {
+      "record_id": "yndy2016-p0349-t01-r01-c01",
+      "before": "mu³³ts̠ᴀ̠²¹mɑ³³",
+      "after": "mu³³tʂᴀ̠²¹mɑ³³",
+      "reference": "mu³³ts̠ᴀ̠²¹mo̧³³",
+      "before_errors": 2,
+      "after_errors": 4
+    },
+    {
+      "record_id": "yndy2016-p0399-t01-r25-c03",
+      "before": "石屏县 ɡuɯ²¹ɬɛ²¹",
+      "after": "石屏县 ɡɯ²¹ɬɛ²¹",
+      "reference": "石屏县 ɡuɯ²¹ɬɛ²¹",
+      "before_errors": 0,
+      "after_errors": 1
+    }
+  ],
+  "after_0320_0331_policy_view": {
+    "errors": {
+      "letter": 199,
+      "diacritic": 98,
+      "tone": 3,
+      "other": 30
+    },
+    "canonical_exact_cells": 827
+  }
+}

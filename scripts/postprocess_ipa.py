@@ -12,7 +12,9 @@ from parse_phonology import csv_rows, inventory, parse_cell
 ROOT = Path(__file__).absolute().parents[1]
 RULE = 'rhyme_gamma_to_rams_horn_v1'
 G_RULE = 'ascii_g_to_ipa_g_v1'
-PIPELINE = 'ipa_postprocessing_v7'
+PIPELINE = 'ipa_postprocessing_v10'
+ASCII_TONE_RULE = 'ascii_tone_digits_to_superscript_v1'
+LOW_LINE_RULE = 'macron_below_to_combining_minus_v1'
 PLAIN_U_RULE = 'u_back_unrounded_to_back_unrounded_v1'
 IOTA_RULE = 'latin_iota_to_retroflex_hook_v1'
 S_RETRACTED_RULE = 'retracted_s_to_retroflex_s_v1'
@@ -20,8 +22,9 @@ U_RHYME_RULE = 'retracted_u_back_unrounded_to_back_unrounded_v1'
 U_RHYME_SOURCE = 'u̠ɯ̠'
 U_RHYME_TARGET = 'ɯ̠'
 CHAR_RULES = {'g':('ɡ',G_RULE), 'ç':('ɕ','c_cedilla_to_ipa_curl_c_v1'),
-              'A':('ᴀ','ascii_A_to_small_capital_A_v1'), 'E':('ᴇ','ascii_E_to_small_capital_E_v1')}
-RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE]
+              'A':('ᴀ','ascii_A_to_small_capital_A_v1'), 'E':('ᴇ','ascii_E_to_small_capital_E_v1'),
+              '\u0331':('\u0320',LOW_LINE_RULE)}
+RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE, ASCII_TONE_RULE]
 VOWELS = set('aeiouyæɑɒɔəɛεɤɪɯɷɸɿʅʉʌʏᴀᴇœʊᴅω')
 CONSONANTS = set('bcdfghjklmnpqrstvwxzŋȵɕɖɟɡɣɦɬɲɳʂʈʐʑʔχçʝʃʒɭɽɾɹɻɱɴɢʁʋʎθðẓ')
 
@@ -118,10 +121,26 @@ def postprocess(raw, dialect_id=None):
             new,rule=char_rules[char];value[index]=new
             changes.append(dict(rule_id=rule,span=[index,index+1],old=char,new=new,
                                 basis='user_authorized_mapping_when_character_absent_from_rhyme_reference' if rule==IOTA_RULE else 'user_authorized_exact_character_mapping'))
+    # Convert only digit runs following a recognizable phonetic body. Never
+    # infer missing digits, flatten superscripts, or convert standalone numbers.
+    if re.search('[0-9]', raw):
+        rules,inventories,_,_=context()
+        parsed=parse_cell(''.join(value),dialect_id,inventories,rules)
+        superscripts=str.maketrans('0123456789','⁰¹²³⁴⁵⁶⁷⁸⁹')
+        for syllable in parsed['syllables']:
+            body=syllable['body_raw']
+            end=syllable['span'][1]; start=end-len(syllable['tone_raw'])
+            phonetic=all(c in VOWELS|CONSONANTS or 0x0250<=ord(c)<=0x02af or 0x1d00<=ord(c)<=0x1dbf or ud.category(c).startswith('M') or c in "‘’'ʼʰ˞ᵘːˑβθδφ" for c in body)
+            if not phonetic or (end<len(raw) and raw[end] in '.．') or (start and raw[start-1] in '.．'):
+                continue
+            for index in range(start,end):
+                if raw[index] in '0123456789':
+                    new=raw[index].translate(superscripts);value[index]=new
+                    changes.append(dict(rule_id=ASCII_TONE_RULE,span=[index,index+1],old=raw[index],new=new,basis='ASCII_digit_in_phonetic_syllable_tone_position; digit_value_unchanged'))
     result = gamma_postprocess(''.join(value), dialect_id)
     result['changes'].extend(changes)
     collapse_u=False
-    if 'u̠' in result['value'] and U_RHYME_TARGET in result['value']:
+    if 'u̠' in result['value'] and 'ɯ̠' in result['value']:
         _, inventories, _, _ = context()
         collapse_u=not any(U_RHYME_SOURCE in inv['rhymes'] for inv in inventories.values())
     # Locate all shortening rules before applying any of them, keeping original spans.
@@ -134,7 +153,8 @@ def postprocess(raw, dialect_id=None):
         return rule,'ɯ̠' if text.endswith('ɯ̠') else 'ɯ'
     for match in pattern.finditer(result['value']):
         rule,new=sequence_mapping(match)
-        change=dict(rule_id=rule,span=list(match.span()),old=match.group(),new=new,
+        result['changes']=[c for c in result['changes'] if not (c['rule_id']==LOW_LINE_RULE and match.start()<=c['span'][0]<match.end())]
+        change=dict(rule_id=rule,span=list(match.span()),old=raw[match.start():match.end()],new=new,
                     basis='user_authorized_mapping_when_exact_rhyme_absent_from_reference' if rule==U_RHYME_RULE else 'user_authorized_exact_sequence_mapping')
         if rule==PLAIN_U_RULE and 'u̠' in match.group():change['also_applies_rule']=U_RHYME_RULE
         result['changes'].append(change)

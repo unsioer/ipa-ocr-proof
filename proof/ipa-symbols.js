@@ -1,7 +1,7 @@
 window.IPA_PALETTE = {
   "source": "data/excel_csv/音系.csv",
   "source_sha256": "6c9e2c894f1fc9ac0e781585580e5cbe0d55c8401026d0569798d6351687cb29",
-  "note": "参考音系表原编码；列入输入面板不表示已经对图审定。",
+  "note": "参考音系表输入候选，U+0331按用户约定映射为U+0320；不表示已经对图审定。",
   "groups": [
     {
       "id": "letters",

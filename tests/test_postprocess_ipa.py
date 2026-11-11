@@ -8,6 +8,42 @@ from postprocess_ipa import postprocess
 
 
 class PostprocessingTests(unittest.TestCase):
+    def test_ascii_tones_and_existing_capital_rules(self):
+        raw='gA33kE²1mu̠ɯ̠55（共3个，PDF25，第2页）/?'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'ɡᴀ³³kᴇ²¹mɯ̠⁵⁵（共3个，PDF25，第2页）/?')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_ascii_numbers_outside_tones_are_preserved(self):
+        for raw in ['123','第33页','PDF25','a1.2','[2]','（共3个）']:
+            self.assertEqual(postprocess(raw)['value'],raw)
+        self.assertEqual(postprocess('m̩33 bɣ21')['value'],'m̩³³ bɤ²¹')
+        self.assertEqual(postprocess('rɜ33 ɐ21')['value'],'rɜ³³ ɐ²¹')
+
+    def test_macron_below_maps_back_to_0320(self):
+        raw='a\u0331̃³³mu\u0331ɯ\u0320²¹s\u0331⁵⁵/?'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'a\u0320̃³³mɯ\u0320²¹ʂ⁵⁵/?')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_low_line_mixed_encodings_and_replay(self):
+        raw='ã̠³³o̠²¹mu̠ɯ̠³³s̠⁵⁵/?'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'ã̠³³o̠²¹mɯ̠³³ʂ⁵⁵/?')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span']; self.assertEqual(raw[i:j],c['old']); rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+
     def test_rhyme_onset_and_adjacent_syllables(self):
         self.assertEqual(postprocess('bɣ²¹ɣo³³ɣɣ³³')['value'], 'bɤ²¹ɣo³³ɣɤ³³')
         self.assertEqual(postprocess('ɣ³³')['value'],'ɤ³³')
@@ -28,7 +64,7 @@ class PostprocessingTests(unittest.TestCase):
 
     def test_onset_remains_and_empty(self):
         for raw in ('ɣa³³','ɣo̠²¹','ɣu³³','ɣɯ³³','mu³³',''):
-            self.assertEqual(postprocess(raw)['value'],raw)
+            self.assertEqual(postprocess(raw)['value'],raw.replace('\u0331','\u0320'))
 
     def test_reference_is_not_a_whitelist(self):
         self.assertEqual(postprocess('çɣ²¹tɕɣu²¹')['value'],'ɕɤ²¹tɕɤu²¹')
@@ -73,7 +109,7 @@ class PostprocessingTests(unittest.TestCase):
     def test_sequence_mapping_is_exact_and_repeated_prefix_is_idempotent(self):
         for raw in ('u̠ ɯ̠','uɯ̠','u̠ɯ','ɯ̠','u̠ɯ̠̃'):
             expected={'u̠ɯ̠̃':'ɯ̠̃','uɯ̠':'ɯ̠'}.get(raw,raw)
-            self.assertEqual(postprocess(raw)['value'],expected)
+            self.assertEqual(postprocess(raw)['value'],expected.replace('\u0331','\u0320'))
         self.assertEqual(postprocess('u̠u̠ɯ̠³³')['value'],'ɯ̠³³')
 
     def test_sequence_mapping_disabled_if_reference_lists_it(self):
@@ -100,7 +136,7 @@ class PostprocessingTests(unittest.TestCase):
         self.assertEqual(r['value'],'tʂʅ̠²¹ʅ‘⁵³/? ɪɿιi')
         self.assertEqual(postprocess(r['value'])['changes'],[])
         with patch('postprocess_ipa.reference_has_rhyme_text',return_value=True):
-            self.assertEqual(postprocess(raw)['value'],raw)
+            self.assertEqual(postprocess(raw)['value'],raw.replace('\u0331','\u0320'))
 
     def test_iota_mapping_source_spans_after_shortening(self):
         raw='mu̠ɯ̠³³s̠ɩ²¹'
@@ -114,7 +150,7 @@ class PostprocessingTests(unittest.TestCase):
         for raw,expected in [('uɯ³³','ɯ³³'),('uɯ̠²¹','ɯ̠²¹'),('uuɯ³³','ɯ³³'),
                              ('u̠uɯ̠³³','ɯ̠³³'),('uu̠ɯ̠³³','ɯ̠³³'),('uɯ̪̃³³/?','ɯ̪̃³³/?'),
                              ('u ɯ³³','u ɯ³³'),('u̠ɯ³³','u̠ɯ³³')]:
-            r=postprocess(raw);self.assertEqual(r['value'],expected)
+            r=postprocess(raw);self.assertEqual(r['value'],expected.replace('\u0331','\u0320'))
             self.assertEqual(postprocess(r['value'])['changes'],[])
 
     def test_plain_u_mapping_revision_spans_remain_original(self):

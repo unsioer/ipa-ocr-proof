@@ -13,7 +13,7 @@ def build(root=ROOT):
     path = root/'data/excel_csv/音系.csv'
     rules = json.loads((root/'data/phonology_rules.json').read_text(encoding='utf-8'))
     _, entries, _ = inventory(path, rules)
-    symbols = {e['symbol'] for e in entries}
+    symbols = {e['symbol'].replace('\u0331','\u0320') for e in entries}
     letters = sorted({c for s in symbols for c in s if not c.isascii() and ud.category(c).startswith('L')})
     marks = sorted({c for s in symbols for c in s if ud.category(c).startswith('M')})
     # Include existing editing aids as well as every mark actually in the reference.
@@ -26,11 +26,11 @@ def build(root=ROOT):
                     **(dict(label=mark_labels[value]) if value in mark_labels else {}))
     groups = [dict(id='letters', label='字母', items=[item(s) for s in letters])]
     for kind, label in [('onsets', '声母组合'), ('rhymes', '韵母组合')]:
-        values = sorted({e['symbol'] for e in entries if e['kind']==kind and not e['symbol'].isascii()})
+        values = sorted({e['symbol'].replace('\u0331','\u0320') for e in entries if e['kind']==kind and not e['symbol'].isascii()})
         groups.append(dict(id=kind, label=label, items=[item(s) for s in values]))
     groups.append(dict(id='marks', label='附标', items=[item(s) for s in marks]+[item('˞')]))
     return dict(source=path.relative_to(root).as_posix(), source_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                note='参考音系表原编码；列入输入面板不表示已经对图审定。', groups=groups)
+                note='参考音系表输入候选，U+0331按用户约定映射为U+0320；不表示已经对图审定。', groups=groups)
 
 
 def write_palette(root=ROOT):

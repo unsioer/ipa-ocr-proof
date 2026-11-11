@@ -1,6 +1,16 @@
 # Regenerable page images, crops, contact sheets, and inspection intermediates.
 /derived/
 /tmp/
+/deliverables/
+
+# Local API endpoints/configuration and generated model responses.
+/config/ocr_api.local.json
+/data/api_benchmarks/
+/data/local_ocr_models/
+/data/local_ocr_benchmarks/
+/.venv-ipa-ocr/
+/IPA-OCR/
+
 __pycache__/
 *.pyc
 
@@ -34,3 +44,5 @@ __pycache__/
 /reports/ocr/*.png
 /reports/phonology/
 /reports/pilot_review.html
+
+warnings.log

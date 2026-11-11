@@ -1,0 +1,2317 @@
+{
+  "reference_cells": 1043,
+  "certain_cells": 1035,
+  "common_certain_cells": 1029,
+  "models": {
+    "zcode-glm-5_3-flash": {
+      "config": {
+        "id": "zcode-glm-5_3-flash",
+        "base_url": "http://127.0.0.1:3425/v1",
+        "model": "zcode/GLM-5.3-Flash",
+        "api_key_env": "YICORPUS_MAGPIE_KEY",
+        "api": "chat_completions",
+        "detail": "high",
+        "parameters": {
+          "max_tokens": 4096,
+          "reasoning_effort": "low"
+        }
+      },
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\glm53flash-low-full-20261109"
+    },
+    "deepseek-flash": {
+      "config": {
+        "id": "deepseek-flash",
+        "base_url": "http://127.0.0.1:3425/v1",
+        "model": "deepseek/deepseek-flash",
+        "api_key_env": "YICORPUS_MAGPIE_KEY",
+        "api": "chat_completions",
+        "detail": "high",
+        "parameters": {
+          "max_tokens": 4096,
+          "reasoning_effort": "none"
+        }
+      },
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\deepseek-flash-none-full-20261109"
+    },
+    "mimo-v2_6-flash": {
+      "config": {
+        "id": "mimo-v2_6-flash",
+        "base_url": "http://127.0.0.1:3425/v1",
+        "model": "xiaomi/mimo-v2.6-flash",
+        "api_key_env": "YICORPUS_MAGPIE_KEY",
+        "api": "chat_completions",
+        "detail": "high",
+        "parameters": {
+          "max_tokens": 4096,
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      },
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\mimo-v26-none-full-20261109"
+    },
+    "mimo-v2_6-pro": {
+      "config": {
+        "id": "mimo-v2_6-pro",
+        "base_url": "http://127.0.0.1:3425/v1",
+        "model": "xiaomi/mimo-v2.6-pro",
+        "api_key_env": "YICORPUS_MAGPIE_KEY",
+        "api": "chat_completions",
+        "detail": "high",
+        "parameters": {
+          "max_tokens": 4096,
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      },
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\mimo-v26-none-full-20261109"
+    },
+    "vapi-claude-sonnet-5_5": {
+      "config": {
+        "id": "vapi-claude-sonnet-5_5",
+        "base_url": "http://127.0.0.1:3425/v1",
+        "model": "v-api/claude-sonnet-5-5",
+        "api_key_env": "YICORPUS_MAGPIE_KEY",
+        "api": "responses",
+        "detail": "high",
+        "parameters": {
+          "max_output_tokens": 4096,
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\vapi-claude55-full-20261109"
+    }
+  },
+  "coverage": [
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "requested": "zcode/GLM-5.3-Flash",
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\glm53flash-low-full-20261109",
+      "calls": 1044,
+      "offline_reparses": 0,
+      "total_tokens": 225390,
+      "reported_elapsed_seconds": 4843.836000000003,
+      "selected_cells": 1043,
+      "success_cells": 1043,
+      "failed_or_unrun_cells": 0,
+      "end_to_end_exact_after": 0.2396135265700483
+    },
+    {
+      "model_id": "deepseek-flash",
+      "requested": "deepseek/deepseek-flash",
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\deepseek-flash-none-full-20261109",
+      "calls": 1043,
+      "offline_reparses": 0,
+      "total_tokens": 388669,
+      "reported_elapsed_seconds": 958.9710000000001,
+      "selected_cells": 1043,
+      "success_cells": 1043,
+      "failed_or_unrun_cells": 0,
+      "end_to_end_exact_after": 0.3111111111111111
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "requested": "xiaomi/mimo-v2.6-flash",
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\mimo-v26-none-full-20261109",
+      "calls": 1044,
+      "offline_reparses": 0,
+      "total_tokens": 210853,
+      "reported_elapsed_seconds": 3356.3620000000037,
+      "selected_cells": 1043,
+      "success_cells": 1043,
+      "failed_or_unrun_cells": 0,
+      "end_to_end_exact_after": 0.19806763285024154
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "requested": "xiaomi/mimo-v2.6-pro",
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\mimo-v26-none-full-20261109",
+      "calls": 1043,
+      "offline_reparses": 0,
+      "total_tokens": 210500,
+      "reported_elapsed_seconds": 1230.4580000000003,
+      "selected_cells": 1043,
+      "success_cells": 1043,
+      "failed_or_unrun_cells": 0,
+      "end_to_end_exact_after": 0.17391304347826086
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "requested": "v-api/claude-sonnet-5-5",
+      "run": "E:\\Users\\unsio\\Documents\\Code\\YiCorpus\\data\\api_benchmarks\\vapi-claude55-full-20261109",
+      "calls": 1091,
+      "offline_reparses": 22,
+      "total_tokens": 402278,
+      "reported_elapsed_seconds": 2332.639999999999,
+      "selected_cells": 1043,
+      "success_cells": 1037,
+      "failed_or_unrun_cells": 6,
+      "end_to_end_exact_after": 0.37874396135265703
+    }
+  ],
+  "metrics": [
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "common",
+      "group": "all",
+      "stage": "before",
+      "cells": 1029,
+      "exact_cells": 217,
+      "exact_cell_accuracy": 0.2108843537414966,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1442,
+        "other": 138,
+        "tone": 309,
+        "diacritic": 678
+      },
+      "unit_accuracy": {
+        "letter": 0.7262718299164768,
+        "diacritic": 0.002941176470588225,
+        "tone": 0.9374620522161505,
+        "other": -14.333333333333334
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10876,
+        "substitutions": 1857,
+        "deletions": 281,
+        "insertions": 259,
+        "errors": 2397
+      },
+      "nfd_cer": 0.21994861442466507
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "common",
+      "group": "all",
+      "stage": "after",
+      "cells": 1029,
+      "exact_cells": 247,
+      "exact_cell_accuracy": 0.2400388726919339,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1318,
+        "other": 138,
+        "tone": 309,
+        "diacritic": 664
+      },
+      "unit_accuracy": {
+        "letter": 0.7498101746393318,
+        "diacritic": 0.02352941176470591,
+        "tone": 0.9374620522161505,
+        "other": -14.333333333333334
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10859,
+        "substitutions": 1731,
+        "deletions": 283,
+        "insertions": 244,
+        "errors": 2258
+      },
+      "nfd_cer": 0.20719398054688934
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 611,
+      "exact_cells": 114,
+      "exact_cell_accuracy": 0.18657937806873978,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 984,
+        "other": 93,
+        "tone": 212,
+        "diacritic": 447
+      },
+      "unit_accuracy": {
+        "letter": 0.7248322147651007,
+        "diacritic": 0.05095541401273884,
+        "tone": 0.937035937035937,
+        "other": -17.6
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7409,
+        "substitutions": 1263,
+        "deletions": 183,
+        "insertions": 173,
+        "errors": 1619
+      },
+      "nfd_cer": 0.21822348025340343
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 611,
+      "exact_cells": 131,
+      "exact_cell_accuracy": 0.2144026186579378,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 899,
+        "other": 93,
+        "tone": 212,
+        "diacritic": 434
+      },
+      "unit_accuracy": {
+        "letter": 0.7486017897091722,
+        "diacritic": 0.07855626326963905,
+        "tone": 0.937035937035937,
+        "other": -17.6
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7395,
+        "substitutions": 1175,
+        "deletions": 185,
+        "insertions": 161,
+        "errors": 1521
+      },
+      "nfd_cer": 0.20501415285078853
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "common",
+      "group": "later",
+      "stage": "before",
+      "cells": 418,
+      "exact_cells": 103,
+      "exact_cell_accuracy": 0.24641148325358853,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 458,
+        "diacritic": 231,
+        "other": 45,
+        "tone": 97
+      },
+      "unit_accuracy": {
+        "letter": 0.7293144208037825,
+        "diacritic": -0.10526315789473695,
+        "tone": 0.9383735705209657,
+        "other": -10.25
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3467,
+        "substitutions": 594,
+        "deletions": 98,
+        "insertions": 86,
+        "errors": 778
+      },
+      "nfd_cer": 0.22362747916067835
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "common",
+      "group": "later",
+      "stage": "after",
+      "cells": 418,
+      "exact_cells": 116,
+      "exact_cell_accuracy": 0.27751196172248804,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 419,
+        "diacritic": 230,
+        "other": 45,
+        "tone": 97
+      },
+      "unit_accuracy": {
+        "letter": 0.7523640661938534,
+        "diacritic": -0.1004784688995215,
+        "tone": 0.9383735705209657,
+        "other": -10.25
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3464,
+        "substitutions": 556,
+        "deletions": 98,
+        "insertions": 83,
+        "errors": 737
+      },
+      "nfd_cer": 0.21184248347226214
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "successful",
+      "group": "all",
+      "stage": "before",
+      "cells": 1035,
+      "exact_cells": 218,
+      "exact_cell_accuracy": 0.2106280193236715,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1451,
+        "other": 138,
+        "tone": 311,
+        "diacritic": 681
+      },
+      "unit_accuracy": {
+        "letter": 0.7256570240121005,
+        "diacritic": 0.002928257686676372,
+        "tone": 0.937311026002822,
+        "other": -14.333333333333334
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10920,
+        "substitutions": 1869,
+        "deletions": 281,
+        "insertions": 259,
+        "errors": 2409
+      },
+      "nfd_cer": 0.2201608481082069
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "successful",
+      "group": "all",
+      "stage": "after",
+      "cells": 1035,
+      "exact_cells": 248,
+      "exact_cell_accuracy": 0.2396135265700483,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1327,
+        "other": 138,
+        "tone": 311,
+        "diacritic": 667
+      },
+      "unit_accuracy": {
+        "letter": 0.7491019096237475,
+        "diacritic": 0.02342606149341142,
+        "tone": 0.937311026002822,
+        "other": -14.333333333333334
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10903,
+        "substitutions": 1743,
+        "deletions": 283,
+        "insertions": 244,
+        "errors": 2270
+      },
+      "nfd_cer": 0.20745750319868397
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 615,
+      "exact_cells": 115,
+      "exact_cell_accuracy": 0.18699186991869918,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 989,
+        "other": 93,
+        "tone": 214,
+        "diacritic": 450
+      },
+      "unit_accuracy": {
+        "letter": 0.7242821299135769,
+        "diacritic": 0.05063291139240511,
+        "tone": 0.9366676531518201,
+        "other": -17.6
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7435,
+        "substitutions": 1271,
+        "deletions": 183,
+        "insertions": 173,
+        "errors": 1627
+      },
+      "nfd_cer": 0.2185359301544661
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 615,
+      "exact_cells": 132,
+      "exact_cell_accuracy": 0.2146341463414634,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 904,
+        "other": 93,
+        "tone": 214,
+        "diacritic": 437
+      },
+      "unit_accuracy": {
+        "letter": 0.7479788123780318,
+        "diacritic": 0.07805907172995785,
+        "tone": 0.9366676531518201,
+        "other": -17.6
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7421,
+        "substitutions": 1183,
+        "deletions": 185,
+        "insertions": 161,
+        "errors": 1529
+      },
+      "nfd_cer": 0.2053727333781061
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "successful",
+      "group": "later",
+      "stage": "before",
+      "cells": 420,
+      "exact_cells": 103,
+      "exact_cell_accuracy": 0.24523809523809523,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 462,
+        "diacritic": 231,
+        "other": 45,
+        "tone": 97
+      },
+      "unit_accuracy": {
+        "letter": 0.7285546415981199,
+        "diacritic": -0.10526315789473695,
+        "tone": 0.938685208596713,
+        "other": -10.25
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3485,
+        "substitutions": 598,
+        "deletions": 98,
+        "insertions": 86,
+        "errors": 782
+      },
+      "nfd_cer": 0.22362024592507865
+    },
+    {
+      "model_id": "zcode-glm-5_3-flash",
+      "subset": "successful",
+      "group": "later",
+      "stage": "after",
+      "cells": 420,
+      "exact_cells": 116,
+      "exact_cell_accuracy": 0.2761904761904762,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 423,
+        "diacritic": 230,
+        "other": 45,
+        "tone": 97
+      },
+      "unit_accuracy": {
+        "letter": 0.7514688601645123,
+        "diacritic": -0.1004784688995215,
+        "tone": 0.938685208596713,
+        "other": -10.25
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3482,
+        "substitutions": 560,
+        "deletions": 98,
+        "insertions": 83,
+        "errors": 741
+      },
+      "nfd_cer": 0.21189591078066913
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "common",
+      "group": "all",
+      "stage": "before",
+      "cells": 1029,
+      "exact_cells": 250,
+      "exact_cell_accuracy": 0.24295432458697766,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 948,
+        "diacritic": 698,
+        "tone": 92,
+        "other": 41
+      },
+      "unit_accuracy": {
+        "letter": 0.8200455580865604,
+        "diacritic": -0.026470588235294024,
+        "tone": 0.9813802873912163,
+        "other": -3.5555555555555554
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10933,
+        "substitutions": 1438,
+        "deletions": 124,
+        "insertions": 159,
+        "errors": 1721
+      },
+      "nfd_cer": 0.15791888419893557
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "common",
+      "group": "all",
+      "stage": "after",
+      "cells": 1029,
+      "exact_cells": 322,
+      "exact_cell_accuracy": 0.3129251700680272,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 764,
+        "diacritic": 597,
+        "tone": 92,
+        "other": 41
+      },
+      "unit_accuracy": {
+        "letter": 0.8549734244495064,
+        "diacritic": 0.12205882352941178,
+        "tone": 0.9813802873912163,
+        "other": -3.5555555555555554
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10894,
+        "substitutions": 1191,
+        "deletions": 125,
+        "insertions": 121,
+        "errors": 1437
+      },
+      "nfd_cer": 0.13185905670765277
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 611,
+      "exact_cells": 142,
+      "exact_cell_accuracy": 0.23240589198036007,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 632,
+        "diacritic": 470,
+        "tone": 58,
+        "other": 25
+      },
+      "unit_accuracy": {
+        "letter": 0.8232662192393736,
+        "diacritic": 0.002123142250530785,
+        "tone": 0.9827739827739828,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7429,
+        "substitutions": 953,
+        "deletions": 90,
+        "insertions": 100,
+        "errors": 1143
+      },
+      "nfd_cer": 0.15406389001213103
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 611,
+      "exact_cells": 188,
+      "exact_cell_accuracy": 0.3076923076923077,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 510,
+        "diacritic": 405,
+        "tone": 58,
+        "other": 25
+      },
+      "unit_accuracy": {
+        "letter": 0.8573825503355705,
+        "diacritic": 0.14012738853503182,
+        "tone": 0.9827739827739828,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7398,
+        "substitutions": 798,
+        "deletions": 90,
+        "insertions": 69,
+        "errors": 957
+      },
+      "nfd_cer": 0.12899312575818844
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "common",
+      "group": "later",
+      "stage": "before",
+      "cells": 418,
+      "exact_cells": 108,
+      "exact_cell_accuracy": 0.2583732057416268,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 316,
+        "diacritic": 228,
+        "tone": 34,
+        "other": 16
+      },
+      "unit_accuracy": {
+        "letter": 0.8132387706855793,
+        "diacritic": -0.09090909090909083,
+        "tone": 0.9783989834815756,
+        "other": -3.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3504,
+        "substitutions": 485,
+        "deletions": 34,
+        "insertions": 59,
+        "errors": 578
+      },
+      "nfd_cer": 0.16613969531474562
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "common",
+      "group": "later",
+      "stage": "after",
+      "cells": 418,
+      "exact_cells": 134,
+      "exact_cell_accuracy": 0.32057416267942584,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "diacritic": 192,
+        "letter": 254,
+        "tone": 34,
+        "other": 16
+      },
+      "unit_accuracy": {
+        "letter": 0.8498817966903074,
+        "diacritic": 0.08133971291866027,
+        "tone": 0.9783989834815756,
+        "other": -3.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3496,
+        "substitutions": 393,
+        "deletions": 35,
+        "insertions": 52,
+        "errors": 480
+      },
+      "nfd_cer": 0.13797068123023856
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "successful",
+      "group": "all",
+      "stage": "before",
+      "cells": 1035,
+      "exact_cells": 250,
+      "exact_cell_accuracy": 0.24154589371980675,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 956,
+        "diacritic": 701,
+        "tone": 92,
+        "other": 42
+      },
+      "unit_accuracy": {
+        "letter": 0.8192474948005294,
+        "diacritic": -0.026354319180087904,
+        "tone": 0.9814553517436001,
+        "other": -3.666666666666667
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10976,
+        "substitutions": 1447,
+        "deletions": 126,
+        "insertions": 160,
+        "errors": 1733
+      },
+      "nfd_cer": 0.15838055200146225
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "successful",
+      "group": "all",
+      "stage": "after",
+      "cells": 1035,
+      "exact_cells": 322,
+      "exact_cell_accuracy": 0.3111111111111111,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 770,
+        "diacritic": 600,
+        "tone": 92,
+        "other": 42
+      },
+      "unit_accuracy": {
+        "letter": 0.8544148232179996,
+        "diacritic": 0.12152269399707172,
+        "tone": 0.9814553517436001,
+        "other": -3.666666666666667
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10937,
+        "substitutions": 1198,
+        "deletions": 127,
+        "insertions": 122,
+        "errors": 1447
+      },
+      "nfd_cer": 0.1322427344178395
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 615,
+      "exact_cells": 142,
+      "exact_cell_accuracy": 0.23089430894308943,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 635,
+        "diacritic": 473,
+        "tone": 58,
+        "other": 25
+      },
+      "unit_accuracy": {
+        "letter": 0.8229718427655422,
+        "diacritic": 0.002109704641350185,
+        "tone": 0.9828351583308671,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7453,
+        "substitutions": 957,
+        "deletions": 92,
+        "insertions": 100,
+        "errors": 1149
+      },
+      "nfd_cer": 0.15433176628609804
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 615,
+      "exact_cells": 188,
+      "exact_cell_accuracy": 0.3056910569105691,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 512,
+        "diacritic": 408,
+        "tone": 58,
+        "other": 25
+      },
+      "unit_accuracy": {
+        "letter": 0.8572623362141065,
+        "diacritic": 0.1392405063291139,
+        "tone": 0.9828351583308671,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7422,
+        "substitutions": 801,
+        "deletions": 92,
+        "insertions": 69,
+        "errors": 962
+      },
+      "nfd_cer": 0.12921423774345198
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "successful",
+      "group": "later",
+      "stage": "before",
+      "cells": 420,
+      "exact_cells": 108,
+      "exact_cell_accuracy": 0.2571428571428571,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 321,
+        "diacritic": 228,
+        "tone": 34,
+        "other": 17
+      },
+      "unit_accuracy": {
+        "letter": 0.8113983548766157,
+        "diacritic": -0.09090909090909083,
+        "tone": 0.9785082174462706,
+        "other": -3.25
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3523,
+        "substitutions": 490,
+        "deletions": 34,
+        "insertions": 60,
+        "errors": 584
+      },
+      "nfd_cer": 0.16700028595939376
+    },
+    {
+      "model_id": "deepseek-flash",
+      "subset": "successful",
+      "group": "later",
+      "stage": "after",
+      "cells": 420,
+      "exact_cells": 134,
+      "exact_cell_accuracy": 0.319047619047619,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "diacritic": 192,
+        "letter": 258,
+        "tone": 34,
+        "other": 17
+      },
+      "unit_accuracy": {
+        "letter": 0.8484136310223267,
+        "diacritic": 0.08133971291866027,
+        "tone": 0.9785082174462706,
+        "other": -3.25
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3515,
+        "substitutions": 397,
+        "deletions": 35,
+        "insertions": 53,
+        "errors": 485
+      },
+      "nfd_cer": 0.13869030597655133
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "common",
+      "group": "all",
+      "stage": "before",
+      "cells": 1029,
+      "exact_cells": 171,
+      "exact_cell_accuracy": 0.1661807580174927,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1402,
+        "tone": 494,
+        "diacritic": 752,
+        "other": 131
+      },
+      "unit_accuracy": {
+        "letter": 0.7338648443432043,
+        "diacritic": -0.10588235294117654,
+        "tone": 0.900020238818053,
+        "other": -13.555555555555555
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10755,
+        "substitutions": 1981,
+        "deletions": 388,
+        "insertions": 245,
+        "errors": 2614
+      },
+      "nfd_cer": 0.23986052486694806
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "common",
+      "group": "all",
+      "stage": "after",
+      "cells": 1029,
+      "exact_cells": 204,
+      "exact_cell_accuracy": 0.19825072886297376,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1248,
+        "tone": 494,
+        "diacritic": 745,
+        "other": 131
+      },
+      "unit_accuracy": {
+        "letter": 0.7630979498861048,
+        "diacritic": -0.09558823529411775,
+        "tone": 0.900020238818053,
+        "other": -13.555555555555555
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10746,
+        "substitutions": 1828,
+        "deletions": 389,
+        "insertions": 237,
+        "errors": 2454
+      },
+      "nfd_cer": 0.22517893191411267
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 611,
+      "exact_cells": 99,
+      "exact_cell_accuracy": 0.16202945990180032,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 952,
+        "tone": 306,
+        "diacritic": 516,
+        "other": 64
+      },
+      "unit_accuracy": {
+        "letter": 0.7337807606263982,
+        "diacritic": -0.09554140127388533,
+        "tone": 0.9091179091179091,
+        "other": -11.8
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7313,
+        "substitutions": 1311,
+        "deletions": 256,
+        "insertions": 150,
+        "errors": 1717
+      },
+      "nfd_cer": 0.23143280765601834
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 611,
+      "exact_cells": 115,
+      "exact_cell_accuracy": 0.18821603927986907,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 851,
+        "tone": 306,
+        "diacritic": 510,
+        "other": 64
+      },
+      "unit_accuracy": {
+        "letter": 0.7620246085011185,
+        "diacritic": -0.08280254777070062,
+        "tone": 0.9091179091179091,
+        "other": -11.8
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7305,
+        "substitutions": 1211,
+        "deletions": 257,
+        "insertions": 143,
+        "errors": 1611
+      },
+      "nfd_cer": 0.21714516781237364
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "common",
+      "group": "later",
+      "stage": "before",
+      "cells": 418,
+      "exact_cells": 72,
+      "exact_cell_accuracy": 0.1722488038277512,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 450,
+        "diacritic": 236,
+        "tone": 188,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7340425531914894,
+        "diacritic": -0.1291866028708133,
+        "tone": 0.8805590851334181,
+        "other": -15.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3442,
+        "substitutions": 670,
+        "deletions": 132,
+        "insertions": 95,
+        "errors": 897
+      },
+      "nfd_cer": 0.25783271054900836
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "common",
+      "group": "later",
+      "stage": "after",
+      "cells": 418,
+      "exact_cells": 89,
+      "exact_cell_accuracy": 0.21291866028708134,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 397,
+        "diacritic": 235,
+        "tone": 188,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7653664302600472,
+        "diacritic": -0.12440191387559807,
+        "tone": 0.8805590851334181,
+        "other": -15.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3441,
+        "substitutions": 617,
+        "deletions": 132,
+        "insertions": 94,
+        "errors": 843
+      },
+      "nfd_cer": 0.2423110089106065
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "successful",
+      "group": "all",
+      "stage": "before",
+      "cells": 1035,
+      "exact_cells": 172,
+      "exact_cell_accuracy": 0.16618357487922705,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1410,
+        "tone": 494,
+        "diacritic": 755,
+        "other": 131
+      },
+      "unit_accuracy": {
+        "letter": 0.7334089619965967,
+        "diacritic": -0.1054172767203514,
+        "tone": 0.9004233017536787,
+        "other": -13.555555555555555
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10798,
+        "substitutions": 1989,
+        "deletions": 390,
+        "insertions": 246,
+        "errors": 2625
+      },
+      "nfd_cer": 0.23990129775178212
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "successful",
+      "group": "all",
+      "stage": "after",
+      "cells": 1035,
+      "exact_cells": 205,
+      "exact_cell_accuracy": 0.19806763285024154,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1254,
+        "tone": 494,
+        "diacritic": 748,
+        "other": 131
+      },
+      "unit_accuracy": {
+        "letter": 0.7629041406693137,
+        "diacritic": -0.09516837481698381,
+        "tone": 0.9004233017536787,
+        "other": -13.555555555555555
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10789,
+        "substitutions": 1834,
+        "deletions": 391,
+        "insertions": 238,
+        "errors": 2463
+      },
+      "nfd_cer": 0.22509596051910072
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 615,
+      "exact_cells": 100,
+      "exact_cell_accuracy": 0.16260162601626016,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 955,
+        "tone": 306,
+        "diacritic": 518,
+        "other": 64
+      },
+      "unit_accuracy": {
+        "letter": 0.7337608028993587,
+        "diacritic": -0.09282700421940926,
+        "tone": 0.9094406629180231,
+        "other": -11.8
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7337,
+        "substitutions": 1314,
+        "deletions": 258,
+        "insertions": 150,
+        "errors": 1722
+      },
+      "nfd_cer": 0.2312961719274681
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 615,
+      "exact_cells": 116,
+      "exact_cell_accuracy": 0.1886178861788618,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 853,
+        "tone": 306,
+        "diacritic": 512,
+        "other": 64
+      },
+      "unit_accuracy": {
+        "letter": 0.7621968218567048,
+        "diacritic": -0.08016877637130793,
+        "tone": 0.9094406629180231,
+        "other": -11.8
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7329,
+        "substitutions": 1213,
+        "deletions": 259,
+        "insertions": 143,
+        "errors": 1615
+      },
+      "nfd_cer": 0.21692411014103424
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "successful",
+      "group": "later",
+      "stage": "before",
+      "cells": 420,
+      "exact_cells": 72,
+      "exact_cell_accuracy": 0.17142857142857143,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 455,
+        "diacritic": 237,
+        "tone": 188,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7326674500587544,
+        "diacritic": -0.13397129186602874,
+        "tone": 0.8811630847029077,
+        "other": -15.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3461,
+        "substitutions": 675,
+        "deletions": 132,
+        "insertions": 96,
+        "errors": 903
+      },
+      "nfd_cer": 0.25822133257077495
+    },
+    {
+      "model_id": "mimo-v2_6-flash",
+      "subset": "successful",
+      "group": "later",
+      "stage": "after",
+      "cells": 420,
+      "exact_cells": 89,
+      "exact_cell_accuracy": 0.2119047619047619,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 401,
+        "diacritic": 236,
+        "tone": 188,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7643948296122209,
+        "diacritic": -0.1291866028708133,
+        "tone": 0.8811630847029077,
+        "other": -15.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3460,
+        "substitutions": 621,
+        "deletions": 132,
+        "insertions": 95,
+        "errors": 848
+      },
+      "nfd_cer": 0.24249356591364027
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "common",
+      "group": "all",
+      "stage": "before",
+      "cells": 1029,
+      "exact_cells": 155,
+      "exact_cell_accuracy": 0.15063168124392615,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1422,
+        "tone": 801,
+        "diacritic": 781,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7300683371298405,
+        "diacritic": -0.1485294117647058,
+        "tone": 0.8378870673952641,
+        "other": -6.444444444444445
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10713,
+        "substitutions": 2336,
+        "deletions": 389,
+        "insertions": 204,
+        "errors": 2929
+      },
+      "nfd_cer": 0.2687649109928427
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "common",
+      "group": "all",
+      "stage": "after",
+      "cells": 1029,
+      "exact_cells": 179,
+      "exact_cell_accuracy": 0.17395529640427598,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1281,
+        "tone": 801,
+        "diacritic": 761,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7568337129840547,
+        "diacritic": -0.11911764705882355,
+        "tone": 0.8378870673952641,
+        "other": -6.444444444444445
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10696,
+        "substitutions": 2186,
+        "deletions": 394,
+        "insertions": 192,
+        "errors": 2772
+      },
+      "nfd_cer": 0.254358597907873
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 611,
+      "exact_cells": 84,
+      "exact_cell_accuracy": 0.13747954173486088,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 940,
+        "tone": 584,
+        "diacritic": 538,
+        "other": 44
+      },
+      "unit_accuracy": {
+        "letter": 0.7371364653243848,
+        "diacritic": -0.1422505307855626,
+        "tone": 0.8265518265518266,
+        "other": -7.800000000000001
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7323,
+        "substitutions": 1611,
+        "deletions": 246,
+        "insertions": 150,
+        "errors": 2007
+      },
+      "nfd_cer": 0.27052163364334814
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 611,
+      "exact_cells": 97,
+      "exact_cell_accuracy": 0.15875613747954173,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "letter": 847,
+        "tone": 584,
+        "diacritic": 524,
+        "other": 44
+      },
+      "unit_accuracy": {
+        "letter": 0.7631431767337807,
+        "diacritic": -0.11252653927813161,
+        "tone": 0.8265518265518266,
+        "other": -7.800000000000001
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7309,
+        "substitutions": 1510,
+        "deletions": 251,
+        "insertions": 141,
+        "errors": 1902
+      },
+      "nfd_cer": 0.25636878285483217
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "common",
+      "group": "later",
+      "stage": "before",
+      "cells": 418,
+      "exact_cells": 71,
+      "exact_cell_accuracy": 0.16985645933014354,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 482,
+        "tone": 217,
+        "diacritic": 243,
+        "other": 23
+      },
+      "unit_accuracy": {
+        "letter": 0.7151300236406619,
+        "diacritic": -0.16267942583732053,
+        "tone": 0.8621346886912326,
+        "other": -4.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3390,
+        "substitutions": 725,
+        "deletions": 143,
+        "insertions": 54,
+        "errors": 922
+      },
+      "nfd_cer": 0.26501868352974994
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "common",
+      "group": "later",
+      "stage": "after",
+      "cells": 418,
+      "exact_cells": 82,
+      "exact_cell_accuracy": 0.19617224880382775,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 434,
+        "tone": 217,
+        "diacritic": 237,
+        "other": 23
+      },
+      "unit_accuracy": {
+        "letter": 0.7434988179669031,
+        "diacritic": -0.13397129186602874,
+        "tone": 0.8621346886912326,
+        "other": -4.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3387,
+        "substitutions": 676,
+        "deletions": 143,
+        "insertions": 51,
+        "errors": 870
+      },
+      "nfd_cer": 0.2500718597298074
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "successful",
+      "group": "all",
+      "stage": "before",
+      "cells": 1035,
+      "exact_cells": 156,
+      "exact_cell_accuracy": 0.15072463768115943,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1429,
+        "tone": 803,
+        "diacritic": 785,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7298166004915863,
+        "diacritic": -0.14934114202049775,
+        "tone": 0.8381374722838137,
+        "other": -6.444444444444445
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10757,
+        "substitutions": 2345,
+        "deletions": 391,
+        "insertions": 206,
+        "errors": 2942
+      },
+      "nfd_cer": 0.2688722354231402
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "successful",
+      "group": "all",
+      "stage": "after",
+      "cells": 1035,
+      "exact_cells": 180,
+      "exact_cell_accuracy": 0.17391304347826086,
+      "reference_units": {
+        "letter": 5289,
+        "diacritic": 683,
+        "tone": 4961,
+        "other": 9
+      },
+      "errors": {
+        "letter": 1287,
+        "tone": 803,
+        "diacritic": 765,
+        "other": 67
+      },
+      "unit_accuracy": {
+        "letter": 0.7566647759500851,
+        "diacritic": -0.12005856515373359,
+        "tone": 0.8381374722838137,
+        "other": -6.444444444444445
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10942,
+        "hypothesis_chars": 10740,
+        "substitutions": 2194,
+        "deletions": 396,
+        "insertions": 194,
+        "errors": 2784
+      },
+      "nfd_cer": 0.2544324620727472
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 615,
+      "exact_cells": 85,
+      "exact_cell_accuracy": 0.13821138211382114,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 943,
+        "tone": 586,
+        "diacritic": 541,
+        "other": 44
+      },
+      "unit_accuracy": {
+        "letter": 0.7371062168943407,
+        "diacritic": -0.14135021097046407,
+        "tone": 0.826575910032554,
+        "other": -7.800000000000001
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7348,
+        "substitutions": 1616,
+        "deletions": 248,
+        "insertions": 151,
+        "errors": 2015
+      },
+      "nfd_cer": 0.2706514439220954
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 615,
+      "exact_cells": 98,
+      "exact_cell_accuracy": 0.15934959349593497,
+      "reference_units": {
+        "letter": 3587,
+        "diacritic": 474,
+        "tone": 3379,
+        "other": 5
+      },
+      "errors": {
+        "letter": 849,
+        "tone": 586,
+        "diacritic": 527,
+        "other": 44
+      },
+      "unit_accuracy": {
+        "letter": 0.7633119598550321,
+        "diacritic": -0.11181434599156126,
+        "tone": 0.826575910032554,
+        "other": -7.800000000000001
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7445,
+        "hypothesis_chars": 7334,
+        "substitutions": 1514,
+        "deletions": 253,
+        "insertions": 142,
+        "errors": 1909
+      },
+      "nfd_cer": 0.2564137004701142
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "successful",
+      "group": "later",
+      "stage": "before",
+      "cells": 420,
+      "exact_cells": 71,
+      "exact_cell_accuracy": 0.16904761904761906,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 486,
+        "tone": 217,
+        "diacritic": 244,
+        "other": 23
+      },
+      "unit_accuracy": {
+        "letter": 0.7144535840188014,
+        "diacritic": -0.16746411483253598,
+        "tone": 0.8628318584070797,
+        "other": -4.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3409,
+        "substitutions": 729,
+        "deletions": 143,
+        "insertions": 55,
+        "errors": 927
+      },
+      "nfd_cer": 0.265084358021161
+    },
+    {
+      "model_id": "mimo-v2_6-pro",
+      "subset": "successful",
+      "group": "later",
+      "stage": "after",
+      "cells": 420,
+      "exact_cells": 82,
+      "exact_cell_accuracy": 0.19523809523809524,
+      "reference_units": {
+        "letter": 1702,
+        "diacritic": 209,
+        "tone": 1582,
+        "other": 4
+      },
+      "errors": {
+        "letter": 438,
+        "tone": 217,
+        "diacritic": 238,
+        "other": 23
+      },
+      "unit_accuracy": {
+        "letter": 0.7426556991774382,
+        "diacritic": -0.13875598086124397,
+        "tone": 0.8628318584070797,
+        "other": -4.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3497,
+        "hypothesis_chars": 3406,
+        "substitutions": 680,
+        "deletions": 143,
+        "insertions": 52,
+        "errors": 875
+      },
+      "nfd_cer": 0.25021446954532456
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "common",
+      "group": "all",
+      "stage": "before",
+      "cells": 1029,
+      "exact_cells": 313,
+      "exact_cell_accuracy": 0.304178814382896,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "diacritic": 663,
+        "letter": 812,
+        "other": 36,
+        "tone": 6
+      },
+      "unit_accuracy": {
+        "letter": 0.8458618071374335,
+        "diacritic": 0.025000000000000022,
+        "tone": 0.9987856709168185,
+        "other": -3.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10918,
+        "substitutions": 1141,
+        "deletions": 157,
+        "insertions": 177,
+        "errors": 1475
+      },
+      "nfd_cer": 0.13534593503395118
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "common",
+      "group": "all",
+      "stage": "after",
+      "cells": 1029,
+      "exact_cells": 392,
+      "exact_cell_accuracy": 0.38095238095238093,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "diacritic": 572,
+        "letter": 656,
+        "other": 36,
+        "tone": 6
+      },
+      "unit_accuracy": {
+        "letter": 0.8754745634016705,
+        "diacritic": 0.1588235294117647,
+        "tone": 0.9987856709168185,
+        "other": -3.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10901,
+        "substitutions": 910,
+        "deletions": 159,
+        "insertions": 162,
+        "errors": 1231
+      },
+      "nfd_cer": 0.11295650578087722
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 611,
+      "exact_cells": 191,
+      "exact_cell_accuracy": 0.31260229132569556,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "diacritic": 421,
+        "letter": 529,
+        "other": 25,
+        "tone": 5
+      },
+      "unit_accuracy": {
+        "letter": 0.852069351230425,
+        "diacritic": 0.10615711252653925,
+        "tone": 0.9985149985149985,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7419,
+        "substitutions": 735,
+        "deletions": 106,
+        "insertions": 106,
+        "errors": 947
+      },
+      "nfd_cer": 0.1276452352069012
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "common",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 611,
+      "exact_cells": 236,
+      "exact_cell_accuracy": 0.3862520458265139,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "diacritic": 373,
+        "letter": 426,
+        "other": 25,
+        "tone": 5
+      },
+      "unit_accuracy": {
+        "letter": 0.8808724832214765,
+        "diacritic": 0.20806794055201694,
+        "tone": 0.9985149985149985,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7404,
+        "substitutions": 597,
+        "deletions": 108,
+        "insertions": 93,
+        "errors": 798
+      },
+      "nfd_cer": 0.10756166599272139
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "common",
+      "group": "later",
+      "stage": "before",
+      "cells": 418,
+      "exact_cells": 122,
+      "exact_cell_accuracy": 0.291866028708134,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 283,
+        "diacritic": 242,
+        "other": 11,
+        "tone": 1
+      },
+      "unit_accuracy": {
+        "letter": 0.83274231678487,
+        "diacritic": -0.1578947368421053,
+        "tone": 0.9993646759847522,
+        "other": -1.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3499,
+        "substitutions": 406,
+        "deletions": 51,
+        "insertions": 71,
+        "errors": 528
+      },
+      "nfd_cer": 0.15176774935326243
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "common",
+      "group": "later",
+      "stage": "after",
+      "cells": 418,
+      "exact_cells": 156,
+      "exact_cell_accuracy": 0.37320574162679426,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 230,
+        "diacritic": 199,
+        "other": 11,
+        "tone": 1
+      },
+      "unit_accuracy": {
+        "letter": 0.8640661938534279,
+        "diacritic": 0.04784688995215314,
+        "tone": 0.9993646759847522,
+        "other": -1.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3497,
+        "substitutions": 313,
+        "deletions": 51,
+        "insertions": 69,
+        "errors": 433
+      },
+      "nfd_cer": 0.12446105202644438
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "successful",
+      "group": "all",
+      "stage": "before",
+      "cells": 1029,
+      "exact_cells": 313,
+      "exact_cell_accuracy": 0.304178814382896,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "diacritic": 663,
+        "letter": 812,
+        "other": 36,
+        "tone": 6
+      },
+      "unit_accuracy": {
+        "letter": 0.8458618071374335,
+        "diacritic": 0.025000000000000022,
+        "tone": 0.9987856709168185,
+        "other": -3.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10918,
+        "substitutions": 1141,
+        "deletions": 157,
+        "insertions": 177,
+        "errors": 1475
+      },
+      "nfd_cer": 0.13534593503395118
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "successful",
+      "group": "all",
+      "stage": "after",
+      "cells": 1029,
+      "exact_cells": 392,
+      "exact_cell_accuracy": 0.38095238095238093,
+      "reference_units": {
+        "letter": 5268,
+        "diacritic": 680,
+        "tone": 4941,
+        "other": 9
+      },
+      "errors": {
+        "diacritic": 572,
+        "letter": 656,
+        "other": 36,
+        "tone": 6
+      },
+      "unit_accuracy": {
+        "letter": 0.8754745634016705,
+        "diacritic": 0.1588235294117647,
+        "tone": 0.9987856709168185,
+        "other": -3.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 10898,
+        "hypothesis_chars": 10901,
+        "substitutions": 910,
+        "deletions": 159,
+        "insertions": 162,
+        "errors": 1231
+      },
+      "nfd_cer": 0.11295650578087722
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "before",
+      "cells": 611,
+      "exact_cells": 191,
+      "exact_cell_accuracy": 0.31260229132569556,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "diacritic": 421,
+        "letter": 529,
+        "other": 25,
+        "tone": 5
+      },
+      "unit_accuracy": {
+        "letter": 0.852069351230425,
+        "diacritic": 0.10615711252653925,
+        "tone": 0.9985149985149985,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7419,
+        "substitutions": 735,
+        "deletions": 106,
+        "insertions": 106,
+        "errors": 947
+      },
+      "nfd_cer": 0.1276452352069012
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "successful",
+      "group": "pilot",
+      "stage": "after",
+      "cells": 611,
+      "exact_cells": 236,
+      "exact_cell_accuracy": 0.3862520458265139,
+      "reference_units": {
+        "letter": 3576,
+        "diacritic": 471,
+        "tone": 3367,
+        "other": 5
+      },
+      "errors": {
+        "diacritic": 373,
+        "letter": 426,
+        "other": 25,
+        "tone": 5
+      },
+      "unit_accuracy": {
+        "letter": 0.8808724832214765,
+        "diacritic": 0.20806794055201694,
+        "tone": 0.9985149985149985,
+        "other": -4.0
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 7419,
+        "hypothesis_chars": 7404,
+        "substitutions": 597,
+        "deletions": 108,
+        "insertions": 93,
+        "errors": 798
+      },
+      "nfd_cer": 0.10756166599272139
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "successful",
+      "group": "later",
+      "stage": "before",
+      "cells": 418,
+      "exact_cells": 122,
+      "exact_cell_accuracy": 0.291866028708134,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 283,
+        "diacritic": 242,
+        "other": 11,
+        "tone": 1
+      },
+      "unit_accuracy": {
+        "letter": 0.83274231678487,
+        "diacritic": -0.1578947368421053,
+        "tone": 0.9993646759847522,
+        "other": -1.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3499,
+        "substitutions": 406,
+        "deletions": 51,
+        "insertions": 71,
+        "errors": 528
+      },
+      "nfd_cer": 0.15176774935326243
+    },
+    {
+      "model_id": "vapi-claude-sonnet-5_5",
+      "subset": "successful",
+      "group": "later",
+      "stage": "after",
+      "cells": 418,
+      "exact_cells": 156,
+      "exact_cell_accuracy": 0.37320574162679426,
+      "reference_units": {
+        "letter": 1692,
+        "diacritic": 209,
+        "tone": 1574,
+        "other": 4
+      },
+      "errors": {
+        "letter": 230,
+        "diacritic": 199,
+        "other": 11,
+        "tone": 1
+      },
+      "unit_accuracy": {
+        "letter": 0.8640661938534279,
+        "diacritic": 0.04784688995215314,
+        "tone": 0.9993646759847522,
+        "other": -1.75
+      },
+      "nfd_cer_counts": {
+        "reference_chars": 3479,
+        "hypothesis_chars": 3497,
+        "substitutions": 313,
+        "deletions": 51,
+        "insertions": 69,
+        "errors": 433
+      },
+      "nfd_cer": 0.12446105202644438
+    }
+  ]
+}
