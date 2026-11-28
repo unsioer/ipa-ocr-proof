@@ -24,6 +24,18 @@ class PostprocessingTests(unittest.TestCase):
         self.assertEqual(postprocess('m̩33 bɣ21')['value'],'m̩³³ bɤ²¹')
         self.assertEqual(postprocess('rɜ33 ɐ21')['value'],'rɜ³³ ɐ²¹')
 
+    def test_final_b_maps_only_in_pre_tone_position(self):
+        raw='ba³³b³³mb̃2¹或tsb44（b是声母）; b ²¹; b1.2; mb'
+        result=postprocess(raw)
+        self.assertEqual(result['value'],'ba³³ɒ³³mɒ̃²¹或tsɒ⁴⁴（b是声母）; b ²¹; b1.2; mb')
+        rebuilt=raw
+        for change in reversed(result['changes']):
+            start,end=change['span']
+            self.assertEqual(raw[start:end],change['old'])
+            rebuilt=rebuilt[:start]+change['new']+rebuilt[end:]
+        self.assertEqual(rebuilt,result['value'])
+        self.assertEqual(postprocess(rebuilt)['changes'],[])
+
     def test_macron_below_maps_back_to_0320(self):
         raw='a\u0331̃³³mu\u0331ɯ\u0320²¹s\u0331⁵⁵/?'
         r=postprocess(raw)
