@@ -12,19 +12,32 @@ from parse_phonology import csv_rows, inventory, parse_cell
 ROOT = Path(__file__).absolute().parents[1]
 RULE = 'rhyme_gamma_to_rams_horn_v1'
 G_RULE = 'ascii_g_to_ipa_g_v1'
-PIPELINE = 'ipa_postprocessing_v10'
+PIPELINE = 'ipa_postprocessing_v13'
 ASCII_TONE_RULE = 'ascii_tone_digits_to_superscript_v1'
 LOW_LINE_RULE = 'macron_below_to_combining_minus_v1'
 PLAIN_U_RULE = 'u_back_unrounded_to_back_unrounded_v1'
+SUPERSCRIPT_U_RULE = 'u_superscript_u_to_back_unrounded_v1'
 IOTA_RULE = 'latin_iota_to_retroflex_hook_v1'
 S_RETRACTED_RULE = 'retracted_s_to_retroflex_s_v1'
 U_RHYME_RULE = 'retracted_u_back_unrounded_to_back_unrounded_v1'
 U_RHYME_SOURCE = 'u̠ɯ̠'
 U_RHYME_TARGET = 'ɯ̠'
-CHAR_RULES = {'g':('ɡ',G_RULE), 'ç':('ɕ','c_cedilla_to_ipa_curl_c_v1'),
+CHAR_RULES = {'ε':('ɛ','greek_epsilon_to_latin_open_e_v1'), 'g':('ɡ',G_RULE), 'ç':('ɕ','c_cedilla_to_ipa_curl_c_v1'),
               'A':('ᴀ','ascii_A_to_small_capital_A_v1'), 'E':('ᴇ','ascii_E_to_small_capital_E_v1'),
               '\u0331':('\u0320',LOW_LINE_RULE)}
-RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE, ASCII_TONE_RULE]
+# One-codepoint-to-two expansions: ɚ→ə+U+02DE and the IPA affricate ligature
+# digraphs. The rhotic hook U+02DE is a spacing modifier, matching the encoding
+# already used in the corpus and the reference tables. None of these seven
+# characters occur in 音系.csv; they are exact user-authorized mappings.
+EXPANSION_RULES = {'\u025a':('ə\u02de','r_colored_schwa_to_schwa_rhotic_hook_v1'),
+                   '\u02a3':('dz','dz_digraph_to_letter_pair_v1'),
+                   '\u02a4':('dʒ','dezh_digraph_to_letter_pair_v1'),
+                   '\u02a5':('dʑ','dzcurl_digraph_to_letter_pair_v1'),
+                   '\u02a6':('ts','ts_digraph_to_letter_pair_v1'),
+                   '\u02a7':('tʃ','tesh_digraph_to_letter_pair_v1'),
+                   '\u02a8':('tɕ','tcurl_digraph_to_letter_pair_v1')}
+RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE, ASCII_TONE_RULE, SUPERSCRIPT_U_RULE,
+            *(rule for _,rule in EXPANSION_RULES.values())]
 VOWELS = set('aeiouyæɑɒɔəɛεɤɪɯɷɸɿʅʉʌʏᴀᴇœʊᴅω')
 CONSONANTS = set('bcdfghjklmnpqrstvwxzŋȵɕɖɟɡɣɦɬɲɳʂʈʐʑʔχçʝʃʒɭɽɾɹɻɱɴɢʁʋʎθðẓ')
 
@@ -144,21 +157,48 @@ def postprocess(raw, dialect_id=None):
         _, inventories, _, _ = context()
         collapse_u=not any(U_RHYME_SOURCE in inv['rhymes'] for inv in inventories.values())
     # Locate all shortening rules before applying any of them, keeping original spans.
-    pattern=re.compile(r's̠|(?:u̠|u)+ɯ̠|u+ɯ' if collapse_u else r's̠|u+ɯ')
+    sequence_pattern = r's̠|(?:u̠|u)+ɯ̠|u+ɯ' if collapse_u else r's̠|u+ɯ'
+    if 'uᵘ' in raw and not reference_has_rhyme_text('uᵘ'):
+        sequence_pattern += '|uᵘ'
+    pattern = re.compile(sequence_pattern)
     def sequence_mapping(match):
         text=match.group()
+        if text == 'uᵘ':
+            return SUPERSCRIPT_U_RULE, 'ɯ'
         if text=='s̠':return S_RETRACTED_RULE,'ʂ'
         prefix=text[:text.index('ɯ')]
         rule=PLAIN_U_RULE if prefix.count('u')>prefix.count('u̠') else U_RHYME_RULE
         return rule,'ɯ̠' if text.endswith('ɯ̠') else 'ɯ'
+    # Rebuild the shortened value once while tracking each output codepoint's
+    # origin index in raw. Every earlier phase maps one codepoint to one
+    # codepoint, so value indices still align with raw here; only the
+    # shortening replacements below shift them.
+    segments=[]; origin=[]; cursor=0
     for match in pattern.finditer(result['value']):
         rule,new=sequence_mapping(match)
         result['changes']=[c for c in result['changes'] if not (c['rule_id']==LOW_LINE_RULE and match.start()<=c['span'][0]<match.end())]
         change=dict(rule_id=rule,span=list(match.span()),old=raw[match.start():match.end()],new=new,
-                    basis='user_authorized_mapping_when_exact_rhyme_absent_from_reference' if rule==U_RHYME_RULE else 'user_authorized_exact_sequence_mapping')
+                    basis='user_authorized_mapping_when_exact_rhyme_absent_from_reference' if rule in (U_RHYME_RULE, SUPERSCRIPT_U_RULE) else 'user_authorized_exact_sequence_mapping')
         if rule==PLAIN_U_RULE and 'u̠' in match.group():change['also_applies_rule']=U_RHYME_RULE
         result['changes'].append(change)
-    result['value']=pattern.sub(lambda m:sequence_mapping(m)[1],result['value'])
+        segments.append(result['value'][cursor:match.start()]); origin.extend(range(cursor,match.start()))
+        segments.append(new); origin.extend([match.start()]*len(new))
+        cursor=match.end()
+    segments.append(result['value'][cursor:]); origin.extend(range(cursor,len(result['value'])))
+    result['value']=''.join(segments)
+    # One-to-many expansions go last. Their target characters never occur in
+    # any earlier rule's span or replacement output, so spans keep referring to
+    # original codepoints and reverse replay stays exact.
+    if any(ch in EXPANSION_RULES for ch in result['value']):
+        expanded=[]
+        for index,ch in enumerate(result['value']):
+            if ch in EXPANSION_RULES:
+                new,rule=EXPANSION_RULES[ch]; start=origin[index]
+                result['changes'].append(dict(rule_id=rule,span=[start,start+1],old=raw[start:start+1],new=new,
+                                    basis='user_authorized_exact_character_mapping'))
+                expanded.append(new)
+            else: expanded.append(ch)
+        result['value']=''.join(expanded)
     # All spans refer to original Unicode codepoints, including after shortening rules.
     result['changes'].sort(key=lambda c:c['span'][0])
     return result

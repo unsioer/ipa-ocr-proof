@@ -68,7 +68,7 @@ class PostprocessingTests(unittest.TestCase):
 
     def test_reference_is_not_a_whitelist(self):
         self.assertEqual(postprocess('çɣ²¹tɕɣu²¹')['value'],'ɕɤ²¹tɕɤu²¹')
-        self.assertEqual(postprocess('ɣε³³')['value'],'ɣε³³')
+        self.assertEqual(postprocess('ɣε³³')['value'],'ɣɛ³³')
         self.assertEqual(postprocess('ɣε³³')['warnings'],[])
 
     def test_ascii_g_rule_and_pipeline_idempotence(self):
@@ -160,3 +160,35 @@ class PostprocessingTests(unittest.TestCase):
         for c in reversed(r['changes']):
             i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
         self.assertEqual(rebuilt,r['value'])
+
+    def test_r_colored_schwa_expansion_on_real_cell_shapes(self):
+        for raw,expected in [('bɚ⁵⁵p‘ʊ²¹','bə˞⁵⁵p‘ʊ²¹'),('dɚ³³','də˞³³'),
+                             ('tʂɚ⁵⁵','tʂə˞⁵⁵'),('ndɚ²¹','ndə˞²¹'),('ʑi²¹ dɚ³³','ʑi²¹ də˞³³')]:
+            r=postprocess(raw);self.assertEqual(r['value'],expected)
+            rebuilt=raw
+            for c in reversed(r['changes']):
+                i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+            self.assertEqual(rebuilt,r['value'])
+            self.assertEqual(postprocess(r['value'])['changes'],[])
+
+    def test_affricate_ligature_expansions_are_exact_and_replayable(self):
+        raw='ʦa³³ ʨa²¹ ʧa³³ ʣa²¹ ʥa³³ ʤa²¹ ʦʣʣʨ'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'tsa³³ tɕa²¹ tʃa³³ dza²¹ dʑa³³ dʒa²¹ tsdzdztɕ')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(len([c for c in r['changes'] if c['rule_id'].endswith('_letter_pair_v1')]),10)
+        self.assertEqual(postprocess(r['value'])['changes'],[])
+        self.assertEqual(postprocess('tʂ‘a³³ ʥ')['value'],'tʂ‘a³³ dʑ')
+
+    def test_expansion_spans_still_original_after_shortening(self):
+        raw='mu\u0331ɯ\u0331³³ʦa⁵⁵s̠ʣ‘²¹'
+        r=postprocess(raw)
+        self.assertEqual(r['value'],'mɯ̠³³tsa⁵⁵ʂdz‘²¹')
+        rebuilt=raw
+        for c in reversed(r['changes']):
+            i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
+        self.assertEqual(rebuilt,r['value'])
+        self.assertEqual(postprocess(r['value'])['changes'],[])
