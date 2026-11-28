@@ -82,7 +82,7 @@ class LazyProofApiTests(unittest.TestCase):
                                   issues=[] if rid=='r3' else [dict(code='TEST',message='需核',details='large diagnostic '*5000)]))
         self.source=''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in self.rows)
         (self.root/'data/proof/corpus.jsonl').write_text(self.source,encoding='utf-8')
-        self.server=proof.make_server(self.root,0)
+        self.server=proof.make_server(self.root,0,reviews=self.root/'test-reviews.jsonl')
         self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start()
         self.url=f'http://127.0.0.1:{self.server.server_port}'
         self.save('r1',value='mu/?³³',action='confirm')

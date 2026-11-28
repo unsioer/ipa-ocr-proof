@@ -188,9 +188,10 @@ class Unauthorized(Exception):
 
 
 class CollaborationStore:
-    def __init__(self, records, database):
+    def __init__(self, records, database, corpus_version):
         self.records = {r['record_id']: r for r in records}
         self.database = database
+        self.corpus_version = corpus_version
         self.lock = threading.Lock()
         self.retired = False
 
@@ -225,6 +226,8 @@ class CollaborationStore:
                 raise Unauthorized
             if body.get('expected_author_id', user['id']) != user['id']:
                 raise Conflict('登录账号已更换，请切回原账号，或打开新页面重新开始。')
+            if body.get('expected_corpus_version') != self.corpus_version:
+                raise Conflict('语料版本已更新，请比较最新来源和默认读音后再保存。')
             rid = body.get('record_id')
             if rid not in self.records:
                 raise ValueError('未知来源格')
@@ -244,7 +247,7 @@ class CollaborationStore:
             action = body.get('action', 'draft')
             event = review_event(record, (draft or latest) if action == 'draft' else latest, body, user['name'])
             event.update(author_id=user['id'], previous_shared_revision=revision,
-                         previous_draft_revision=draft_revision)
+                         previous_draft_revision=draft_revision, corpus_version=self.corpus_version)
             self.database.add_event(connection, event)
             return event
 
@@ -423,19 +426,29 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
     elif base_path or public_origin:
         raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
     login_slots = threading.BoundedSemaphore(2)
-    # Close the disk handle before parsing the large JSONL so Windows can replace it.
+    # Hash the same bytes the handler loads, with no second read during a release change.
     with io.BytesIO((root / 'data/proof/corpus.jsonl').read_bytes()) as snapshot:
+        version = hashlib.sha256(hashlib.sha256(snapshot.getbuffer()).digest())
         records = [json.loads(line.decode('utf-8')) for line in snapshot if line.strip()]
-    ai_revision_count=0
-    if (root/'data/proof/ai-revisions.jsonl').exists():
-        attach_ai_revisions = runpy.run_path(str(ROOT / 'scripts/proof_ai_revisions.py'))['attach_ai_revisions']
-        ai_revision_count=attach_ai_revisions(records,root/'data/proof/ai-revisions.jsonl')
+    ai_path = root / 'data/proof/ai-revisions.jsonl'
+    try:
+        ai_source = ai_path.read_bytes()
+    except FileNotFoundError:
+        ai_source = b''
+    version.update(hashlib.sha256(ai_source).digest())
+    corpus_version = version.hexdigest()
+    ai_revision_count = 0
+    if ai_source:
+        apply_ai_revisions = runpy.run_path(str(ROOT / 'scripts/proof_ai_revisions.py'))['apply_ai_revisions']
+        ai_revision_count = apply_ai_revisions(records, ai_source.decode('utf-8'))
     manifest_path = root / 'data/proof/manifest.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
     if manifest.get('records', len(records)) != len(records):
         raise ValueError('语料与清单格数不一致')
-    store = (CollaborationStore(records, database) if database else
-             ReviewStore(records, reviews or root / 'data/proof/reviews.jsonl'))
+    legacy_path = root / 'data/proof/reviews.jsonl'
+    writable = database is not None or (reviews is not None and Path(reviews).resolve() != legacy_path.resolve())
+    store = (CollaborationStore(records, database, corpus_version) if database else
+             ReviewStore(records, reviews or legacy_path))
     catalog=Catalog(records,store)
     pages=sorted({(r['pdf_page'],r.get('printed_page')) for r in records})
 
@@ -534,6 +547,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 try:
                     if parsed.path == '/api/bootstrap':
                         data = dict(api_version=2, records=len(records), words=len(catalog.words),
+                                    writable=writable, corpus_version=corpus_version,
                                     pages=[dict(pdf_page=p, printed_page=n) for p, n in pages], index_page_size=100)
                         if user:
                             data['user'] = dict(user)
@@ -627,7 +641,9 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return dict(record=store.records[rid], events=events)
             scoped = copy.copy(catalog)
             scoped.store = snapshot
-            return scoped.browse(query) if path == '/api/words' else scoped.word(query)
+            if path == '/api/words':
+                return scoped.browse(query)
+            return dict(scoped.word(query), corpus_version=corpus_version)
 
         def export(self, fmt, snapshot):
             names = {'history': 'review-history.jsonl', 'drafts': 'proof-my-drafts.jsonl',
@@ -704,6 +720,8 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                             raise Unauthorized
                     event = store.save(json.loads(self.read_body()), token)
                 else:
+                    if not writable:
+                        return self.respond(403, {'error': '本地历史日志为只读，正式校对请连接远程服务。'})
                     event = store.save(json.loads(self.read_body()))
                 return self.respond(201, event)
             except Unauthorized:
@@ -754,6 +772,8 @@ def enable_live_reload(server, root=ROOT, reviews=None):
     manifest = root / 'data/proof/manifest.json'
     options = server.collaboration_options
     collaborative = options['database_path'] is not None
+    if not collaborative and reviews is None:
+        reviews = server.review_store.path
     paths = (script, script.with_name('proof_ai_revisions.py'), script.with_name('proof_accounts.py'), manifest,
              manifest.with_name('corpus.jsonl'), manifest.with_name('ai-revisions.jsonl'),
              root / 'data/ocr/snapshots/current.json')
@@ -855,7 +875,7 @@ def enable_live_reload(server, root=ROOT, reviews=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=8765)
-    parser.add_argument('--reviews', type=Path)
+    parser.add_argument('--reviews', type=Path, help='独立的本地测试日志，默认只读历史日志')
     parser.add_argument('--database', type=Path, help='已有的 SQLite 协作数据库')
     parser.add_argument('--base-path', help='协作模式子路径，默认 /ipa-ocr-proof')
     parser.add_argument('--public-origin', help='协作模式公开 HTTPS 来源，如 https://enatsu.top')

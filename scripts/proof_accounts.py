@@ -69,14 +69,15 @@ class Database:
             self.path.parent.mkdir(parents=True, exist_ok=True)
         elif not self.path.is_file():
             raise ValueError(f'协作数据库不存在，请先运行 proof_accounts.py init：{self.path}')
-        with self.connect(create=initialize) as connection:
+        with self.connect(create=initialize, read_only=not initialize) as connection:
             if initialize:
                 connection.executescript(SCHEMA)
             connection.execute('SELECT id FROM users LIMIT 1')
 
     @contextmanager
-    def connect(self, *, write=False, create=False):
-        uri = self.path.as_uri() + ('?mode=rwc' if create else '?mode=rw')
+    def connect(self, *, write=False, create=False, read_only=False):
+        mode = 'rwc' if create else 'ro' if read_only else 'rw'
+        uri = self.path.as_uri() + f'?mode={mode}'
         connection = sqlite3.connect(uri, uri=True, timeout=5, isolation_level=None)
         connection.row_factory = sqlite3.Row
         try:
@@ -167,6 +168,12 @@ class Database:
         return {event['record_id']: event for event in events}
 
     @staticmethod
+    def shared_confirmations(connection):
+        rows = connection.execute('SELECT payload FROM review_events WHERE shared=1 ORDER BY seq')
+        for row in rows:
+            yield json.loads(row['payload'])
+
+    @staticmethod
     def add_event(connection, event):
         connection.execute('INSERT INTO review_events(revision,record_id,user_id,shared,payload) VALUES(?,?,?,?,?)',
                            (event['revision'], event['record_id'], event['author_id'],
@@ -199,7 +206,7 @@ class Database:
                 if event['action'] not in ('draft', 'confirm'):
                     raise ValueError('原日志含未知的修订动作。')
                 record_id = event['record_id']
-                event.update(reviewer=LEGACY_AUTHOR, author_id=author_id,
+                event.update(author_id=author_id,
                              previous_shared_revision=shared.get(record_id))
                 self.add_event(connection, event)
                 if event['action'] == 'confirm':
@@ -217,6 +224,23 @@ class Database:
                 source.backup(target)
         finally:
             target.close()
+
+
+def read_review_snapshot(database_path):
+    """Return shared confirmations and active draft fingerprints from one read transaction."""
+    database = Database(database_path)
+    with database.connect(read_only=True) as connection:
+        confirmations = database.current_confirmations(connection)
+        rows = connection.execute('SELECT payload FROM drafts JOIN review_events USING(revision)')
+        drafts = {}
+        for row in rows:
+            event = json.loads(row['payload'])
+            drafts.setdefault(event['record_id'], {})[event['revision']] = event['base_fingerprint']
+    return confirmations, drafts
+
+
+def add_database_argument(parser, *, required=True):
+    parser.add_argument('--database', type=Path, required=required, help='SQLite 协作数据库路径')
 
 
 def main():

@@ -28,7 +28,8 @@ class ProofServerTest(unittest.TestCase):
                            pdf_page=32, printed_page=9, base_value='m̩³³', base_fingerprint='hash1',
                            sources=[{'method':'human_entered_unverified','raw':'m̩³³'}])
         (self.root / 'data/proof/corpus.jsonl').write_text(json.dumps(self.record, ensure_ascii=False)+'\n', encoding='utf-8')
-        self.server = MODULE.make_server(self.root, 0)
+        self.reviews = self.root / 'test-reviews.jsonl'
+        self.server = MODULE.make_server(self.root, 0, reviews=self.reviews)
         self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.thread.start()
         self.url = f'http://127.0.0.1:{self.server.server_port}'
@@ -97,7 +98,7 @@ class ProofServerTest(unittest.TestCase):
         self.assertEqual(error.exception.code, 409)
         self.post(expected_revision=event['revision'], value='m̩³³', action='confirm', reviewer='甲',
                   text_status='verified', diacritic_status='verified', tone_status='verified').close()
-        store = MODULE.ReviewStore([self.record], self.root/'data/proof/reviews.jsonl')
+        store = MODULE.ReviewStore([self.record], self.reviews)
         self.assertEqual(len(store.events), 2)
         self.assertEqual(store.latest['r1']['reviewed_by'], 'human')
         self.assertEqual(store.events[0]['note'], '下点待核')
@@ -207,7 +208,19 @@ class ProofServerTest(unittest.TestCase):
         with self.assertRaises(HTTPError) as error:
             urlopen(request)
         self.assertEqual(error.exception.code, 403)
-        self.assertFalse((self.root/'data/proof/reviews.jsonl').exists())
+        self.assertFalse(self.reviews.exists())
+
+    def test_canonical_local_log_is_read_only(self):
+        legacy = self.root / 'data/proof/reviews.jsonl'
+        for path in (None, legacy):
+            handler, _ = MODULE.make_handler(self.root, path)
+            self.server.RequestHandlerClass = handler
+            bootstrap = json.load(urlopen(self.url + '/api/bootstrap'))
+            self.assertFalse(bootstrap['writable'])
+            with self.assertRaises(HTTPError) as error:
+                self.post()
+            self.assertEqual(error.exception.code, 403)
+        self.assertFalse(legacy.exists())
 
     def test_source_update_invalidates_current_review_and_preserves_chain(self):
         first = json.load(self.post(value='旧校订', action='confirm', reviewer='甲',
@@ -217,7 +230,7 @@ class ProofServerTest(unittest.TestCase):
         self.thread.join()
         self.record.update(base_value='最新人工录入', base_fingerprint='hash2')
         (self.root/'data/proof/corpus.jsonl').write_text(json.dumps(self.record, ensure_ascii=False)+'\n', encoding='utf-8')
-        self.server = MODULE.make_server(self.root, 0)
+        self.server = MODULE.make_server(self.root, 0, reviews=self.reviews)
         self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.thread.start()
         self.url = f'http://127.0.0.1:{self.server.server_port}'

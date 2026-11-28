@@ -36,8 +36,8 @@ function responseError(response,data){
  if(response.status===401&&collaborative)$('relogin').hidden=false;
  const error=Error(data.error||'请求未完成');error.status=response.status;return error;
 }
-function editingState(){const disabled=!online||!selected||loading||saving;$('save').disabled=$('confirm').disabled=disabled;$('value').readOnly=$('note').readOnly=!online||!selected||saving;$('reviewer').disabled=collaborative||!online||!selected||saving;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;}
-function connectionMessage(){if(bootstrap)$('connection').textContent=`${bootstrap.user?'校对账号 '+bootstrap.user.name:'本地保存已连接'} · ${bootstrap.records.toLocaleString()} 个来源格 · 按词目加载，来源与历史按需读取`;}
+function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('save').disabled=$('confirm').disabled=disabled;$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;}
+function connectionMessage(){if(bootstrap)$('connection').textContent=`${bootstrap.user?'校对账号 '+bootstrap.user.name:bootstrap.writable===false?'本地历史只读 · 正式校对请连接远程服务':'本地测试保存已连接'} · ${bootstrap.records.toLocaleString()} 个来源格 · 按词目加载，来源与历史按需读取`;}
 function versionFor(r){
  const published=reviews[r.record_id];
  const draft=personalDraft(r);
@@ -45,12 +45,13 @@ function versionFor(r){
   _expectedRevision:draft ? draft.previous_shared_revision : published?.revision??null,
   _expectedDraftRevision:draft?.revision??null,
   _baseFingerprint:draft?.base_fingerprint??r.base_fingerprint,
+  _corpusVersion:draft ? draft.corpus_version??null : r.corpus_version,
  };
 }
 function retainDraft(){
  if(selected&&dirty){
   const rid=selected.record_id, old=localDrafts.get(rid);
-  const version=old?{_expectedRevision:old._expectedRevision,_expectedDraftRevision:old._expectedDraftRevision,_baseFingerprint:old._baseFingerprint}:versionFor(selected);
+  const version=old?{_expectedRevision:old._expectedRevision,_expectedDraftRevision:old._expectedDraftRevision,_baseFingerprint:old._baseFingerprint,_corpusVersion:old._corpusVersion}:versionFor(selected);
   localDrafts.set(rid,{...form(),...version});dirty=false;
  }
 }
@@ -71,8 +72,8 @@ function normalizeIpaInput(text,caret){
  return [out,moved(caret[0]),moved(caret[1])];
 }
 function insertIpa(symbol){
- if(!online||!selected)return;
- const t=$('value');t.setRangeText(normalizeIpaInput(symbol),t.selectionStart,t.selectionEnd,'end');t.focus();t.dispatchEvent(new Event('input'));
+ const t=$('value');if(t.readOnly)return;
+ t.setRangeText(normalizeIpaInput(symbol),t.selectionStart,t.selectionEnd,'end');t.focus();t.dispatchEvent(new Event('input'));
 }
 function hideIpaTooltip(){const tip=$('ipa-tooltip');if(tip?.matches(':popover-open'))tip.hidePopover();}
 function showIpaTooltip(button){
@@ -143,11 +144,12 @@ async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryP
  const params=new URLSearchParams(filters);params.set('word',key);
  try{
   const data=await getJSON('../api/word?'+params,wordAbort.signal);if(seq!==wordSeq||catalogToken!==browseSeq)return;
-  const target=data.records.find(r=>r.record_id===preferred);
+  const rows=data.records.map(record=>({...record,corpus_version:data.corpus_version}));
+  const target=rows.find(r=>r.record_id===preferred);
   if(exactTarget&&(!target||data.reviews[preferred]?.action==='confirm'&&data.reviews[preferred].base_fingerprint===target.base_fingerprint)){
    throw Error('待复核记录已变动，请重新定位');
   }
-  retainDraft();records=visible=data.records;reviews=data.reviews;personalDrafts=data.drafts||{};word=key;selected=target||records[0]||null;
+  retainDraft();records=visible=rows;reviews=data.reviews;personalDrafts=data.drafts||{};word=key;selected=target||records[0]||null;
   indexPage.currentWordIndex=indexPage.offset+wordSummaries.findIndex(r=>r.book_entry_id===key);
   online=true;loading=false;connectionMessage();$('words').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.word===key));renderCells();
   return true;
@@ -213,7 +215,7 @@ function updateSelection(){
  updateEvidence();
  const base=draft||versionFor(r);
  const draftConflict=(draft||savedDraft)&&(base._expectedRevision!==(reviews[r.record_id]?.revision??null)||
-  base._expectedDraftRevision!==(savedDraft?.revision??null)||base._baseFingerprint!==r.base_fingerprint);
+   base._expectedDraftRevision!==(savedDraft?.revision??null)||base._baseFingerprint!==r.base_fingerprint||base._corpusVersion!==r.corpus_version);
  $('compare-latest').hidden=!collaborative||!draftConflict;
  $('save-message').textContent=draftConflict?'草稿基于较早的修订或来源，请比较最新版本。':draft?'有未保存草稿，关闭网页前请保存。':savedDraft?`个人草稿 · ${savedDraft.timestamp}`:sourceConflict(r)?'需重新校对：已显示更新后的来源值，旧确认已失效。':rev?`已保存 · ${rev.timestamp}`:'尚无修订。原有来源值完整保留。';
  dirty=false;editingState();
@@ -230,7 +232,7 @@ async function compareLatest(){
   if(!record)throw Error('来源格已变更，请保存输入后重新定位。');
   const shared=latest.reviews[r.record_id];
   const mine=latest.drafts?.[r.record_id];
-  comparison={record,shared,mine};
+  comparison={record:{...record,corpus_version:latest.corpus_version},shared,mine};
   const validShared=shared?.base_fingerprint===record.base_fingerprint;
   $('compare-values').textContent=[
    '最新来源 · '+defaultValue(record),
@@ -244,7 +246,7 @@ function useLatest(){
  if(!comparison||comparison.record.record_id!==selected?.record_id||saving)return;
  const {record,shared,mine}=comparison;
  const rid=record.record_id;
- localDrafts.set(rid,{...form(),_baseFingerprint:record.base_fingerprint,
+  localDrafts.set(rid,{...form(),_baseFingerprint:record.base_fingerprint,_corpusVersion:record.corpus_version,
   _expectedRevision:shared?.revision??null,_expectedDraftRevision:mine?.revision??null});
  if(shared)reviews[rid]=shared;else delete reviews[rid];
  if(mine)personalDrafts[rid]=mine;else delete personalDrafts[rid];
@@ -258,6 +260,7 @@ async function save(action){
  const r=selected, base=localDrafts.get(r.record_id)||versionFor(r);
  const body={...form(),action,record_id:r.record_id,base_fingerprint:base._baseFingerprint,
   expected_revision:base._expectedRevision,expected_draft_revision:base._expectedDraftRevision,
+  expected_corpus_version:base._corpusVersion,
   expected_author_id:bootstrap?.user?.id};
  saving=true;editingState();
  try{

@@ -37,7 +37,7 @@ def export(root=ROOT, output=None, database_path=None):
         review_source='legacy-jsonl'
     else:
         database=Database(database_path)
-        with database.connect() as connection:
+        with database.connect(read_only=True) as connection:
             latest=database.current_confirmations(connection)
         review_raw=compact([latest[rid] for rid in sorted(latest)]).encode('utf-8')
         review_source='sqlite-shared-confirmations'

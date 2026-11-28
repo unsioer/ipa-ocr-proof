@@ -3,6 +3,7 @@ import hashlib
 import io
 import json
 import runpy
+import sys
 import tempfile
 import threading
 import unittest
@@ -13,6 +14,9 @@ from urllib.parse import urlencode
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from export_shared_confirmations import export_shared_confirmations
+
 ACCOUNTS = runpy.run_path(str(ROOT / 'scripts/proof_accounts.py'))
 SERVER = runpy.run_path(str(ROOT / 'scripts/serve_proof.py'))
 ORIGIN = 'https://enatsu.top'
@@ -27,6 +31,7 @@ class CollaborationHttpTest(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         root = Path(temp.name)
+        self.root = root
         (root / 'data/proof').mkdir(parents=True)
         (root / 'data/proof/corpus.jsonl').write_text(json.dumps(RECORD) + '\n', encoding='utf-8')
         (root / 'derived').mkdir()
@@ -43,6 +48,7 @@ class CollaborationHttpTest(unittest.TestCase):
         thread.start()
         self.addCleanup(thread.join)
         self.addCleanup(self.server.shutdown)
+        self.corpus_version = self.server.review_store.corpus_version
 
     def request(self, path, *, data=None, cookie=None, origin=ORIGIN, mounted=True):
         headers = {'Origin': origin} if origin is not None else {}
@@ -70,7 +76,8 @@ class CollaborationHttpTest(unittest.TestCase):
 
     def save(self, cookie, **overrides):
         data = dict(record_id='r1', base_fingerprint='source1', value='m̩³⁵', reviewer='spoofed',
-                    expected_revision=None, expected_draft_revision=None, action='draft')
+                    expected_revision=None, expected_draft_revision=None, action='draft',
+                    expected_corpus_version=self.corpus_version)
         return self.request('/api/reviews', data=data | overrides, cookie=cookie)
 
     def test_mount_auth_origin_and_revocation(self):
@@ -138,9 +145,41 @@ class CollaborationHttpTest(unittest.TestCase):
         self.assertEqual(sorted(statuses), [201, 409])
         self.assertEqual(len(self.request('/api/export?format=history', cookie=cookies[0])[2].splitlines()), 1)
 
+    def test_changes_to_corpus_or_ai_defaults_require_the_new_version(self):
+        cookie = self.login('Jianheng')
+        draft = json.loads(self.save(cookie)[2])
+        self.assertEqual(draft['corpus_version'], self.corpus_version)
+        self.assertEqual(self.save(cookie, expected_corpus_version=None)[0], 409)
+
+        updated = RECORD | {'postprocessed_value': 'm̩³¹'}
+        corpus = self.root / 'data/proof/corpus.jsonl'
+        corpus.write_text(json.dumps(updated) + '\n', encoding='utf-8')
+        ai = dict(record_id='r1', revision='ai-1', timestamp='2026-01-01', reviewer='ai',
+                  base_fingerprint='source1', old_value='m̩³¹', value='m̩³²', note='',
+                  review_scope=[], evidence={}, text_status='unreviewed',
+                  diacritic_status='unreviewed', tone_status='unreviewed')
+        version = self.corpus_version
+        for default in ('m̩³¹', 'm̩³²'):
+            if default == ai['value']:
+                corpus.with_name('ai-revisions.jsonl').write_text(json.dumps(ai) + '\n', encoding='utf-8')
+            handler, _ = SERVER['make_handler'](self.root, database_path=self.database.path,
+                                                 base_path=PREFIX, public_origin=ORIGIN)
+            self.server.RequestHandlerClass = handler
+            word = json.loads(self.request('/api/word?word=002-1', cookie=cookie)[2])
+            self.assertEqual(word['records'][0]['postprocessed_value'], default)
+            self.assertEqual(word['records'][0]['base_fingerprint'], RECORD['base_fingerprint'])
+            self.assertNotEqual(word['corpus_version'], version)
+            self.assertEqual(self.save(cookie, expected_corpus_version=version,
+                                       expected_draft_revision=draft['revision'])[0], 409)
+            version = word['corpus_version']
+        accepted = self.save(cookie, action='confirm', expected_corpus_version=version,
+                             expected_draft_revision=draft['revision'])
+        self.assertEqual(accepted[0], 201)
+        self.assertEqual(json.loads(accepted[2])['corpus_version'], version)
+
 
 class LegacyMigrationTest(unittest.TestCase):
-    def test_import_relabels_only_on_copy_and_backup_preserves_history(self):
+    def test_import_keeps_original_signatures_and_backup_preserves_history(self):
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp)
             original = directory / 'legacy.jsonl'
@@ -157,15 +196,47 @@ class LegacyMigrationTest(unittest.TestCase):
             backup = directory / 'backup.sqlite3'
             database.backup(backup)
             restored = ACCOUNTS['Database'](backup)
-            store = SERVER['CollaborationStore']([RECORD], restored)
+            store = SERVER['CollaborationStore']([RECORD], restored, 'test-version')
             with restored.connect() as connection:
                 view = store.view(connection, 'jianheng')
                 self.assertEqual(view.latest['r1']['value'], 'm̩³³')
                 self.assertEqual(view.drafts['r1']['value'], 'm̩³⁵')
                 self.assertEqual(view.drafts['r1']['previous_shared_revision'], 'old-confirm')
-                self.assertEqual(view.latest['r1']['reviewer'], view.drafts['r1']['reviewer'])
-                self.assertEqual(view.latest['r1']['reviewer'], 'Jianheng')
+                self.assertEqual(view.latest['r1']['reviewer'], '旧名')
+                self.assertEqual(view.drafts['r1']['reviewer'], 'another')
+                self.assertEqual(view.drafts['r1']['author_id'], 'jianheng')
                 self.assertIsNone(restored.session_user(connection, None))
+
+    def test_shared_export_is_repeatable_and_excludes_private_draft_content(self):
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            original = directory / 'legacy.jsonl'
+            rows = [dict(record_id='r1', revision='d1', action='draft', reviewer='草稿署名',
+                         value='private', base_fingerprint='s1'),
+                    dict(record_id='r1', revision='r1', previous_revision='d1', action='confirm',
+                         reviewer='甲', old_value='private', value='', base_fingerprint='s1'),
+                    dict(record_id='r1', revision='r2', previous_revision='r1', action='confirm',
+                         reviewer='乙', value='m̩³³/?', base_fingerprint='s2'),
+                    dict(record_id='r1', revision='d2', action='draft', reviewer='另一草稿署名',
+                         value='private2', base_fingerprint='s2')]
+            original.write_text(''.join(json.dumps(row) + '\n' for row in rows), encoding='utf-8')
+            database = ACCOUNTS['Database'](directory / 'team.sqlite3', initialize=True)
+            database.import_reviews(original)
+            confirmations, drafts = ACCOUNTS['read_review_snapshot'](database.path)
+            self.assertEqual(confirmations['r1']['revision'], 'r2')
+            self.assertEqual(drafts, {'r1': {'d2': 's2'}})
+            output = directory / 'shared.jsonl'
+            self.assertEqual(export_shared_confirmations(database.path, output), (2, True))
+            before = output.read_bytes()
+            self.assertEqual(export_shared_confirmations(database.path, output), (2, False))
+            self.assertEqual(output.read_bytes(), before)
+            text = before.decode('utf-8')
+            self.assertNotIn('private', text)
+            self.assertNotIn('d1', text)
+            self.assertNotIn('author_id', text)
+            first, second = map(json.loads, text.splitlines())
+            self.assertEqual((first['value'], second['value']), ('', 'm̩³³/?'))
+            self.assertEqual(second['previous_shared_revision'], first['revision'])
 
 
 if __name__ == '__main__':

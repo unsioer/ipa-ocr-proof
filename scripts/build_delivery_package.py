@@ -8,6 +8,8 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from export_shared_confirmations import shared_confirmation_lines
+from proof_accounts import Database, add_database_argument
 
 ROOT = Path(__file__).absolute().parents[1]
 FIELDS = ['record_id','编号','词目','调查点编号','调查点名称','PDF页','印刷页','记录类型','来源行',
@@ -52,7 +54,9 @@ def csv_row(r, ocr):
 
 
 def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',type=Path);args=ap.parse_args()
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',type=Path)
+    add_database_argument(ap,required=False);args=ap.parse_args()
+    database=Database(args.database) if args.database else None
     now=datetime.now(timezone(timedelta(hours=8)))
     out=(args.output or ROOT/'deliverables'/f'YiCorpus_交付_{now:%Y%m%d_%H%M%S}').absolute()
     assert out.is_relative_to(ROOT/'deliverables'), '交付目录须位于本工程deliverables内'
@@ -115,8 +119,12 @@ def main():
                 source['workspace_snapshot']=source.get('snapshot');source['snapshot']='来源/人工录入/词汇表.csv'
         if i%10000==0:print(f'切片 {i:,}/{len(records):,}',flush=True)
     # Capture complete review lines after copying images so the handoff is current.
-    reviews_path=ROOT/'data/proof/reviews.jsonl';review_raw=reviews_path.read_bytes() if reviews_path.exists() else b''
-    if review_raw and not review_raw.endswith(b'\n'):review_raw=review_raw[:review_raw.rfind(b'\n')+1]
+    if database:
+        with database.connect(read_only=True) as connection:
+            review_raw=''.join(shared_confirmation_lines(connection)).encode('utf-8')
+    else:
+        reviews_path=ROOT/'data/proof/reviews.jsonl';review_raw=reviews_path.read_bytes() if reviews_path.exists() else b''
+        if review_raw and not review_raw.endswith(b'\n'):review_raw=review_raw[:review_raw.rfind(b'\n')+1]
     events=lines(review_raw);latest={e['record_id']:e for e in events};snapshot_at=datetime.now(timezone(timedelta(hours=8))).isoformat(timespec='seconds')
     assert corpus_path.read_bytes()==corpus_raw and (ROOT/'data/proof/manifest.json').read_bytes()==manifest_raw,'语料整理期间改变，请重建交付'
     assert working.read_bytes()==working_raw,'人工CSV整理期间改变，请重新导入'
@@ -147,6 +155,7 @@ def main():
     for key,name in [('historical_revisions','OCR修订历史'),('historical_layout_revisions','定位修订历史')]:
         data=''.join(json.dumps(dict(record_id=r['record_id'],pdf_page=r['pdf_page'],event=e),ensure_ascii=False)+'\n' for r in merged for e in r.get(key,[]))
         write(f'记录/{name}.jsonl',data.encode('utf-8'))
+    stats['review_source']='sqlite-shared-confirmations' if database else 'legacy-jsonl'
     stats['input_sha256']=dict(corpus=digest(corpus_raw),manual_csv=digest(working_raw),human_reviews=digest(review_raw),ocr=snapmanifest['files']['ocr.jsonl'])
     write('记录/数据清单.json',(json.dumps(stats,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
     readme=f'''# 云南彝语方言词语汇编：交付说明

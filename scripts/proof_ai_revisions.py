@@ -5,8 +5,12 @@ import json
 
 def attach_ai_revisions(records,path):
     if not path.exists():return 0
+    return apply_ai_revisions(records, path.read_text(encoding='utf-8'))
+
+
+def apply_ai_revisions(records, text):
     by_id={r['record_id']:r for r in records};applied=0;seen=set()
-    for line in path.read_text(encoding='utf-8').splitlines():
+    for line in text.splitlines():
         if not line.strip():continue
         event=json.loads(line);rid=event['record_id'];eid=event['revision']
         if eid in seen:continue

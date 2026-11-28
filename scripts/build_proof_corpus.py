@@ -152,7 +152,7 @@ def main():
                     ordinary_words=len({r['book_entry_id'] for r in records if r['dialect_id'] is not None}),
                     coordinate_system='original page image pixels, top-left origin; bbox [left,top,right,bottom), polygon vertices; bbox_pdf in PDF points',
                     human_verified=0,manual_import_is_not_review=True,
-                    revision_policy='append-only data/proof/reviews.jsonl; no automatic writes to manual CSV; base fingerprint conflicts require review')
+                    revision_policy='shared confirmations and private drafts in collaboration SQLite; legacy JSONL is read-only; base fingerprint conflicts require review')
     from postprocess_ipa import attach, write_report
     attach(records)
     manifest['postprocessing'] = write_report(records)
