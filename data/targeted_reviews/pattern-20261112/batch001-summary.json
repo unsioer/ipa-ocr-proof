@@ -1,0 +1,15 @@
+{
+  "batch_cells": 48,
+  "outcomes": {
+    "target_retained": 30,
+    "correction_proposed": 15,
+    "needs_review": 3
+  },
+  "full_cells_verified": 0,
+  "human_confirmations_added": 0,
+  "gamma_corrections": 12,
+  "ly_corrections": 3,
+  "mer_corrections": 2,
+  "retroflex_corrections": 1,
+  "policy": "Partial segment-level image checks only; proposed derivatives, no source edits and no reviews.jsonl writes; existing human work takes precedence. Revalidate fingerprints/revisions before any future application."
+}

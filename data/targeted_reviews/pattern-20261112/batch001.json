@@ -1,0 +1,3776 @@
+[
+  {
+    "record_id": "yndy2016-p0186-t01-r28-c03",
+    "book_entry_id": "163-3",
+    "pdf_page": 186,
+    "printed_page": 163,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "稻草",
+    "base_fingerprint": "824aaf24c903a74175662a22a35259ccc91f9807d4a8fa27198c175a44df572c",
+    "expected_revision": null,
+    "current_value": "tɕ‘i⁵⁵ ɣu²¹ ʂɿ²¹",
+    "base_value": "tç‘i⁵⁵ ɣu²¹ ʂɿ²¹",
+    "has_manual_draft": false,
+    "risk_score": 416,
+    "matches": [
+      {
+        "pattern_id": "P003",
+        "syllable": "tɕ‘i⁵⁵",
+        "span_nfd": [
+          0,
+          6
+        ],
+        "suggested_body": "tɕ‘i̠",
+        "support": 9,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P034",
+        "syllable": "tɕ‘i⁵⁵",
+        "span_nfd": [
+          0,
+          6
+        ],
+        "suggested_body": "tɕ‘ɪ",
+        "support": 2,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          7,
+          11
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0186/crops/yndy2016-p0186-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0186/source.png",
+    "bbox_image": [
+      498,
+      1316,
+      748,
+      1370
+    ],
+    "polygon_image": [
+      [
+        501.794,
+        1319.214
+      ],
+      [
+        744.251,
+        1323.382
+      ],
+      [
+        744.414,
+        1366.455
+      ],
+      [
+        501.711,
+        1362.24
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ç",
+          "ɣ",
+          "ɿ",
+          "ʂ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̧"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          0,
+          6
+        ],
+        "details": {
+          "body": "tç‘i"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0277-t01-r16-c01",
+    "book_entry_id": "254-1",
+    "pdf_page": 277,
+    "printed_page": 254,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "大女儿",
+    "base_fingerprint": "06000796a3f2b93749758b4c5abb015083aac858bb0e8f04a6c077798802b7b7",
+    "expected_revision": null,
+    "current_value": "ze²¹ me²¹ ɣu²¹",
+    "base_value": "ze²¹ me²¹ ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 416,
+    "matches": [
+      {
+        "pattern_id": "P042",
+        "syllable": "ze²¹",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "zɛ",
+        "support": 2,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P030",
+        "syllable": "me²¹",
+        "span_nfd": [
+          5,
+          9
+        ],
+        "suggested_body": "mɛ",
+        "support": 2,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          10,
+          14
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0277/crops/yndy2016-p0277-t01-r16-c01.png",
+    "page_image": "derived/ocr/p0277/source.png",
+    "bbox_image": [
+      294,
+      815,
+      510,
+      868
+    ],
+    "polygon_image": [
+      [
+        298.785,
+        818.806
+      ],
+      [
+        506.277,
+        822.14
+      ],
+      [
+        505.104,
+        864.085
+      ],
+      [
+        297.431,
+        860.775
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "SOURCE_SUPRASEGMENTAL_MARK",
+        "message": "末音节ɣu上方有可见弧形附号，未定编码；候选串不承载此符号，需核符号册。"
+      },
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "z",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0033-t01-r16-c03",
+    "book_entry_id": "010-3",
+    "pdf_page": 33,
+    "printed_page": 10,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "温水",
+    "base_fingerprint": "e88a5eb9af0a7d2b901a929c7beeac7603b6a0a5912d813eaf13842e07bfbf1c",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵lɤ⁵⁵",
+    "base_value": "ɣu⁵⁵lɣ⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 415,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P029",
+        "syllable": "lɤ⁵⁵",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ly",
+        "support": 2,
+        "same_dialect_support": 0
+      }
+    ],
+    "crop_path": "derived/ocr/p0033/crops/yndy2016-p0033-t01-r16-c03.png",
+    "page_image": "derived/ocr/p0033/source.png",
+    "bbox_image": [
+      666,
+      818,
+      903,
+      868
+    ],
+    "polygon_image": [
+      [
+        670.647,
+        821.441
+      ],
+      [
+        899.234,
+        823.643
+      ],
+      [
+        898.705,
+        864.749
+      ],
+      [
+        669.881,
+        862.547
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          4,
+          8
+        ],
+        "details": {
+          "body": "lɣ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0033-t01-r17-c03",
+    "book_entry_id": "010-3",
+    "pdf_page": 33,
+    "printed_page": 10,
+    "dialect_id": "17",
+    "dialect_name": "17. 漾濞",
+    "headword": "温水",
+    "base_fingerprint": "d042f657c1319014dd3c89ed0fc9669a9db2c5ec6f7ff1e4dc19e2584461f23e",
+    "expected_revision": null,
+    "current_value": "ɣu¹³lɤ³³ṃ²¹dzɿ²¹",
+    "base_value": "ɣu¹³lɣ³³ṃ²¹dzɿ²¹",
+    "has_manual_draft": false,
+    "risk_score": 415,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu¹³",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P029",
+        "syllable": "lɤ³³",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ly",
+        "support": 2,
+        "same_dialect_support": 2
+      }
+    ],
+    "crop_path": "derived/ocr/p0033/crops/yndy2016-p0033-t01-r17-c03.png",
+    "page_image": "derived/ocr/p0033/source.png",
+    "bbox_image": [
+      666,
+      859,
+      902,
+      909
+    ],
+    "polygon_image": [
+      [
+        669.881,
+        862.547
+      ],
+      [
+        898.705,
+        864.749
+      ],
+      [
+        898.174,
+        905.941
+      ],
+      [
+        669.113,
+        903.738
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ",
+          "ɿ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̣"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          4,
+          8
+        ],
+        "details": {
+          "body": "lɣ"
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          8,
+          12
+        ],
+        "details": {
+          "body": "ṃ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0033-t01-r28-c03",
+    "book_entry_id": "010-3",
+    "pdf_page": 33,
+    "printed_page": 10,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "温水",
+    "base_fingerprint": "415e75dc6f1f8e6d9a856e0bfebaff13f3161f45ca477f6fb574358fc44d3a21",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵lɤ⁵⁵",
+    "base_value": "ɣu⁵⁵lɣ⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 415,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P029",
+        "syllable": "lɤ⁵⁵",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ly",
+        "support": 2,
+        "same_dialect_support": 0
+      }
+    ],
+    "crop_path": "derived/ocr/p0033/crops/yndy2016-p0033-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0033/source.png",
+    "bbox_image": [
+      657,
+      1321,
+      896,
+      1374
+    ],
+    "polygon_image": [
+      [
+        661.264,
+        1324.966
+      ],
+      [
+        892.748,
+        1327.168
+      ],
+      [
+        892.193,
+        1370.24
+      ],
+      [
+        660.461,
+        1368.038
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          4,
+          8
+        ],
+        "details": {
+          "body": "lɣ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0056-t01-r28-c01",
+    "book_entry_id": "033-1",
+    "pdf_page": 56,
+    "printed_page": 33,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "西",
+    "base_fingerprint": "6ba8b77bcd438ffbfb19ec8dda63d0cf01116b9bb55855e44065dcce4f8638ff",
+    "expected_revision": null,
+    "current_value": "ɑ⁵⁵m²¹ɣɯ⁵⁵ɣu⁵⁵p‘u³³ɕi⁵⁵",
+    "base_value": "ɑ⁵⁵m²¹ɣɯ⁵⁵ɣu⁵⁵p‘u³³çi⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 415,
+    "matches": [
+      {
+        "pattern_id": "P005",
+        "syllable": "ɑ⁵⁵",
+        "span_nfd": [
+          0,
+          3
+        ],
+        "suggested_body": "ᴀ",
+        "support": 6,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          10,
+          14
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0056/crops/yndy2016-p0056-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0056/source.png",
+    "bbox_image": [
+      43,
+      1313,
+      290,
+      1367
+    ],
+    "polygon_image": [
+      [
+        47.793,
+        1316.37
+      ],
+      [
+        286.995,
+        1320.733
+      ],
+      [
+        286.382,
+        1363.565
+      ],
+      [
+        46.967,
+        1359.193
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LONG_READING_CHECK",
+        "message": "Seven-part string preserved; no truncation of final ci55."
+      },
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ç",
+          "ɑ",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          3,
+          6
+        ],
+        "details": {
+          "body": "m"
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          19,
+          23
+        ],
+        "details": {
+          "body": "çi"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0070-t01-r28-c02",
+    "book_entry_id": "047-2",
+    "pdf_page": 70,
+    "printed_page": 47,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "火把节",
+    "base_fingerprint": "3c15444c76d0047a3ae52417133dba57ffe7a7edc4561cdfdd9fab64ebbfe7c9",
+    "expected_revision": null,
+    "current_value": "ŋɑ²¹la³³toŋ³³ɣu²¹",
+    "base_value": "ŋɑ²¹la³³toŋ³³ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 415,
+    "matches": [
+      {
+        "pattern_id": "P005",
+        "syllable": "ɑ²¹",
+        "span_nfd": [
+          1,
+          4
+        ],
+        "suggested_body": "ᴀ",
+        "support": 6,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          13,
+          17
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0070/crops/yndy2016-p0070-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0070/source.png",
+    "bbox_image": [
+      254,
+      1314,
+      518,
+      1370
+    ],
+    "polygon_image": [
+      [
+        258.399,
+        1317.482
+      ],
+      [
+        514.932,
+        1322.417
+      ],
+      [
+        514.672,
+        1366.188
+      ],
+      [
+        257.895,
+        1361.203
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɑ",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "RHYME_NOT_IN_DIALECT",
+        "message": "韵母未见于该点参考表；不是已确认错误。",
+        "span": [
+          8,
+          13
+        ],
+        "details": {
+          "candidates": [
+            {
+              "onset": "t",
+              "rhyme": "oŋ"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "NO_LOCAL_ANALYSIS",
+        "message": "跨点参考可分解，但该点没有完整的声韵组合分析。",
+        "span": [
+          8,
+          13
+        ],
+        "details": {
+          "body": "toŋ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0714-t01-r16-c03",
+    "book_entry_id": "691-3",
+    "pdf_page": 714,
+    "printed_page": 691,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "湿（衣服湿）",
+    "base_fingerprint": "67ef2177a1ab643a1cc7c74546ed09146316ebc297b113bdf35dd46aa3ccf700",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵tʂ‘ɑ²¹",
+    "base_value": "ɣu⁵⁵tʂ‘ɑ²¹",
+    "has_manual_draft": false,
+    "risk_score": 415,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P035",
+        "syllable": "tʂ‘ɑ²¹",
+        "span_nfd": [
+          4,
+          10
+        ],
+        "suggested_body": "ts‘ɑ",
+        "support": 2,
+        "same_dialect_support": 1
+      }
+    ],
+    "crop_path": "derived/ocr/p0714/crops/yndy2016-p0714-t01-r16-c03.png",
+    "page_image": "derived/ocr/p0714/source.png",
+    "bbox_image": [
+      462,
+      814,
+      662,
+      865
+    ],
+    "polygon_image": [
+      [
+        465.078,
+        817.744
+      ],
+      [
+        658.011,
+        819.208
+      ],
+      [
+        658.165,
+        861.123
+      ],
+      [
+        465.113,
+        859.627
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+        "glyphs": [
+          "ɣ",
+          "ʂ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0034-t01-r16-c01",
+    "book_entry_id": "011-1",
+    "pdf_page": 34,
+    "printed_page": 11,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "漩涡",
+    "base_fingerprint": "73a3b4059d2ca192226d2664adfeba51d71326771389465ce6653eefe4675fe7",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0034/crops/yndy2016-p0034-t01-r16-c01.png",
+    "page_image": "derived/ocr/p0034/source.png",
+    "bbox_image": [
+      49,
+      809,
+      273,
+      860
+    ],
+    "polygon_image": [
+      [
+        52.787,
+        812.266
+      ],
+      [
+        269.719,
+        815.27
+      ],
+      [
+        269.254,
+        856.317
+      ],
+      [
+        52.128,
+        853.274
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0037-t01-r16-c02",
+    "book_entry_id": "014-2",
+    "pdf_page": 37,
+    "printed_page": 14,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "河水",
+    "base_fingerprint": "5ecb1d7650454699f284a09b2fba0329c155f0d94b0d8bfd11f377666d061e26",
+    "expected_revision": null,
+    "current_value": "lu⁵⁵tʂɑ³³ɣu⁵⁵",
+    "base_value": "lu⁵⁵tʂɑ³³ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          9,
+          13
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0037/crops/yndy2016-p0037-t01-r16-c02.png",
+    "page_image": "derived/ocr/p0037/source.png",
+    "bbox_image": [
+      446,
+      820,
+      676,
+      870
+    ],
+    "polygon_image": [
+      [
+        449.82,
+        823.962
+      ],
+      [
+        672.387,
+        825.59
+      ],
+      [
+        671.852,
+        866.624
+      ],
+      [
+        449.118,
+        864.979
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɑ",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0037-t01-r16-c03",
+    "book_entry_id": "014-3",
+    "pdf_page": 37,
+    "printed_page": 14,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "江",
+    "base_fingerprint": "7d1bd144b01d6b9d02647e4145854b700fbd9de21e79c8f2ae813784d76ff289",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0037/crops/yndy2016-p0037-t01-r16-c03.png",
+    "page_image": "derived/ocr/p0037/source.png",
+    "bbox_image": [
+      668,
+      822,
+      904,
+      872
+    ],
+    "polygon_image": [
+      [
+        672.387,
+        825.59
+      ],
+      [
+        900.997,
+        827.261
+      ],
+      [
+        900.633,
+        868.314
+      ],
+      [
+        671.852,
+        866.624
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0062-t01-r28-c03",
+    "book_entry_id": "039-3",
+    "pdf_page": 62,
+    "printed_page": 39,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "周围",
+    "base_fingerprint": "f23d3901292b97ce76e66590459101d015ceb5e38db25da1ca2e8c7d6f5b51e9",
+    "expected_revision": null,
+    "current_value": "pa²¹ɣu²¹pa²¹ta³³",
+    "base_value": "pa²¹ɣu²¹pa²¹ta³³",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0062/crops/yndy2016-p0062-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0062/source.png",
+    "bbox_image": [
+      518,
+      1322,
+      726,
+      1376
+    ],
+    "polygon_image": [
+      [
+        521.807,
+        1325.28
+      ],
+      [
+        722.048,
+        1329.813
+      ],
+      [
+        721.77,
+        1372.636
+      ],
+      [
+        521.356,
+        1368.072
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0067-t01-r28-c03",
+    "book_entry_id": "044-3",
+    "pdf_page": 67,
+    "printed_page": 44,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "大前年",
+    "base_fingerprint": "91e67b05868830d9d78c75e4692a8d7b44e7187df1f743cb9304b7c236281411",
+    "expected_revision": null,
+    "current_value": "ʂʅ³³ɣu²¹n̠i³³",
+    "base_value": "s̠ʅ³³ɣu²¹n̠i³³",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0067/crops/yndy2016-p0067-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0067/source.png",
+    "bbox_image": [
+      649,
+      1327,
+      902,
+      1381
+    ],
+    "polygon_image": [
+      [
+        653.519,
+        1330.372
+      ],
+      [
+        898.509,
+        1335.087
+      ],
+      [
+        897.357,
+        1377.055
+      ],
+      [
+        652.13,
+        1372.35
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̠",
+          "̠"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          0,
+          5
+        ],
+        "details": {
+          "body": "s̠ʅ"
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "DIACRITIC_REFERENCE_MISMATCH",
+        "message": "去附标后可匹配参考，仅作诊断；原附标未删除。",
+        "span": [
+          0,
+          5
+        ],
+        "details": {
+          "comparison_candidates": [
+            {
+              "onset": "s",
+              "rhyme": "ʅ"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          9,
+          14
+        ],
+        "details": {
+          "body": "n̠i"
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "DIACRITIC_REFERENCE_MISMATCH",
+        "message": "去附标后可匹配参考，仅作诊断；原附标未删除。",
+        "span": [
+          9,
+          14
+        ],
+        "details": {
+          "comparison_candidates": [
+            {
+              "onset": "n",
+              "rhyme": "i"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0082-t01-r28-c04",
+    "book_entry_id": "059-4",
+    "pdf_page": 82,
+    "printed_page": 59,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "大前天",
+    "base_fingerprint": "641100d0fe5c561649e5ae94b0a802f3e75f42224014309a978278fc22bf6e64",
+    "expected_revision": null,
+    "current_value": "ʂɿ³³ɣu²¹ṇ³³",
+    "base_value": "ʂɿ³³ɣu²¹ṇ³³",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0082/crops/yndy2016-p0082-t01-r28-c04.png",
+    "page_image": "derived/ocr/p0082/source.png",
+    "bbox_image": [
+      715,
+      1321,
+      975,
+      1375
+    ],
+    "polygon_image": [
+      [
+        718.007,
+        1324.298
+      ],
+      [
+        970.806,
+        1328.133
+      ],
+      [
+        971.15,
+        1371.14
+      ],
+      [
+        718.102,
+        1367.265
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ",
+          "ɿ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̣"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          8,
+          12
+        ],
+        "details": {
+          "body": "ṇ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0134-t01-r28-c03",
+    "book_entry_id": "111-3",
+    "pdf_page": 134,
+    "printed_page": 111,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "蚊子",
+    "base_fingerprint": "37bca282774dfd4ffbff7d86c0b7dffb4969d3c7032e56dc1191fde492c5afe1",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵pi²¹",
+    "base_value": "ɣu⁵⁵pi²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0134/crops/yndy2016-p0134-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0134/source.png",
+    "bbox_image": [
+      491,
+      1321,
+      738,
+      1375
+    ],
+    "polygon_image": [
+      [
+        494.816,
+        1324.995
+      ],
+      [
+        734.493,
+        1328.621
+      ],
+      [
+        734.613,
+        1371.653
+      ],
+      [
+        494.699,
+        1367.98
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0135-t01-r28-c02",
+    "book_entry_id": "112-2",
+    "pdf_page": 135,
+    "printed_page": 112,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "水蛭",
+    "base_fingerprint": "455790c41e7378a91168a60d19688b06972e21b2507006d33b214f8177239869",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵vi²¹",
+    "base_value": "ɣu⁵⁵vi²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0135/crops/yndy2016-p0135-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0135/source.png",
+    "bbox_image": [
+      491,
+      1321,
+      707,
+      1373
+    ],
+    "polygon_image": [
+      [
+        494.333,
+        1327.988
+      ],
+      [
+        702.933,
+        1324.48
+      ],
+      [
+        703.203,
+        1366.265
+      ],
+      [
+        494.435,
+        1369.782
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0220-t01-r28-c02",
+    "book_entry_id": "197-2",
+    "pdf_page": 220,
+    "printed_page": 197,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "肠",
+    "base_fingerprint": "ced9d57bf18c7444d063294536a7ce7ecad78d86e6cb4d4a3bcb5e3ad612b7d6",
+    "expected_revision": null,
+    "current_value": "ɕi̠²¹ɣu⁵⁵",
+    "base_value": "ɕi̠²¹ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          5,
+          9
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0220/crops/yndy2016-p0220-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0220/source.png",
+    "bbox_image": [
+      262,
+      1320,
+      518,
+      1373
+    ],
+    "polygon_image": [
+      [
+        266.219,
+        1323.604
+      ],
+      [
+        514.355,
+        1327.099
+      ],
+      [
+        514.216,
+        1369.948
+      ],
+      [
+        265.866,
+        1366.424
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̠"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0235-t01-r28-c03",
+    "book_entry_id": "212-3",
+    "pdf_page": 235,
+    "printed_page": 212,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "女人",
+    "base_fingerprint": "b4a4c89b6ed75670b9bc367af8d2bbe5473e795556516ddc151d2591f64d3db5",
+    "expected_revision": null,
+    "current_value": "mɑ²¹n̥ɤ⁵⁵ɣu²¹",
+    "base_value": "mɑ²¹n̥ɣ⁵⁵ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          9,
+          13
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0235/crops/yndy2016-p0235-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0235/source.png",
+    "bbox_image": [
+      666,
+      1323,
+      933,
+      1374
+    ],
+    "polygon_image": [
+      [
+        670.6,
+        1326.388
+      ],
+      [
+        929.619,
+        1328.506
+      ],
+      [
+        929.149,
+        1370.18
+      ],
+      [
+        669.94,
+        1368.102
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɑ",
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̥"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "body": "n̥ɣ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0275-t01-r28-c02",
+    "book_entry_id": "252-2",
+    "pdf_page": 275,
+    "printed_page": 252,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "大儿子",
+    "base_fingerprint": "9c64cf228b1367a6dda8373e76ac1abd7fa6657da0484fbbecff6844f58bf203",
+    "expected_revision": null,
+    "current_value": "dʑʅ⁵⁵ɣu⁵⁵",
+    "base_value": "dʑʅ⁵⁵ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          5,
+          9
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0275/crops/yndy2016-p0275-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0275/source.png",
+    "bbox_image": [
+      495,
+      1322,
+      718,
+      1379
+    ],
+    "polygon_image": [
+      [
+        500.438,
+        1325.779
+      ],
+      [
+        714.515,
+        1332.894
+      ],
+      [
+        712.62,
+        1375.663
+      ],
+      [
+        498.348,
+        1368.582
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ",
+          "ʅ",
+          "ʑ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0296-t01-r28-c04",
+    "book_entry_id": "273-4",
+    "pdf_page": 296,
+    "printed_page": 273,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "菜园",
+    "base_fingerprint": "70525fa67a4750955ad2bdb556e0154b7f3e3a6ba28b919ae3bce3c48e2619a1",
+    "expected_revision": null,
+    "current_value": "ɣu²¹mi⁵⁵",
+    "base_value": "ɣu²¹mi⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0296/crops/yndy2016-p0296-t01-r28-c04.png",
+    "page_image": "derived/ocr/p0296/source.png",
+    "bbox_image": [
+      720,
+      1323,
+      942,
+      1377
+    ],
+    "polygon_image": [
+      [
+        723.576,
+        1326.59
+      ],
+      [
+        938.121,
+        1330.29
+      ],
+      [
+        938.154,
+        1373.143
+      ],
+      [
+        723.431,
+        1369.402
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": []
+  },
+  {
+    "record_id": "yndy2016-p0320-t01-r16-c04",
+    "book_entry_id": "297-4",
+    "pdf_page": 320,
+    "printed_page": 297,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "油（植物）",
+    "base_fingerprint": "63ed873bd48e58e994c929a127b719b4d4e573b80722d8db06a305549202b57c",
+    "expected_revision": null,
+    "current_value": "ʑu⁵⁵ ɣu⁵⁵",
+    "base_value": "ʑu⁵⁵ ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          5,
+          9
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0320/crops/yndy2016-p0320-t01-r16-c04.png",
+    "page_image": "derived/ocr/p0320/source.png",
+    "bbox_image": [
+      717,
+      816,
+      937,
+      870
+    ],
+    "polygon_image": [
+      [
+        720.879,
+        819.845
+      ],
+      [
+        933.612,
+        824.721
+      ],
+      [
+        933.274,
+        866.731
+      ],
+      [
+        720.373,
+        861.815
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式/衬线及卷曲字形暂按候选编码，待符号册及人工确认。",
+        "glyphs": [
+          "ʑ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0320-t01-r17-c04",
+    "book_entry_id": "297-4",
+    "pdf_page": 320,
+    "printed_page": 297,
+    "dialect_id": "17",
+    "dialect_name": "17. 漾濞",
+    "headword": "油（植物）",
+    "base_fingerprint": "5ca4438ca03926372802c4427ba39cb4d14d2f97378632611e120f26933c6fdc",
+    "expected_revision": null,
+    "current_value": "y⁵⁵ ɣu⁵⁵",
+    "base_value": "y⁵⁵ ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0320/crops/yndy2016-p0320-t01-r17-c04.png",
+    "page_image": "derived/ocr/p0320/source.png",
+    "bbox_image": [
+      716,
+      858,
+      937,
+      911
+    ],
+    "polygon_image": [
+      [
+        720.373,
+        861.815
+      ],
+      [
+        933.274,
+        866.731
+      ],
+      [
+        932.942,
+        907.91
+      ],
+      [
+        719.878,
+        902.956
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": []
+  },
+  {
+    "record_id": "yndy2016-p0320-t01-r28-c04",
+    "book_entry_id": "297-4",
+    "pdf_page": 320,
+    "printed_page": 297,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "油（植物）",
+    "base_fingerprint": "8c83cd490a701bc451eec90e489dd13844bdda67548b062754670ed60247eefb",
+    "expected_revision": null,
+    "current_value": "ʑu⁵⁵ɣu⁵⁵",
+    "base_value": "ʑu⁵⁵ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0320/crops/yndy2016-p0320-t01-r28-c04.png",
+    "page_image": "derived/ocr/p0320/source.png",
+    "bbox_image": [
+      711,
+      1323,
+      933,
+      1380
+    ],
+    "polygon_image": [
+      [
+        714.773,
+        1326.96
+      ],
+      [
+        929.521,
+        1332.319
+      ],
+      [
+        929.169,
+        1376.042
+      ],
+      [
+        714.247,
+        1370.641
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式/衬线及卷曲字形暂按候选编码，待符号册及人工确认。",
+        "glyphs": [
+          "ʑ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0324-t01-r28-c02",
+    "book_entry_id": "301-2",
+    "pdf_page": 324,
+    "printed_page": 301,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "菜（下饭菜）",
+    "base_fingerprint": "389eb0a4576bdbbb6704226e637fe0763ab6cbe6cbee8fba8b0ee080dd91172d",
+    "expected_revision": null,
+    "current_value": "ɣu²¹",
+    "base_value": "ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0324/crops/yndy2016-p0324-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0324/source.png",
+    "bbox_image": [
+      250,
+      1318,
+      501,
+      1372
+    ],
+    "polygon_image": [
+      [
+        254.269,
+        1321.869
+      ],
+      [
+        497.0,
+        1325.527
+      ],
+      [
+        496.751,
+        1368.355
+      ],
+      [
+        253.811,
+        1364.659
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "原书旧式元音/卷曲辅音暂按形记录，Unicode对应仍待符号册与人工裁决，非现代音系替换。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0352-t01-r28-c02",
+    "book_entry_id": "329-2",
+    "pdf_page": 352,
+    "printed_page": 329,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "磨（石磨）",
+    "base_fingerprint": "897824f4929345c9ac3a035e706a964a6d1a14a682489c6db0803526a99a9703",
+    "expected_revision": null,
+    "current_value": "ɣu³³dṵ⁵⁵",
+    "base_value": "ɣu³³dṵ⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu³³",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0352/crops/yndy2016-p0352-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0352/source.png",
+    "bbox_image": [
+      257,
+      1318,
+      529,
+      1372
+    ],
+    "polygon_image": [
+      [
+        260.859,
+        1321.53
+      ],
+      [
+        525.774,
+        1326.119
+      ],
+      [
+        525.516,
+        1368.852
+      ],
+      [
+        260.391,
+        1364.212
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式辅音/元音按可见形暂编码；Unicode及字形对应待符号册或人工裁决，不作现代音系归一化。",
+        "glyphs": [
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "细小下横、下圈/波线可见并检查，但类别、附着和Unicode暂定，保留待人工或符号册核验。",
+        "marks": [
+          "̰"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "body": "dṵ"
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "DIACRITIC_REFERENCE_MISMATCH",
+        "message": "去附标后可匹配参考，仅作诊断；原附标未删除。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "comparison_candidates": [
+            {
+              "onset": "d",
+              "rhyme": "u"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0353-t01-r28-c02",
+    "book_entry_id": "330-2",
+    "pdf_page": 353,
+    "printed_page": 330,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "磨心（中心的木桩）",
+    "base_fingerprint": "3556425f3e5689feab1a1ab0c3708330999318181505424f236cc49f304eab26",
+    "expected_revision": null,
+    "current_value": "ɣu³³dṵ⁵⁵ɕy²¹",
+    "base_value": "ɣu³³dṵ⁵⁵çy²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu³³",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0353/crops/yndy2016-p0353-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0353/source.png",
+    "bbox_image": [
+      518,
+      1323,
+      771,
+      1376
+    ],
+    "polygon_image": [
+      [
+        523.01,
+        1326.412
+      ],
+      [
+        767.673,
+        1330.18
+      ],
+      [
+        766.765,
+        1372.97
+      ],
+      [
+        521.881,
+        1369.231
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式辅音/元音按可见形暂编码；Unicode及字形对应待符号册或人工裁决，不作现代音系归一化。",
+        "glyphs": [
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "细小下横、下圈/波线可见并检查，但类别、附着和Unicode暂定，保留待人工或符号册核验。",
+        "marks": [
+          "̰"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "body": "dṵ"
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "DIACRITIC_REFERENCE_MISMATCH",
+        "message": "去附标后可匹配参考，仅作诊断；原附标未删除。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "comparison_candidates": [
+            {
+              "onset": "d",
+              "rhyme": "u"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          9,
+          13
+        ],
+        "details": {
+          "body": "çy"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0382-t01-r28-c03",
+    "book_entry_id": "359-3",
+    "pdf_page": 382,
+    "printed_page": 359,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "纸",
+    "base_fingerprint": "ec10bc2ea47e939721db743ae524684e1c107bfbd3a5ef36be9f737bdc320066",
+    "expected_revision": null,
+    "current_value": "t‘i²¹ ɣu²¹",
+    "base_value": "t‘i²¹ ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          6,
+          10
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0382/crops/yndy2016-p0382-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0382/source.png",
+    "bbox_image": [
+      472,
+      1317,
+      712,
+      1370
+    ],
+    "polygon_image": [
+      [
+        475.417,
+        1320.264
+      ],
+      [
+        708.873,
+        1322.782
+      ],
+      [
+        708.954,
+        1366.508
+      ],
+      [
+        475.299,
+        1363.944
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": []
+  },
+  {
+    "record_id": "yndy2016-p0383-t01-r28-c01",
+    "book_entry_id": "360-1",
+    "pdf_page": 383,
+    "printed_page": 360,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "书",
+    "base_fingerprint": "2faf2fda275573c183691137e852ff2fdb33c974dc628bedec6a0e2b7a84a907",
+    "expected_revision": null,
+    "current_value": "t‘i²¹ ɣu²¹ pen²¹",
+    "base_value": "t‘i²¹ ɣu²¹ pen²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          6,
+          10
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0383/crops/yndy2016-p0383-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0383/source.png",
+    "bbox_image": [
+      300,
+      1320,
+      526,
+      1371
+    ],
+    "polygon_image": [
+      [
+        303.969,
+        1324.548
+      ],
+      [
+        522.193,
+        1323.161
+      ],
+      [
+        521.879,
+        1366.112
+      ],
+      [
+        303.441,
+        1367.542
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          11,
+          16
+        ],
+        "details": {
+          "body": "pen"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0389-t01-r16-c01",
+    "book_entry_id": "366-1",
+    "pdf_page": 389,
+    "printed_page": 366,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "话",
+    "base_fingerprint": "3fa8aa8f50a4eecc7ae1e0277ef07cfb95a1e4cef8f0056b6ef2bc5cc659e795",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵ɪ⁵⁵",
+    "base_value": "ɣu⁵⁵ɪ⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0389/crops/yndy2016-p0389-t01-r16-c01.png",
+    "page_image": "derived/ocr/p0389/source.png",
+    "bbox_image": [
+      304,
+      817,
+      529,
+      866
+    ],
+    "polygon_image": [
+      [
+        307.911,
+        820.738
+      ],
+      [
+        525.866,
+        821.274
+      ],
+      [
+        525.417,
+        862.355
+      ],
+      [
+        307.248,
+        861.859
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "扫描旧式字形暂编码；Unicode对应仍需符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ",
+          "ɪ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0440-t01-r28-c02",
+    "book_entry_id": "417-2",
+    "pdf_page": 440,
+    "printed_page": 417,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "握（弯）",
+    "base_fingerprint": "85b0d980564838939fc9b27e0ec69320812863d8f6c2e5860f77f5bc076118c1",
+    "expected_revision": null,
+    "current_value": "ɣu¹³",
+    "base_value": "ɣu¹³",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu¹³",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0440/crops/yndy2016-p0440-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0440/source.png",
+    "bbox_image": [
+      255,
+      1320,
+      500,
+      1371
+    ],
+    "polygon_image": [
+      [
+        258.458,
+        1323.632
+      ],
+      [
+        496.529,
+        1324.899
+      ],
+      [
+        496.877,
+        1367.709
+      ],
+      [
+        258.608,
+        1366.396
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式IPA字形暂编码，精确Unicode对应仍待符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0441-t01-r28-c02",
+    "book_entry_id": "418-2",
+    "pdf_page": 441,
+    "printed_page": 418,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "拉（手拉手）",
+    "base_fingerprint": "3434fa13486a835cda295f14bc56a073ec5d1cc04e03d316a7b05cd586c0d983",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0441/crops/yndy2016-p0441-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0441/source.png",
+    "bbox_image": [
+      520,
+      1322,
+      770,
+      1375
+    ],
+    "polygon_image": [
+      [
+        524.624,
+        1325.312
+      ],
+      [
+        766.277,
+        1329.01
+      ],
+      [
+        765.454,
+        1371.874
+      ],
+      [
+        523.575,
+        1368.204
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "扫描旧式字形暂编码；Unicode对应仍需符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0441-t01-r28-c03",
+    "book_entry_id": "418-3",
+    "pdf_page": 441,
+    "printed_page": 418,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "拉（拉风箱）",
+    "base_fingerprint": "ba942bc38829ba12297288df01bd1c1b3404acfa440adb64c0bcefd31fa2f3bc",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0441/crops/yndy2016-p0441-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0441/source.png",
+    "bbox_image": [
+      762,
+      1326,
+      986,
+      1379
+    ],
+    "polygon_image": [
+      [
+        766.277,
+        1329.01
+      ],
+      [
+        982.727,
+        1332.323
+      ],
+      [
+        982.105,
+        1375.161
+      ],
+      [
+        765.454,
+        1371.874
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "扫描旧式字形暂编码；Unicode对应仍需符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0453-t01-r28-c03",
+    "book_entry_id": "430-3",
+    "pdf_page": 453,
+    "printed_page": 430,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "折（折树枝）",
+    "base_fingerprint": "23a18413fca3da5a6cc54f113c90315a288afb95116a3aa1d583bcdef4a4c40b",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0453/crops/yndy2016-p0453-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0453/source.png",
+    "bbox_image": [
+      766,
+      1322,
+      988,
+      1372
+    ],
+    "polygon_image": [
+      [
+        770.137,
+        1325.065
+      ],
+      [
+        984.19,
+        1325.332
+      ],
+      [
+        984.086,
+        1368.174
+      ],
+      [
+        769.832,
+        1367.94
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式IPA字形暂编码，精确Unicode对应仍待符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0481-t01-r28-c01",
+    "book_entry_id": "458-1",
+    "pdf_page": 481,
+    "printed_page": 458,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "盖（草）",
+    "base_fingerprint": "413f142e08c5d39a21a380f3225110d92e0067eac98afd673647cc4591f2fb6d",
+    "expected_revision": null,
+    "current_value": "ɣu³³",
+    "base_value": "ɣu³³",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu³³",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0481/crops/yndy2016-p0481-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0481/source.png",
+    "bbox_image": [
+      301,
+      1318,
+      537,
+      1371
+    ],
+    "polygon_image": [
+      [
+        305.942,
+        1321.042
+      ],
+      [
+        533.707,
+        1324.552
+      ],
+      [
+        532.699,
+        1367.26
+      ],
+      [
+        304.755,
+        1363.793
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式IPA字形暂编码，精确Unicode对应仍待符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0537-t01-r28-c02",
+    "book_entry_id": "514-2",
+    "pdf_page": 537,
+    "printed_page": 514,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "磨（面）",
+    "base_fingerprint": "c95efbe54282d2fbcb006fca8bf9d0621393d14f68c7c441ef557f7d5110fd82",
+    "expected_revision": null,
+    "current_value": "ɣu³³",
+    "base_value": "ɣu³³",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu³³",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0537/crops/yndy2016-p0537-t01-r28-c02.png",
+    "page_image": "derived/ocr/p0537/source.png",
+    "bbox_image": [
+      530,
+      1322,
+      784,
+      1372
+    ],
+    "polygon_image": [
+      [
+        533.722,
+        1326.069
+      ],
+      [
+        780.082,
+        1325.593
+      ],
+      [
+        779.775,
+        1367.622
+      ],
+      [
+        533.172,
+        1368.153
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0544-t01-r28-c01",
+    "book_entry_id": "521-1",
+    "pdf_page": 544,
+    "printed_page": 521,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "带（路）",
+    "base_fingerprint": "2b87ad2b93522c31717b27bfb769c05836292b821a031fb15c285afdbf2bee82",
+    "expected_revision": null,
+    "current_value": "ɕε²¹ɣu²¹",
+    "base_value": "çε²¹ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          4,
+          8
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0544/crops/yndy2016-p0544-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0544/source.png",
+    "bbox_image": [
+      42,
+      1315,
+      271,
+      1366
+    ],
+    "polygon_image": [
+      [
+        46.136,
+        1318.443
+      ],
+      [
+        267.501,
+        1320.144
+      ],
+      [
+        267.45,
+        1362.931
+      ],
+      [
+        45.896,
+        1361.187
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+        "glyphs": [
+          "ɣ",
+          "ε"
+        ]
+      },
+      {
+        "code": "UNRESOLVED_SYLLABLE",
+        "message": "无法按现有声韵表完整分解；保留原串。",
+        "span": [
+          0,
+          4
+        ],
+        "details": {
+          "body": "çε"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0571-t01-r28-c01",
+    "book_entry_id": "548-1",
+    "pdf_page": 571,
+    "printed_page": 548,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "合拢（伤口合拢）",
+    "base_fingerprint": "fb5d33c752cfbf273ad2124735278a179cbb78e3c361b0d6db492199909f27cf",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵loŋ²¹",
+    "base_value": "ɣu⁵⁵loŋ²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0571/crops/yndy2016-p0571-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0571/source.png",
+    "bbox_image": [
+      289,
+      1321,
+      529,
+      1374
+    ],
+    "polygon_image": [
+      [
+        293.99,
+        1324.913
+      ],
+      [
+        525.418,
+        1327.475
+      ],
+      [
+        524.377,
+        1370.273
+      ],
+      [
+        292.749,
+        1367.756
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形暂拟Unicode，仍待符号册/人工；不凭音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      },
+      {
+        "code": "RHYME_NOT_IN_DIALECT",
+        "message": "韵母未见于该点参考表；不是已确认错误。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "candidates": [
+            {
+              "onset": "l",
+              "rhyme": "oŋ"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "NO_LOCAL_ANALYSIS",
+        "message": "跨点参考可分解，但该点没有完整的声韵组合分析。",
+        "span": [
+          4,
+          9
+        ],
+        "details": {
+          "body": "loŋ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0584-t01-r28-c04",
+    "book_entry_id": "561-4",
+    "pdf_page": 584,
+    "printed_page": 561,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "吩咐",
+    "base_fingerprint": "363d15b46afe2becf1f46ce21a9905bb64fc020efa357489bb3563c473561b02",
+    "expected_revision": null,
+    "current_value": "bi̠³³ɣu²¹",
+    "base_value": "bi̠³³ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          5,
+          9
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0584/crops/yndy2016-p0584-t01-r28-c04.png",
+    "page_image": "derived/ocr/p0584/source.png",
+    "bbox_image": [
+      702,
+      1322,
+      926,
+      1375
+    ],
+    "polygon_image": [
+      [
+        705.179,
+        1325.73
+      ],
+      [
+        921.648,
+        1328.127
+      ],
+      [
+        922.198,
+        1371.147
+      ],
+      [
+        705.526,
+        1368.698
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+        "glyphs": [
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已实际对图；附标形状、编码及附着仍需人工复核。",
+        "marks": [
+          "̠"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0612-t01-r28-c03",
+    "book_entry_id": "589-3",
+    "pdf_page": 612,
+    "printed_page": 589,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "憎恶（讨厌）",
+    "base_fingerprint": "64f0595bf898bb4f9900bd6a4babbd8f77fcbc0e729b3decdaf8f93392f446e6",
+    "expected_revision": null,
+    "current_value": "p‘i²¹ɣu⁵⁵",
+    "base_value": "p‘i²¹ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          5,
+          9
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0612/crops/yndy2016-p0612-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0612/source.png",
+    "bbox_image": [
+      484,
+      1317,
+      696,
+      1369
+    ],
+    "polygon_image": [
+      [
+        487.361,
+        1320.3
+      ],
+      [
+        692.684,
+        1322.863
+      ],
+      [
+        692.661,
+        1365.559
+      ],
+      [
+        487.183,
+        1362.972
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0627-t01-r28-c01",
+    "book_entry_id": "604-1",
+    "pdf_page": 627,
+    "printed_page": 604,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "落（太阳落）",
+    "base_fingerprint": "d66218b380ee9788a37c86a58c0013858eb0014814fa87b382efed9e92200c06",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0627/crops/yndy2016-p0627-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0627/source.png",
+    "bbox_image": [
+      271,
+      1314,
+      516,
+      1368
+    ],
+    "polygon_image": [
+      [
+        276.319,
+        1317.632
+      ],
+      [
+        512.613,
+        1322.147
+      ],
+      [
+        511.026,
+        1364.289
+      ],
+      [
+        274.477,
+        1359.782
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": []
+  },
+  {
+    "record_id": "yndy2016-p0650-t01-r28-c01",
+    "book_entry_id": "627-1",
+    "pdf_page": 650,
+    "printed_page": 627,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "胀（肚子胀）",
+    "base_fingerprint": "3bcd903810f4574bbefa265ae270215acdb69e1abbb9e59385312cf0498c1520",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵",
+    "base_value": "ɣu⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0650/crops/yndy2016-p0650-t01-r28-c01.png",
+    "page_image": "derived/ocr/p0650/source.png",
+    "bbox_image": [
+      28,
+      1317,
+      250,
+      1368
+    ],
+    "polygon_image": [
+      [
+        32.211,
+        1320.798
+      ],
+      [
+        246.689,
+        1322.266
+      ],
+      [
+        246.485,
+        1364.804
+      ],
+      [
+        31.869,
+        1363.292
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式IPA字形暂编码，精确Unicode对应仍待符号册或人工裁决，不按音系补字。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0700-t01-r16-c03",
+    "book_entry_id": "677-3",
+    "pdf_page": 700,
+    "printed_page": 677,
+    "dialect_id": "16",
+    "dialect_name": "16. 巍山",
+    "headword": "涝",
+    "base_fingerprint": "669b42c7843955793befcf4eaad629ed9b142a16c0fe27a54121b93df5309994",
+    "expected_revision": null,
+    "current_value": "ɣu⁵⁵tɕi̠²¹",
+    "base_value": "ɣu⁵⁵tɕi̠²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu⁵⁵",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0700/crops/yndy2016-p0700-t01-r16-c03.png",
+    "page_image": "derived/ocr/p0700/source.png",
+    "bbox_image": [
+      459,
+      813,
+      661,
+      866
+    ],
+    "polygon_image": [
+      [
+        463.488,
+        816.113
+      ],
+      [
+        657.108,
+        821.915
+      ],
+      [
+        656.092,
+        862.706
+      ],
+      [
+        462.41,
+        856.896
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形暂编码，精确Unicode对应待符号册或人工裁决。",
+        "glyphs": [
+          "ɣ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图；细微附标形状、编码及附着仍待复核。",
+        "marks": [
+          "̠"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0702-t01-r28-c03",
+    "book_entry_id": "679-3",
+    "pdf_page": 702,
+    "printed_page": 679,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "绿",
+    "base_fingerprint": "d017887d9da195e7d99c81d78d6d85eea9b2cd3db28dcd89c8bef4c100c44025",
+    "expected_revision": null,
+    "current_value": "ɣu²¹",
+    "base_value": "ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          0,
+          4
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0702/crops/yndy2016-p0702-t01-r28-c03.png",
+    "page_image": "derived/ocr/p0702/source.png",
+    "bbox_image": [
+      471,
+      1316,
+      675,
+      1369
+    ],
+    "polygon_image": [
+      [
+        474.757,
+        1319.84
+      ],
+      [
+        671.266,
+        1321.932
+      ],
+      [
+        671.099,
+        1365.193
+      ],
+      [
+        474.492,
+        1363.085
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍待符号册或人工裁定，不凭音系推改。",
+        "glyphs": [
+          "ɣ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0752-t01-r28-c04",
+    "book_entry_id": "729-4",
+    "pdf_page": 752,
+    "printed_page": 729,
+    "dialect_id": "28",
+    "dialect_name": "28. 南涧",
+    "headword": "二十五",
+    "base_fingerprint": "2eb588fcec50cb6fa29a079a49128bda7a21387479c8ef851213a749a9599f1a",
+    "expected_revision": null,
+    "current_value": "ɛ²¹ʂʅ³³ɣu²¹",
+    "base_value": "ɛ²¹ʂʅ³³ɣu²¹",
+    "has_manual_draft": false,
+    "risk_score": 414,
+    "matches": [
+      {
+        "pattern_id": "P001",
+        "syllable": "ɣu²¹",
+        "span_nfd": [
+          7,
+          11
+        ],
+        "suggested_body": "ɣɯ",
+        "support": 13,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0752/crops/yndy2016-p0752-t01-r28-c04.png",
+    "page_image": "derived/ocr/p0752/source.png",
+    "bbox_image": [
+      605,
+      1320,
+      778,
+      1373
+    ],
+    "polygon_image": [
+      [
+        608.812,
+        1323.901
+      ],
+      [
+        774.875,
+        1328.85
+      ],
+      [
+        774.375,
+        1369.968
+      ],
+      [
+        608.255,
+        1365.019
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形或特殊边音形Unicode对应待符号册核对，保留候选不据音系统一。",
+        "glyphs": [
+          "ɣ",
+          "ʂ",
+          "ʅ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0100-t01-r27-c03",
+    "book_entry_id": "077-3",
+    "pdf_page": 100,
+    "printed_page": 77,
+    "dialect_id": "27",
+    "dialect_name": "27. 峨山",
+    "headword": "母山羊（不会生儿）",
+    "base_fingerprint": "bff143aa4373466a0c82795f91e056fac1db567e45305df56e54c89d0be442b7",
+    "expected_revision": null,
+    "current_value": "ᴀ⁵⁵tɕ‘i²¹mer⁵⁵",
+    "base_value": "ᴀ⁵⁵tɕ‘i²¹mer⁵⁵",
+    "has_manual_draft": false,
+    "risk_score": 409,
+    "matches": [
+      {
+        "pattern_id": "P048",
+        "syllable": "ᴀ⁵⁵",
+        "span_nfd": [
+          0,
+          3
+        ],
+        "suggested_body": "ɑ",
+        "support": 2,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P003",
+        "syllable": "tɕ‘i²¹",
+        "span_nfd": [
+          3,
+          9
+        ],
+        "suggested_body": "tɕ‘i̠",
+        "support": 9,
+        "same_dialect_support": 1
+      },
+      {
+        "pattern_id": "P034",
+        "syllable": "tɕ‘i²¹",
+        "span_nfd": [
+          3,
+          9
+        ],
+        "suggested_body": "tɕ‘ɪ",
+        "support": 2,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P006",
+        "syllable": "mer⁵⁵",
+        "span_nfd": [
+          9,
+          14
+        ],
+        "suggested_body": "mɛr",
+        "support": 5,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0100/crops/yndy2016-p0100-t01-r27-c03.png",
+    "page_image": "derived/ocr/p0100/source.png",
+    "bbox_image": [
+      481,
+      1276,
+      711,
+      1330
+    ],
+    "polygon_image": [
+      [
+        484.588,
+        1279.05
+      ],
+      [
+        707.474,
+        1283.308
+      ],
+      [
+        707.299,
+        1326.161
+      ],
+      [
+        484.205,
+        1321.86
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "ᴀ"
+        ]
+      },
+      {
+        "code": "RHYME_NOT_IN_DIALECT",
+        "message": "韵母未见于该点参考表；不是已确认错误。",
+        "span": [
+          9,
+          14
+        ],
+        "details": {
+          "candidates": [
+            {
+              "onset": "m",
+              "rhyme": "er"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "NO_LOCAL_ANALYSIS",
+        "message": "跨点参考可分解，但该点没有完整的声韵组合分析。",
+        "span": [
+          9,
+          14
+        ],
+        "details": {
+          "body": "mer"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0216-t01-r27-c04",
+    "book_entry_id": "193-4",
+    "pdf_page": 216,
+    "printed_page": 193,
+    "dialect_id": "27",
+    "dialect_name": "27. 峨山",
+    "headword": "腋下",
+    "base_fingerprint": "bf4c3660135c260c281725c447a20255b75231f24af34e91b258257da46865be",
+    "expected_revision": null,
+    "current_value": "lᴀ̠²¹ mer³³ to²¹ tɕ‘i²¹",
+    "base_value": "lᴀ̠²¹ mer³³ to²¹ tɕ‘i²¹",
+    "has_manual_draft": false,
+    "risk_score": 408,
+    "matches": [
+      {
+        "pattern_id": "P006",
+        "syllable": "mer³³",
+        "span_nfd": [
+          6,
+          11
+        ],
+        "suggested_body": "mɛr",
+        "support": 5,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P003",
+        "syllable": "tɕ‘i²¹",
+        "span_nfd": [
+          17,
+          23
+        ],
+        "suggested_body": "tɕ‘i̠",
+        "support": 9,
+        "same_dialect_support": 1
+      },
+      {
+        "pattern_id": "P034",
+        "syllable": "tɕ‘i²¹",
+        "span_nfd": [
+          17,
+          23
+        ],
+        "suggested_body": "tɕ‘ɪ",
+        "support": 2,
+        "same_dialect_support": 0
+      }
+    ],
+    "crop_path": "derived/ocr/p0216/crops/yndy2016-p0216-t01-r27-c04.png",
+    "page_image": "derived/ocr/p0216/source.png",
+    "bbox_image": [
+      715,
+      1282,
+      949,
+      1337
+    ],
+    "polygon_image": [
+      [
+        718.874,
+        1285.946
+      ],
+      [
+        945.377,
+        1290.332
+      ],
+      [
+        945.306,
+        1333.188
+      ],
+      [
+        718.607,
+        1328.776
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "ᴀ"
+        ]
+      },
+      {
+        "code": "DIACRITIC_ENCODING_CHECK",
+        "message": "已对图检查附标存在及位置；下横、下点/成音节符号、齿化等的精确Unicode对应仍待符号册或人工核定。",
+        "marks": [
+          "̠"
+        ]
+      },
+      {
+        "code": "RHYME_NOT_IN_DIALECT",
+        "message": "韵母未见于该点参考表；不是已确认错误。",
+        "span": [
+          6,
+          11
+        ],
+        "details": {
+          "candidates": [
+            {
+              "onset": "m",
+              "rhyme": "er"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "NO_LOCAL_ANALYSIS",
+        "message": "跨点参考可分解，但该点没有完整的声韵组合分析。",
+        "span": [
+          6,
+          11
+        ],
+        "details": {
+          "body": "mer"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0123-t01-r11-c02",
+    "book_entry_id": "100-2",
+    "pdf_page": 123,
+    "printed_page": 100,
+    "dialect_id": "11",
+    "dialect_name": "11. 弥勒 (阿哲)",
+    "headword": "石蚌",
+    "base_fingerprint": "8fd225b3ccd8e357c5903aef9976eeb117c69c6a15209e67cba6866f9eda7eb0",
+    "expected_revision": null,
+    "current_value": "ᴀ³³po⁵⁵ʑi²²lu⁵⁵tᴀ⁵⁵ɣɛ³³",
+    "base_value": "ᴀ³³po⁵⁵ʑi²²lu⁵⁵tᴀ⁵⁵ɣɛ³³",
+    "has_manual_draft": false,
+    "risk_score": 407,
+    "matches": [
+      {
+        "pattern_id": "P048",
+        "syllable": "ᴀ³³",
+        "span_nfd": [
+          0,
+          3
+        ],
+        "suggested_body": "ɑ",
+        "support": 2,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P012",
+        "syllable": "ʑi²²",
+        "span_nfd": [
+          7,
+          11
+        ],
+        "suggested_body": "ʐi",
+        "support": 4,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P037",
+        "syllable": "tᴀ⁵⁵",
+        "span_nfd": [
+          15,
+          19
+        ],
+        "suggested_body": "tᴀ̠",
+        "support": 2,
+        "same_dialect_support": 0
+      }
+    ],
+    "crop_path": "derived/ocr/p0123/crops/yndy2016-p0123-t01-r11-c02.png",
+    "page_image": "derived/ocr/p0123/source.png",
+    "bbox_image": [
+      488,
+      614,
+      701,
+      666
+    ],
+    "polygon_image": [
+      [
+        492.973,
+        617.405
+      ],
+      [
+        697.29,
+        620.978
+      ],
+      [
+        696.253,
+        662.414
+      ],
+      [
+        491.735,
+        658.857
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "ɣ",
+          "ᴀ"
+        ]
+      }
+    ]
+  },
+  {
+    "record_id": "yndy2016-p0238-t01-r05-c02",
+    "book_entry_id": "215-2",
+    "pdf_page": 238,
+    "printed_page": 215,
+    "dialect_id": "05",
+    "dialect_name": "5. 罗平",
+    "headword": "青年女子",
+    "base_fingerprint": "02f9725d8d06d19a154db00cc4af82499fb7fbf2afbc9eef1947b7adb6a68aea",
+    "expected_revision": null,
+    "current_value": "a²¹mə³³zu³³（mə³³ɬɑ¹³）",
+    "base_value": "a²¹mə³³zu³³（mə³³ɬɑ¹³）",
+    "has_manual_draft": false,
+    "risk_score": 407,
+    "matches": [
+      {
+        "pattern_id": "P004",
+        "syllable": "a²¹",
+        "span_nfd": [
+          0,
+          3
+        ],
+        "suggested_body": "ɑ",
+        "support": 6,
+        "same_dialect_support": 0
+      },
+      {
+        "pattern_id": "P009",
+        "syllable": "mə³³",
+        "span_nfd": [
+          3,
+          7
+        ],
+        "suggested_body": "mə˞",
+        "support": 4,
+        "same_dialect_support": 4
+      },
+      {
+        "pattern_id": "P009",
+        "syllable": "mə³³",
+        "span_nfd": [
+          12,
+          16
+        ],
+        "suggested_body": "mə˞",
+        "support": 4,
+        "same_dialect_support": 4
+      }
+    ],
+    "crop_path": "derived/ocr/p0238/crops/yndy2016-p0238-t01-r05-c02.png",
+    "page_image": "derived/ocr/p0238/source.png",
+    "bbox_image": [
+      264,
+      355,
+      519,
+      407
+    ],
+    "polygon_image": [
+      [
+        268.019,
+        358.693
+      ],
+      [
+        515.671,
+        361.904
+      ],
+      [
+        515.671,
+        403.081
+      ],
+      [
+        267.795,
+        399.834
+      ]
+    ],
+    "layout_status": "verified",
+    "issues": [
+      {
+        "code": "LEGACY_GLYPH_CHECK",
+        "message": "旧式字形的Unicode对应仍需核对（如γ形元音/辅音、u/ɯ、A形及舌尖元音）；当前候选不等于已审定转写。",
+        "glyphs": [
+          "u",
+          "z",
+          "ɑ",
+          "ɬ"
+        ]
+      },
+      {
+        "code": "RHYME_NOT_IN_DIALECT",
+        "message": "韵母未见于该点参考表；不是已确认错误。",
+        "span": [
+          16,
+          20
+        ],
+        "details": {
+          "candidates": [
+            {
+              "onset": "ɬ",
+              "rhyme": "ɑ"
+            }
+          ]
+        },
+        "origin": "phonology_reference_check"
+      },
+      {
+        "code": "NO_LOCAL_ANALYSIS",
+        "message": "跨点参考可分解，但该点没有完整的声韵组合分析。",
+        "span": [
+          16,
+          20
+        ],
+        "details": {
+          "body": "ɬɑ"
+        },
+        "origin": "phonology_reference_check"
+      }
+    ]
+  }
+]

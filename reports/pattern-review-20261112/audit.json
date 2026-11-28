@@ -1,0 +1,43 @@
+{
+  "confirmed_export_records": 1204,
+  "uncertain": 8,
+  "authors": {
+    "agent:Codex": 623,
+    "agent:Codex-multimodal": 217,
+    "agent:ZCode-GLM-5.3-Flash": 32,
+    "agent:Codex-ocr_body14_16-multimodal": 8,
+    "agent:Codex/ocr_body19_20-multimodal": 156,
+    "agent:Codex-lane-A-multimodal": 18,
+    "agent:Codex-lane_B-multimodal": 45,
+    "agent:Codex-B8": 1,
+    "agent:Codex-C12": 3,
+    "agent:Codex-LA4": 22,
+    "agent:Codex-LA15": 2,
+    "agent:Codex-LA16": 77
+  },
+  "codex_certain_records": 1164,
+  "codex_changed_records": 285,
+  "syllable_patterns": 222,
+  "corpus_records": 78876,
+  "excluded_current_confirmations": 1223,
+  "queued_cells": 11982,
+  "batch001_cells": 48,
+  "reference_sha256": "1e7f5f12bfc8a6f36eb9adbb9d3fe524280677a881dcb9d6ca2ea26bd776aa8a",
+  "reviews_sha256": "4e903445ec32c7361c32cf205eddab2b759f9708b82222d65b452ef357170c9b",
+  "policy": "Same erroneous syllable bodies (tone-independent) observed twice in Codex confirmed differences; ranking hypothesis only, not replacements. Tone-only errors, missing full syllables and unseen patterns excluded from this queue. Current human confirmations skipped; latest source fingerprint checked. NFD offsets are not raw-string offsets.",
+  "distinct_risky_bodies": 45,
+  "repeated_pattern_pairs": 47,
+  "checked_cells": 72,
+  "outcomes": {
+    "target_retained": 35,
+    "correction_proposed": 31,
+    "needs_review": 6
+  },
+  "full_cells_verified": 0,
+  "human_confirmations_added": 0,
+  "checked_cells_in_corrected_queue": 72,
+  "remaining_cells": 11910,
+  "stale_decisions": [],
+  "latest_reviews_sha256": "4e903445ec32c7361c32cf205eddab2b759f9708b82222d65b452ef357170c9b",
+  "reviews_unchanged_since_snapshot": true
+}

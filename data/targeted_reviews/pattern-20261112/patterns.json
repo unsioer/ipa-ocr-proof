@@ -1,0 +1,4345 @@
+[
+  {
+    "pattern_id": "P001",
+    "agent_body": "ɣu",
+    "human_body": "ɣɯ",
+    "count": 13,
+    "dialects": {
+      "16": 4,
+      "17": 4,
+      "28": 4,
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r16-c03",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r16-c04",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r17-c03",
+        "agent": "ɣu¹³",
+        "human": "ɣɯ¹³",
+        "dialect_id": "17"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r17-c04",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "17"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r28-c03",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "28"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r28-c04",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "28"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r16-c01",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r16-c02",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r17-c01",
+        "agent": "ɣu¹³",
+        "human": "ɣɯ¹³",
+        "dialect_id": "17"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r17-c02",
+        "agent": "ɣu¹³",
+        "human": "ɣɯ¹³",
+        "dialect_id": "17"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r28-c01",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "28"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r28-c02",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "28"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r08-c02",
+        "agent": "ɣu⁵⁵",
+        "human": "ɣɯ⁵⁵",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P002",
+    "agent_body": "dz̠i",
+    "human_body": "dʑi",
+    "count": 11,
+    "dialects": {
+      "01": 1,
+      "02": 1,
+      "03": 1,
+      "04": 1,
+      "06": 1,
+      "08": 1,
+      "10": 1,
+      "18": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0049-t01-r01-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r02-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "02"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r03-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "03"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r04-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r06-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "06"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r08-c01",
+        "agent": "dz̠i²¹",
+        "human": "dʑi²¹",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r10-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "10"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r18-c01",
+        "agent": "dz̠i²¹",
+        "human": "dʑi²¹",
+        "dialect_id": "18"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r24-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "24"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r25-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "25"
+      },
+      {
+        "record_id": "yndy2016-p0049-t01-r26-c01",
+        "agent": "dz̠i³³",
+        "human": "dʑi³³",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P003",
+    "agent_body": "tɕ‘i",
+    "human_body": "tɕ‘i̠",
+    "count": 9,
+    "dialects": {
+      "03": 1,
+      "04": 1,
+      "05": 1,
+      "10": 1,
+      "11": 1,
+      "18": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r03-c04",
+        "agent": "tɕ‘i⁵⁵",
+        "human": "tɕ‘i̠⁵⁵",
+        "dialect_id": "03"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r04-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r05-c04",
+        "agent": "tɕ‘i¹³",
+        "human": "tɕ‘i̠¹³",
+        "dialect_id": "05"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r10-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "10"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r11-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "11"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r18-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "18"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r25-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "25"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r26-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "26"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r27-c04",
+        "agent": "tɕ‘i²¹",
+        "human": "tɕ‘i̠²¹",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P004",
+    "agent_body": "a",
+    "human_body": "ɑ",
+    "count": 6,
+    "dialects": {
+      "16": 1,
+      "18": 1,
+      "19": 2,
+      "20": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0029-t01-r16-c02",
+        "agent": "a⁵⁵",
+        "human": "ɑ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r18-c01",
+        "agent": "a⁵⁵",
+        "human": "ɑ⁵⁵",
+        "dialect_id": "18"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r19-c01",
+        "agent": "a⁵⁵",
+        "human": "ɑ⁵⁵",
+        "dialect_id": "19"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r20-c01",
+        "agent": "a³³",
+        "human": "ɑ³³",
+        "dialect_id": "20"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r19-c02",
+        "agent": "a⁵⁵",
+        "human": "ɑ⁵⁵",
+        "dialect_id": "19"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r20-c02",
+        "agent": "a³³",
+        "human": "ɑ³³",
+        "dialect_id": "20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P005",
+    "agent_body": "ɑ",
+    "human_body": "ᴀ",
+    "count": 6,
+    "dialects": {
+      "17": 1,
+      "25": 2,
+      "26": 2,
+      "15": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r17-c01",
+        "agent": "ɑ³³",
+        "human": "ᴀ³³",
+        "dialect_id": "17"
+      },
+      {
+        "record_id": "yndy2016-p0026-t01-r25-c02",
+        "agent": "ɑ⁵⁵",
+        "human": "ᴀ⁵⁵",
+        "dialect_id": "25"
+      },
+      {
+        "record_id": "yndy2016-p0026-t01-r26-c02",
+        "agent": "ɑ⁵⁵",
+        "human": "ᴀ⁵⁵",
+        "dialect_id": "26"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r15-c03",
+        "agent": "ɑ⁵⁵",
+        "human": "ᴀ⁵⁵",
+        "dialect_id": "15"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r25-c03",
+        "agent": "ɑ⁵⁵",
+        "human": "ᴀ⁵⁵",
+        "dialect_id": "25"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r26-c03",
+        "agent": "ɑ³³",
+        "human": "ᴀ³³",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P006",
+    "agent_body": "mer",
+    "human_body": "mɛr",
+    "count": 5,
+    "dialects": {
+      "27": 4,
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r27-c02",
+        "agent": "mer³³",
+        "human": "mɛr³³",
+        "dialect_id": "27"
+      },
+      {
+        "record_id": "yndy2016-p0052-t01-r27-c03",
+        "agent": "mer³³",
+        "human": "mɛr³³",
+        "dialect_id": "27"
+      },
+      {
+        "record_id": "yndy2016-p0052-t01-r27-c04",
+        "agent": "mer³³",
+        "human": "mɛr³³",
+        "dialect_id": "27"
+      },
+      {
+        "record_id": "yndy2016-p0053-t01-r26-c01",
+        "agent": "mer³³",
+        "human": "mɛr³³",
+        "dialect_id": "26"
+      },
+      {
+        "record_id": "yndy2016-p0053-t01-r27-c01",
+        "agent": "mer³³",
+        "human": "mɛr³³",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P007",
+    "agent_body": "tʂ‘o",
+    "human_body": "ts‘o",
+    "count": 5,
+    "dialects": {
+      "01": 1,
+      "02": 1,
+      "06": 1,
+      "11": 1,
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r01-c01",
+        "agent": "tʂ‘o²¹",
+        "human": "ts‘o²¹",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r02-c02",
+        "agent": "tʂ‘o²¹",
+        "human": "ts‘o²¹",
+        "dialect_id": "02"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r06-c01",
+        "agent": "tʂ‘o¹³",
+        "human": "ts‘o¹³",
+        "dialect_id": "06"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r11-c02",
+        "agent": "tʂ‘o²²",
+        "human": "ts‘o²²",
+        "dialect_id": "11"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r12-c02",
+        "agent": "tʂ‘o³³",
+        "human": "ts‘o³³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P008",
+    "agent_body": "tʂ‘u",
+    "human_body": "ts‘u",
+    "count": 5,
+    "dialects": {
+      "04": 1,
+      "05": 1,
+      "19": 2,
+      "20": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r04-c02",
+        "agent": "tʂ‘u³³",
+        "human": "ts‘u³³",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r05-c01",
+        "agent": "tʂ‘u²¹",
+        "human": "ts‘u²¹",
+        "dialect_id": "05"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r19-c01",
+        "agent": "tʂ‘u⁵⁵",
+        "human": "ts‘u⁵⁵",
+        "dialect_id": "19"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r19-c02",
+        "agent": "tʂ‘u⁵⁵",
+        "human": "ts‘u⁵⁵",
+        "dialect_id": "19"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r20-c01",
+        "agent": "tʂ‘u⁵⁵",
+        "human": "ts‘u⁵⁵",
+        "dialect_id": "20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P009",
+    "agent_body": "mə",
+    "human_body": "mə˞",
+    "count": 4,
+    "dialects": {
+      "05": 4
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r05-c02",
+        "agent": "mə²¹",
+        "human": "mə˞²¹",
+        "dialect_id": "05"
+      },
+      {
+        "record_id": "yndy2016-p0052-t01-r05-c03",
+        "agent": "mə²¹",
+        "human": "mə˞²¹",
+        "dialect_id": "05"
+      },
+      {
+        "record_id": "yndy2016-p0053-t01-r05-c01",
+        "agent": "mə²¹",
+        "human": "mə˞²¹",
+        "dialect_id": "05"
+      },
+      {
+        "record_id": "yndy2016-p0053-t01-r05-c02",
+        "agent": "mə²¹",
+        "human": "mə˞²¹",
+        "dialect_id": "05"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P010",
+    "agent_body": "ni",
+    "human_body": "ȵi",
+    "count": 4,
+    "dialects": {
+      "06": 1,
+      "01": 1,
+      "02": 1,
+      "21": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r06-c02",
+        "agent": "ni²¹",
+        "human": "ȵi²¹",
+        "dialect_id": "06"
+      },
+      {
+        "record_id": "yndy2016-p0027-t01-r01-c03",
+        "agent": "ni²¹",
+        "human": "ȵi²¹",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0027-t01-r02-c03",
+        "agent": "ni²¹",
+        "human": "ȵi²¹",
+        "dialect_id": "02"
+      },
+      {
+        "record_id": "yndy2016-p0028-t01-r21-c04",
+        "agent": "ni³³",
+        "human": "ȵi³³",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P011",
+    "agent_body": "ȵe",
+    "human_body": "ȵe̠",
+    "count": 4,
+    "dialects": {
+      "15": 2,
+      "26": 1,
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r15-c01",
+        "agent": "ȵe²¹",
+        "human": "ȵe̠²¹",
+        "dialect_id": "15"
+      },
+      {
+        "record_id": "yndy2016-p0026-t01-r26-c01",
+        "agent": "ȵe²¹",
+        "human": "ȵe̠²¹",
+        "dialect_id": "26"
+      },
+      {
+        "record_id": "yndy2016-p0026-t01-r27-c01",
+        "agent": "ȵe²¹",
+        "human": "ȵe̠²¹",
+        "dialect_id": "27"
+      },
+      {
+        "record_id": "yndy2016-p0026-t01-r15-c02",
+        "agent": "ȵe²¹",
+        "human": "ȵe̠²¹",
+        "dialect_id": "15"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P012",
+    "agent_body": "ʑi",
+    "human_body": "ʐi",
+    "count": 4,
+    "dialects": {
+      "11": 4
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r11-c03",
+        "agent": "ʑi²²",
+        "human": "ʐi²²",
+        "dialect_id": "11"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r11-c04",
+        "agent": "ʑi²²",
+        "human": "ʐi²²",
+        "dialect_id": "11"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r11-c01",
+        "agent": "ʑi²²",
+        "human": "ʐi²²",
+        "dialect_id": "11"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r11-c02",
+        "agent": "ʑi²²",
+        "human": "ʐi²²",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P013",
+    "agent_body": "ʑi̠",
+    "human_body": "ʐi",
+    "count": 4,
+    "dialects": {
+      "08": 4
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r08-c03",
+        "agent": "ʑi̠³³",
+        "human": "ʐi³³",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r08-c04",
+        "agent": "ʑi̠³³",
+        "human": "ʐi³³",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r08-c01",
+        "agent": "ʑi̠³³",
+        "human": "ʐi³³",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r08-c02",
+        "agent": "ʑi̠³³",
+        "human": "ʐi³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P014",
+    "agent_body": "dzu̠",
+    "human_body": "dʐu",
+    "count": 3,
+    "dialects": {
+      "09": 1,
+      "15": 1,
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r09-c01",
+        "agent": "dzu̠²¹",
+        "human": "dʐu²¹",
+        "dialect_id": "09"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r15-c01",
+        "agent": "dzu̠⁵⁵",
+        "human": "dʐu⁵⁵",
+        "dialect_id": "15"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r18-c01",
+        "agent": "dzu̠²¹",
+        "human": "dʐu²¹",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P015",
+    "agent_body": "mu",
+    "human_body": "mɯ",
+    "count": 3,
+    "dialects": {
+      "04": 1,
+      "08": 1,
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r04-c01",
+        "agent": "mu³³",
+        "human": "mɯ³³",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r08-c01",
+        "agent": "mu⁵⁵",
+        "human": "mɯ⁵⁵",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r18-c02",
+        "agent": "mu³³",
+        "human": "mɯ³³",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P016",
+    "agent_body": "mɤ",
+    "human_body": "mʏ",
+    "count": 3,
+    "dialects": {
+      "03": 3
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0025-t01-r03-c01",
+        "agent": "mɤ³³",
+        "human": "mʏ³³",
+        "dialect_id": "03"
+      },
+      {
+        "record_id": "yndy2016-p0030-t01-r03-c04",
+        "agent": "mɤ³³",
+        "human": "mʏ³³",
+        "dialect_id": "03"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r03-c02",
+        "agent": "mɤ³³",
+        "human": "mʏ³³",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P017",
+    "agent_body": "ȵɤ",
+    "human_body": "nɤ",
+    "count": 3,
+    "dialects": {
+      "06": 1,
+      "26": 1,
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r06-c02",
+        "agent": "ȵɤ¹³",
+        "human": "nɤ¹³",
+        "dialect_id": "06"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r26-c02",
+        "agent": "ȵɤ⁵⁵",
+        "human": "nɤ⁵⁵",
+        "dialect_id": "26"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r27-c02",
+        "agent": "ȵɤ⁵⁵",
+        "human": "nɤ⁵⁵",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P018",
+    "agent_body": "ɦo",
+    "human_body": "ɦ‘o",
+    "count": 3,
+    "dialects": {
+      "03": 3
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r03-c01",
+        "agent": "ɦo³³",
+        "human": "ɦ‘o³³",
+        "dialect_id": "03"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r03-c02",
+        "agent": "ɦo³³",
+        "human": "ɦ‘o³³",
+        "dialect_id": "03"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r03-c03",
+        "agent": "ɦo³³",
+        "human": "ɦ‘o³³",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P019",
+    "agent_body": "dzɛ̠",
+    "human_body": "dʐe",
+    "count": 2,
+    "dialects": {
+      "16": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r16-c03",
+        "agent": "dzɛ̠²¹",
+        "human": "dʐe²¹",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0052-t01-r16-c04",
+        "agent": "dzɛ̠²¹",
+        "human": "dʐe²¹",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P020",
+    "agent_body": "dʐo̠",
+    "human_body": "dʐo̧",
+    "count": 2,
+    "dialects": {
+      "01": 1,
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r01-c02",
+        "agent": "dʐo̠²¹",
+        "human": "dʐo̧²¹",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0474-t01-r02-c02",
+        "agent": "dʐo̠²¹",
+        "human": "dʐo̧²¹",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P021",
+    "agent_body": "dʑi̠",
+    "human_body": "dʐi",
+    "count": 2,
+    "dialects": {
+      "08": 1,
+      "10": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r08-c02",
+        "agent": "dʑi̠²¹",
+        "human": "dʐi²¹",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0474-t01-r10-c02",
+        "agent": "dʑi̠²¹",
+        "human": "dʐi²¹",
+        "dialect_id": "10"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P022",
+    "agent_body": "dʑi̠",
+    "human_body": "dʑi",
+    "count": 2,
+    "dialects": {
+      "07": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r07-c03",
+        "agent": "dʑi̠⁵¹",
+        "human": "dʑi⁵¹",
+        "dialect_id": "07"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r07-c01",
+        "agent": "dʑi̠⁵¹",
+        "human": "dʑi⁵¹",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P023",
+    "agent_body": "dʑo",
+    "human_body": "dzo",
+    "count": 2,
+    "dialects": {
+      "01": 1,
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r01-c03",
+        "agent": "dʑo³³",
+        "human": "dzo³³",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0027-t01-r12-c03",
+        "agent": "dʑo¹³",
+        "human": "dzo¹³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P024",
+    "agent_body": "dʑʌ",
+    "human_body": "dʐʌ",
+    "count": 2,
+    "dialects": {
+      "21": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r21-c01",
+        "agent": "dʑʌ³³",
+        "human": "dʐʌ³³",
+        "dialect_id": "21"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r21-c02",
+        "agent": "dʑʌ³³",
+        "human": "dʐʌ³³",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P025",
+    "agent_body": "hu",
+    "human_body": "h‘u",
+    "count": 2,
+    "dialects": {
+      "04": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r04-c03",
+        "agent": "hu²¹",
+        "human": "h‘u²¹",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0026-t01-r04-c04",
+        "agent": "hu²¹",
+        "human": "h‘u²¹",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P026",
+    "agent_body": "i",
+    "human_body": "ȵi",
+    "count": 2,
+    "dialects": {
+      "19": 1,
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r19-c02",
+        "agent": "i²¹",
+        "human": "ȵi²¹",
+        "dialect_id": "19"
+      },
+      {
+        "record_id": "yndy2016-p0068-t01-r01-c02",
+        "agent": "i³³",
+        "human": "ȵi³³",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P027",
+    "agent_body": "le",
+    "human_body": "lɛ",
+    "count": 2,
+    "dialects": {
+      "10": 1,
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r10-c01",
+        "agent": "le⁵⁵",
+        "human": "lɛ⁵⁵",
+        "dialect_id": "10"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r11-c01",
+        "agent": "le³³",
+        "human": "lɛ³³",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P028",
+    "agent_body": "lɔ",
+    "human_body": "lɒ",
+    "count": 2,
+    "dialects": {
+      "04": 1,
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r04-c02",
+        "agent": "lɔ³⁵",
+        "human": "lɒ³⁵",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0831-t01-r07-c02",
+        "agent": "lɔ³³",
+        "human": "lɒ³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P029",
+    "agent_body": "lɤ",
+    "human_body": "ly",
+    "count": 2,
+    "dialects": {
+      "17": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r17-c01",
+        "agent": "lɤ³³",
+        "human": "ly³³",
+        "dialect_id": "17"
+      },
+      {
+        "record_id": "yndy2016-p0053-t01-r17-c01",
+        "agent": "lɤ³³",
+        "human": "ly³³",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P030",
+    "agent_body": "me",
+    "human_body": "mɛ",
+    "count": 2,
+    "dialects": {
+      "26": 1,
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0030-t01-r26-c04",
+        "agent": "me³³",
+        "human": "mɛ³³",
+        "dialect_id": "26"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r03-c01",
+        "agent": "me³³",
+        "human": "mɛ³³",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P031",
+    "agent_body": "ne̠",
+    "human_body": "ȵe̠",
+    "count": 2,
+    "dialects": {
+      "15": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r15-c03",
+        "agent": "ne̠²¹",
+        "human": "ȵe̠²¹",
+        "dialect_id": "15"
+      },
+      {
+        "record_id": "yndy2016-p0030-t01-r15-c03",
+        "agent": "ne̠³³",
+        "human": "ȵe̠³³",
+        "dialect_id": "15"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P032",
+    "agent_body": "ts‘ʅ",
+    "human_body": "tʂ‘ʅ",
+    "count": 2,
+    "dialects": {
+      "20": 1,
+      "21": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r20-c03",
+        "agent": "ts‘ʅ²¹",
+        "human": "tʂ‘ʅ²¹",
+        "dialect_id": "20"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r21-c02",
+        "agent": "ts‘ʅ³³",
+        "human": "tʂ‘ʅ³³",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P033",
+    "agent_body": "tɕɛr̠",
+    "human_body": "tsɛr̠",
+    "count": 2,
+    "dialects": {
+      "27": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r27-c02",
+        "agent": "tɕɛr̠⁵⁵",
+        "human": "tsɛr̠⁵⁵",
+        "dialect_id": "27"
+      },
+      {
+        "record_id": "yndy2016-p0028-t01-r27-c03",
+        "agent": "tɕɛr̠⁵⁵",
+        "human": "tsɛr̠⁵⁵",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P034",
+    "agent_body": "tɕ‘i",
+    "human_body": "tɕ‘ɪ",
+    "count": 2,
+    "dialects": {
+      "09": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r09-c01",
+        "agent": "tɕ‘i³³",
+        "human": "tɕ‘ɪ³³",
+        "dialect_id": "09"
+      },
+      {
+        "record_id": "yndy2016-p0027-t01-r09-c03",
+        "agent": "tɕ‘i³³",
+        "human": "tɕ‘ɪ³³",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P035",
+    "agent_body": "tʂ‘ɑ",
+    "human_body": "ts‘ɑ",
+    "count": 2,
+    "dialects": {
+      "16": 1,
+      "21": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r16-c01",
+        "agent": "tʂ‘ɑ⁵⁵",
+        "human": "ts‘ɑ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r21-c02",
+        "agent": "tʂ‘ɑ³³",
+        "human": "ts‘ɑ³³",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P036",
+    "agent_body": "tʂ‘ɿ",
+    "human_body": "tʂ‘ɿ̠",
+    "count": 2,
+    "dialects": {
+      "19": 1,
+      "20": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r19-c04",
+        "agent": "tʂ‘ɿ²¹",
+        "human": "tʂ‘ɿ̠²¹",
+        "dialect_id": "19"
+      },
+      {
+        "record_id": "yndy2016-p0032-t01-r20-c04",
+        "agent": "tʂ‘ɿ²¹",
+        "human": "tʂ‘ɿ̠²¹",
+        "dialect_id": "20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P037",
+    "agent_body": "tᴀ",
+    "human_body": "tᴀ̠",
+    "count": 2,
+    "dialects": {
+      "01": 1,
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r01-c02",
+        "agent": "tᴀ³³",
+        "human": "tᴀ̠³³",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0042-t01-r02-c02",
+        "agent": "tᴀ³³",
+        "human": "tᴀ̠³³",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P038",
+    "agent_body": "t‘u",
+    "human_body": "ʈ‘u",
+    "count": 2,
+    "dialects": {
+      "01": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0029-t01-r01-c01",
+        "agent": "t‘u³³",
+        "human": "ʈ‘u³³",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0030-t01-r01-c02",
+        "agent": "t‘u³³",
+        "human": "ʈ‘u³³",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P039",
+    "agent_body": "vi̠",
+    "human_body": "vi",
+    "count": 2,
+    "dialects": {
+      "07": 1,
+      "24": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r07-c02",
+        "agent": "vi̠⁵¹",
+        "human": "vi⁵¹",
+        "dialect_id": "07"
+      },
+      {
+        "record_id": "yndy2016-p0052-t01-r24-c04",
+        "agent": "vi̠³³",
+        "human": "vi³³",
+        "dialect_id": "24"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P040",
+    "agent_body": "vu̠",
+    "human_body": "vu̪",
+    "count": 2,
+    "dialects": {
+      "07": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r07-c02",
+        "agent": "vu̠³³",
+        "human": "vu̪³³",
+        "dialect_id": "07"
+      },
+      {
+        "record_id": "yndy2016-p0120-t01-r07-c01",
+        "agent": "vu̠²¹",
+        "human": "vu̪²¹",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P041",
+    "agent_body": "xɔ",
+    "human_body": "xɒ",
+    "count": 2,
+    "dialects": {
+      "08": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r08-c02",
+        "agent": "xɔ³³",
+        "human": "xɒ³³",
+        "dialect_id": "08"
+      },
+      {
+        "record_id": "yndy2016-p0831-t01-r08-c03",
+        "agent": "xɔ³³",
+        "human": "xɒ³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P042",
+    "agent_body": "ze",
+    "human_body": "zɛ",
+    "count": 2,
+    "dialects": {
+      "04": 1,
+      "25": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r04-c01",
+        "agent": "ze²¹",
+        "human": "zɛ²¹",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0035-t01-r25-c01",
+        "agent": "ze²¹",
+        "human": "zɛ²¹",
+        "dialect_id": "25"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P043",
+    "agent_body": "ɔ",
+    "human_body": "ɳɔ",
+    "count": 2,
+    "dialects": {
+      "01": 1,
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r01-c03",
+        "agent": "ɔ⁵⁵",
+        "human": "ɳɔ⁵⁵",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0831-t01-r02-c03",
+        "agent": "ɔ⁵⁵",
+        "human": "ɳɔ⁵⁵",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P044",
+    "agent_body": "ɡu",
+    "human_body": "ɡɯ",
+    "count": 2,
+    "dialects": {
+      "23": 1,
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r23-c02",
+        "agent": "ɡu³³",
+        "human": "ɡɯ³³",
+        "dialect_id": "23"
+      },
+      {
+        "record_id": "yndy2016-p0474-t01-r07-c02",
+        "agent": "ɡu⁵⁵",
+        "human": "ɡɯ⁵⁵",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P045",
+    "agent_body": "ɦu",
+    "human_body": "ɦ‘u",
+    "count": 2,
+    "dialects": {
+      "04": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r04-c01",
+        "agent": "ɦu³³",
+        "human": "ɦ‘u³³",
+        "dialect_id": "04"
+      },
+      {
+        "record_id": "yndy2016-p0031-t01-r04-c03",
+        "agent": "ɦu³³",
+        "human": "ɦ‘u³³",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P046",
+    "agent_body": "ʑɿ",
+    "human_body": "ʑɪ",
+    "count": 2,
+    "dialects": {
+      "09": 2
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r09-c01",
+        "agent": "ʑɿ²¹",
+        "human": "ʑɪ²¹",
+        "dialect_id": "09"
+      },
+      {
+        "record_id": "yndy2016-p0033-t01-r09-c02",
+        "agent": "ʑɿ²¹",
+        "human": "ʑɪ²¹",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P047",
+    "agent_body": "̥e",
+    "human_body": "ȵe",
+    "count": 2,
+    "dialects": {
+      "01": 1,
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r01-c02",
+        "agent": "̥e⁵⁵",
+        "human": "ȵe⁵⁵",
+        "dialect_id": "01"
+      },
+      {
+        "record_id": "yndy2016-p0053-t01-r02-c02",
+        "agent": "̥e³³",
+        "human": "ȵe³³",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P048",
+    "agent_body": "ᴀ",
+    "human_body": "ɑ",
+    "count": 2,
+    "dialects": {
+      "16": 1,
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r16-c01",
+        "agent": "ᴀ⁵⁵",
+        "human": "ɑ⁵⁵",
+        "dialect_id": "16"
+      },
+      {
+        "record_id": "yndy2016-p0028-t01-r18-c01",
+        "agent": "ᴀ⁵⁵",
+        "human": "ɑ⁵⁵",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P049",
+    "agent_body": "ba",
+    "human_body": "pa",
+    "count": 1,
+    "dialects": {
+      "28": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r28-c02",
+        "agent": "ba³³",
+        "human": "pa³³",
+        "dialect_id": "28"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P050",
+    "agent_body": "bɒ",
+    "human_body": "bɒ̠",
+    "count": 1,
+    "dialects": {
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r12-c02",
+        "agent": "bɒ²¹",
+        "human": "bɒ̠²¹",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P051",
+    "agent_body": "dao",
+    "human_body": "do",
+    "count": 1,
+    "dialects": {
+      "21": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r21-c04",
+        "agent": "dao³³",
+        "human": "do³³",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P052",
+    "agent_body": "do",
+    "human_body": "do̠",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r03-c02",
+        "agent": "do³³",
+        "human": "do̠³³",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P053",
+    "agent_body": "do",
+    "human_body": "do̱",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r03-c03",
+        "agent": "do³³",
+        "human": "do̱³³",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P054",
+    "agent_body": "dzi",
+    "human_body": "dʑi",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r17-c03",
+        "agent": "dzi⁵⁵",
+        "human": "dʑi⁵⁵",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P055",
+    "agent_body": "dzo",
+    "human_body": "dʐo",
+    "count": 1,
+    "dialects": {
+      "10": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r10-c01",
+        "agent": "dzo²¹",
+        "human": "dʐo²¹",
+        "dialect_id": "10"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P056",
+    "agent_body": "dzo",
+    "human_body": "dʐo̠",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r07-c01",
+        "agent": "dzo²¹",
+        "human": "dʐo̠²¹",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P057",
+    "agent_body": "dzu̠",
+    "human_body": "dʐu̠",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r22-c01",
+        "agent": "dzu̠²¹",
+        "human": "dʐu̠²¹",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P058",
+    "agent_body": "dzɤ",
+    "human_body": "dzv̠",
+    "count": 1,
+    "dialects": {
+      "21": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r21-c01",
+        "agent": "dzɤ⁵⁵",
+        "human": "dzv̠⁵⁵",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P059",
+    "agent_body": "dzɿ",
+    "human_body": "dzɪ",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0049-t01-r22-c01",
+        "agent": "dzɿ³³",
+        "human": "dzɪ³³",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P060",
+    "agent_body": "dzɿ",
+    "human_body": "dʑɪ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0049-t01-r09-c01",
+        "agent": "dzɿ³³",
+        "human": "dʑɪ³³",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P061",
+    "agent_body": "dzɿ̠",
+    "human_body": "dzɪ̠",
+    "count": 1,
+    "dialects": {
+      "20": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r20-c03",
+        "agent": "dzɿ̠²¹",
+        "human": "dzɪ̠²¹",
+        "dialect_id": "20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P062",
+    "agent_body": "dz̠i",
+    "human_body": "dʐi",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0049-t01-r11-c01",
+        "agent": "dz̠i²¹",
+        "human": "dʐi²¹",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P063",
+    "agent_body": "dz̠ɿ",
+    "human_body": "dʑɪ",
+    "count": 1,
+    "dialects": {
+      "23": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0049-t01-r23-c01",
+        "agent": "dz̠ɿ³³",
+        "human": "dʑɪ³³",
+        "dialect_id": "23"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P064",
+    "agent_body": "dʐu̠",
+    "human_body": "dʐu",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r07-c03",
+        "agent": "dʐu̠³³",
+        "human": "dʐu³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P065",
+    "agent_body": "dʐɑ̠",
+    "human_body": "dʐɑ",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r16-c01",
+        "agent": "dʐɑ̠³³",
+        "human": "dʐɑ³³",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P066",
+    "agent_body": "dʑe",
+    "human_body": "dʐe",
+    "count": 1,
+    "dialects": {
+      "15": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r15-c02",
+        "agent": "dʑe²¹",
+        "human": "dʐe²¹",
+        "dialect_id": "15"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P067",
+    "agent_body": "dʑi",
+    "human_body": "dʑi̠",
+    "count": 1,
+    "dialects": {
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r02-c02",
+        "agent": "dʑi⁵⁵",
+        "human": "dʑi̠⁵⁵",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P068",
+    "agent_body": "dʑie",
+    "human_body": "dʑie̠",
+    "count": 1,
+    "dialects": {
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r26-c03",
+        "agent": "dʑie²¹",
+        "human": "dʑie̠²¹",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P069",
+    "agent_body": "dʑi̠",
+    "human_body": "ȵdʐi",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r06-c02",
+        "agent": "dʑi̠²¹",
+        "human": "ȵdʐi²¹",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P070",
+    "agent_body": "dʑu",
+    "human_body": "dzu",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r06-c03",
+        "agent": "dʑu³³",
+        "human": "dzu³³",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P071",
+    "agent_body": "dʑɒ",
+    "human_body": "dzɒ",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r08-c03",
+        "agent": "dʑɒ²¹",
+        "human": "dzɒ²¹",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P072",
+    "agent_body": "dʑə",
+    "human_body": "dʐə˞",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r07-c02",
+        "agent": "dʑə³³",
+        "human": "dʐə˞³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P073",
+    "agent_body": "dʑə",
+    "human_body": "dʑə˞",
+    "count": 1,
+    "dialects": {
+      "05": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r05-c02",
+        "agent": "dʑə²¹",
+        "human": "dʑə˞²¹",
+        "dialect_id": "05"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P074",
+    "agent_body": "dʑɿ",
+    "human_body": "dʑi̠",
+    "count": 1,
+    "dialects": {
+      "28": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r28-c04",
+        "agent": "dʑɿ³³",
+        "human": "dʑi̠³³",
+        "dialect_id": "28"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P075",
+    "agent_body": "dʑɿ",
+    "human_body": "dʑɪ̠",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r16-c04",
+        "agent": "dʑɿ³³",
+        "human": "dʑɪ̠³³",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P076",
+    "agent_body": "dʑε",
+    "human_body": "dzε",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r11-c02",
+        "agent": "dʑε²²",
+        "human": "dzε²²",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P077",
+    "agent_body": "dʑε",
+    "human_body": "dʐε",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r04-c02",
+        "agent": "dʑε³³",
+        "human": "dʐε³³",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P078",
+    "agent_body": "dʑε",
+    "human_body": "dʑe",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r06-c02",
+        "agent": "dʑε²¹",
+        "human": "dʑe²¹",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P079",
+    "agent_body": "dʑ‘ɿ",
+    "human_body": "dz‘ɿ",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r22-c02",
+        "agent": "dʑ‘ɿ³³",
+        "human": "dz‘ɿ³³",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P080",
+    "agent_body": "fie",
+    "human_body": "fie̠",
+    "count": 1,
+    "dialects": {
+      "15": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0047-t01-r15-c03",
+        "agent": "fie²¹",
+        "human": "fie̠²¹",
+        "dialect_id": "15"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P081",
+    "agent_body": "fu",
+    "human_body": "fɯ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r09-c02",
+        "agent": "fu³³",
+        "human": "fɯ³³",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P082",
+    "agent_body": "hu̠",
+    "human_body": "hɯ̱",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0038-t01-r08-c02",
+        "agent": "hu̠³³",
+        "human": "hɯ̱³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P083",
+    "agent_body": "hᴀ",
+    "human_body": "hɑ",
+    "count": 1,
+    "dialects": {
+      "21": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r21-c01",
+        "agent": "hᴀ³³",
+        "human": "hɑ³³",
+        "dialect_id": "21"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P084",
+    "agent_body": "ku̠",
+    "human_body": "kɯ",
+    "count": 1,
+    "dialects": {
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r18-c02",
+        "agent": "ku̠⁵⁵",
+        "human": "kɯ⁵⁵",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P085",
+    "agent_body": "ku̠",
+    "human_body": "kɯ̠",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r11-c02",
+        "agent": "ku̠⁵⁵",
+        "human": "kɯ̠⁵⁵",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P086",
+    "agent_body": "kɔ",
+    "human_body": "kɒ",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r08-c03",
+        "agent": "kɔ²¹",
+        "human": "kɒ²¹",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P087",
+    "agent_body": "k‘u̠",
+    "human_body": "k‘u̪",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r17-c02",
+        "agent": "k‘u̠³³",
+        "human": "k‘u̪³³",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P088",
+    "agent_body": "k‘ɔ",
+    "human_body": "k‘ɒ",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0050-t01-r08-c01",
+        "agent": "k‘ɔ³³",
+        "human": "k‘ɒ³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P089",
+    "agent_body": "k‘ɛr̠",
+    "human_body": "k‘ɛ",
+    "count": 1,
+    "dialects": {
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0025-t01-r26-c02",
+        "agent": "k‘ɛr̠²¹",
+        "human": "k‘ɛ²¹",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P090",
+    "agent_body": "k‘εr",
+    "human_body": "k‘ɛr̠",
+    "count": 1,
+    "dialects": {
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0025-t01-r27-c02",
+        "agent": "k‘εr²¹",
+        "human": "k‘ɛr̠²¹",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P091",
+    "agent_body": "la",
+    "human_body": "lɑ",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r16-c02",
+        "agent": "la²¹",
+        "human": "lɑ²¹",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P092",
+    "agent_body": "lu̠",
+    "human_body": "lɯ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r09-c01",
+        "agent": "lu̠³³",
+        "human": "lɯ³³",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P093",
+    "agent_body": "lε",
+    "human_body": "le",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r06-c02",
+        "agent": "lε²¹",
+        "human": "le²¹",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P094",
+    "agent_body": "m",
+    "human_body": "m̩",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0029-t01-r04-c03",
+        "agent": "m³³",
+        "human": "m̩³³",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P095",
+    "agent_body": "mi",
+    "human_body": "m̩i",
+    "count": 1,
+    "dialects": {
+      "19": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0030-t01-r19-c04",
+        "agent": "mi²¹",
+        "human": "m̩i²¹",
+        "dialect_id": "19"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P096",
+    "agent_body": "mo",
+    "human_body": "mɒ",
+    "count": 1,
+    "dialects": {
+      "13": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0030-t01-r13-c02",
+        "agent": "mo³³",
+        "human": "mɒ³³",
+        "dialect_id": "13"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P097",
+    "agent_body": "mo̧",
+    "human_body": "mo̠",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r01-c03",
+        "agent": "mo̧²¹",
+        "human": "mo̠²¹",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P098",
+    "agent_body": "mu",
+    "human_body": "mu̠",
+    "count": 1,
+    "dialects": {
+      "10": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r10-c03",
+        "agent": "mu³³",
+        "human": "mu̠³³",
+        "dialect_id": "10"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P099",
+    "agent_body": "mu",
+    "human_body": "nɯ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r09-c02",
+        "agent": "mu⁴⁴",
+        "human": "nɯ⁴⁴",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P100",
+    "agent_body": "mɑ",
+    "human_body": "ma",
+    "count": 1,
+    "dialects": {
+      "14": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r14-c03",
+        "agent": "mɑ²¹",
+        "human": "ma²¹",
+        "dialect_id": "14"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P101",
+    "agent_body": "mɑ",
+    "human_body": "mo̧",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0349-t01-r01-c01",
+        "agent": "mɑ³³",
+        "human": "mo̧³³",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P102",
+    "agent_body": "mə",
+    "human_body": "mɯ",
+    "count": 1,
+    "dialects": {
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r18-c02",
+        "agent": "mə²¹",
+        "human": "mɯ²¹",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P103",
+    "agent_body": "mɤ",
+    "human_body": "ṃɤ",
+    "count": 1,
+    "dialects": {
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0030-t01-r12-c03",
+        "agent": "mɤ¹³",
+        "human": "ṃɤ¹³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P104",
+    "agent_body": "mɿ",
+    "human_body": "mɪ",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r08-c01",
+        "agent": "mɿ³³",
+        "human": "mɪ³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P105",
+    "agent_body": "na",
+    "human_body": "nᴀ",
+    "count": 1,
+    "dialects": {
+      "10": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r10-c02",
+        "agent": "na³³",
+        "human": "nᴀ³³",
+        "dialect_id": "10"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P106",
+    "agent_body": "ndzu̠",
+    "human_body": "ndʐu",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r06-c01",
+        "agent": "ndzu̠²¹",
+        "human": "ndʐu²¹",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P107",
+    "agent_body": "ndʐɤ",
+    "human_body": "ndʑɤ",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r06-c02",
+        "agent": "ndʐɤ¹³",
+        "human": "ndʑɤ¹³",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P108",
+    "agent_body": "ndʑi",
+    "human_body": "ndzi̠",
+    "count": 1,
+    "dialects": {
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r12-c01",
+        "agent": "ndʑi³³",
+        "human": "ndzi̠³³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P109",
+    "agent_body": "ndʑ‘u",
+    "human_body": "ndz‘u",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r03-c01",
+        "agent": "ndʑ‘u²¹",
+        "human": "ndz‘u²¹",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P110",
+    "agent_body": "ndʑ‘u",
+    "human_body": "ndʐ‘u",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r01-c01",
+        "agent": "ndʑ‘u²¹",
+        "human": "ndʐ‘u²¹",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P111",
+    "agent_body": "ne",
+    "human_body": "ne̠",
+    "count": 1,
+    "dialects": {
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r27-c03",
+        "agent": "ne²¹",
+        "human": "ne̠²¹",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P112",
+    "agent_body": "ne",
+    "human_body": "nɛ",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r17-c02",
+        "agent": "ne¹³",
+        "human": "nɛ¹³",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P113",
+    "agent_body": "ne",
+    "human_body": "ȵe",
+    "count": 1,
+    "dialects": {
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r26-c03",
+        "agent": "ne²¹",
+        "human": "ȵe²¹",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P114",
+    "agent_body": "nɔ",
+    "human_body": "nɒ",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0068-t01-r08-c02",
+        "agent": "nɔ³³",
+        "human": "nɒ³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P115",
+    "agent_body": "n̩i",
+    "human_body": "ȵi",
+    "count": 1,
+    "dialects": {
+      "": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0399-t01-r27-c03",
+        "agent": "n̩i²¹",
+        "human": "ȵi²¹",
+        "dialect_id": ""
+      }
+    ]
+  },
+  {
+    "pattern_id": "P116",
+    "agent_body": "nᴀ",
+    "human_body": "ṇᴀ",
+    "count": 1,
+    "dialects": {
+      "19": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0030-t01-r19-c03",
+        "agent": "nᴀ³³",
+        "human": "ṇᴀ³³",
+        "dialect_id": "19"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P117",
+    "agent_body": "nᴀ",
+    "human_body": "nᴀ̠",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r03-c02",
+        "agent": "nᴀ³³",
+        "human": "nᴀ̠³³",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P118",
+    "agent_body": "nᴀ",
+    "human_body": "ɳᴀ",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r01-c02",
+        "agent": "nᴀ³³",
+        "human": "ɳᴀ³³",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P119",
+    "agent_body": "o",
+    "human_body": "ɡo",
+    "count": 1,
+    "dialects": {
+      "23": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r23-c04",
+        "agent": "o³³",
+        "human": "ɡo³³",
+        "dialect_id": "23"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P120",
+    "agent_body": "o̠",
+    "human_body": "ɳo̠",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r06-c03",
+        "agent": "o̠⁵⁵",
+        "human": "ɳo̠⁵⁵",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P121",
+    "agent_body": "pe̠",
+    "human_body": "pɛ",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r17-c02",
+        "agent": "pe̠³³",
+        "human": "pɛ³³",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P122",
+    "agent_body": "pi",
+    "human_body": "pi̠",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r07-c01",
+        "agent": "pi³³",
+        "human": "pi̠³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P123",
+    "agent_body": "pu̠",
+    "human_body": "pu̪",
+    "count": 1,
+    "dialects": {
+      "19": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r19-c01",
+        "agent": "pu̠³³",
+        "human": "pu̪³³",
+        "dialect_id": "19"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P124",
+    "agent_body": "pε",
+    "human_body": "pᴇ",
+    "count": 1,
+    "dialects": {
+      "28": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r28-c03",
+        "agent": "pε⁵⁵",
+        "human": "pᴇ⁵⁵",
+        "dialect_id": "28"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P125",
+    "agent_body": "p‘i",
+    "human_body": "p‘i̠",
+    "count": 1,
+    "dialects": {
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r12-c01",
+        "agent": "p‘i³³",
+        "human": "p‘i̠³³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P126",
+    "agent_body": "su̠",
+    "human_body": "sɯ",
+    "count": 1,
+    "dialects": {
+      "20": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r20-c02",
+        "agent": "su̠²¹",
+        "human": "sɯ²¹",
+        "dialect_id": "20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P127",
+    "agent_body": "sɒ",
+    "human_body": "ʂɒ",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r07-c01",
+        "agent": "sɒ³³",
+        "human": "ʂɒ³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P128",
+    "agent_body": "sɛ",
+    "human_body": "ʂɛ",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r04-c01",
+        "agent": "sɛ³³",
+        "human": "ʂɛ³³",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P129",
+    "agent_body": "sɪ",
+    "human_body": "sɿ",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r16-c03",
+        "agent": "sɪ²¹",
+        "human": "sɿ²¹",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P130",
+    "agent_body": "sɿ",
+    "human_body": "sɪ̠",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r11-c03",
+        "agent": "sɿ²¹",
+        "human": "sɪ̠²¹",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P131",
+    "agent_body": "te",
+    "human_body": "te̱",
+    "count": 1,
+    "dialects": {
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r18-c02",
+        "agent": "te³³",
+        "human": "te̱³³",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P132",
+    "agent_body": "tei",
+    "human_body": "tɛi",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r17-c02",
+        "agent": "tei⁵⁵",
+        "human": "tɛi⁵⁵",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P133",
+    "agent_body": "tse",
+    "human_body": "tsɛ",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r11-c01",
+        "agent": "tse³³",
+        "human": "tsɛ³³",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P134",
+    "agent_body": "tsɑ",
+    "human_body": "tʂɑ",
+    "count": 1,
+    "dialects": {
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r18-c02",
+        "agent": "tsɑ⁵⁵",
+        "human": "tʂɑ⁵⁵",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P135",
+    "agent_body": "tsɿ",
+    "human_body": "tsɪ",
+    "count": 1,
+    "dialects": {
+      "28": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r28-c02",
+        "agent": "tsɿ⁵⁵",
+        "human": "tsɪ⁵⁵",
+        "dialect_id": "28"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P136",
+    "agent_body": "tsɿ",
+    "human_body": "tsɿ̠",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r17-c02",
+        "agent": "tsɿ³³",
+        "human": "tsɿ̠³³",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P137",
+    "agent_body": "tsɿ̠",
+    "human_body": "tʂʅ̠",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r07-c02",
+        "agent": "tsɿ̠²¹",
+        "human": "tʂʅ̠²¹",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P138",
+    "agent_body": "tsɿ̠",
+    "human_body": "tʂʅ̱",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r07-c03",
+        "agent": "tsɿ̠²¹",
+        "human": "tʂʅ̱²¹",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P139",
+    "agent_body": "ts‘u",
+    "human_body": "tʂ‘u",
+    "count": 1,
+    "dialects": {
+      "19": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r19-c03",
+        "agent": "ts‘u⁵⁵",
+        "human": "tʂ‘u⁵⁵",
+        "dialect_id": "19"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P140",
+    "agent_body": "ts‘u",
+    "human_body": "tʂ‘u̠",
+    "count": 1,
+    "dialects": {
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r26-c02",
+        "agent": "ts‘u²¹",
+        "human": "tʂ‘u̠²¹",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P141",
+    "agent_body": "ts‘u̪",
+    "human_body": "ts‘u̠",
+    "count": 1,
+    "dialects": {
+      "25": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r25-c02",
+        "agent": "ts‘u̪²¹",
+        "human": "ts‘u̠²¹",
+        "dialect_id": "25"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P142",
+    "agent_body": "ts‘ɿ",
+    "human_body": "ts‘ɪ̠",
+    "count": 1,
+    "dialects": {
+      "25": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r25-c01",
+        "agent": "ts‘ɿ³³",
+        "human": "ts‘ɪ̠³³",
+        "dialect_id": "25"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P143",
+    "agent_body": "tu̠",
+    "human_body": "tɯ̠",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r04-c02",
+        "agent": "tu̠²¹",
+        "human": "tɯ̠²¹",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P144",
+    "agent_body": "tɑ̠",
+    "human_body": "tᴀ̃",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r11-c01",
+        "agent": "tɑ̠³³",
+        "human": "tᴀ̃³³",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P145",
+    "agent_body": "tɔ",
+    "human_body": "tɒ̠",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0068-t01-r07-c02",
+        "agent": "tɔ³³",
+        "human": "tɒ̠³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P146",
+    "agent_body": "tɕe̠",
+    "human_body": "tɕe",
+    "count": 1,
+    "dialects": {
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r27-c03",
+        "agent": "tɕe̠²¹",
+        "human": "tɕe²¹",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P147",
+    "agent_body": "tɕi",
+    "human_body": "tɕi̠",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r11-c03",
+        "agent": "tɕi³³",
+        "human": "tɕi̠³³",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P148",
+    "agent_body": "tɕ‘e",
+    "human_body": "tɕ‘e̠",
+    "count": 1,
+    "dialects": {
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r12-c02",
+        "agent": "tɕ‘e³³",
+        "human": "tɕ‘e̠³³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P149",
+    "agent_body": "tɕ‘i",
+    "human_body": "tɕ‘ɿ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r09-c04",
+        "agent": "tɕ‘i⁵⁵",
+        "human": "tɕ‘ɿ⁵⁵",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P150",
+    "agent_body": "tɕ‘i",
+    "human_body": "tʂ‘i̠",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r01-c04",
+        "agent": "tɕ‘i⁵⁵",
+        "human": "tʂ‘i̠⁵⁵",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P151",
+    "agent_body": "tə",
+    "human_body": "tə̠",
+    "count": 1,
+    "dialects": {
+      "05": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r05-c02",
+        "agent": "tə¹³",
+        "human": "tə̠¹³",
+        "dialect_id": "05"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P152",
+    "agent_body": "tɿ",
+    "human_body": "tɪ̠",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r11-c02",
+        "agent": "tɿ³³",
+        "human": "tɪ̠³³",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P153",
+    "agent_body": "tʂo̠",
+    "human_body": "tʂo",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r07-c04",
+        "agent": "tʂo̠⁵⁵",
+        "human": "tʂo⁵⁵",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P154",
+    "agent_body": "tʂu",
+    "human_body": "tsu̪",
+    "count": 1,
+    "dialects": {
+      "19": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r19-c02",
+        "agent": "tʂu⁵⁵",
+        "human": "tsu̪⁵⁵",
+        "dialect_id": "19"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P155",
+    "agent_body": "tʂᴀ̠",
+    "human_body": "ts̠ᴀ̠",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0349-t01-r01-c01",
+        "agent": "tʂᴀ̠²¹",
+        "human": "ts̠ᴀ̠²¹",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P156",
+    "agent_body": "tʂ‘i",
+    "human_body": "ts‘ɪ̠",
+    "count": 1,
+    "dialects": {
+      "15": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r15-c04",
+        "agent": "tʂ‘i²¹",
+        "human": "ts‘ɪ̠²¹",
+        "dialect_id": "15"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P157",
+    "agent_body": "tʂ‘i",
+    "human_body": "tʂ‘i̠",
+    "count": 1,
+    "dialects": {
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r02-c04",
+        "agent": "tʂ‘i⁵⁵",
+        "human": "tʂ‘i̠⁵⁵",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P158",
+    "agent_body": "tʂ‘o̠",
+    "human_body": "tʂ‘o̧",
+    "count": 1,
+    "dialects": {
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r02-c01",
+        "agent": "tʂ‘o̠²¹",
+        "human": "tʂ‘o̧²¹",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P159",
+    "agent_body": "tʂ‘ɒ",
+    "human_body": "tʂ‘ɒ̠",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r07-c01",
+        "agent": "tʂ‘ɒ³³",
+        "human": "tʂ‘ɒ̠³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P160",
+    "agent_body": "tʂ‘ə̠",
+    "human_body": "tʂ‘ə̠˞",
+    "count": 1,
+    "dialects": {
+      "05": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0050-t01-r05-c01",
+        "agent": "tʂ‘ə̠¹³",
+        "human": "tʂ‘ə̠˞¹³",
+        "dialect_id": "05"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P161",
+    "agent_body": "tʂ‘ɿ",
+    "human_body": "ts‘ɿ",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r16-c02",
+        "agent": "tʂ‘ɿ²¹",
+        "human": "ts‘ɿ²¹",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P162",
+    "agent_body": "t‘ɒ",
+    "human_body": "t‘ɷ",
+    "count": 1,
+    "dialects": {
+      "13": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0049-t01-r13-c01",
+        "agent": "t‘ɒ²¹",
+        "human": "t‘ɷ²¹",
+        "dialect_id": "13"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P163",
+    "agent_body": "t‘ɤ",
+    "human_body": "t‘y",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r06-c03",
+        "agent": "t‘ɤ³³",
+        "human": "t‘y³³",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P164",
+    "agent_body": "vei",
+    "human_body": "vɛi",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r17-c04",
+        "agent": "vei⁵⁵",
+        "human": "vɛi⁵⁵",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P165",
+    "agent_body": "vɑ",
+    "human_body": "vɑ̠",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r04-c01",
+        "agent": "vɑ²¹",
+        "human": "vɑ̠²¹",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P166",
+    "agent_body": "xe",
+    "human_body": "xe̠",
+    "count": 1,
+    "dialects": {
+      "26": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r26-c02",
+        "agent": "xe³³",
+        "human": "xe̠³³",
+        "dialect_id": "26"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P167",
+    "agent_body": "xie",
+    "human_body": "xie̠",
+    "count": 1,
+    "dialects": {
+      "25": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r25-c02",
+        "agent": "xie³³",
+        "human": "xie̠³³",
+        "dialect_id": "25"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P168",
+    "agent_body": "xu",
+    "human_body": "xɯ",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r11-c01",
+        "agent": "xu²²",
+        "human": "xɯ²²",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P169",
+    "agent_body": "xɯ",
+    "human_body": "xo̠",
+    "count": 1,
+    "dialects": {
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0026-t01-r18-c04",
+        "agent": "xɯ³³",
+        "human": "xo̠³³",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P170",
+    "agent_body": "ze",
+    "human_body": "ʑe",
+    "count": 1,
+    "dialects": {
+      "14": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r14-c03",
+        "agent": "ze¹³",
+        "human": "ʑe¹³",
+        "dialect_id": "14"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P171",
+    "agent_body": "ze̠",
+    "human_body": "ʑe̠",
+    "count": 1,
+    "dialects": {
+      "12": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0029-t01-r12-c01",
+        "agent": "ze̠³³",
+        "human": "ʑe̠³³",
+        "dialect_id": "12"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P172",
+    "agent_body": "zɑ",
+    "human_body": "ʑɑ",
+    "count": 1,
+    "dialects": {
+      "20": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r20-c03",
+        "agent": "zɑ¹³",
+        "human": "ʑɑ¹³",
+        "dialect_id": "20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P173",
+    "agent_body": "zɔ",
+    "human_body": "zɒ",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r03-c01",
+        "agent": "zɔ²¹",
+        "human": "zɒ²¹",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P174",
+    "agent_body": "zɛ̠",
+    "human_body": "ʐɛ̠",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r07-c03",
+        "agent": "zɛ̠⁵⁵",
+        "human": "ʐɛ̠⁵⁵",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P175",
+    "agent_body": "zɪ",
+    "human_body": "zɿ",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r22-c03",
+        "agent": "zɪ²¹",
+        "human": "zɿ²¹",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P176",
+    "agent_body": "zɿ",
+    "human_body": "zɪ",
+    "count": 1,
+    "dialects": {
+      "19": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r19-c01",
+        "agent": "zɿ⁵⁵",
+        "human": "zɪ⁵⁵",
+        "dialect_id": "19"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P177",
+    "agent_body": "zɿ",
+    "human_body": "zɿ̠",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r22-c03",
+        "agent": "zɿ³³",
+        "human": "zɿ̠³³",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P178",
+    "agent_body": "zɿ̠",
+    "human_body": "zɿ",
+    "count": 1,
+    "dialects": {
+      "23": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0052-t01-r23-c03",
+        "agent": "zɿ̠⁵⁵",
+        "human": "zɿ⁵⁵",
+        "dialect_id": "23"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P179",
+    "agent_body": "ȵdʑi",
+    "human_body": "ndʑi",
+    "count": 1,
+    "dialects": {
+      "06": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r06-c02",
+        "agent": "ȵdʑi²¹",
+        "human": "ndʑi²¹",
+        "dialect_id": "06"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P180",
+    "agent_body": "ȵe",
+    "human_body": "e̠",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r03-c02",
+        "agent": "ȵe⁵⁵",
+        "human": "e̠⁵⁵",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P181",
+    "agent_body": "ȵi",
+    "human_body": "ni",
+    "count": 1,
+    "dialects": {
+      "13": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0027-t01-r13-c02",
+        "agent": "ȵi⁵⁵",
+        "human": "ni⁵⁵",
+        "dialect_id": "13"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P182",
+    "agent_body": "ȵu",
+    "human_body": "ȵɯ",
+    "count": 1,
+    "dialects": {
+      "24": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r24-c01",
+        "agent": "ȵu⁵⁵",
+        "human": "ȵɯ⁵⁵",
+        "dialect_id": "24"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P183",
+    "agent_body": "ȵu",
+    "human_body": "ɳɯ̠",
+    "count": 1,
+    "dialects": {
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r02-c02",
+        "agent": "ȵu³³",
+        "human": "ɳɯ̠³³",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P184",
+    "agent_body": "ɕe",
+    "human_body": "ce",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r16-c03",
+        "agent": "ɕe⁵⁵",
+        "human": "ce⁵⁵",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P185",
+    "agent_body": "ɕɿ",
+    "human_body": "ɕɪ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0050-t01-r09-c01",
+        "agent": "ɕɿ²¹",
+        "human": "ɕɪ²¹",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P186",
+    "agent_body": "ə",
+    "human_body": "ə˞",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0831-t01-r07-c01",
+        "agent": "ə³³",
+        "human": "ə˞³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P187",
+    "agent_body": "ɡe",
+    "human_body": "ɡɛ",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0031-t01-r11-c03",
+        "agent": "ɡe²²",
+        "human": "ɡɛ²²",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P188",
+    "agent_body": "ɡu̠",
+    "human_body": "ɡɯ̠",
+    "count": 1,
+    "dialects": {
+      "18": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0474-t01-r18-c02",
+        "agent": "ɡu̠²¹",
+        "human": "ɡɯ̠²¹",
+        "dialect_id": "18"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P189",
+    "agent_body": "ɡɯ",
+    "human_body": "ɡuɯ",
+    "count": 1,
+    "dialects": {
+      "": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0399-t01-r25-c03",
+        "agent": "ɡɯ²¹",
+        "human": "ɡuɯ²¹",
+        "dialect_id": ""
+      }
+    ]
+  },
+  {
+    "pattern_id": "P190",
+    "agent_body": "ɣu",
+    "human_body": "vu",
+    "count": 1,
+    "dialects": {
+      "10": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r10-c02",
+        "agent": "ɣu³³",
+        "human": "vu³³",
+        "dialect_id": "10"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P191",
+    "agent_body": "ɤ",
+    "human_body": "ȵy",
+    "count": 1,
+    "dialects": {
+      "28": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r28-c01",
+        "agent": "ɤ⁵⁵",
+        "human": "ȵy⁵⁵",
+        "dialect_id": "28"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P192",
+    "agent_body": "ɦᴀ̠",
+    "human_body": "ɦ‘ᴀ̠",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r03-c01",
+        "agent": "ɦᴀ̠⁵⁵",
+        "human": "ɦ‘ᴀ̠⁵⁵",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P193",
+    "agent_body": "ɬe",
+    "human_body": "ɬe̠",
+    "count": 1,
+    "dialects": {
+      "10": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r10-c02",
+        "agent": "ɬe³³",
+        "human": "ɬe̠³³",
+        "dialect_id": "10"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P194",
+    "agent_body": "ɬi",
+    "human_body": "ɬ̠i",
+    "count": 1,
+    "dialects": {
+      "23": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0029-t01-r23-c03",
+        "agent": "ɬi⁵⁵",
+        "human": "ɬ̠i⁵⁵",
+        "dialect_id": "23"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P195",
+    "agent_body": "ɬɒ",
+    "human_body": "ɬɒ̠",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r08-c01",
+        "agent": "ɬɒ²¹",
+        "human": "ɬɒ̠²¹",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P196",
+    "agent_body": "ɬᴀ",
+    "human_body": "ɬᴀ̠",
+    "count": 1,
+    "dialects": {
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0033-t01-r02-c01",
+        "agent": "ɬᴀ²¹",
+        "human": "ɬᴀ̠²¹",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P197",
+    "agent_body": "ɿ",
+    "human_body": "ȵɪ",
+    "count": 1,
+    "dialects": {
+      "11": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r11-c03",
+        "agent": "ɿ²¹",
+        "human": "ȵɪ²¹",
+        "dialect_id": "11"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P198",
+    "agent_body": "ɿ",
+    "human_body": "ɪ",
+    "count": 1,
+    "dialects": {
+      "08": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0068-t01-r08-c02",
+        "agent": "ɿ³³",
+        "human": "ɪ³³",
+        "dialect_id": "08"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P199",
+    "agent_body": "ʂᴀ",
+    "human_body": "ɡᴀ",
+    "count": 1,
+    "dialects": {
+      "17": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r17-c04",
+        "agent": "ʂᴀ²¹",
+        "human": "ɡᴀ²¹",
+        "dialect_id": "17"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P200",
+    "agent_body": "ʈɿ",
+    "human_body": "ʈʅ",
+    "count": 1,
+    "dialects": {
+      "23": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0042-t01-r23-c02",
+        "agent": "ʈɿ⁵⁵",
+        "human": "ʈʅ⁵⁵",
+        "dialect_id": "23"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P201",
+    "agent_body": "ʐɿ̠",
+    "human_body": "ʐɿ",
+    "count": 1,
+    "dialects": {
+      "07": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r07-c01",
+        "agent": "ʐɿ̠³³",
+        "human": "ʐɿ³³",
+        "dialect_id": "07"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P202",
+    "agent_body": "ʑer",
+    "human_body": "ʐer",
+    "count": 1,
+    "dialects": {
+      "15": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r15-c01",
+        "agent": "ʑer²¹",
+        "human": "ʐer²¹",
+        "dialect_id": "15"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P203",
+    "agent_body": "ʑi",
+    "human_body": "ʑi̠",
+    "count": 1,
+    "dialects": {
+      "02": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r02-c02",
+        "agent": "ʑi²¹",
+        "human": "ʑi̠²¹",
+        "dialect_id": "02"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P204",
+    "agent_body": "ʑi",
+    "human_body": "ʑɪ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0029-t01-r09-c01",
+        "agent": "ʑi²¹³",
+        "human": "ʑɪ²¹³",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P205",
+    "agent_body": "ʑo",
+    "human_body": "ʑo̠",
+    "count": 1,
+    "dialects": {
+      "01": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0035-t01-r01-c02",
+        "agent": "ʑo³³",
+        "human": "ʑo̠³³",
+        "dialect_id": "01"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P206",
+    "agent_body": "ʑɿ",
+    "human_body": "zɿ",
+    "count": 1,
+    "dialects": {
+      "09": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r09-c02",
+        "agent": "ʑɿ³³",
+        "human": "zɿ³³",
+        "dialect_id": "09"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P207",
+    "agent_body": "ʑᴀ",
+    "human_body": "ʑᴀ̠",
+    "count": 1,
+    "dialects": {
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r27-c03",
+        "agent": "ʑᴀ²¹",
+        "human": "ʑᴀ̠²¹",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P208",
+    "agent_body": "ʑᴀ",
+    "human_body": "ʑᴀ̣",
+    "count": 1,
+    "dialects": {
+      "27": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r27-c04",
+        "agent": "ʑᴀ²¹",
+        "human": "ʑᴀ̣²¹",
+        "dialect_id": "27"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P209",
+    "agent_body": "ʔe",
+    "human_body": "ʔɛ",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0032-t01-r22-c04",
+        "agent": "ʔe²¹",
+        "human": "ʔɛ²¹",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P210",
+    "agent_body": "ʔnɤ",
+    "human_body": "ʔny",
+    "count": 1,
+    "dialects": {
+      "16": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r16-c01",
+        "agent": "ʔnɤ⁵⁵",
+        "human": "ʔny⁵⁵",
+        "dialect_id": "16"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P211",
+    "agent_body": "̥ɛ",
+    "human_body": "ȵɛ",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0053-t01-r04-c02",
+        "agent": "̥ɛ³³",
+        "human": "ȵɛ³³",
+        "dialect_id": "04"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P212",
+    "agent_body": "ᴀ",
+    "human_body": "a",
+    "count": 1,
+    "dialects": {
+      "22": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0028-t01-r22-c01",
+        "agent": "ᴀ³³",
+        "human": "a³³",
+        "dialect_id": "22"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P213",
+    "agent_body": "‘ə",
+    "human_body": "ɦ‘ə˞",
+    "count": 1,
+    "dialects": {
+      "03": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0047-t01-r03-c03",
+        "agent": "‘ə²¹",
+        "human": "ɦ‘ə˞²¹",
+        "dialect_id": "03"
+      }
+    ]
+  },
+  {
+    "pattern_id": "P214",
+    "agent_body": "‘ɛ",
+    "human_body": "ɦ‘ɛ",
+    "count": 1,
+    "dialects": {
+      "04": 1
+    },
+    "examples": [
+      {
+        "record_id": "yndy2016-p0047-t01-r04-c03",
+        "agent": "‘ɛ²¹",
+        "human": "ɦ‘ɛ²¹",
+        "dialect_id": "04"
+      }
+    ]
+  }
+]

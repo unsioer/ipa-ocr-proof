@@ -1,0 +1,132 @@
+{
+  "proposals": 31,
+  "imported": 0,
+  "records": [
+    {
+      "record_id": "yndy2016-p0277-t01-r16-c01",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r16-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r17-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r28-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0714-t01-r16-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0034-t01-r16-c01",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0037-t01-r16-c02",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0037-t01-r16-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0320-t01-r16-c04",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0320-t01-r17-c04",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0320-t01-r28-c04",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0700-t01-r16-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0100-t01-r27-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0216-t01-r27-c04",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0123-t01-r11-c02",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0238-t01-r27-c02",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0238-t01-r27-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r08-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r11-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0094-t01-r05-c01",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0106-t01-r05-c01",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0123-t01-r11-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0224-t01-r08-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0086-t01-r03-c02",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0087-t01-r03-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r19-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0062-t01-r21-c01",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0216-t01-r09-c01",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0216-t01-r09-c03",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0630-t01-r21-c02",
+      "status": "already_imported"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r09-c03",
+      "status": "already_imported"
+    }
+  ],
+  "human_log_unchanged": true,
+  "policy": "AI defaults only, human values win, never count as human confirmation"
+}

@@ -1,0 +1,163 @@
+{
+  "proposals": 31,
+  "imported": 31,
+  "records": [
+    {
+      "record_id": "yndy2016-p0277-t01-r16-c01",
+      "status": "imported",
+      "revision": "ai-pattern-9ad1560d6523677afb1916d888e454b39e7d460e3eb0545fbb23da061c99b535"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r16-c03",
+      "status": "imported",
+      "revision": "ai-pattern-8b608df86fa1d25fa0abbc8c74ecee550766684e1298d96026d4f3f571c66aad"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r17-c03",
+      "status": "imported",
+      "revision": "ai-pattern-40c88d7b6c61b342a045453c3699af9a4d63fbd3a1470ceefbb5a5253796733e"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r28-c03",
+      "status": "imported",
+      "revision": "ai-pattern-541650fa93f45f7a5b0b5d32889c523e77c5bf4f9eb8746365201b2f9e0535b2"
+    },
+    {
+      "record_id": "yndy2016-p0714-t01-r16-c03",
+      "status": "imported",
+      "revision": "ai-pattern-b588ba5541d6da8d5f28d6ab2886bd3f6abfcf3c7946c518d0822ad4bf446316"
+    },
+    {
+      "record_id": "yndy2016-p0034-t01-r16-c01",
+      "status": "imported",
+      "revision": "ai-pattern-690288d163307b0e74f2887a90869413759c4197d8d1a22b6c2660df2eafd04d"
+    },
+    {
+      "record_id": "yndy2016-p0037-t01-r16-c02",
+      "status": "imported",
+      "revision": "ai-pattern-f71ab41a2b2b16132cd52fd8f38fb756431be2e0cab6101ddfe111e85cec6f3a"
+    },
+    {
+      "record_id": "yndy2016-p0037-t01-r16-c03",
+      "status": "imported",
+      "revision": "ai-pattern-213183f4e3c02d9cd40d1f04f6c50408c275f6315f267523ef555e22e9e15b16"
+    },
+    {
+      "record_id": "yndy2016-p0320-t01-r16-c04",
+      "status": "imported",
+      "revision": "ai-pattern-741c93096dc040bf8f686e9d7a3f879ee34ce8b982547c2fe7d87e9a2de24490"
+    },
+    {
+      "record_id": "yndy2016-p0320-t01-r17-c04",
+      "status": "imported",
+      "revision": "ai-pattern-9d52223126e91205fafa02fbfe0a4d88bd8d3147c3c7826fd65b829930ea4d6d"
+    },
+    {
+      "record_id": "yndy2016-p0320-t01-r28-c04",
+      "status": "imported",
+      "revision": "ai-pattern-72d37c9c9e85bf73f35d6508711f76f9e4aff216dd3d7edb03dad8fd0eb2b209"
+    },
+    {
+      "record_id": "yndy2016-p0700-t01-r16-c03",
+      "status": "imported",
+      "revision": "ai-pattern-d88b019d3c9700def5e49a17e563bb4de9d86d63f20e082a13dac0392c6a0f33"
+    },
+    {
+      "record_id": "yndy2016-p0100-t01-r27-c03",
+      "status": "imported",
+      "revision": "ai-pattern-01d3f41a0e06fe4318e65e9bc5ad52b0812cd70dacd61ec51471f5f58ef88268"
+    },
+    {
+      "record_id": "yndy2016-p0216-t01-r27-c04",
+      "status": "imported",
+      "revision": "ai-pattern-162eb23d82f16a29d950b7074f7c585070a1d385709ee0932b2af947c7ae3410"
+    },
+    {
+      "record_id": "yndy2016-p0123-t01-r11-c02",
+      "status": "imported",
+      "revision": "ai-pattern-6875f7fe31e3fe782dbf2c1ffa5f6b99da7d76a3d42cca13ac3c14b58e644791"
+    },
+    {
+      "record_id": "yndy2016-p0238-t01-r27-c02",
+      "status": "imported",
+      "revision": "ai-pattern-f3520f53b33cf7b4bfd369631a3024a42e3b06ff50bf4538511fda0539177a1b"
+    },
+    {
+      "record_id": "yndy2016-p0238-t01-r27-c03",
+      "status": "imported",
+      "revision": "ai-pattern-ce7b25ba8f93bfc705d97371a452159c5f075c296ed37239baa0781063def486"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r08-c03",
+      "status": "imported",
+      "revision": "ai-pattern-2a6028795c01f1f337b2ceede4566775d642b447a0b45b4b6c81670b6bd2fdcf"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r11-c03",
+      "status": "imported",
+      "revision": "ai-pattern-f0243b432244b06a1704705ddaf0972764e54c1c978422fe184fc19da63cd656"
+    },
+    {
+      "record_id": "yndy2016-p0094-t01-r05-c01",
+      "status": "imported",
+      "revision": "ai-pattern-6ec344b8539fb42b1a472c836b2553bae85022885f5cc9bfbc7b064edf9ae06b"
+    },
+    {
+      "record_id": "yndy2016-p0106-t01-r05-c01",
+      "status": "imported",
+      "revision": "ai-pattern-eae2baaa70360bcbb35774ff797b33d22b4ea417f3839a40c06afcdb00e6e914"
+    },
+    {
+      "record_id": "yndy2016-p0123-t01-r11-c03",
+      "status": "imported",
+      "revision": "ai-pattern-9f37c858d830f22be22d16b32fcc06047da0b1d3abd1b067b04f7e2b18d80066"
+    },
+    {
+      "record_id": "yndy2016-p0224-t01-r08-c03",
+      "status": "imported",
+      "revision": "ai-pattern-382948fd2b500ed6dc8d454aabbef9ac60a017d94bffc281f0d9c122261c5c98"
+    },
+    {
+      "record_id": "yndy2016-p0086-t01-r03-c02",
+      "status": "imported",
+      "revision": "ai-pattern-caa88172a7c5a438d604062b928507bc5dafdb1c1e3fa3699a3a0141d2e79933"
+    },
+    {
+      "record_id": "yndy2016-p0087-t01-r03-c03",
+      "status": "imported",
+      "revision": "ai-pattern-212a91505f27ec4e1f2442fb013c0b3404692ffca6187e403643cf317644a46b"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r19-c03",
+      "status": "imported",
+      "revision": "ai-pattern-f53587c70cbd28d30b8daca7b2380b1905f849bade828801416f056f4f6f799e"
+    },
+    {
+      "record_id": "yndy2016-p0062-t01-r21-c01",
+      "status": "imported",
+      "revision": "ai-pattern-7c4ac8deb65b730b432866b6969cde12b812d1c89976a33de35de9d001999a98"
+    },
+    {
+      "record_id": "yndy2016-p0216-t01-r09-c01",
+      "status": "imported",
+      "revision": "ai-pattern-8d6b00167b1cd4b699add633b75f0095de83712162d4b7534439f9e295ee3fac"
+    },
+    {
+      "record_id": "yndy2016-p0216-t01-r09-c03",
+      "status": "imported",
+      "revision": "ai-pattern-e17a5d4d0836b28615f425f920361ad85ce8fffd615deb1b4031cb49cb99b90c"
+    },
+    {
+      "record_id": "yndy2016-p0630-t01-r21-c02",
+      "status": "imported",
+      "revision": "ai-pattern-c6f3eb420de43f57e586540dc4eab0b52d1c2114f0ca8938415be8bce0b0a5b0"
+    },
+    {
+      "record_id": "yndy2016-p0033-t01-r09-c03",
+      "status": "imported",
+      "revision": "ai-pattern-d29de1f5c6d02d82e47248ca2af463d4181b2e676c199bb56a8fa50f784bdc47"
+    }
+  ],
+  "human_log_unchanged": true,
+  "policy": "AI defaults only, human values win, never count as human confirmation"
+}
