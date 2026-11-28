@@ -12,6 +12,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 from postprocess_ipa import ROOT, PIPELINE, postprocess
+from proof_accounts import Database
 
 
 FIELDS = ['record_id','编号','词目','调查点编号','调查点名称','PDF页','印刷页',
@@ -24,16 +25,22 @@ def compact(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
 
 
-def export(root=ROOT, output=None):
+def export(root=ROOT, output=None, database_path=None):
     root=Path(root).absolute()
     corpus_path=root/'data/proof/corpus.jsonl'
-    review_path=root/'data/proof/reviews.jsonl'
-    # Capture the whole append-only log once, so the selection is a stable snapshot.
-    review_raw=review_path.read_bytes()
-    latest={}
-    for line in review_raw.decode('utf-8').splitlines():
-        if line.strip():
-            event=json.loads(line);latest[event['record_id']]=event
+    if database_path is None:
+        review_raw=(root/'data/proof/reviews.jsonl').read_bytes()
+        latest={}
+        for line in review_raw.decode('utf-8').splitlines():
+            if line.strip():
+                event=json.loads(line);latest[event['record_id']]=event
+        review_source='legacy-jsonl'
+    else:
+        database=Database(database_path)
+        with database.connect() as connection:
+            latest=database.current_confirmations(connection)
+        review_raw=compact([latest[rid] for rid in sorted(latest)]).encode('utf-8')
+        review_source='sqlite-shared-confirmations'
     selected=[]; stale=blank=drafts=0
     with corpus_path.open(encoding='utf-8') as source:
         for line in source:
@@ -90,7 +97,7 @@ def export(root=ROOT, output=None):
     summary=dict(exported_at=datetime.now(timezone(timedelta(hours=8))).isoformat(),records=len(rows),
         doubtful=sum('/?' in e['value'] for r,e in selected),excluded_blank_confirmations=blank,
         excluded_stale_reviews=stale,excluded_drafts=drafts,ocr_snapshot_id=snapshot_id,
-        postprocessing=PIPELINE,reviews_sha256=hashlib.sha256(review_raw).hexdigest(),
+        postprocessing=PIPELINE,review_source=review_source,reviews_sha256=hashlib.sha256(review_raw).hexdigest(),
         csv_sha256=hashlib.sha256(csv_path.read_bytes()).hexdigest())
     (output/'导出清单.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (output/'说明.md').write_text('CSV为UTF-8 with BOM，一行一个已人工确认且当前人工读音非空的来源格。人工存疑仍计入；草稿及来源指纹冲突不导出。\n\n'
@@ -104,7 +111,8 @@ def export(root=ROOT, output=None):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,help='新建导出文件夹；须不存在。默认在deliverables下按时间新建。')
+    parser.add_argument('--database',type=Path,help='从协作数据库读取共享确认；省略时使用本地 JSONL')
     args=parser.parse_args()
-    folder,summary=export(output=args.output)
+    folder,summary=export(output=args.output,database_path=args.database)
     print(folder)
     print(json.dumps(summary,ensure_ascii=False))

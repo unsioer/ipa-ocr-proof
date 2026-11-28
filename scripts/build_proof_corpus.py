@@ -4,16 +4,30 @@ import collections
 import hashlib
 import io
 import json
+import tempfile
 from pathlib import Path
 from PIL import Image
 from finalize_ocr_batch import read_jsonl, write_jsonl
 from parse_phonology import DIALECT, BOOK_ID, column_name, inventory, parse_cell
+from proof_file_io import replace_proof_file
 
 ROOT = Path(__file__).absolute().parents[1]
 
 
 def digest(value):
     return hashlib.sha256(value).hexdigest()
+
+
+def publish_proof_files(files):
+    # Stage all outputs before replacing published files; readers never see a partial JSONL.
+    with tempfile.TemporaryDirectory(dir=ROOT/'data/proof', prefix='build-') as folder:
+        pending = []
+        for index, (target, write) in enumerate(files):
+            path = Path(folder)/str(index)
+            write(path)
+            pending.append((path, target))
+        for path, target in pending:
+            replace_proof_file(path, target)
 
 
 def fingerprint(r):
@@ -142,16 +156,18 @@ def main():
     from postprocess_ipa import attach, write_report
     attach(records)
     manifest['postprocessing'] = write_report(records)
-    write_jsonl(out/'corpus.jsonl', records)
-    (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     proof = ROOT/'proof'; proof.mkdir(exist_ok=True)
     payload = json.dumps(dict(manifest=manifest,records=records),ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')
-    (proof/'corpus.js').write_text('window.PROOF_DATA = '+payload+';\n',encoding='utf-8')
     assert working.read_bytes() == before, '人工工作CSV在导入中变化，请重跑以取得最新快照'
     from freeze_ocr_results import freeze
     freeze(ROOT)
     from build_ipa_palette import write_palette
     write_palette(ROOT)
+    publish_proof_files([
+        (out/'corpus.jsonl', lambda path: write_jsonl(path, records)),
+        (out/'manifest.json', lambda path: path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')),
+        (proof/'corpus.js', lambda path: path.write_text('window.PROOF_DATA = '+payload+';\n', encoding='utf-8')),
+    ])
     print(json.dumps(manifest,ensure_ascii=False))
 
 

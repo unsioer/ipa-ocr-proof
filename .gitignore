@@ -8,6 +8,9 @@
 /data/api_benchmarks/
 /data/local_ocr_models/
 /data/local_ocr_benchmarks/
+# Rebuildable full-book targeted-review queues; keep batch evidence and decisions.
+/data/targeted_reviews/*/queue.jsonl
+/data/targeted_reviews/*/remaining-queue.jsonl
 /.venv-ipa-ocr/
 /IPA-OCR/
 
@@ -21,6 +24,7 @@ __pycache__/
 /proof/corpus.js
 /data/proof/corpus.jsonl
 /data/proof/manifest.json
+/data/proof/collaboration.sqlite3*
 
 # Rebuildable cross-page projections and spreadsheet exports.
 /data/ocr/exports/

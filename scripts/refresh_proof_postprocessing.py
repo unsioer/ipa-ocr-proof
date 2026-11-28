@@ -1,11 +1,11 @@
 """Refresh only derived postprocessing after a rule edit; preserve source/reviews."""
 import hashlib
 import json
-import os
 import tempfile
 from pathlib import Path
 
 from postprocess_ipa import ROOT, PIPELINE, attach, write_report
+from proof_file_io import replace_proof_file
 
 
 def sha(raw):
@@ -39,7 +39,7 @@ def main():
             path=folder/f'{i}.tmp';path.write_text(text,encoding='utf-8');pending.append((path,target))
         assert corpus.read_bytes()==original and manifest_path.read_bytes()==manifest_raw, '语料正在被另一流程更新，停止覆盖'
         assert sha(working.read_bytes())==manifest['manual_sha256'], '人工CSV在刷新期间改变，停止覆盖'
-        for path,target in pending:os.replace(path,target)
+        for path,target in pending:replace_proof_file(path,target)
     audit=dict(source_values_and_fingerprints_unchanged=True,source_value_fingerprint_sha256=before,
                manual_working_csv_unchanged=True,manual_sha256=manifest['manual_sha256'],
                human_reviews_and_ocr_sources='never read as normalization inputs or written; existing web reviews retain priority')

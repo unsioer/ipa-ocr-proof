@@ -1,15 +1,28 @@
-"""Local proofreading UI. Sources stay immutable; reviews are append-only JSONL."""
+"""Local and collaborative proofreading UI with immutable corpus sources."""
 import argparse
 import csv
+import copy
+import html
 import errno
+import hashlib
 import io
 import json
 import mimetypes
 import os
 import re
+import runpy
+import shutil
 import socket
+import sqlite3
+import subprocess
+import sys
+import tempfile
 import threading
+import time
+import traceback
 import uuid
+from http.cookies import CookieError, SimpleCookie
+from types import SimpleNamespace
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -17,6 +30,52 @@ from urllib.parse import urlsplit, parse_qs, unquote
 
 ROOT = Path(__file__).absolute().parent.parent
 STATES = {'unreviewed', 'verified', 'needs_review', 'unreadable', 'not_applicable'}
+BLANK_VALUE = re.compile(r'[\s\u200b\ufeff]*')
+FRONTEND_FILES = ('index.html', 'style.css', 'ipa-symbols.js', 'app.js', 'live-reload.js')
+SESSION_COOKIE = 'yi_proof_session'
+BUILD_INPUTS = (
+    'scripts/build_proof_corpus.py', 'scripts/postprocess_ipa.py',
+    'scripts/parse_phonology.py', 'scripts/finalize_ocr_batch.py',
+    'scripts/freeze_ocr_results.py', 'scripts/build_ipa_palette.py',
+    'data/excel_csv/词汇表.csv', 'data/excel_csv/音系.csv',
+    'data/phonology_rules.json', 'data/cells.jsonl', 'data/revisions.jsonl',
+)
+
+
+def file_stamp(path):
+    try:
+        info = path.stat()
+    except FileNotFoundError:
+        return None
+    return info.st_mtime_ns, info.st_size, info.st_ino
+
+
+def build_input_stamps(root):
+    stamps = {root / name: file_stamp(root / name) for name in BUILD_INPUTS}
+    page_files = {'manifest.json', 'cells.jsonl', 'revisions.jsonl', 'layout_revisions.jsonl'}
+    for page in sorted((root / 'data/ocr/pages').glob('p[0-9][0-9][0-9][0-9]')):
+        try:
+            with os.scandir(page) as entries:
+                for entry in entries:
+                    if entry.name in page_files:
+                        info = entry.stat()
+                        stamps[page / entry.name] = info.st_mtime_ns, info.st_size, info.st_ino
+        except FileNotFoundError:
+            continue  # A page folder may be replaced during the scan.
+    for path in (root / 'data/ocr/runs').glob('body*/metadata-status-overrides.jsonl'):
+        stamps[path] = file_stamp(path)
+    return stamps
+
+
+def code_digest(folder, names):
+    digest = hashlib.sha256()
+    for name in names:
+        digest.update(name.encode())
+        try:
+            digest.update(hashlib.sha256((folder / name).read_bytes()).digest())
+        except OSError:
+            digest.update(b'missing')
+    return digest.hexdigest()
 
 
 class ReviewStore:
@@ -24,19 +83,43 @@ class ReviewStore:
         self.records = {r['record_id']: r for r in records}
         self.path = Path(path)
         self.lock = threading.Lock()
+        self.retired = False
         self.events = []
         self.latest = {}
         self.by_record = {}
-        if self.path.exists():
+        self.review_stamp = None
+        self.external_review_update = False
+        self.reload_reviews()
+
+    def reload_reviews(self):
+        stamp = file_stamp(self.path)
+        if stamp == self.review_stamp:
+            return False
+        events, latest, by_record = [], {}, {}
+        if stamp is not None:
             for line in self.path.read_text(encoding='utf-8').splitlines():
                 if line.strip():
                     event = json.loads(line)
-                    self.events.append(event)
-                    self.latest[event['record_id']] = event
-                    self.by_record.setdefault(event['record_id'], []).append(event)
+                    record_id = event['record_id']
+                    events.append(event)
+                    latest[record_id] = event
+                    by_record.setdefault(record_id, []).append(event)
+        if file_stamp(self.path) != stamp:
+            raise Reloading
+        self.events, self.latest, self.by_record = events, latest, by_record
+        self.review_stamp = stamp
+        return True
 
     def save(self, body):
         with self.lock:
+            if self.retired:
+                raise Reloading
+            try:
+                if self.reload_reviews():
+                    # The watcher will refresh other open pages too.
+                    self.external_review_update = True
+            except (OSError, ValueError, KeyError) as error:
+                raise Reloading from error
             rid = body.get('record_id')
             if rid not in self.records:
                 raise ValueError('未知来源格')
@@ -47,47 +130,123 @@ class ReviewStore:
                 raise Conflict('修订已改变，请刷新并比较后再保存。')
             if body.get('base_fingerprint') != record['base_fingerprint']:
                 raise Conflict('来源已更新，请刷新并比较后再保存。')
-            value = body.get('value')
-            note = body.get('note', '')
-            reviewer = body.get('reviewer', '').strip()
-            action = body.get('action', 'draft')
-            if not isinstance(value, str) or len(value) > 10000 or not isinstance(note, str) or len(note) > 20000:
-                raise ValueError('读音或备注格式无效')
-            if action not in ('draft', 'confirm'):
-                raise ValueError('未知保存方式')
-            statuses = {key: body.get(key, 'unreviewed') for key in ('text_status', 'diacritic_status', 'tone_status')}
-            if any(v not in STATES for v in statuses.values()):
-                raise ValueError('未知校验状态')
-            if action == 'confirm':
-                statuses = {key: 'not_applicable' if record.get(key) == 'not_applicable' else 'verified'
-                            for key in statuses}
-            manual_uncertainty = '/?' in value
-            if manual_uncertainty:
-                statuses = {key: 'not_applicable' if status=='not_applicable' else 'needs_review'
-                            for key,status in statuses.items()}
-            event = dict(record_id=rid, revision=str(uuid.uuid4()), previous_revision=revision,
-                         base_fingerprint=record['base_fingerprint'],
-                         old_value=latest['value'] if latest and latest['base_fingerprint'] == record['base_fingerprint'] else record.get('postprocessed_value', record['base_value']),
-                         source_base_value=record['base_value'],
-                         postprocessing=record.get('postprocessing'),
-                         previous_review_value=latest['value'] if latest else None,
-                         value=value, note=note, reviewer=reviewer or '未署名', action=action,
-                         reviewed_by='human' if action == 'confirm' else None,
-                         manual_uncertainty=manual_uncertainty,
-                         confirmation_scope='whole_cell' if action == 'confirm' else None,
-                         timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
+            event = review_event(record, latest, body, body.get('reviewer', '').strip())
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open('a', encoding='utf-8', newline='\n') as handle:
                 handle.write(json.dumps(event, ensure_ascii=False) + '\n')
                 handle.flush()
+            self.review_stamp = file_stamp(self.path)
             self.events.append(event)
             self.latest[rid] = event
             self.by_record.setdefault(rid, []).append(event)
             return event
 
 
+def review_event(record, latest, body, reviewer):
+    value = body.get('value')
+    note = body.get('note', '')
+    action = body.get('action', 'draft')
+    rid = record['record_id']
+    revision = latest['revision'] if latest else None
+    if not isinstance(value, str) or len(value) > 10000 or not isinstance(note, str) or len(note) > 20000:
+        raise ValueError('读音或备注格式无效')
+    if action not in ('draft', 'confirm'):
+        raise ValueError('未知保存方式')
+    statuses = {key: body.get(key, 'unreviewed') for key in ('text_status', 'diacritic_status', 'tone_status')}
+    if any(v not in STATES for v in statuses.values()):
+        raise ValueError('未知校验状态')
+    if action == 'confirm':
+        statuses = {key: 'not_applicable' if record.get(key) == 'not_applicable' else 'verified'
+                    for key in statuses}
+    manual_uncertainty = '/?' in value
+    if manual_uncertainty:
+        statuses = {key: 'not_applicable' if status=='not_applicable' else 'needs_review'
+                    for key,status in statuses.items()}
+    return dict(record_id=rid, revision=str(uuid.uuid4()), previous_revision=revision,
+                 base_fingerprint=record['base_fingerprint'],
+                 old_value=latest['value'] if latest and latest['base_fingerprint'] == record['base_fingerprint'] else record.get('postprocessed_value', record['base_value']),
+                 source_base_value=record['base_value'],
+                 postprocessing=record.get('postprocessing'),
+                 previous_review_value=latest['value'] if latest else None,
+                 value=value, note=note, reviewer=reviewer or '未署名', action=action,
+                 reviewed_by='human' if action == 'confirm' else None,
+                 manual_uncertainty=manual_uncertainty,
+                 confirmation_scope='whole_cell' if action == 'confirm' else None,
+                 timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
+
+
 class Conflict(Exception):
     pass
+
+
+class Reloading(Exception):
+    pass
+
+
+class Unauthorized(Exception):
+    pass
+
+
+class CollaborationStore:
+    def __init__(self, records, database):
+        self.records = {r['record_id']: r for r in records}
+        self.database = database
+        self.lock = threading.Lock()
+        self.retired = False
+
+    @staticmethod
+    def event(row):
+        return json.loads(row['payload']) if row else None
+
+    def view(self, connection, user_id, *, record_id=None, word_ids=None, history=False, personal=True):
+        latest, drafts, events = {}, {}, []
+        if not history and record_id is None:
+            latest = self.database.current_confirmations(connection, word_ids)
+            if personal:
+                scope = '' if word_ids is None else ' AND drafts.record_id IN (' + ','.join('?' for _ in word_ids) + ')'
+                mine = connection.execute('SELECT payload FROM drafts JOIN review_events USING(revision) '
+                                          'WHERE drafts.user_id=?' + scope, (user_id, *(word_ids or ())))
+                drafts = {event['record_id']: event for event in map(self.event, mine)}
+        else:
+            sql = 'SELECT payload FROM review_events WHERE (shared=1 OR user_id=?)'
+            params = (user_id,)
+            if record_id is not None:
+                sql += ' AND record_id=?'
+                params += (record_id,)
+            events = list(map(self.event, connection.execute(sql + ' ORDER BY seq', params)))
+        return SimpleNamespace(latest=latest, drafts=drafts, events=events)
+
+    def save(self, body, token):
+        with self.lock, self.database.connect(write=True) as connection:
+            if self.retired:
+                raise Reloading
+            user = self.database.session_user(connection, token)
+            if user is None:
+                raise Unauthorized
+            if body.get('expected_author_id', user['id']) != user['id']:
+                raise Conflict('登录账号已更换，请切回原账号，或打开新页面重新开始。')
+            rid = body.get('record_id')
+            if rid not in self.records:
+                raise ValueError('未知来源格')
+            record = self.records[rid]
+            if body.get('base_fingerprint') != record['base_fingerprint']:
+                raise Conflict('来源已更新，请比较最新来源后再保存。')
+            latest = self.event(connection.execute(
+                'SELECT payload FROM review_events WHERE record_id=? AND shared=1 ORDER BY seq DESC LIMIT 1',
+                (rid,)).fetchone())
+            draft = self.event(connection.execute(
+                'SELECT payload FROM drafts JOIN review_events USING(revision) '
+                'WHERE drafts.user_id=? AND drafts.record_id=?', (user['id'], rid)).fetchone())
+            revision = latest['revision'] if latest else None
+            draft_revision = draft['revision'] if draft else None
+            if body.get('expected_revision') != revision or body.get('expected_draft_revision') != draft_revision:
+                raise Conflict('共享确认或你的草稿已变动，请比较最新版本后再保存。')
+            action = body.get('action', 'draft')
+            event = review_event(record, (draft or latest) if action == 'draft' else latest, body, user['name'])
+            event.update(author_id=user['id'], previous_shared_revision=revision,
+                         previous_draft_revision=draft_revision)
+            self.database.add_event(connection, event)
+            return event
 
 
 class Catalog:
@@ -95,19 +254,24 @@ class Catalog:
     CELL_FIELDS = ('record_id book_entry_id headword_raw dialect_id dialect_name pdf_page printed_page page_series word_column '
                    'bbox_image polygon_image image_size bbox_pdf crop_path page_image layout_status text_status diacritic_status '
                    'tone_status blank_status base_value base_provenance base_fingerprint postprocessed_value record_type '
-                   'source_row_number dialect_association_status context_crop_path layout_geometry_status').split()
+                   'source_row_number dialect_association_status context_crop_path layout_geometry_status ai_revision').split()
     REVIEW_FIELDS = ('record_id revision previous_revision base_fingerprint value note reviewer action reviewed_by '
-                     'timestamp text_status diacritic_status tone_status manual_uncertainty').split()
+                     'timestamp text_status diacritic_status tone_status manual_uncertainty author_id previous_shared_revision').split()
 
     def __init__(self, records, store):
-        self.records=records;self.store=store;self.words={}
-        for r in records:self.words.setdefault(r['book_entry_id'], []).append(r)
+        self.store = store
+        self.words = {}
+        for record in records:
+            self.words.setdefault(record['book_entry_id'], []).append(record)
+        # OCR rows can interleave word columns. Navigate in the displayed word order.
+        self.records = [record for rows in self.words.values() for record in rows]
+        self.positions = {record['record_id']: i for i, record in enumerate(self.records)}
 
     @staticmethod
     def options(query):
         opts={k:query.get(k,[default])[0] for k,default in [('q',''),('kind','all'),('filter','all'),('page','all'),('exclude_blank','1')]}
         opts['q']=opts['q'].strip().lower()
-        if len(opts['q'])>500 or opts['kind'] not in ('all','human','ocr','notes') or opts['filter'] not in ('all','issues','edited','manual-doubt','confirmed','pending'):
+        if len(opts['q'])>500 or opts['kind'] not in ('all','human','ocr','notes') or opts['filter'] not in ('all','issues','edited','manual-doubt','confirmed','pending','ai','drafts'):
             raise ValueError('未知筛选条件')
         if opts['page']!='all' and not opts['page'].isdigit():raise ValueError('页码格式无效')
         if opts['exclude_blank'] not in ('0','1'):raise ValueError('空白筛选格式无效')
@@ -122,7 +286,10 @@ class Catalog:
 
     def matches(self,r,opts,ignore_status=False):
         latest,review,conflict,value=self.state(r)
-        if opts['exclude_blank']=='1' and not value.strip():return False
+        confirmed=bool(review and review['action']=='confirm')
+        if opts['exclude_blank'] == '1' and BLANK_VALUE.fullmatch(value):
+            if ignore_status or opts['filter'] != 'drafts':
+                return False
         if opts['page']!='all' and str(r['pdf_page'])!=opts['page']:return False
         note=r.get('dialect_association_status')=='not_asserted_source_position_only'
         human=bool(re.search('human|manual|人工',str(r.get('base_provenance','')),re.I))
@@ -130,35 +297,43 @@ class Catalog:
         if not (kind=='all' or kind=='notes' and note or kind=='human' and human or kind=='ocr' and not human and not note):return False
         if opts['q'] and not any(opts['q'] in str(v or '').lower() for v in (r['book_entry_id'],r['headword_raw'],r.get('dialect_name'),r['record_id'],value)):return False
         if ignore_status:return True
-        status=opts['filter'];confirmed=bool(review and review['action']=='confirm')
+        status=opts['filter']
         return (status=='all' or status=='issues' and (r.get('issues') or conflict or '/?' in value)
                 or status=='manual-doubt' and '/?' in value or status=='edited' and latest is not None
-                or status=='confirmed' and confirmed or status=='pending' and not confirmed)
+                or status=='drafts' and r['record_id'] in getattr(self.store,'drafts',{})
+                or status=='confirmed' and confirmed or status=='pending' and not confirmed or status=='ai' and bool(r.get('ai_revision')))
 
     def browse(self,query):
         opts=self.options(query);limit=int(query.get('limit',['100'])[0]);offset=int(query.get('offset',['0'])[0])
         if not 1<=limit<=200 or offset<0:raise ValueError('索引分页范围无效')
-        groups={};total=confirmed=filtered=0
+        groups={};total=confirmed=filtered=0;pending=[]
         for r in self.records:
-            if not self.matches(r,opts,True):continue
-            total+=1;review=self.state(r)[1];done=bool(review and review['action']=='confirm');confirmed+=done
+            review=self.state(r)[1];done=bool(review and review['action']=='confirm')
+            if self.matches(r,opts,True):total+=1;confirmed+=done
             if not self.matches(r,opts):continue
             filtered+=1;key=r['book_entry_id']
+            if not done:pending.append(r)
             if key not in groups:groups[key]=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],printed_page=r.get('printed_page'),cells=0,confirmed=0,first_record_id=r['record_id'],first_pending_record_id=None)
             item=groups[key];item['cells']+=1;item['confirmed']+=done
             if not done and item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
         words=list(groups.values());anchor=query.get('word',[''])[0];selected=None
-        if query.get('locate',[''])[0]=='pending':
+        after=query.get('after',[''])[0];next_pending=None
+        if after:
+            if after not in self.positions:raise ValueError('下一条定位来源格不存在')
+            next_pending=next((r for r in pending if self.positions[r['record_id']]>self.positions[after]),None)
+            if next_pending:selected=next(i for i,w in enumerate(words) if w['book_entry_id']==next_pending['book_entry_id'])
+        elif query.get('locate',[''])[0]=='pending':
             selected=next((i for i,w in enumerate(words) if w['first_pending_record_id']),None)
         elif anchor in groups:
             selected=next(i for i,w in enumerate(words) if w['book_entry_id']==anchor)
             move=query.get('navigate',[''])[0]
             if move in ('next','previous'):selected=max(0,min(len(words)-1,selected+(1 if move=='next' else -1)))
-        if selected is None and words:selected=min(offset,len(words)-1)
+        if selected is None and words and not after and query.get('locate',[''])[0]!='pending':selected=min(offset,len(words)-1)
         if selected is not None:offset=(selected//limit)*limit
+        elif after and words:offset=min(offset, ((len(words)-1)//limit)*limit)
         selection=None
         if selected is not None:
-            w=words[selected];rid=w['first_pending_record_id'] if query.get('locate',[''])[0]=='pending' else None
+            w=words[selected];rid=next_pending['record_id'] if next_pending else w['first_pending_record_id'] if query.get('locate',[''])[0]=='pending' else None
             selection=dict(book_entry_id=w['book_entry_id'],record_id=rid or w['first_record_id'],word_index=selected)
         return dict(words=words[offset:offset+limit],offset=offset,limit=limit,word_count=len(words),cell_count=filtered,
                     progress=dict(confirmed=confirmed,total=total),selection=selection,
@@ -177,7 +352,11 @@ class Catalog:
             result.append(small)
             latest=self.store.latest.get(r['record_id'])
             if latest:reviews[r['record_id']]={k:latest[k] for k in self.REVIEW_FIELDS if k in latest}
-        return dict(records=result,reviews=reviews,revision=len(self.store.events))
+        response = dict(records=result,reviews=reviews,revision=len(self.store.events))
+        if hasattr(self.store, 'drafts'):
+            response['drafts'] = {r['record_id']: self.store.drafts[r['record_id']] for r in rows
+                                  if r['record_id'] in self.store.drafts}
+        return response
 
 
 class ProofHTTPServer(ThreadingHTTPServer):
@@ -190,15 +369,73 @@ class ProofHTTPServer(ThreadingHTTPServer):
         super().server_bind()
 
 
-def make_server(root=ROOT, port=8765, reviews=None, auto_port=False):
-    if not 0 <= port <= 65535:
-        raise ValueError('端口须在0至65535之间')
-    root = Path(root).absolute()
-    with (root / 'data/proof/corpus.jsonl').open(encoding='utf-8') as f:
-        records = [json.loads(s) for s in f if s.strip()]
+def export_fields(record, latest):
+    conflict = bool(latest and latest['base_fingerprint'] != record['base_fingerprint'])
+    current = None if conflict else latest
+    value = current['value'] if current else record.get('postprocessed_value', record['base_value'])
+    return dict(current_review=current, stale_review=latest if conflict else None,
+                source_conflict=conflict, manual_uncertainty='/?' in value, current_value=value)
+
+
+def excel_text(value):
+    if isinstance(value, str) and value.lstrip().startswith(('=', '+', '-', '@')):
+        return "'" + value
+    return value
+
+
+def export_csv(output, records, latest_by_record, confirmed, collaboration):
+    writer = csv.writer(output)
+    columns = ['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式',
+               '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint',
+               'source_conflict', 'stale_review_value', 'stale_revision', '记录类型', '来源行', '调查点关联状态', '人工存疑']
+    writer.writerow(columns + (['校对账号'] if collaboration else []))
+    for record in records:
+        fields = export_fields(record, latest_by_record.get(record['record_id']))
+        review = fields['current_review'] or {}
+        if confirmed and review.get('action') != 'confirm':
+            continue
+        stale = fields['stale_review'] or {}
+        row = [record['record_id'], record['book_entry_id'], record['headword_raw'],
+               record.get('dialect_name', record['dialect_id']), record['pdf_page'], record['printed_page'],
+               record['base_value'], fields['current_value'], review.get('action', ''),
+               *[review.get(key, record.get(key, 'unreviewed')) for key in ('text_status', 'diacritic_status', 'tone_status')],
+               review.get('reviewer', ''), review.get('note', ''), review.get('revision', ''), record['base_fingerprint'],
+               fields['source_conflict'], stale.get('value', ''), stale.get('revision', ''), record.get('record_type', 'dialect_reading'),
+               record.get('source_row_number', ''), record.get('dialect_association_status', ''), fields['manual_uncertainty']]
+        if collaboration:
+            writer.writerow([*map(excel_text, row), review.get('author_id', '')])
+        else:
+            writer.writerow(row)
+
+
+def make_handler(root, reviews=None, *, database_path=None, base_path='', public_origin=None):
+    database = None
+    if database_path is not None:
+        if reviews is not None:
+            raise ValueError('--reviews 与协作数据库模式不能同时使用。')
+        origin = urlsplit(public_origin or '')
+        if (origin.scheme != 'https' or not origin.hostname or origin.username is not None or
+                origin.path or origin.query or origin.fragment or public_origin != 'https://' + origin.netloc):
+            raise ValueError('协作模式须指定 HTTPS 站点来源，例如 https://enatsu.top（不带路径）。')
+        if not re.fullmatch(r'(?:/[a-zA-Z0-9][a-zA-Z0-9_-]*)+', base_path):
+            raise ValueError('协作模式须指定子路径，例如 /ipa-ocr-proof（末尾不加斜线）。')
+        database = runpy.run_path(str(ROOT / 'scripts/proof_accounts.py'))['Database'](database_path)
+    elif base_path or public_origin:
+        raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
+    login_slots = threading.BoundedSemaphore(2)
+    # Close the disk handle before parsing the large JSONL so Windows can replace it.
+    with io.BytesIO((root / 'data/proof/corpus.jsonl').read_bytes()) as snapshot:
+        records = [json.loads(line.decode('utf-8')) for line in snapshot if line.strip()]
+    ai_revision_count=0
+    if (root/'data/proof/ai-revisions.jsonl').exists():
+        attach_ai_revisions = runpy.run_path(str(ROOT / 'scripts/proof_ai_revisions.py'))['attach_ai_revisions']
+        ai_revision_count=attach_ai_revisions(records,root/'data/proof/ai-revisions.jsonl')
     manifest_path = root / 'data/proof/manifest.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
-    store = ReviewStore(records, reviews or root / 'data/proof/reviews.jsonl')
+    if manifest.get('records', len(records)) != len(records):
+        raise ValueError('语料与清单格数不一致')
+    store = (CollaborationStore(records, database) if database else
+             ReviewStore(records, reviews or root / 'data/proof/reviews.jsonl'))
     catalog=Catalog(records,store)
     pages=sorted({(r['pdf_page'],r.get('printed_page')) for r in records})
 
@@ -206,42 +443,123 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False):
         def log_message(self, *args):
             pass
 
-        def respond(self, code, content, kind='application/json; charset=utf-8', filename=None):
-            if not isinstance(content, bytes):
-                content = json.dumps(content, ensure_ascii=False,separators=(',',':')).encode('utf-8')
+        def start_response(self, code, kind, length, filename=None, headers=()):
             self.send_response(code)
             self.send_header('Content-Type', kind)
-            self.send_header('Content-Length', str(len(content)))
+            self.send_header('Content-Length', str(length))
             self.send_header('Cache-Control', 'no-store')
             self.send_header('X-Content-Type-Options', 'nosniff')
+            if database:
+                self.send_header('Content-Security-Policy',
+                                 "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
+                                 "object-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'self'")
+                self.send_header('Referrer-Policy', 'same-origin')
             if filename:
                 self.send_header('Content-Disposition', f'attachment; filename="{filename}"')
+            for key, value in headers:
+                self.send_header(key, value)
             self.end_headers()
+
+        def respond(self, code, content, kind='application/json; charset=utf-8', filename=None, headers=()):
+            if not isinstance(content, bytes):
+                content = json.dumps(content, ensure_ascii=False,separators=(',',':')).encode('utf-8')
+            self.start_response(code, kind, len(content), filename, headers)
             try:self.wfile.write(content)
             except (BrokenPipeError,ConnectionResetError):pass  # canceled navigation/search
 
-        def do_GET(self):
+        def redirect(self, path):
+            return self.respond(303, b'', headers=(('Location', base_path + path),))
+
+        def route(self):
             parsed = urlsplit(self.path)
+            if base_path and not parsed.path.startswith(base_path + '/'):
+                return None
+            return parsed._replace(path=parsed.path[len(base_path):])
+
+        def session_token(self):
+            cookie = SimpleCookie()
+            try:
+                cookie.load(self.headers.get('Cookie', ''))
+            except CookieError:
+                return None
+            return cookie[SESSION_COOKIE].value if SESSION_COOKIE in cookie else None
+
+        def login_page(self, code=200, message=''):
+            prefix = html.escape(base_path, quote=True)
+            page = f"""<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 · 彝语原图校对台</title>
+<body style="max-width:32rem;margin:10vh auto;padding:1rem;font-family:system-ui">
+<h1>彝语原图校对台</h1>
+<p role="status">{html.escape(message)}</p>
+<form action="{prefix}/login" method="post">
+<p><label>账号 <input name="username" autocomplete="username" required maxlength="64"></label></p>
+<p><label>密码 <input type="password" name="password" autocomplete="current-password" required maxlength="256"></label></p>
+<button type="submit">登录</button></form></body></html>"""
+            return self.respond(code, page.encode('utf-8'), 'text/html; charset=utf-8')
+
+        def cookie(self, token, max_age):
+            return ('Set-Cookie', f'{SESSION_COOKIE}={token}; Path={base_path}/; Max-Age={max_age}; '
+                    'Secure; HttpOnly; SameSite=Strict')
+
+        def do_GET(self):
+            if database and urlsplit(self.path).path == base_path:
+                return self.redirect('/')
+            parsed = self.route()
+            if parsed is None:
+                return self.respond(404, {'error': '未找到'})
+            user = None
+            if database:
+                try:
+                    with database.connect() as connection:
+                        user = database.session_user(connection, self.session_token())
+                except sqlite3.OperationalError:
+                    return self.respond(503, {'error': '协作数据库暂不可用，请稍后再试。'})
+                if parsed.path == '/login':
+                    return self.redirect('/') if user else self.login_page()
+                if user is None:
+                    if parsed.path in ('/', '/proof/', '/proof/index.html'):
+                        return self.redirect('/login')
+                    return self.respond(401, {'error': '请先登录。'})
+            try:
+                return self.get_route(parsed, user)
+            except sqlite3.OperationalError:
+                return self.respond(503, {'error': '协作数据库暂不可用，请稍后再试。'})
+
+        def get_route(self, parsed, user):
+            if parsed.path == '/api/code-version':
+                return self.respond(200, {'version': self.code_version()})
             if parsed.path in ('/api/bootstrap','/api/words','/api/word','/api/cell'):
                 query=parse_qs(parsed.query,keep_blank_values=True)
                 try:
-                    with store.lock:
-                        if parsed.path=='/api/bootstrap':
-                            data=dict(api_version=2,records=len(records),words=len(catalog.words),pages=[dict(pdf_page=p,printed_page=n) for p,n in pages],index_page_size=100)
-                        elif parsed.path=='/api/words':data=catalog.browse(query)
-                        elif parsed.path=='/api/word':data=catalog.word(query)
-                        else:
-                            rid=query.get('record_id',[''])[0]
-                            if rid not in store.records:raise KeyError('来源格不存在')
-                            data=dict(record=store.records[rid],events=list(store.by_record.get(rid,[])))
+                    if parsed.path == '/api/bootstrap':
+                        data = dict(api_version=2, records=len(records), words=len(catalog.words),
+                                    pages=[dict(pdf_page=p, printed_page=n) for p, n in pages], index_page_size=100)
+                        if user:
+                            data['user'] = dict(user)
+                    elif user:
+                        rid = query.get('record_id', [''])[0] if parsed.path == '/api/cell' else None
+                        word_ids = None
+                        if parsed.path == '/api/word':
+                            word = query.get('word', [''])[0]
+                            if word not in catalog.words:
+                                raise KeyError('词目不存在')
+                            word_ids = [r['record_id'] for r in catalog.words[word]]
+                        with database.connect() as connection:
+                            view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
+                        data = self.catalog_data(parsed.path, query, view)
+                    else:
+                        with store.lock:
+                            data = self.catalog_data(parsed.path, query, store)
                     return self.respond(200,data)
                 except (ValueError,TypeError) as error:return self.respond(400,{'error':str(error)})
                 except KeyError as error:return self.respond(404,{'error':str(error)})
             if parsed.path == '/api/server-info':
                 return self.respond(200, {'pid': os.getpid(), 'confirmation_scope': 'whole_cell',
-                                          'reviewer_required': False, 'manual_uncertainty_marker': '/?',
+                                          'reviewer_required': bool(database), 'manual_uncertainty_marker': '/?',
                                           'confirmed_may_be_uncertain': True,
                                           'api_version':2,
+                                          'ai_revision_count':ai_revision_count,
                                           'postprocessing_rules': manifest.get('postprocessing',{}).get('rule_ids',[])})
             if parsed.path in ('/api/corpus','/api/reviews','/proof/corpus.js'):
                 return self.respond(410, {'error':'已改为按需加载，请刷新校对台；全量数据请使用导出。'})
@@ -259,68 +577,164 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False):
                                     'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson', f'ocr-source.{fmt}')
             if parsed.path == '/api/export':
                 fmt = parse_qs(parsed.query).get('format', ['csv'])[0]
-                if fmt == 'history':
-                    raw = ''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in store.events).encode('utf-8')
-                    return self.respond(200, raw, 'application/x-ndjson', 'review-history.jsonl')
-                merged = []
-                for r in records:
-                    latest = store.latest.get(r['record_id'])
-                    conflict = bool(latest and latest['base_fingerprint'] != r['base_fingerprint'])
-                    current = None if conflict else latest
-                    merged.append(dict(r, current_review=current, stale_review=latest if conflict else None,
-                                       source_conflict=conflict,
-                                       manual_uncertainty='/?' in (current['value'] if current else r.get('postprocessed_value', r['base_value'])),
-                                       current_value=current['value'] if current else r.get('postprocessed_value', r['base_value'])))
-                if fmt == 'jsonl':
-                    raw = ''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in merged).encode('utf-8')
-                    return self.respond(200, raw, 'application/x-ndjson', 'proof-current.jsonl')
-                if fmt != 'csv':
+                if fmt not in ('csv', 'jsonl', 'history', 'confirmed', 'drafts') or fmt == 'drafts' and not user:
                     return self.respond(400, {'error': '未知导出格式'})
-                output = io.StringIO(newline='')
-                writer = csv.writer(output)
-                writer.writerow(['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式', '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint', 'source_conflict', 'stale_review_value', 'stale_revision','记录类型','来源行','调查点关联状态', '人工存疑'])
-                for r in merged:
-                    review = r['current_review'] or {}
-                    stale = r['stale_review'] or {}
-                    writer.writerow([r['record_id'], r['book_entry_id'], r['headword_raw'], r.get('dialect_name', r['dialect_id']), r['pdf_page'], r['printed_page'], r['base_value'], r['current_value'], review.get('action', ''), *[review.get(k, r.get(k, 'unreviewed')) for k in ('text_status', 'diacritic_status', 'tone_status')], review.get('reviewer', ''), review.get('note', ''), review.get('revision', ''), r['base_fingerprint'], r['source_conflict'], stale.get('value', ''), stale.get('revision', ''),r.get('record_type','dialect_reading'),r.get('source_row_number',''),r.get('dialect_association_status',''), r['manual_uncertainty']])
-                return self.respond(200, output.getvalue().encode('utf-8-sig'), 'text/csv; charset=utf-8', 'proof-current.csv')
+                if user:
+                    with database.connect() as connection:
+                        snapshot = store.view(connection, user['id'], history=fmt == 'history',
+                                              personal=fmt == 'drafts')
+                else:
+                    with store.lock:
+                        snapshot = SimpleNamespace(latest=store.latest.copy(), events=tuple(store.events))
+                return self.export(fmt, snapshot)
             relative = unquote(parsed.path).lstrip('/') or 'proof/index.html'
             if relative == 'proof/':
                 relative += 'index.html'
             parts = Path(relative).parts
             if not parts or parts[0] not in ('proof', 'derived') or any(p in ('..', '.') or p.startswith('.') for p in parts):
                 return self.respond(404, {'error': '未找到'})
+            if '\\' in relative or (parts[0] == 'proof' and
+                                        (len(parts) != 2 or parts[1] not in FRONTEND_FILES)):
+                return self.respond(404, {'error': '未找到'})
             target = root / relative
-            # Resolve only for containment/security; absolute() is used elsewhere for Windows portability.
             try:
-                if not target.resolve().is_relative_to(root.resolve()) or not target.is_file():
+                allowed = root.resolve() / parts[0]
+                if (not target.resolve().is_relative_to(allowed) or not target.is_file() or
+                        database and parts[0] == 'derived' and target.suffix.lower()
+                        not in ('.png', '.jpg', '.jpeg', '.webp', '.gif', '.bmp', '.tif', '.tiff')):
                     return self.respond(404, {'error': '未找到'})
                 raw = target.read_bytes()
-            except OSError:
+            except (OSError, ValueError):
                 return self.respond(404, {'error': '未找到'})
+            if relative == 'proof/index.html':
+                version = self.code_version()
+                meta = f'<meta name="proof-code-version" content="{version}">'.encode()
+                if database:
+                    base = f'<base href="{base_path}/proof/"><meta name="proof-collaboration" content="1">'.encode()
+                    raw = raw.replace(b'<head>', b'<head>' + base, 1)
+                raw = raw.replace(b'</head>', meta + b'</head>', 1)
             return self.respond(200, raw, mimetypes.guess_type(str(target))[0] or 'application/octet-stream')
 
+        def code_version(self):
+            return self.server.backend_version + ':' + code_digest(root / 'proof', FRONTEND_FILES)
+
+        def catalog_data(self, path, query, snapshot):
+            if path == '/api/cell':
+                rid = query.get('record_id', [''])[0]
+                if rid not in store.records:
+                    raise KeyError('来源格不存在')
+                events = snapshot.events if database else list(store.by_record.get(rid, []))
+                return dict(record=store.records[rid], events=events)
+            scoped = copy.copy(catalog)
+            scoped.store = snapshot
+            return scoped.browse(query) if path == '/api/words' else scoped.word(query)
+
+        def export(self, fmt, snapshot):
+            names = {'history': 'review-history.jsonl', 'drafts': 'proof-my-drafts.jsonl',
+                     'jsonl': 'proof-current.jsonl', 'csv': 'proof-current.csv',
+                     'confirmed': 'proof-confirmed.csv'}
+            csv_output = fmt in ('csv', 'confirmed')
+            kind = 'text/csv; charset=utf-8' if csv_output else 'application/x-ndjson'
+            with tempfile.TemporaryFile(mode='w+b') as raw:
+                with io.TextIOWrapper(raw, encoding='utf-8-sig' if csv_output else 'utf-8', newline='') as output:
+                    if fmt in ('history', 'drafts'):
+                        events = snapshot.events if fmt == 'history' else snapshot.drafts.values()
+                        for event in events:
+                            output.write(json.dumps(event, ensure_ascii=False) + '\n')
+                    elif csv_output:
+                        export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
+                    else:
+                        for record in records:
+                            fields = export_fields(record, snapshot.latest.get(record['record_id']))
+                            output.write(json.dumps(dict(record, **fields), ensure_ascii=False) + '\n')
+                    output.flush()
+                    length = raw.tell()
+                    raw.seek(0)
+                    self.start_response(200, kind, length, names[fmt])
+                    try:
+                        shutil.copyfileobj(raw, self.wfile, length=256 * 1024)
+                    except (BrokenPipeError, ConnectionResetError):
+                        pass
+
+        def read_body(self, max_bytes=100000):
+            length = int(self.headers.get('Content-Length', '0'))
+            if not 0 < length <= max_bytes:
+                raise ValueError('请求过大或为空')
+            return self.rfile.read(length).decode('utf-8')
+
+        def login(self):
+            if self.headers.get_content_type() != 'application/x-www-form-urlencoded':
+                return self.login_page(415, '请通过登录页提交。')
+            try:
+                fields = parse_qs(self.read_body(8192), max_num_fields=2)
+                if not login_slots.acquire(blocking=False):
+                    return self.login_page(429, '登录请求较多，请稍后重试。')
+                try:
+                    token = database.login(fields.get('username', [''])[0].strip(),
+                                           fields.get('password', [''])[0])
+                finally:
+                    login_slots.release()
+            except ValueError:
+                token = None
+            if not token:
+                return self.login_page(401, '账号或密码无效。')
+            database.logout(self.session_token())
+            return self.respond(303, b'', headers=(('Location', base_path + '/'),
+                                                  self.cookie(token, database.session_seconds)))
+
         def do_POST(self):
-            if urlsplit(self.path).path != '/api/reviews':
+            parsed = self.route()
+            if not parsed or parsed.path not in (('/api/reviews', '/login', '/logout') if database else ('/api/reviews',)):
                 return self.respond(404, {'error': '未找到'})
             origin = self.headers.get('Origin')
-            if origin and origin != f'http://{self.headers.get("Host")}':
+            if database and origin != public_origin or not database and origin and origin != f'http://{self.headers.get("Host")}':
                 return self.respond(403, {'error': '仅允许本页保存'})
             try:
-                length = int(self.headers.get('Content-Length', '0'))
-                if not 0 < length <= 100000:
-                    raise ValueError('请求过大或为空')
-                body = json.loads(self.rfile.read(length).decode('utf-8'))
-                self.respond(201, store.save(body))
+                if parsed.path == '/login':
+                    return self.login()
+                if parsed.path == '/logout':
+                    database.logout(self.session_token())
+                    return self.respond(303, b'', headers=(('Location', base_path + '/login'), self.cookie('', 0)))
+                if database:
+                    if self.headers.get_content_type() != 'application/json':
+                        return self.respond(415, {'error': '仅支持 JSON 保存请求。'})
+                    token = self.session_token()
+                    with database.connect() as connection:
+                        if not database.session_user(connection, token):
+                            raise Unauthorized
+                    event = store.save(json.loads(self.read_body()), token)
+                else:
+                    event = store.save(json.loads(self.read_body()))
+                return self.respond(201, event)
+            except Unauthorized:
+                return self.respond(401, {'error': '登录已失效，请重新登录。'})
             except Conflict as error:
-                self.respond(409, {'error': str(error)})
+                return self.respond(409, {'error': str(error)})
+            except Reloading:
+                return self.respond(503, {'error': '校对服务已重载，草稿已保留，请重试保存。'})
+            except sqlite3.OperationalError:
+                return self.respond(503, {'error': '协作数据库暂不可用，请稍后再试。'})
             except (ValueError, TypeError, AttributeError) as error:
-                self.respond(400, {'error': str(error)})
+                return self.respond(400, {'error': str(error)})
 
+    return Handler, store
+
+
+def make_server(root=ROOT, port=8765, reviews=None, auto_port=False, *, database_path=None,
+                base_path='', public_origin=None):
+    if not 0 <= port <= 65535:
+        raise ValueError('端口须在0至65535之间')
+    root = Path(root).absolute()
+    options = dict(database_path=database_path, base_path=base_path, public_origin=public_origin)
+    if database_path is not None:
+        database_file = Path(database_path).resolve()
+        if any(database_file.is_relative_to(root.resolve() / folder) for folder in ('proof', 'derived')):
+            raise ValueError('协作数据库必须放在网页和图片目录以外。')
+    handler, store = make_handler(root, reviews, **options)
     candidate = port
     while True:
         try:
-            server = ProofHTTPServer(('127.0.0.1', candidate), Handler)
+            server = ProofHTTPServer(('127.0.0.1', candidate), handler)
             break
         except OSError as error:
             occupied = error.errno in (errno.EADDRINUSE, errno.EACCES) or getattr(error, 'winerror', None) in (10048, 10013)
@@ -329,20 +743,136 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False):
             print(f'端口 {candidate} 已占用或不可用，尝试 {candidate + 1}…', flush=True)
             candidate += 1
     server.review_store = store
+    server.collaboration_options = options
+    server.backend_version = uuid.uuid4().hex
     return server
+
+
+def enable_live_reload(server, root=ROOT, reviews=None):
+    root = Path(root).absolute()
+    script = root / 'scripts/serve_proof.py'
+    manifest = root / 'data/proof/manifest.json'
+    options = server.collaboration_options
+    collaborative = options['database_path'] is not None
+    paths = (script, script.with_name('proof_ai_revisions.py'), script.with_name('proof_accounts.py'), manifest,
+             manifest.with_name('corpus.jsonl'), manifest.with_name('ai-revisions.jsonl'),
+             root / 'data/ocr/snapshots/current.json')
+
+    def runtime_stamps():
+        return tuple(file_stamp(path) for path in paths)
+
+    def source_stamps():
+        return {} if collaborative else build_input_stamps(root)
+
+    built_inputs = source_stamps()
+    observed = (built_inputs, runtime_stamps())
+    attempted = observed
+    manifest_stamp = file_stamp(manifest)
+    if manifest_stamp and any(stamp and stamp[0] > manifest_stamp[0] for stamp in built_inputs.values()):
+        # Source edits made while the server was stopped also need a build.
+        built_inputs = None
+        attempted = None
+    next_check = time.monotonic()
+    worker = None
+    failed_review = None
+
+    def reload_backend(inputs, runtime):
+        nonlocal built_inputs, observed, attempted
+        try:
+            if inputs != built_inputs:
+                subprocess.run([sys.executable, '-X', 'utf8', str(script.with_name('build_proof_corpus.py'))],
+                               cwd=root, check=True, stdout=subprocess.DEVNULL)
+                if source_stamps() != inputs:
+                    return  # Let the next stable set of inputs trigger another build.
+                built_inputs = inputs
+                after_build = runtime_stamps()
+                if after_build[:3] != runtime[:3]:
+                    return  # Recheck serving code that changed while the corpus was building.
+                runtime = after_build
+            build = runpy.run_path(str(script))['make_handler']
+            handler, store = build(root, reviews, **options)
+            if runtime_stamps() != runtime:
+                return
+            old_store = server.review_store
+            # Keep serving the old snapshot while building. Include saves made during the build.
+            with old_store.lock:
+                if not collaborative:
+                    store.reload_reviews()
+                old_store.retired = True
+                server.RequestHandlerClass = handler
+                server.review_store = store
+                server.backend_version = uuid.uuid4().hex
+            attempted = observed = (inputs, runtime)
+            print(f'校对服务已更新（端口 {server.server_port}）', flush=True)
+        except Exception:
+            print('校对服务更新失败，继续使用上一版，等待下一次文件变动。', flush=True)
+            traceback.print_exc()
+
+    def check_updates():
+        nonlocal attempted, observed, failed_review
+        try:
+            current = source_stamps(), runtime_stamps()
+            if current != observed:
+                observed = current
+            elif current != attempted:
+                attempted = current
+                reload_backend(*current)
+                return
+        except OSError:
+            # Editors can temporarily lock a file while saving it.
+            return
+        if collaborative:
+            return
+        store = server.review_store
+        stamp = None
+        try:
+            stamp = file_stamp(store.path)
+            if store.external_review_update or (stamp != store.review_stamp and
+                                                (store, stamp) != failed_review):
+                with store.lock:
+                    if store.reload_reviews() or store.external_review_update:
+                        server.backend_version = uuid.uuid4().hex
+                    store.external_review_update = False
+                failed_review = None
+        except OSError:
+            return
+        except Exception:
+            failed_review = (store, stamp)
+            print('人工修订日志更新失败，继续使用上一版。', flush=True)
+            traceback.print_exc()
+
+    def schedule_check():
+        nonlocal next_check, worker
+        now = time.monotonic()
+        if now >= next_check and (worker is None or not worker.is_alive()):
+            next_check = now + 1
+            worker = threading.Thread(target=check_updates, daemon=True)
+            worker.start()
+
+    server.service_actions = schedule_check
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=8765)
     parser.add_argument('--reviews', type=Path)
+    parser.add_argument('--database', type=Path, help='已有的 SQLite 协作数据库')
+    parser.add_argument('--base-path', help='协作模式子路径，默认 /ipa-ocr-proof')
+    parser.add_argument('--public-origin', help='协作模式公开 HTTPS 来源，如 https://enatsu.top')
     parser.add_argument('--open-browser', action='store_true', help='服务就绪后打开本机校对网页')
     args = parser.parse_args()
-    server = make_server(port=args.port, reviews=args.reviews, auto_port=True)
-    print(f'校对网页：http://127.0.0.1:{server.server_port}/proof/ （Ctrl+C 关闭）', flush=True)
+    base_path = args.base_path if args.base_path is not None else '/ipa-ocr-proof' if args.database else ''
+    try:
+        server = make_server(port=args.port, reviews=args.reviews, auto_port=not args.database,
+                             database_path=args.database, base_path=base_path, public_origin=args.public_origin)
+    except (OSError, ValueError, sqlite3.Error) as error:
+        parser.exit(1, f'{error}\n')
+    enable_live_reload(server, reviews=args.reviews)
+    url = f'{args.public_origin}{base_path}/' if args.database else f'http://127.0.0.1:{server.server_port}/proof/'
+    print(f'校对网页：{url} （Ctrl+C 关闭）', flush=True)
     if args.open_browser:
         import webbrowser
-        threading.Timer(0.3, lambda: webbrowser.open(f'http://127.0.0.1:{server.server_port}/proof/')).start()
+        threading.Timer(0.3, lambda: webbrowser.open(url)).start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:

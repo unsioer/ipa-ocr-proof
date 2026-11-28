@@ -1,0 +1,257 @@
+"""SQLite persistence and operator commands for the collaborative proof service."""
+import argparse
+import getpass
+import hashlib
+import hmac
+import json
+import re
+import secrets
+import sqlite3
+import time
+from contextlib import contextmanager
+from pathlib import Path
+
+
+DEFAULT_DATABASE = Path(__file__).resolve().parents[1] / 'data/proof/collaboration.sqlite3'
+PASSWORD_ROUNDS = 600_000
+SESSION_SECONDS = 12 * 60 * 60
+LEGACY_AUTHOR = 'Jianheng'
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS users (
+    id TEXT PRIMARY KEY, name TEXT NOT NULL, salt BLOB, verifier BLOB,
+    active INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS sessions (
+    token_hash BLOB PRIMARY KEY, user_id TEXT NOT NULL REFERENCES users(id),
+    expires INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS sessions_user ON sessions(user_id);
+CREATE TABLE IF NOT EXISTS review_events (
+    seq INTEGER PRIMARY KEY,
+    revision TEXT NOT NULL UNIQUE,
+    record_id TEXT NOT NULL,
+    user_id TEXT NOT NULL REFERENCES users(id),
+    shared INTEGER NOT NULL,
+    payload TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS shared_by_record ON review_events(record_id, seq) WHERE shared=1;
+CREATE INDEX IF NOT EXISTS events_by_author ON review_events(user_id, record_id, seq);
+CREATE TABLE IF NOT EXISTS drafts (
+    user_id TEXT NOT NULL REFERENCES users(id), record_id TEXT NOT NULL,
+    revision TEXT NOT NULL REFERENCES review_events(revision),
+    PRIMARY KEY(user_id, record_id)
+);
+CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+"""
+
+
+def account_id(name):
+    if not isinstance(name, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,63}', name):
+        raise ValueError('账号须为 1–64 个英文字母、数字、点、下划线或连字符，且以字母或数字开头。')
+    return name.lower()
+
+
+def password_hash(password, salt):
+    return hashlib.pbkdf2_hmac('sha256', password.encode('utf-8'), salt, PASSWORD_ROUNDS)
+
+
+def token_hash(token):
+    return hashlib.sha256(token.encode('ascii')).digest()
+
+
+class Database:
+    session_seconds = SESSION_SECONDS
+
+    def __init__(self, path, initialize=False):
+        self.path = Path(path).resolve()
+        if initialize:
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+        elif not self.path.is_file():
+            raise ValueError(f'协作数据库不存在，请先运行 proof_accounts.py init：{self.path}')
+        with self.connect(create=initialize) as connection:
+            if initialize:
+                connection.executescript(SCHEMA)
+            connection.execute('SELECT id FROM users LIMIT 1')
+
+    @contextmanager
+    def connect(self, *, write=False, create=False):
+        uri = self.path.as_uri() + ('?mode=rwc' if create else '?mode=rw')
+        connection = sqlite3.connect(uri, uri=True, timeout=5, isolation_level=None)
+        connection.row_factory = sqlite3.Row
+        try:
+            connection.execute('PRAGMA foreign_keys=ON')
+            if not create:
+                connection.execute('BEGIN IMMEDIATE' if write else 'BEGIN')
+            yield connection
+            connection.commit()
+        except BaseException:
+            connection.rollback()
+            raise
+        finally:
+            connection.close()
+
+    def set_password(self, name, password, *, create=False):
+        user_id = account_id(name)
+        if not 12 <= len(password) <= 256:
+            raise ValueError('密码须为 12–256 个字符。')
+        salt = secrets.token_bytes(16)
+        verifier = password_hash(password, salt)
+        with self.connect(write=True) as connection:
+            user = connection.execute('SELECT salt FROM users WHERE id=?', (user_id,)).fetchone()
+            if create:
+                if user is not None and user['salt'] is not None:
+                    raise ValueError('账号已存在。')
+                connection.execute(
+                    'INSERT INTO users VALUES(?,?,?,?,1) ON CONFLICT(id) DO UPDATE SET '
+                    'salt=excluded.salt, verifier=excluded.verifier, active=1',
+                    (user_id, name, salt, verifier))
+            else:
+                if user is None or user['salt'] is None:
+                    raise ValueError('账号尚未开通。')
+                connection.execute('UPDATE users SET salt=?, verifier=? WHERE id=?',
+                                   (salt, verifier, user_id))
+            connection.execute('DELETE FROM sessions WHERE user_id=?', (user_id,))
+
+    def set_active(self, name, active):
+        user_id = account_id(name)
+        with self.connect(write=True) as connection:
+            updated = connection.execute('UPDATE users SET active=? WHERE id=? AND salt IS NOT NULL',
+                                         (active, user_id))
+            if not updated.rowcount:
+                raise ValueError('账号尚未开通。')
+            connection.execute('DELETE FROM sessions WHERE user_id=?', (user_id,))
+
+    def login(self, name, password):
+        user_id = account_id(name)
+        if not 1 <= len(password) <= 256:
+            return None
+        with self.connect() as connection:
+            user = connection.execute('SELECT * FROM users WHERE id=?', (user_id,)).fetchone()
+        salt = user['salt'] if user and user['salt'] else bytes(16)
+        computed = password_hash(password, salt)
+        if not user or not user['active'] or not hmac.compare_digest(computed, user['verifier']):
+            return None
+        token = secrets.token_urlsafe(32)
+        with self.connect(write=True) as connection:
+            now = int(time.time())
+            connection.execute('DELETE FROM sessions WHERE expires<=?', (now,))
+            cursor = connection.execute(
+                'INSERT INTO sessions SELECT ?, id, ? FROM users WHERE id=? AND active=1 AND verifier=?',
+                (token_hash(token), now + SESSION_SECONDS, user_id, computed))
+            return token if cursor.rowcount else None
+
+    @staticmethod
+    def session_user(connection, token):
+        if not token or not re.fullmatch(r'[A-Za-z0-9_-]{43}', token):
+            return None
+        return connection.execute(
+            'SELECT users.id, users.name FROM sessions JOIN users ON users.id=sessions.user_id '
+            'WHERE token_hash=? AND expires>? AND active=1',
+            (token_hash(token), int(time.time()))).fetchone()
+
+    def logout(self, token):
+        if token and re.fullmatch(r'[A-Za-z0-9_-]{43}', token):
+            with self.connect(write=True) as connection:
+                connection.execute('DELETE FROM sessions WHERE token_hash=?', (token_hash(token),))
+
+    @staticmethod
+    def current_confirmations(connection, record_ids=None):
+        if record_ids is not None and not record_ids:
+            return {}
+        scope = '' if record_ids is None else ' AND record_id IN (' + ','.join('?' for _ in record_ids) + ')'
+        rows = connection.execute('SELECT payload FROM review_events WHERE seq IN '
+                                  '(SELECT max(seq) FROM review_events WHERE shared=1' + scope + ' GROUP BY record_id)',
+                                  record_ids or ())
+        events = (json.loads(row['payload']) for row in rows)
+        return {event['record_id']: event for event in events}
+
+    @staticmethod
+    def add_event(connection, event):
+        connection.execute('INSERT INTO review_events(revision,record_id,user_id,shared,payload) VALUES(?,?,?,?,?)',
+                           (event['revision'], event['record_id'], event['author_id'],
+                            event['action'] == 'confirm', json.dumps(event, ensure_ascii=False)))
+        key = event['author_id'], event['record_id']
+        if event['action'] == 'confirm':
+            connection.execute('DELETE FROM drafts WHERE user_id=? AND record_id=?', key)
+        else:
+            connection.execute(
+                'INSERT INTO drafts VALUES(?,?,?) ON CONFLICT(user_id,record_id) '
+                'DO UPDATE SET revision=excluded.revision', (*key, event['revision']))
+
+    def import_reviews(self, path):
+        raw = Path(path).read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        author_id = account_id(LEGACY_AUTHOR)
+        count = 0
+        shared = {}
+        with self.connect(write=True) as connection:
+            previous = connection.execute("SELECT value FROM settings WHERE key='legacy_import'").fetchone()
+            if previous and previous['value'] == digest:
+                return 0
+            if previous or connection.execute('SELECT 1 FROM review_events LIMIT 1').fetchone():
+                raise ValueError('数据库已有修订，只能重复导入完全相同的原始日志。')
+            connection.execute('INSERT OR IGNORE INTO users(id,name) VALUES(?,?)', (author_id, LEGACY_AUTHOR))
+            for line in raw.decode('utf-8-sig').split('\n'):
+                if not line.strip():
+                    continue
+                event = json.loads(line)
+                if event['action'] not in ('draft', 'confirm'):
+                    raise ValueError('原日志含未知的修订动作。')
+                record_id = event['record_id']
+                event.update(reviewer=LEGACY_AUTHOR, author_id=author_id,
+                             previous_shared_revision=shared.get(record_id))
+                self.add_event(connection, event)
+                if event['action'] == 'confirm':
+                    shared[record_id] = event['revision']
+                count += 1
+            connection.execute("INSERT INTO settings VALUES('legacy_import',?)", (digest,))
+        return count
+
+    def backup(self, path):
+        with Path(path).open('xb'):
+            pass
+        target = sqlite3.connect(path)
+        try:
+            with self.connect() as source:
+                source.backup(target)
+        finally:
+            target.close()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--database', type=Path, default=DEFAULT_DATABASE)
+    commands = parser.add_subparsers(dest='command', required=True)
+    for name in ('init', 'list'):
+        commands.add_parser(name)
+    for name in ('create', 'reset-password', 'disable', 'enable'):
+        commands.add_parser(name).add_argument('username')
+    commands.add_parser('import-reviews').add_argument('path', type=Path)
+    commands.add_parser('backup').add_argument('path', type=Path)
+    args = parser.parse_args()
+    try:
+        database = Database(args.database, initialize=args.command == 'init')
+        if args.command in ('create', 'reset-password'):
+            password = getpass.getpass('密码：')
+            if password != getpass.getpass('再输入一次：'):
+                raise ValueError('两次输入的密码不同。')
+            database.set_password(args.username, password, create=args.command == 'create')
+        elif args.command in ('disable', 'enable'):
+            database.set_active(args.username, args.command == 'enable')
+        elif args.command == 'list':
+            with database.connect() as connection:
+                for user in connection.execute('SELECT id,name,active,salt IS NOT NULL AS opened FROM users ORDER BY id'):
+                    status = '启用' if user['active'] else '停用' if user['opened'] else '待开通'
+                    print(f"{user['name']}\t{user['id']}\t{status}")
+        elif args.command == 'import-reviews':
+            print(f'已导入 {database.import_reviews(args.path)} 条修订。')
+        elif args.command == 'backup':
+            database.backup(args.path)
+            print(args.path.resolve())
+    except (OSError, ValueError, KeyError, sqlite3.Error) as error:
+        parser.exit(1, f'{error}\n')
+
+
+if __name__ == '__main__':
+    main()

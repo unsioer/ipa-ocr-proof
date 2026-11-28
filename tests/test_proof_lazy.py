@@ -13,6 +13,58 @@ import serve_proof as proof
 opener=build_opener(ProxyHandler({}))
 
 
+class ProofNavigationTests(unittest.TestCase):
+    def test_blank_filter_hides_empty_values_even_with_warnings(self):
+        rows = [
+            dict(record_id=rid, book_entry_id='a', headword_raw='a', pdf_page=32,
+                 base_value=value, base_fingerprint=rid, blank_status=status,
+                 issues=[{'code': 'NEIGHBOR_OVERFLOW'}])
+            for rid, value, status in [
+                ('anchor', 'a', 'not_blank'),
+                ('blank', '', 'source_blank_agent_checked'),
+                ('unknown', '', 'unknown'),
+                ('invisible', '\u200b \ufeff\t', 'not_blank'),
+                ('next', 'b', 'not_blank'),
+            ]
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            store = proof.ReviewStore(rows, Path(tmp) / 'reviews.jsonl')
+            catalog = proof.Catalog(rows, store)
+            filters = {'word': ['a'], 'filter': ['issues']}
+
+            def visible_ids(**options):
+                return [r['record_id'] for r in catalog.word({**filters, **options})['records']]
+
+            self.assertEqual(visible_ids(), ['anchor', 'next'])
+            self.assertEqual(visible_ids(exclude_blank=['0']), ['anchor', 'blank', 'unknown', 'invisible', 'next'])
+            after = {'after': ['anchor'], 'filter': ['issues']}
+            self.assertEqual(catalog.browse(after)['selection']['record_id'], 'next')
+            self.assertEqual(catalog.browse({**after, 'exclude_blank': ['0']})['selection']['record_id'], 'blank')
+            store.save(dict(record_id='blank', base_fingerprint='blank', value='b', action='confirm'))
+            self.assertIn('blank', visible_ids())
+
+    def test_next_pending_follows_displayed_words_when_source_rows_interleave(self):
+        rows = [
+            dict(record_id=rid, book_entry_id=word, headword_raw=word, pdf_page=32,
+                 base_value='a', base_fingerprint=rid, issues=[{'code': 'TEST'}])
+            for rid, word in [('a1', 'a'), ('b1', 'b'), ('a2', 'a'), ('b2', 'b')]
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            store = proof.ReviewStore(rows, Path(tmp) / 'reviews.jsonl')
+            catalog = proof.Catalog(rows, store)
+
+            def confirm_and_advance(rid):
+                store.save(dict(record_id=rid, base_fingerprint=rid, value='a', action='confirm'))
+                return catalog.browse({'after': [rid], 'limit': ['1'], 'filter': ['issues']})
+
+            self.assertEqual(confirm_and_advance('a1')['selection']['record_id'], 'a2')
+            across = confirm_and_advance('a2')
+            self.assertEqual(across['selection']['record_id'], 'b1')
+            self.assertEqual(across['offset'], 1)
+            self.assertEqual(confirm_and_advance('b1')['selection']['record_id'], 'b2')
+            self.assertIsNone(confirm_and_advance('b2')['selection'])
+
+
 class LazyProofApiTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name)
@@ -27,7 +79,7 @@ class LazyProofApiTests(unittest.TestCase):
                                   base_provenance='human_entered_unverified' if kind=='human' else 'agent_ocr',
                                   dialect_association_status='not_asserted_source_position_only' if kind=='notes' else '',
                                   sources=[dict(raw='large evidence '*10000)],historical_revisions=[{'reason':'history '*1000}],
-                                  issues=[dict(code='TEST',message='需核',details='large diagnostic '*5000)]))
+                                  issues=[] if rid=='r3' else [dict(code='TEST',message='需核',details='large diagnostic '*5000)]))
         self.source=''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in self.rows)
         (self.root/'data/proof/corpus.jsonl').write_text(self.source,encoding='utf-8')
         self.server=proof.make_server(self.root,0)
@@ -91,6 +143,33 @@ class LazyProofApiTests(unittest.TestCase):
         self.assertEqual(d['progress']['confirmed'],2)
         self.assertEqual(self.get('/api/words?q=uniquevalue')['cell_count'],1)
         self.assertEqual((self.root/'data/proof/corpus.jsonl').read_text(encoding='utf-8'),self.source)
+
+    def test_next_pending_same_word_across_words_and_stops_without_wrapping(self):
+        self.assertEqual(self.get('/api/words?after=r1')['selection']['record_id'],'r2')
+        self.assertEqual(self.get('/api/words?after=r2')['selection']['record_id'],'r4')
+        self.assertIsNone(self.get('/api/words?after=r5')['selection'])
+        self.assertIsNone(self.get('/api/words?after=r1&filter=confirmed')['selection'])
+        self.save('r2',value='pu³³',action='confirm')
+        self.assertEqual(self.get('/api/words?after=r2&filter=pending')['selection']['record_id'],'r4')
+        self.assertIsNone(self.get('/api/words?after=r2&page=25')['selection'])
+        self.assertEqual(self.get('/api/words?after=r2&kind=human')['selection']['record_id'],'r4')
+        with self.assertRaises(HTTPError) as e:self.get('/api/words?after=missing')
+        self.assertEqual(e.exception.code,400)
+
+        self.save('r4',action='confirm')
+        self.save('r5',action='confirm')
+        self.assertIsNone(self.get('/api/words?locate=pending')['selection'])
+
+    def test_empty_unreviewed_issue_can_be_reviewed_with_blanks_included(self):
+        row=self.server.review_store.records['r3']
+        row['issues']=[{'code':'UNCERTAIN_EMPTY'}]
+        self.assertEqual(self.get('/api/words?after=r2')['selection']['record_id'],'r4')
+        self.assertEqual(self.get('/api/words?after=r2&filter=issues&exclude_blank=0')['selection']['record_id'],'r3')
+        self.assertIn('r3',[r['record_id'] for r in self.get('/api/word?word=002-1&exclude_blank=0')['records']])
+        self.save('r3',value='',action='draft')
+        self.assertEqual(self.get('/api/words?after=r2&filter=pending&exclude_blank=0')['selection']['record_id'],'r3')
+        self.save('r3',value='',action='confirm',expected_revision=self.server.review_store.latest['r3']['revision'])
+        self.assertEqual(self.get('/api/words?after=r2&exclude_blank=0')['selection']['record_id'],'r4')
 
     def test_stale_confirmation_not_counted_and_bad_queries_rejected(self):
         self.server.review_store.records['r1']['base_fingerprint']='changed'

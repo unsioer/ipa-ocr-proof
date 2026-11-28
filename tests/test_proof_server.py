@@ -2,8 +2,10 @@ import importlib.util
 import csv
 import io
 import json
+import shutil
 import tempfile
 import threading
+import time
 import unittest
 from pathlib import Path
 from urllib.request import Request, build_opener, ProxyHandler
@@ -41,6 +43,48 @@ class ProofServerTest(unittest.TestCase):
         body = dict(record_id='r1', expected_revision=None, base_fingerprint='hash1', value='ṃ³³', note='下点待核', action='draft')
         body.update(overrides)
         return urlopen(Request(self.url+'/api/reviews', json.dumps(body).encode(), {'Content-Type':'application/json'}))
+
+    def test_live_reload_rebuilds_source_and_loads_published_data(self):
+        scripts = self.root / 'scripts'
+        scripts.mkdir()
+        shutil.copyfile(SPEC.origin, scripts / 'serve_proof.py')
+        corpus = self.root / 'data/proof/corpus.jsonl'
+        source = self.root / 'data/cells.jsonl'
+        source.write_text(corpus.read_text(encoding='utf-8'), encoding='utf-8')
+        (scripts / 'build_proof_corpus.py').write_text(
+            "from pathlib import Path\n"
+            "Path('data/proof/corpus.jsonl').write_bytes(Path('data/cells.jsonl').read_bytes())\n",
+            encoding='utf-8')
+        MODULE.enable_live_reload(self.server, self.root)
+
+        def get(path):
+            with urlopen(self.url + path, timeout=2) as response:
+                return json.load(response)
+
+        def replace(path, value):
+            updated = dict(self.record, postprocessed_value=value)
+            path.write_text(json.dumps(updated) + '\n', encoding='utf-8')
+
+        def wait_for_reload(version, expected):
+            until = time.monotonic() + 10
+            while time.monotonic() < until:
+                latest = get('/api/code-version')['version']
+                if latest != version:
+                    data = get('/api/cell?record_id=r1')
+                    self.assertEqual(data['record']['postprocessed_value'], expected)
+                    self.assertEqual(data['events'][0]['revision'], review['revision'])
+                    return latest
+                time.sleep(0.1)
+            self.fail('服务没有在原端口发布更新')
+
+        version = get('/api/code-version')['version']
+        with self.post() as response:
+            review = json.load(response)
+        self.assertEqual(get('/api/code-version')['version'], version)
+        replace(corpus, 'ɯ³³')
+        version = wait_for_reload(version, 'ɯ³³')
+        replace(source, 'ɛ³³')
+        wait_for_reload(version, 'ɛ³³')
 
     def test_append_only_conflict_and_restart(self):
         event = json.load(self.post())

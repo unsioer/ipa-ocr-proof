@@ -1,0 +1,172 @@
+import csv
+import hashlib
+import io
+import json
+import runpy
+import tempfile
+import threading
+import unittest
+from concurrent.futures import ThreadPoolExecutor
+from http.client import HTTPConnection
+from pathlib import Path
+from urllib.parse import urlencode
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ACCOUNTS = runpy.run_path(str(ROOT / 'scripts/proof_accounts.py'))
+SERVER = runpy.run_path(str(ROOT / 'scripts/serve_proof.py'))
+ORIGIN = 'https://enatsu.top'
+PREFIX = '/ipa-ocr-proof'
+PASSWORD = 'test passphrase only'
+RECORD = dict(record_id='r1', book_entry_id='002-1', headword_raw='天', dialect_id='01',
+              pdf_page=25, printed_page=2, base_value='m̩³³', base_fingerprint='source1')
+
+
+class CollaborationHttpTest(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        (root / 'data/proof').mkdir(parents=True)
+        (root / 'data/proof/corpus.jsonl').write_text(json.dumps(RECORD) + '\n', encoding='utf-8')
+        (root / 'derived').mkdir()
+        (root / 'derived/scan.png').write_bytes(b'scan')
+        (root / 'proof').mkdir()
+        (root / 'proof/index.html').write_bytes((ROOT / 'proof/index.html').read_bytes())
+        self.database = ACCOUNTS['Database'](root / 'team.sqlite3', initialize=True)
+        for name in ('Jianheng', 'Reader'):
+            self.database.set_password(name, PASSWORD, create=True)
+        self.server = SERVER['make_server'](root, 0, database_path=self.database.path,
+                                            base_path=PREFIX, public_origin=ORIGIN)
+        self.addCleanup(self.server.server_close)
+        thread = threading.Thread(target=self.server.serve_forever, daemon=True)
+        thread.start()
+        self.addCleanup(thread.join)
+        self.addCleanup(self.server.shutdown)
+
+    def request(self, path, *, data=None, cookie=None, origin=ORIGIN, mounted=True):
+        headers = {'Origin': origin} if origin is not None else {}
+        if cookie:
+            headers['Cookie'] = cookie
+        if isinstance(data, dict):
+            headers['Content-Type'] = 'application/json'
+            data = json.dumps(data).encode()
+        elif data is not None:
+            headers['Content-Type'] = 'application/x-www-form-urlencoded'
+        connection = HTTPConnection('127.0.0.1', self.server.server_port, timeout=8)
+        try:
+            connection.request('GET' if data is None else 'POST', (PREFIX if mounted else '') + path, data, headers)
+            response = connection.getresponse()
+            return response.status, dict(response.getheaders()), response.read()
+        finally:
+            connection.close()
+
+    def login(self, username):
+        status, headers, _ = self.request('/login', data=urlencode(dict(username=username, password=PASSWORD)))
+        self.assertEqual(status, 303)
+        self.assertEqual(headers['Location'], PREFIX + '/')
+        self.assertIn(f'Path={PREFIX}/; Max-Age=43200; Secure; HttpOnly; SameSite=Strict', headers['Set-Cookie'])
+        return headers['Set-Cookie'].split(';')[0]
+
+    def save(self, cookie, **overrides):
+        data = dict(record_id='r1', base_fingerprint='source1', value='m̩³⁵', reviewer='spoofed',
+                    expected_revision=None, expected_draft_revision=None, action='draft')
+        return self.request('/api/reviews', data=data | overrides, cookie=cookie)
+
+    def test_mount_auth_origin_and_revocation(self):
+        self.assertEqual(self.request('')[:2][1]['Location'], PREFIX + '/')
+        self.assertEqual(self.request('/')[1]['Location'], PREFIX + '/login')
+        for route in ('/api/bootstrap', '/api/export', '/derived/scan.png', '/proof/style.css'):
+            self.assertEqual(self.request(route)[0], 401)
+        self.assertEqual(self.request('/api/bootstrap', mounted=False)[0], 404)
+        self.assertEqual(self.request('/login', data='username=Jianheng', origin=None)[0], 403)
+        self.assertEqual(self.request('/login', data='username=Jianheng&password=wrong')[0], 401)
+        cookie = self.login('Jianheng')
+        self.assertIn(f'<base href="{PREFIX}/proof/">'.encode(), self.request('/', cookie=cookie)[2])
+        self.assertEqual(self.request('/derived/scan.png', cookie=cookie)[2], b'scan')
+        self.assertEqual(self.request('/api/reviews', data={}, cookie=cookie, origin='http://enatsu.top')[0], 403)
+        self.assertEqual(self.request('/logout', data='', cookie=cookie)[0], 303)
+        self.assertEqual(self.request('/api/bootstrap', cookie=cookie)[0], 401)
+        cookie = self.login('Jianheng')
+        self.database.set_password('Jianheng', 'replacement password')
+        self.assertEqual(self.request('/api/bootstrap', cookie=cookie)[0], 401)
+        self.database.set_active('Reader', False)
+        denied = self.request('/login', data=urlencode(dict(username='Reader', password=PASSWORD)))
+        self.assertEqual(denied[0], 401)
+
+    def test_private_drafts_shared_confirmation_and_exports(self):
+        a = self.login('Jianheng')
+        b = self.login('Reader')
+        saved = self.save(a, value='a-private')
+        self.assertEqual(saved[0], 201)
+        a_draft = json.loads(saved[2])
+        self.assertEqual(a_draft['reviewer'], 'Jianheng')
+        b_saved = self.save(b, value='b-private')
+        self.assertEqual(b_saved[0], 201)
+        b_draft = json.loads(b_saved[2])
+        word = json.loads(self.request('/api/word?word=002-1', cookie=b)[2])
+        self.assertEqual(word['reviews'], {})
+        self.assertEqual(word['drafts']['r1']['value'], 'b-private')
+        initial = json.loads(self.request('/api/export?format=jsonl', cookie=a)[2])
+        self.assertEqual(initial['current_value'], RECORD['base_value'])
+        confirmed = self.save(a, action='confirm', value='m̩³⁵/?', note='=1+1', expected_draft_revision=a_draft['revision'])
+        self.assertEqual(confirmed[0], 201)
+        current = json.loads(confirmed[2])
+        self.assertEqual(self.save(b, action='confirm', expected_draft_revision=b_draft['revision'])[0], 409)
+        self.assertEqual(self.save(b, expected_revision=current['revision'],
+                                   expected_draft_revision=b_draft['revision'], expected_author_id='jianheng')[0], 409)
+        word = json.loads(self.request('/api/word?word=002-1', cookie=b)[2])
+        self.assertEqual(word['reviews']['r1']['value'], 'm̩³⁵/?')
+        self.assertEqual(word['drafts']['r1']['value'], 'b-private')
+        detail = self.request('/api/cell?record_id=r1', cookie=b)[2]
+        self.assertIn(b'b-private', detail)
+        self.assertNotIn(b'a-private', detail)
+        history = self.request('/api/export?format=history', cookie=b)[2]
+        self.assertNotIn(b'a-private', history)
+        self.assertIn(b'b-private', history)
+        self.assertEqual(self.request('/api/export?format=drafts', cookie=a)[2], b'')
+        self.assertEqual(json.loads(self.request('/api/export?format=drafts', cookie=b)[2])['value'], 'b-private')
+        csv_bytes = self.request('/api/export?format=confirmed', cookie=b)[2]
+        self.assertTrue(csv_bytes.startswith(b'\xef\xbb\xbf'))
+        row, = csv.DictReader(io.StringIO(csv_bytes.decode('utf-8-sig')))
+        self.assertEqual((row['当前读音'], row['校对者'], row['备注']), ('m̩³⁵/?', 'Jianheng', "'=1+1"))
+
+    def test_concurrent_confirms_accept_only_one_writer(self):
+        cookies = [self.login(name) for name in ('Jianheng', 'Reader')]
+        with ThreadPoolExecutor(max_workers=2) as workers:
+            statuses = list(workers.map(lambda cookie: self.save(cookie, action='confirm')[0], cookies))
+        self.assertEqual(sorted(statuses), [201, 409])
+        self.assertEqual(len(self.request('/api/export?format=history', cookie=cookies[0])[2].splitlines()), 1)
+
+
+class LegacyMigrationTest(unittest.TestCase):
+    def test_import_relabels_only_on_copy_and_backup_preserves_history(self):
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            original = directory / 'legacy.jsonl'
+            entries = [dict(record_id='r1', revision='old-confirm', action='confirm', reviewer='旧名',
+                            value='m̩³³', base_fingerprint='source1'),
+                       dict(record_id='r1', revision='later-draft', previous_revision='old-confirm',
+                            action='draft', reviewer='another', value='m̩³⁵', base_fingerprint='source1')]
+            original.write_text(''.join(json.dumps(row) + '\n' for row in entries), encoding='utf-8')
+            before = hashlib.sha256(original.read_bytes()).digest()
+            database = ACCOUNTS['Database'](directory / 'team.sqlite3', initialize=True)
+            self.assertEqual(database.import_reviews(original), 2)
+            self.assertEqual(database.import_reviews(original), 0)
+            self.assertEqual(hashlib.sha256(original.read_bytes()).digest(), before)
+            backup = directory / 'backup.sqlite3'
+            database.backup(backup)
+            restored = ACCOUNTS['Database'](backup)
+            store = SERVER['CollaborationStore']([RECORD], restored)
+            with restored.connect() as connection:
+                view = store.view(connection, 'jianheng')
+                self.assertEqual(view.latest['r1']['value'], 'm̩³³')
+                self.assertEqual(view.drafts['r1']['value'], 'm̩³⁵')
+                self.assertEqual(view.drafts['r1']['previous_shared_revision'], 'old-confirm')
+                self.assertEqual(view.latest['r1']['reviewer'], view.drafts['r1']['reviewer'])
+                self.assertEqual(view.latest['r1']['reviewer'], 'Jianheng')
+                self.assertIsNone(restored.session_user(connection, None))
+
+
+if __name__ == '__main__':
+    unittest.main()

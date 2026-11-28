@@ -2,6 +2,8 @@
 
 启动默认从8765开始；端口被占用或不可用时自动尝试8766、8767等。终端显示实际地址，双击CMD或运行PS1会自动打开该地址，无需关闭原有服务。已有网页继续连接原端口；新服务不停止或替换已有服务。
 
+2026-11-19输入归一化扩充：读音框输入/粘贴除既有U+0331→U+0320外，新增 ɚ→ə˞、ʦ→ts、ʨ→tɕ、ʧ→tʃ、ʣ→dz、ʥ→dʑ、ʤ→dʒ（与后处理v13一致）；1字符展开为2字符时光标按展开次数右移，已有人工修订历史保留原编码。
+
 2026-10-28最新约定：改回U+0320（◌̠）。后处理v9统一U+0331→U+0320；输入按钮及声韵组合使用U+0320，读音框输入/粘贴的U+0331自动转换。下文v8反向约定为历史，已失效；已有人工修订历史仍保留原编码。
 
 2026-10-28：后处理v8及输入按钮统一U+0320→U+0331（◌̠→◌̱）；新输入或粘贴到读音框的U+0320自动转为U+0331。原始来源和已有人工修订保留，历史详情仍显示原编码。
@@ -12,13 +14,15 @@
 
 启动仅读取页码、进度、每组100项的词目索引及当前词目的轻量格子。搜索和过滤在服务端执行；展开来源或历史时才读取单格详情（缓存上限60格），原页图点击定位后才加载。快速切换会取消旧请求；草稿绑定原修订号，过期草稿不能覆盖新修订。服务器启动仍读取完整基础语料，此次主要减少浏览器传输、解析和内存占用。
 
-当前确认方式是整格确认，校对者选填，无需逐项勾选。Ctrl+S保存草稿；`/?`表示人工存疑，已确认的存疑格仍计入进度。下文要求署名及逐项确认的说明已失效。
+当前确认方式是整格确认，校对者选填，无需逐项勾选。Ctrl+S保存草稿，Ctrl+Shift+S确认本格人工校对（输入框内也可用，长按不会重复提交）；`/?`表示人工存疑，已确认的存疑格仍计入进度。下文要求署名及逐项确认的说明已失效。
 
 当前读取接口：`/api/bootstrap`、分页筛选的`/api/words`、按词目的`/api/word?word=002-1`、按格详情的`/api/cell?record_id=…`。旧`/api/corpus`、GET `/api/reviews`和`/proof/corpus.js`返回410；完整数据仍可主动导出。保存接口与来源指纹、修订号冲突保护保留。
 
 2026-10-24现有正文2–808的806个词表页、78876格；正文377分隔页不生成词目。672格保留最新人工值，其余逐页OCR仍待人工审定。按页定位可到正文808；裁边格显示布局待核，越线长串可打开完整上下文切片。首轮覆盖齐全不代表全部IPA或边界已经确定。
 
 推荐双击本目录的 `启动校对.cmd`：重新导入最新人工 CSV，启动服务后自动打开校对网页。保留该窗口以便保存修订；完成后按 Ctrl+C 关闭。8765被占用时端口自动顺延，以启动窗口显示的地址为准。
+
+服务在原端口监听前端、Python 服务代码、校对语料和修订日志。后处理代码、人工工作 CSV、音系参考或逐页 OCR 候选变化时，服务先在后台重建网页语料，成功后自动切换。更新失败时继续提供上一版，终端显示原因。已打开的校对页会自动刷新并恢复筛选和选中的格子。有未保存草稿时等到保存后再刷新。
 
 在仓库根目录 PowerShell 运行：
 
@@ -28,7 +32,7 @@
 
 打开 <http://127.0.0.1:8765/proof/>。关闭终端或按 Ctrl+C 停止。`--port 8766 --reviews tmp/qa-reviews.jsonl` 可隔离测试记录。
 
-直接运行服务器不会重新导入 CSV；人工工作表更新后，使用启动脚本，或先运行 `scripts/build_proof_corpus.py` 再重启服务器。`启动校对.ps1` 可在 PowerShell 7 中使用 `& '.\proof\启动校对.ps1'` 运行。
+直接运行服务器时，会检测已有语料是否早于其生成输入，并在后台更新。`启动校对.ps1` 可在 PowerShell 7 中使用 `& '.\proof\启动校对.ps1'` 运行。
 
 推荐运行本目录的 `启动校对.ps1`：它先重新导入最新工作 CSV（不重跑 OCR），导入失败即停止，再启动服务器。直接运行服务器适用于已经生成最新语料的情况。
 
@@ -81,6 +85,80 @@ IPA符号按钮悬停或键盘聚焦时，以独立tooltip显示48px符号预览
 
 IPA输入保留常用声调/附标按钮，并提供“声韵符号…”面板（字母、声母组合、韵母组合、附标）。按光标位置插入，选中文字则替换；组合附标接在基字后。符号取自 `data/excel_csv/音系.csv` 的原编码，相似字形不合并，列入面板不代表已对图审定。`scripts/build_ipa_palette.py` 可单独更新，重建网页语料时也会同步更新。
 
-人工确认采用整格确认，无须选择文字/附标/调值，校对者选填；Ctrl+S只保存草稿。服务独占本机端口，重复启动应报端口占用，不能让新旧服务同时接收请求。修改保存规则后须重启实际服务；`/api/server-info` 可查看运行PID及整格确认模式。
+人工确认采用整格确认，无须选择文字/附标/调值，校对者选填。Ctrl+S 只保存草稿。`/api/server-info` 可查看运行 PID 及整格确认模式。
 
 网页人工修改只追加到 `data/proof/reviews.jsonl`。OCR候选另存于 `data/ocr/snapshots/<内容SHA256>/`，包含 `ocr.jsonl`、UTF-8 BOM `ocr.csv` 与哈希清单；已有快照不会被重写。网页“OCR独立原值”下载这一层，普通CSV导出包含当前校订结果。快照不混入人工工作CSV。新增OCR后运行 `python -X utf8 scripts/freeze_ocr_results.py` 建立新版本，旧版本保留。
+
+确认按钮或 Ctrl+Shift+S 成功后，会按当前筛选和词目顺序往后找到下一条待确认记录，支持跨词目、跨索引组。当前格之后没有待确认记录时停止，前面的待确认格仍可手动筛选进入。保存草稿、保存失败或版本冲突时留在当前格。
+
+AI对图修订独立追加到 `data/proof/ai-revisions.jsonl`，与人工 `reviews.jsonl` 分离。列表可筛选“AI修订记录”，当前值显示AI派生默认值，历史保留旧新值和理由；仍待人工确认。任何有效人工草稿或确认优先于AI，来源或旧值冲突时AI仅作历史证据。重建基础语料不会删除AI日志，HTTP服务启动会重新载入。
+
+## 远程协作模式
+
+目标地址为 `https://enatsu.top/ipa-ocr-proof/`。协作模式使用服务器本机磁盘上的 SQLite，新库使用默认回滚日志模式。基础语料、AI 修订、OCR 快照和扫描图仍从工作目录读取。本地单人启动方式仍适用，继续使用 JSONL；同一批校对开始协作后，请以 SQLite 为写入入口。
+
+### 数据迁入和账号
+
+在 PowerShell 中从项目根目录运行以下命令。示例数据库位于已忽略的路径。实际服务器通过 `--database` 指向仓库外的单独持久目录，并限制为服务账号和维护账号可访问。
+
+```powershell
+$yiProofPython = 'D:\Users\unsio\miniconda3\python.exe'
+$yiProofDb = 'data/proof/collaboration.sqlite3'
+& $yiProofPython -X utf8 scripts/proof_accounts.py --database $yiProofDb init
+& $yiProofPython -X utf8 scripts/proof_accounts.py --database $yiProofDb import-reviews data/proof/reviews.jsonl
+& $yiProofPython -X utf8 scripts/proof_accounts.py --database $yiProofDb create Jianheng
+& $yiProofPython -X utf8 scripts/proof_accounts.py --database $yiProofDb list
+```
+
+从正在校对的本地日志迁入时，先停止对该日志的写入，再做最终导入。导入副本中的旧人工修订统一署名 **Jianheng**，保留原有修订号、来源指纹、时间和校对内容。原日志保留备查。同一源文件可重复运行，第二次新增零条。旧确认成为团队共享结果，历史草稿和仍有效的个人草稿归入 Jianheng；导入只预留账号，密码由维护者通过 `create Jianheng` 交互设置。
+
+后续用 `create 用户名` 开通、`reset-password 用户名` 重置密码、`disable 用户名` 停用、`enable 用户名` 恢复、`list` 查看。密码重置或停用会撤销该账号的现有会话，停用会保留修订、署名和草稿。用 `backup 新文件路径` 执行在线 SQLite 备份；备份含账号、会话和个人草稿，应按运行数据保管。
+
+### 子路径和 HTTPS
+
+```powershell
+& $yiProofPython -X utf8 scripts/serve_proof.py --database $yiProofDb --port 18765 --base-path /ipa-ocr-proof --public-origin https://enatsu.top
+```
+
+后端固定在 `127.0.0.1:18765` 接收反向代理转发。发布目录应具备 `proof/`、`scripts/`、`data/proof/corpus.jsonl`、清单及需要的快照、`derived/` 扫描图。反向代理终止 TLS，保留原 URI 和请求的 Origin。服务端按配置验证 HTTPS 来源，登录会话 Cookie 限定在子路径，带 Secure、HttpOnly 和 SameSite。网页、图像、查询和导出都经过登录检查。此路径与主站共享浏览器安全来源，主站同源页面和脚本也应可信。
+
+若目标站使用 Nginx，可把限流区放进现有 `http` 块，以下 `location` 放进 **已有的 enatsu.top HTTPS server**。保留主站现有 TLS 与 HTTP 跳转设置。示例的 `proxy_pass` 保留完整子路径。[Nginx 代理路径](https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_pass) · [Nginx 请求限流](https://nginx.org/en/docs/http/ngx_http_limit_req_module.html)
+
+```nginx
+# http 块
+limit_req_zone $binary_remote_addr zone=yi_proof_login:1m rate=10r/m;
+
+# enatsu.top 已有 HTTPS server 块
+location = /ipa-ocr-proof/login {
+    client_max_body_size 8k;
+    limit_req zone=yi_proof_login burst=8 nodelay;
+    limit_req_status 429;
+    proxy_pass http://127.0.0.1:18765;
+    proxy_set_header Host $host;
+    proxy_set_header Origin $http_origin;
+    proxy_cache off;
+}
+
+location = /ipa-ocr-proof {
+    return 308 /ipa-ocr-proof/;
+}
+
+location ^~ /ipa-ocr-proof/ {
+    client_max_body_size 100k;
+    proxy_pass http://127.0.0.1:18765;
+    proxy_set_header Host $host;
+    proxy_set_header Origin $http_origin;
+    proxy_cache off;
+}
+```
+
+### 协作与导出
+
+- “保存草稿”仅写入当前账号的个人草稿，可用“我的草稿”筛选继续。“确认本格”发布团队共享读音、清除本人的当前草稿并保留历史。之后的个人草稿不会撤销共享确认。
+- 两人同改一格、同账号在两个标签页保存，或期间更新来源时，保存会提示冲突。用“比较最新版本”查看共享结果和服务器上的个人草稿，再明确采用新版本基准，可以保留当前输入重新核对。
+- “导出 CSV”和“完整数据”读取共享确认及相应的基础数据。“已确认 CSV”只含当前来源指纹有效的共享确认，保留确认的空格和 `/?`。“修订记录”包括共享确认历史及自己的草稿历史，“我的草稿 JSONL”只含自己的当前草稿。“OCR 独立原值”仍取独立快照。共享 CSV 使用 UTF-8 BOM 并对可能被表格软件当作公式的文本加保护，JSONL 保留原串。
+- 用 `scripts/export_confirmed.py --database 路径` 可按原交付格式导出非空共享确认、独立 OCR 对照、切片及清单。省略 `--database` 时仍导出本地 JSONL。
+
+### 代码和发布数据
+
+用 Git 跟踪可审阅的代码、测试和配置示例，按任务提交。现有暂存内容与本轮变更混在同一文件时，先对照 `git diff --cached` 和 `git diff`，只暂存本轮获准提交的片段。发布时记录已验证的提交或标签及配套语料清单，便于回滚。SQLite、WAL、会话、备份和正式导出单独保管。更新代码可换用新的发布目录并重启后端，继续挂载同一个持久数据目录；涉及数据库结构的版本变更先做在线备份，并验证恢复流程。
