@@ -38,6 +38,7 @@ class CollaborationHttpTest(unittest.TestCase):
         (root / 'derived/scan.png').write_bytes(b'scan')
         (root / 'proof').mkdir()
         (root / 'proof/index.html').write_bytes((ROOT / 'proof/index.html').read_bytes())
+        (root / 'proof/login.css').write_bytes((ROOT / 'proof/login.css').read_bytes())
         self.database = ACCOUNTS['Database'](root / 'team.sqlite3', initialize=True)
         for name in ('Jianheng', 'Reader'):
             self.database.set_password(name, PASSWORD, create=True)
@@ -100,6 +101,22 @@ class CollaborationHttpTest(unittest.TestCase):
         self.database.set_active('Reader', False)
         denied = self.request('/login', data=urlencode(dict(username='Reader', password=PASSWORD)))
         self.assertEqual(denied[0], 401)
+
+    def test_login_page_styles_and_escaped_form_feedback(self):
+        status, _, body = self.request('/login')
+        self.assertEqual(status, 200)
+        self.assertIn(f'href="{PREFIX}/login.css"'.encode(), body)
+        self.assertIn(f'action="{PREFIX}/login"'.encode(), body)
+        status, headers, css = self.request('/login.css')
+        self.assertEqual(status, 200)
+        self.assertEqual(headers['Content-Type'], 'text/css; charset=utf-8')
+        self.assertIn(b'.login-panel', css)
+        self.assertEqual(self.request('/login.css', mounted=False)[0], 404)
+        status, _, body = self.request('/login', data=urlencode(dict(username='Reader"<', password='invalid-test-input')))
+        self.assertEqual(status, 401)
+        self.assertIn(b'role="alert"', body)
+        self.assertIn(b'value="Reader&quot;&lt;"', body)
+        self.assertNotIn(b'invalid-test-input', body)
 
     def test_private_drafts_shared_confirmation_and_exports(self):
         a = self.login('Jianheng')

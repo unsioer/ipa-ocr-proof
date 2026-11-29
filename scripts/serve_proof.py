@@ -497,18 +497,38 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return None
             return cookie[SESSION_COOKIE].value if SESSION_COOKIE in cookie else None
 
-        def login_page(self, code=200, message=''):
+        def login_page(self, code=200, message='', username=''):
             prefix = html.escape(base_path, quote=True)
-            page = f"""<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+            account = html.escape(username[:64], quote=True)
+            error = f'<p class="login-error" role="alert">{html.escape(message)}</p>' if message else ''
+            page = f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>登录 · 彝语原图校对台</title>
-<body style="max-width:32rem;margin:10vh auto;padding:1rem;font-family:system-ui">
-<h1>彝语原图校对台</h1>
-<p role="status">{html.escape(message)}</p>
-<form action="{prefix}/login" method="post">
-<p><label>账号 <input name="username" autocomplete="username" required maxlength="64"></label></p>
-<p><label>密码 <input type="password" name="password" autocomplete="current-password" required maxlength="256"></label></p>
-<button type="submit">登录</button></form></body></html>"""
+<link rel="stylesheet" href="{prefix}/login.css">
+</head>
+<body>
+<main class="login-panel">
+  <div class="login-intro">
+    <p class="book-title">云南彝语方言词语汇编</p>
+    <h1>原图校对台</h1>
+  </div>
+  <section class="login-content" aria-labelledby="login-title">
+    <h2 id="login-title">登录</h2>
+    {error}
+    <form action="{prefix}/login" method="post">
+      <label for="username">账号</label>
+      <input id="username" name="username" value="{account}" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="64">
+      <label for="password">密码</label>
+      <input id="password" type="password" name="password" autocomplete="current-password" required maxlength="256">
+      <button type="submit">登录</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>"""
             return self.respond(code, page.encode('utf-8'), 'text/html; charset=utf-8')
 
         def cookie(self, token, max_age):
@@ -523,6 +543,12 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return self.respond(404, {'error': '未找到'})
             user = None
             if database:
+                if parsed.path == '/login.css':
+                    try:
+                        stylesheet = (root / 'proof/login.css').read_bytes()
+                    except OSError:
+                        return self.respond(404, {'error': '未找到'})
+                    return self.respond(200, stylesheet, 'text/css; charset=utf-8')
                 try:
                     with database.connect() as connection:
                         user = database.session_user(connection, self.session_token())
@@ -681,19 +707,20 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
         def login(self):
             if self.headers.get_content_type() != 'application/x-www-form-urlencoded':
                 return self.login_page(415, '请通过登录页提交。')
+            username = ''
             try:
                 fields = parse_qs(self.read_body(8192), max_num_fields=2)
+                username = fields.get('username', [''])[0].strip()
                 if not login_slots.acquire(blocking=False):
-                    return self.login_page(429, '登录请求较多，请稍后重试。')
+                    return self.login_page(429, '登录请求较多，请稍后重试。', username)
                 try:
-                    token = database.login(fields.get('username', [''])[0].strip(),
-                                           fields.get('password', [''])[0])
+                    token = database.login(username, fields.get('password', [''])[0])
                 finally:
                     login_slots.release()
             except ValueError:
                 token = None
             if not token:
-                return self.login_page(401, '账号或密码无效。')
+                return self.login_page(401, '账号或密码无效。', username)
             database.logout(self.session_token())
             return self.respond(303, b'', headers=(('Location', base_path + '/'),
                                                   self.cookie(token, database.session_seconds)))
