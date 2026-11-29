@@ -2,6 +2,8 @@ import csv
 import hashlib
 import io
 import json
+import os
+import re
 import runpy
 import sys
 import tempfile
@@ -22,6 +24,7 @@ SERVER = runpy.run_path(str(ROOT / 'scripts/serve_proof.py'))
 ORIGIN = 'https://enatsu.top'
 PREFIX = '/ipa-ocr-proof'
 PASSWORD = 'test passphrase only'
+MYSQL_TEST_SCHEMA = os.environ.get('IPA_PROOF_MYSQL_TEST_SCHEMA')
 RECORD = dict(record_id='r1', book_entry_id='002-1', headword_raw='天', dialect_id='01',
               pdf_page=25, printed_page=2, base_value='m̩³³', base_fingerprint='source1')
 
@@ -39,10 +42,19 @@ class CollaborationHttpTest(unittest.TestCase):
         (root / 'proof').mkdir()
         (root / 'proof/index.html').write_bytes((ROOT / 'proof/index.html').read_bytes())
         (root / 'proof/login.css').write_bytes((ROOT / 'proof/login.css').read_bytes())
-        self.database = ACCOUNTS['Database'](root / 'team.sqlite3', initialize=True)
+        self.database_path = root / 'team.sqlite3'
+        if MYSQL_TEST_SCHEMA:
+            if not re.fullmatch(r'ipa_ocr_qa_[a-z0-9_]+', MYSQL_TEST_SCHEMA):
+                raise ValueError('MySQL tests require a dedicated ipa_ocr_qa_* schema')
+            self.database_path = 'mysql:' + MYSQL_TEST_SCHEMA
+        self.database = ACCOUNTS['Database'](self.database_path, initialize=True)
+        if MYSQL_TEST_SCHEMA:
+            with self.database.connect(write=True) as connection:
+                for table in reversed(ACCOUNTS['TRANSFER_FIELDS']):
+                    connection.execute(f'DELETE FROM {table}')
         for name in ('Jianheng', 'Reader'):
             self.database.set_password(name, PASSWORD, create=True)
-        self.server = SERVER['make_server'](root, 0, database_path=self.database.path,
+        self.server = SERVER['make_server'](root, 0, database_path=self.database_path,
                                             base_path=PREFIX, public_origin=ORIGIN)
         self.addCleanup(self.server.server_close)
         thread = threading.Thread(target=self.server.serve_forever, daemon=True)
@@ -179,7 +191,7 @@ class CollaborationHttpTest(unittest.TestCase):
         for default in ('m̩³¹', 'm̩³²'):
             if default == ai['value']:
                 corpus.with_name('ai-revisions.jsonl').write_text(json.dumps(ai) + '\n', encoding='utf-8')
-            handler, _ = SERVER['make_handler'](self.root, database_path=self.database.path,
+            handler, _ = SERVER['make_handler'](self.root, database_path=self.database_path,
                                                  base_path=PREFIX, public_origin=ORIGIN)
             self.server.RequestHandlerClass = handler
             word = json.loads(self.request('/api/word?word=002-1', cookie=cookie)[2])

@@ -13,7 +13,7 @@ import unicodedata as ud
 from pathlib import Path
 from evaluate_confirmed import align, compare, tokens, write_csv
 from postprocess_ipa import postprocess
-from proof_accounts import add_database_argument, read_review_snapshot
+from proof_accounts import add_database_argument, is_mysql_database, read_review_snapshot
 
 ROOT=Path(__file__).absolute().parents[1]
 SOURCE=ROOT/'deliverables/人工确认_20261112_模式核查快照/已确认词汇.csv'
@@ -85,7 +85,7 @@ def main():
     (OUT/'batch001.json').write_text(json.dumps(first,ensure_ascii=False,indent=2),encoding='utf-8')
     write_csv(REPORT/'音节混淆模式.csv',[dict(pattern_id=p['pattern_id'],agent_body=p['agent_body'],human_body=p['human_body'],count=p['count'],dialects=json.dumps(p['dialects'],ensure_ascii=False),examples=json.dumps(p['examples'],ensure_ascii=False)) for p in pattern_rows],['pattern_id','agent_body','human_body','count','dialects','examples'])
     summary=dict(confirmed_export_records=len(rows),uncertain=sum(r['人工存疑']=='True' for r in rows),authors=author_counts,codex_certain_records=certain,codex_changed_records=changed,syllable_patterns=len(patterns),distinct_risky_bodies=len(by_body),repeated_pattern_pairs=sum(p['count']>=2 for p in pattern_rows),corpus_records=scanned,excluded_current_confirmations=excluded_confirmed,queued_cells=len(queue),batch001_cells=len(first),reference_sha256=hashlib.sha256(SOURCE.read_bytes()).hexdigest(),reviews_sha256=hashlib.sha256(review_raw).hexdigest(),policy='Same erroneous syllable bodies (tone-independent) observed twice in Codex confirmed differences; ranking hypothesis only, not replacements. Tone-only errors, missing full syllables and unseen patterns excluded from this queue. Current human confirmations skipped; latest source fingerprint checked. NFD offsets are not raw-string offsets.')
-    summary['review_source']='sqlite'
+    summary['review_source']='mysql' if is_mysql_database(args.database) else 'sqlite'
     (OUT/'manifest.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
     (REPORT/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(summary,ensure_ascii=False))

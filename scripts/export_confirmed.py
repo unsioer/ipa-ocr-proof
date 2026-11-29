@@ -12,7 +12,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 from postprocess_ipa import ROOT, PIPELINE, postprocess
-from proof_accounts import Database
+from proof_accounts import Database, is_mysql_database
 
 
 FIELDS = ['record_id','编号','词目','调查点编号','调查点名称','PDF页','印刷页',
@@ -40,7 +40,7 @@ def export(root=ROOT, output=None, database_path=None):
         with database.connect(read_only=True) as connection:
             latest=database.current_confirmations(connection)
         review_raw=compact([latest[rid] for rid in sorted(latest)]).encode('utf-8')
-        review_source='sqlite-shared-confirmations'
+        review_source='mysql-shared-confirmations' if is_mysql_database(database_path) else 'sqlite-shared-confirmations'
     selected=[]; stale=blank=drafts=0
     with corpus_path.open(encoding='utf-8') as source:
         for line in source:
@@ -111,7 +111,7 @@ def export(root=ROOT, output=None, database_path=None):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,help='新建导出文件夹；须不存在。默认在deliverables下按时间新建。')
-    parser.add_argument('--database',type=Path,help='从协作数据库读取共享确认；省略时使用本地 JSONL')
+    parser.add_argument('--database',help='SQLite 文件路径或 mysql:库名；省略时使用本地 JSONL')
     args=parser.parse_args()
     folder,summary=export(output=args.output,database_path=args.database)
     print(folder)

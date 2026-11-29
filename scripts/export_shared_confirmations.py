@@ -28,10 +28,11 @@ def export_shared_confirmations(database_path, output):
     database = Database(database_path)
     output = Path(output).resolve()
     legacy = DEFAULT_DATABASE.with_name('reviews.jsonl')
-    sidecars = {database.path.with_name(database.path.name + suffix) for suffix in ('-wal', '-shm', '-journal')}
-    if output in {database.path, legacy.resolve(), *sidecars} or (
-        output.exists() and (output.samefile(database.path) or legacy.exists() and output.samefile(legacy))
-    ):
+    protected = {legacy.resolve()}
+    if database.path is not None:
+        protected.add(database.path)
+        protected.update(database.path.with_name(database.path.name + suffix) for suffix in ('-wal', '-shm', '-journal'))
+    if output in protected or (output.exists() and any(path.exists() and output.samefile(path) for path in protected)):
         raise ValueError('导出路径必须与协作数据库和历史日志分开。')
 
     output.parent.mkdir(parents=True, exist_ok=True)

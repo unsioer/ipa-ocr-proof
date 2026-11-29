@@ -1,14 +1,16 @@
-"""SQLite persistence and operator commands for the collaborative proof service."""
+"""Persistence and operator commands for the collaborative proof service."""
 import argparse
 import getpass
 import hashlib
 import hmac
 import json
 import re
+import runpy
 import secrets
 import sqlite3
 import time
 from contextlib import contextmanager
+from itertools import islice
 from pathlib import Path
 
 
@@ -45,6 +47,36 @@ CREATE TABLE IF NOT EXISTS drafts (
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 """
 
+TRANSFER_FIELDS = {
+    'users': ('id', 'name', 'salt', 'verifier', 'active'),
+    'sessions': ('token_hash', 'user_id', 'expires'),
+    'review_events': ('seq', 'revision', 'record_id', 'user_id', 'shared', 'payload'),
+    'drafts': ('user_id', 'record_id', 'revision'),
+    'settings': ('key', 'value'),
+}
+
+
+def is_mysql_database(database):
+    return str(database).startswith('mysql:')
+
+
+def transfer_rows(source, target):
+    for table in TRANSFER_FIELDS:
+        if target.execute(f'SELECT 1 FROM {table} LIMIT 1').fetchone():
+            raise ValueError('目标数据库已有数据，停止复制。')
+    counts = {}
+    for table, fields in TRANSFER_FIELDS.items():
+        columns = ', '.join(f'`{field}`' for field in fields)
+        parameters = ', '.join('?' for _ in fields)
+        rows = iter(source.execute(f'SELECT {columns} FROM {table} ORDER BY `{fields[0]}`'))
+        count = 0
+        while batch := list(islice(rows, 256)):
+            target.executemany(f'INSERT INTO {table} ({columns}) VALUES ({parameters})',
+                               [tuple(row[field] for field in fields) for row in batch])
+            count += len(batch)
+        counts[table] = count
+    return counts
+
 
 def account_id(name):
     if not isinstance(name, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,63}', name):
@@ -64,6 +96,16 @@ class Database:
     session_seconds = SESSION_SECONDS
 
     def __init__(self, path, initialize=False):
+        self.mysql = None
+        if is_mysql_database(path):
+            self.path = None
+            backend = runpy.run_path(str(Path(__file__).with_name('proof_mysql.py')))['MySQLBackend']
+            self.mysql = backend(str(path).removeprefix('mysql:'))
+            with self.connect(create=initialize) as connection:
+                if initialize:
+                    self.mysql.initialize(connection)
+                connection.execute('SELECT id FROM users LIMIT 1')
+            return
         self.path = Path(path).resolve()
         if initialize:
             self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -76,6 +118,10 @@ class Database:
 
     @contextmanager
     def connect(self, *, write=False, create=False, read_only=False):
+        if self.mysql:
+            with self.mysql.connect(write=write, create=create) as connection:
+                yield connection
+            return
         mode = 'rwc' if create else 'ro' if read_only else 'rw'
         uri = self.path.as_uri() + f'?mode={mode}'
         connection = sqlite3.connect(uri, uri=True, timeout=5, isolation_level=None)
@@ -101,12 +147,13 @@ class Database:
         with self.connect(write=True) as connection:
             user = connection.execute('SELECT salt FROM users WHERE id=?', (user_id,)).fetchone()
             if create:
-                if user is not None and user['salt'] is not None:
+                if user is None:
+                    connection.execute('INSERT INTO users VALUES(?,?,?,?,1)', (user_id, name, salt, verifier))
+                elif user['salt'] is not None:
                     raise ValueError('账号已存在。')
-                connection.execute(
-                    'INSERT INTO users VALUES(?,?,?,?,1) ON CONFLICT(id) DO UPDATE SET '
-                    'salt=excluded.salt, verifier=excluded.verifier, active=1',
-                    (user_id, name, salt, verifier))
+                else:
+                    connection.execute('UPDATE users SET salt=?, verifier=?, active=1 WHERE id=?',
+                                       (salt, verifier, user_id))
             else:
                 if user is None or user['salt'] is None:
                     raise ValueError('账号尚未开通。')
@@ -179,12 +226,9 @@ class Database:
                            (event['revision'], event['record_id'], event['author_id'],
                             event['action'] == 'confirm', json.dumps(event, ensure_ascii=False)))
         key = event['author_id'], event['record_id']
-        if event['action'] == 'confirm':
-            connection.execute('DELETE FROM drafts WHERE user_id=? AND record_id=?', key)
-        else:
-            connection.execute(
-                'INSERT INTO drafts VALUES(?,?,?) ON CONFLICT(user_id,record_id) '
-                'DO UPDATE SET revision=excluded.revision', (*key, event['revision']))
+        connection.execute('DELETE FROM drafts WHERE user_id=? AND record_id=?', key)
+        if event['action'] == 'draft':
+            connection.execute('INSERT INTO drafts VALUES(?,?,?)', (*key, event['revision']))
 
     def import_reviews(self, path):
         raw = Path(path).read_bytes()
@@ -193,12 +237,13 @@ class Database:
         count = 0
         shared = {}
         with self.connect(write=True) as connection:
-            previous = connection.execute("SELECT value FROM settings WHERE key='legacy_import'").fetchone()
+            previous = connection.execute("SELECT value FROM settings WHERE `key`='legacy_import'").fetchone()
             if previous and previous['value'] == digest:
                 return 0
             if previous or connection.execute('SELECT 1 FROM review_events LIMIT 1').fetchone():
                 raise ValueError('数据库已有修订，只能重复导入完全相同的原始日志。')
-            connection.execute('INSERT OR IGNORE INTO users(id,name) VALUES(?,?)', (author_id, LEGACY_AUTHOR))
+            if not connection.execute('SELECT id FROM users WHERE id=?', (author_id,)).fetchone():
+                connection.execute('INSERT INTO users(id,name) VALUES(?,?)', (author_id, LEGACY_AUTHOR))
             for line in raw.decode('utf-8-sig').split('\n'):
                 if not line.strip():
                     continue
@@ -216,6 +261,18 @@ class Database:
         return count
 
     def backup(self, path):
+        path = Path(path)
+        if self.mysql:
+            with path.open('xb'):
+                pass
+            try:
+                target = Database(path, initialize=True)
+                with self.connect(read_only=True) as source, target.connect(write=True) as destination:
+                    transfer_rows(source, destination)
+            except BaseException:
+                path.unlink()
+                raise
+            return
         with Path(path).open('xb'):
             pass
         target = sqlite3.connect(path)
@@ -224,6 +281,15 @@ class Database:
                 source.backup(target)
         finally:
             target.close()
+
+    def migrate_sqlite(self, path):
+        if not self.mysql:
+            raise ValueError('迁入目标须是 MySQL 协作库。')
+        source = Database(path)
+        with source.connect(read_only=True) as origin, self.connect(write=True) as destination:
+            if origin.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
+                raise ValueError('SQLite 来源完整性检查失败。')
+            return transfer_rows(origin, destination)
 
 
 def read_review_snapshot(database_path):
@@ -240,18 +306,19 @@ def read_review_snapshot(database_path):
 
 
 def add_database_argument(parser, *, required=True):
-    parser.add_argument('--database', type=Path, required=required, help='SQLite 协作数据库路径')
+    parser.add_argument('--database', required=required, help='SQLite 文件路径或 mysql:库名')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--database', type=Path, default=DEFAULT_DATABASE)
+    parser.add_argument('--database', default=DEFAULT_DATABASE, help='SQLite 文件路径或 mysql:库名')
     commands = parser.add_subparsers(dest='command', required=True)
     for name in ('init', 'list'):
         commands.add_parser(name)
     for name in ('create', 'reset-password', 'disable', 'enable'):
         commands.add_parser(name).add_argument('username')
     commands.add_parser('import-reviews').add_argument('path', type=Path)
+    commands.add_parser('migrate-sqlite').add_argument('path', type=Path)
     commands.add_parser('backup').add_argument('path', type=Path)
     args = parser.parse_args()
     try:
@@ -270,6 +337,8 @@ def main():
                     print(f"{user['name']}\t{user['id']}\t{status}")
         elif args.command == 'import-reviews':
             print(f'已导入 {database.import_reviews(args.path)} 条修订。')
+        elif args.command == 'migrate-sqlite':
+            print(json.dumps(database.migrate_sqlite(args.path)))
         elif args.command == 'backup':
             database.backup(args.path)
             print(args.path.resolve())

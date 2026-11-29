@@ -3,7 +3,7 @@
 import argparse,hashlib,json,os
 from pathlib import Path
 from postprocess_ipa import postprocess
-from proof_accounts import add_database_argument, read_review_snapshot
+from proof_accounts import add_database_argument, is_mysql_database, read_review_snapshot
 
 ROOT=Path(__file__).absolute().parents[1]
 folder=ROOT/'data/targeted_reviews/pattern-20261112'
@@ -48,7 +48,7 @@ if events:
     with path.open('a',encoding='utf-8',newline='\n') as f:
         for e in events:f.write(json.dumps(e,ensure_ascii=False)+'\n')
         f.flush();os.fsync(f.fileno())
-report=dict(proposals=len(decisions),imported=len(events),records=audit,review_source='sqlite',policy='AI defaults only, human values win, never count as human confirmation')
+report=dict(proposals=len(decisions),imported=len(events),records=audit,review_source='mysql' if is_mysql_database(args.database) else 'sqlite',policy='AI defaults only, human values win, never count as human confirmation')
 out=ROOT/'reports/pattern-review-20261112/ai-import.json'
 if out.exists():out=out.with_name('ai-import-recheck.json')
 out.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')

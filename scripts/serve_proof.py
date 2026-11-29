@@ -364,7 +364,7 @@ class Catalog:
 
 class ProofHTTPServer(ThreadingHTTPServer):
     # Windows SO_REUSEADDR can allow a second listener to steal requests.
-    allow_reuse_address = False
+    allow_reuse_address = os.name != 'nt'
 
     def server_bind(self):
         if hasattr(socket, 'SO_EXCLUSIVEADDRUSE'):
@@ -771,7 +771,7 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False, *, database
         raise ValueError('端口须在0至65535之间')
     root = Path(root).absolute()
     options = dict(database_path=database_path, base_path=base_path, public_origin=public_origin)
-    if database_path is not None:
+    if database_path is not None and not str(database_path).startswith('mysql:'):
         database_file = Path(database_path).resolve()
         if any(database_file.is_relative_to(root.resolve() / folder) for folder in ('proof', 'derived')):
             raise ValueError('协作数据库必须放在网页和图片目录以外。')
@@ -801,7 +801,9 @@ def enable_live_reload(server, root=ROOT, reviews=None):
     collaborative = options['database_path'] is not None
     if not collaborative and reviews is None:
         reviews = server.review_store.path
-    paths = (script, script.with_name('proof_ai_revisions.py'), script.with_name('proof_accounts.py'), manifest,
+    backend_files = (script, script.with_name('proof_ai_revisions.py'), script.with_name('proof_accounts.py'),
+                     script.with_name('proof_mysql.py'))
+    paths = (*backend_files, manifest,
              manifest.with_name('corpus.jsonl'), manifest.with_name('ai-revisions.jsonl'),
              root / 'data/ocr/snapshots/current.json')
 
@@ -833,7 +835,7 @@ def enable_live_reload(server, root=ROOT, reviews=None):
                     return  # Let the next stable set of inputs trigger another build.
                 built_inputs = inputs
                 after_build = runtime_stamps()
-                if after_build[:3] != runtime[:3]:
+                if after_build[:len(backend_files)] != runtime[:len(backend_files)]:
                     return  # Recheck serving code that changed while the corpus was building.
                 runtime = after_build
             build = runpy.run_path(str(script))['make_handler']
@@ -903,7 +905,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=8765)
     parser.add_argument('--reviews', type=Path, help='独立的本地测试日志，默认只读历史日志')
-    parser.add_argument('--database', type=Path, help='已有的 SQLite 协作数据库')
+    parser.add_argument('--database', help='已有的 SQLite 文件路径或 mysql:库名')
     parser.add_argument('--base-path', help='协作模式子路径，默认 /ipa-ocr-proof')
     parser.add_argument('--public-origin', help='协作模式公开 HTTPS 来源，如 https://enatsu.top')
     parser.add_argument('--open-browser', action='store_true', help='服务就绪后打开本机校对网页')
