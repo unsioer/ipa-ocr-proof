@@ -21,6 +21,7 @@ import threading
 import time
 import traceback
 import uuid
+from functools import lru_cache
 from http.cookies import CookieError, SimpleCookie
 from types import SimpleNamespace
 from datetime import datetime, timezone
@@ -328,6 +329,7 @@ class Catalog:
             self.words.setdefault(record['book_entry_id'], []).append(record)
         # OCR rows can interleave word columns. Navigate in the displayed word order.
         self.records = [record for rows in self.words.values() for record in rows]
+        self.printed_pages = {str(r['printed_page']) for r in self.records if r.get('printed_page') is not None}
         self.positions = {record['record_id']: i for i, record in enumerate(self.records)}
 
     @staticmethod
@@ -369,6 +371,11 @@ class Catalog:
     def browse(self,query):
         opts=self.options(query);limit=int(query.get('limit',['100'])[0]);offset=int(query.get('offset',['0'])[0])
         if not 1<=limit<=200 or offset<0:raise ValueError('索引分页范围无效')
+        jump=query.get('jump_page',[None])[0]
+        if jump is not None:
+            if not re.fullmatch(r'[0-9]{1,6}',jump) or str(int(jump)) not in self.printed_pages:
+                raise ValueError('请输入有词目的正文页码')
+            jump=str(int(jump))
         groups={};total=confirmed=filtered=0;pending=[]
         for r in self.records:
             review=self.state(r)[1];done=bool(review and review['action']=='confirm')
@@ -381,11 +388,8 @@ class Catalog:
             if not done and item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
         words=list(groups.values());anchor=query.get('word',[''])[0];selected=None
         after=query.get('after',[''])[0];next_pending=None
-        jump=query.get('jump_page',[''])[0]
         if jump:
-            if not jump.isascii() or not jump.isdecimal() or len(jump)>6:
-                raise ValueError('正文页码格式无效')
-            selected=next((i for i,w in enumerate(words) if str(w['printed_page'])==str(int(jump))),None)
+            selected=next((i for i,w in enumerate(words) if str(w['printed_page'])==jump),None)
         elif after:
             if after not in self.positions:raise ValueError('下一条定位来源格不存在')
             next_pending=next((r for r in pending if self.positions[r['record_id']]>self.positions[after]),None)
@@ -507,9 +511,14 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
         raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
     login_slots = threading.BoundedSemaphore(2)
     # Hash the same bytes the handler loads, with no second read during a release change.
-    with io.BytesIO((root / 'data/proof/corpus.jsonl').read_bytes()) as snapshot:
-        version = hashlib.sha256(hashlib.sha256(snapshot.getbuffer()).digest())
-        records = [json.loads(line.decode('utf-8')) for line in snapshot if line.strip()]
+    records = []
+    corpus_digest = hashlib.sha256()
+    with (root / 'data/proof/corpus.jsonl').open('rb') as snapshot:
+        for line in snapshot:
+            corpus_digest.update(line)
+            if line.strip():
+                records.append(json.loads(line.decode('utf-8')))
+    version = hashlib.sha256(corpus_digest.digest())
     ai_path = root / 'data/proof/ai-revisions.jsonl'
     try:
         ai_source = ai_path.read_bytes()
@@ -533,15 +542,22 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
     pages=sorted({(r['pdf_page'],r.get('printed_page')) for r in records})
     presence = Presence(store.records) if database else None
 
+    @lru_cache(maxsize=1)
+    def frontend_digest(stamps):
+        return code_digest(root / 'proof', FRONTEND_FILES)
+
     class Handler(BaseHTTPRequestHandler):
+        timeout = 30
+
         def log_message(self, *args):
             pass
 
-        def start_response(self, code, kind, length, filename=None, headers=()):
+        def start_response(self, code, kind, length, filename=None, headers=(), cache_control="no-store"):
             self.send_response(code)
             self.send_header('Content-Type', kind)
-            self.send_header('Content-Length', str(length))
-            self.send_header('Cache-Control', 'no-store')
+            if length is not None:
+                self.send_header('Content-Length', str(length))
+            self.send_header('Cache-Control', cache_control)
             self.send_header('X-Content-Type-Options', 'nosniff')
             if database:
                 self.send_header('Content-Security-Policy',
@@ -679,7 +695,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     return self.respond(503, {'error': '协作数据库暂不可用，请稍后再试。'})
                 if parsed.path == '/login':
                     return self.redirect('/') if user else self.login_page(message={'registered=1':'申请已提交，请等待管理员审批。','changed=1':'密码已更新，请重新登录。'}.get(parsed.query,''))
-                if parsed.path in ('/register','/profile','/admin'):
+                if parsed.path in ('/register','/profile','/admin','/contributions'):
                     if parsed.path != '/register' and not user:
                         return self.redirect('/login')
                     try:
@@ -790,6 +806,8 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                         database and parts[0] == 'derived' and target.suffix.lower()
                         not in ('.png', '.jpg', '.jpeg', '.webp', '.gif', '.bmp', '.tif', '.tiff')):
                     return self.respond(404, {'error': '未找到'})
+                if parts[0] == 'derived' and target.suffix.lower() in ('.png','.jpg','.jpeg','.webp','.gif','.bmp','.tif','.tiff'):
+                    return self.serve_image(target)
                 raw = target.read_bytes()
             except (OSError, ValueError):
                 return self.respond(404, {'error': '未找到'})
@@ -802,8 +820,24 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 raw = raw.replace(b'</head>', meta + b'</head>', 1)
             return self.respond(200, raw, mimetypes.guess_type(str(target))[0] or 'application/octet-stream')
 
+        def serve_image(self, target):
+            with target.open('rb') as source:
+                info = os.fstat(source.fileno())
+                tag = f'"{info.st_ino:x}-{info.st_size:x}-{info.st_mtime_ns:x}-{info.st_ctime_ns:x}"'
+                headers = (('ETag', 'W/' + tag), ('Vary', 'Cookie'))
+                validators = {item.strip().removeprefix('W/') for item in self.headers.get('If-None-Match','').split(',')}
+                unchanged = tag in validators or '*' in validators
+                self.start_response(304 if unchanged else 200, mimetypes.guess_type(target)[0] or 'application/octet-stream',
+                                    None if unchanged else info.st_size, headers=headers, cache_control='private, no-cache')
+                if not unchanged:
+                    try:
+                        shutil.copyfileobj(source, self.wfile, length=128*1024)
+                    except (BrokenPipeError, ConnectionResetError, TimeoutError):
+                        pass
+
         def code_version(self):
-            return self.server.backend_version + ':' + code_digest(root / 'proof', FRONTEND_FILES)
+            stamps = tuple(file_stamp(root / 'proof' / name) for name in FRONTEND_FILES)
+            return self.server.backend_version + ':' + frontend_digest(stamps)
 
         @staticmethod
         def shared_version(connection):
@@ -907,7 +941,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     if user is None:
                         raise Unauthorized
                     if parsed.path == '/api/presence':
-                        return self.respond(200, dict(presence.update(user, json.loads(self.read_body(2048))), shared_version=shared_version))
+                        return self.respond(200, dict(presence.update(user, json.loads(self.read_body(2048))), shared_version=shared_version, code_version=self.code_version()))
                     event = store.save(json.loads(self.read_body()), token)
                 else:
                     if not writable:
@@ -950,6 +984,10 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False, *, database
                 raise
             print(f'端口 {candidate} 已占用或不可用，尝试 {candidate + 1}…', flush=True)
             candidate += 1
+    server.restart_requested = False
+    if database_path is not None:
+        # server_close waits for accepted requests (including saves) before exec.
+        server.daemon_threads = False
     server.review_store = store
     server.collaboration_options = options
     server.backend_version = uuid.uuid4().hex
@@ -1028,7 +1066,11 @@ def enable_live_reload(server, root=ROOT, reviews=None):
                 observed = current
             elif current != attempted:
                 attempted = current
-                reload_backend(*current)
+                if collaborative:
+                    server.restart_requested = True
+                    server.shutdown()
+                else:
+                    reload_backend(*current)
                 return
         except OSError:
             # Editors can temporarily lock a file while saving it.
@@ -1091,3 +1133,5 @@ if __name__ == '__main__':
         pass
     finally:
         server.server_close()
+    if server.restart_requested:
+        os.execv(sys.executable, [sys.executable, *sys.orig_argv[1:]])

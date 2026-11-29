@@ -29,7 +29,10 @@ class ProofNavigationTests(unittest.TestCase):
             self.assertEqual(len(result['words']), 100)
             self.assertEqual(result['selection']['book_entry_id'], '102')
             self.assertEqual((result['words'][2]['remaining'],result['words'][2]['nonempty']), (1,2))
-            self.assertIsNone(catalog.browse(dict(jump_page=['1']))['selection'])
+            for invalid in ('', '1', '0', '-2', '36.0', '3e1', '71'):
+                with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                    catalog.browse(dict(jump_page=[invalid]))
+            self.assertIsNone(catalog.browse(dict(jump_page=['036'],q=['absent']))['selection'])
             self.assertEqual(len(catalog.browse(dict(jump_page=['70']))['words']), 5)
 
     def test_blank_filter_hides_empty_values_even_with_warnings(self):

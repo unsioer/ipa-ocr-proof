@@ -63,8 +63,9 @@ class CollaborationHttpTest(unittest.TestCase):
         self.addCleanup(self.server.shutdown)
         self.corpus_version = self.server.review_store.corpus_version
 
-    def request(self, path, *, data=None, cookie=None, origin=ORIGIN, mounted=True):
+    def request(self, path, *, data=None, cookie=None, origin=ORIGIN, mounted=True, extra_headers=None):
         headers = {'Origin': origin} if origin is not None else {}
+        headers.update(extra_headers or {})
         if cookie:
             headers['Cookie'] = cookie
         if isinstance(data, dict):
@@ -163,6 +164,22 @@ class CollaborationHttpTest(unittest.TestCase):
         denied = self.request('/login', data=urlencode(dict(username='Reader', password=PASSWORD)))
         self.assertEqual(denied[0], 401)
 
+    def test_private_image_revalidation(self):
+        cookie = self.login('Reader')
+        path = '/derived/scan.png'
+        code, headers, body = self.request(path, cookie=cookie)
+        self.assertEqual((code, body), (200, b'scan'))
+        self.assertEqual(headers['Cache-Control'], 'private, no-cache')
+        self.assertEqual(headers['Vary'], 'Cookie')
+        conditional = {'If-None-Match': headers['ETag']}
+        code, cached, body = self.request(path, cookie=cookie, extra_headers=conditional)
+        self.assertEqual((code, cached['ETag'], body), (304, headers['ETag'], b''))
+        (self.root/'derived/scan.png').write_bytes(b'updated')
+        self.assertEqual(self.request(path, cookie=cookie, extra_headers=conditional)[2], b'updated')
+        self.database.set_active('Reader', False)
+        code, denied, _ = self.request(path, cookie=cookie, extra_headers=conditional)
+        self.assertEqual((code, denied['Cache-Control']), (401, 'no-store'))
+
     def test_login_page_styles_and_escaped_form_feedback(self):
         status, _, body = self.request('/login')
         self.assertEqual(status, 200)
@@ -238,6 +255,7 @@ class CollaborationHttpTest(unittest.TestCase):
         status, _, response = self.request(route, data=observe, cookie=b)
         self.assertEqual(status, 200)
         snapshot = json.loads(response)
+        self.assertEqual(snapshot['code_version'],json.loads(self.request('/api/code-version',cookie=b)[2])['version'])
         self.assertEqual(snapshot['online_count'], 2)
         self.assertEqual([peer['name'] for peer in snapshot['peers']], ['Jianheng'])
         cell, = snapshot['peers'][0]['cells']
@@ -290,6 +308,26 @@ class CollaborationHttpTest(unittest.TestCase):
             self.assertEqual([e['reviewer'] for e in self.database.shared_confirmations(c)],['原署名','Jianheng'])
             raw=c.execute('SELECT payload FROM review_events WHERE revision=?',('shared',)).fetchone()
             self.assertEqual(json.loads(raw['payload'])['reviewer'],'未署名')
+
+    def test_contributions_and_export_menu(self):
+        route='/contributions'
+        self.assertEqual(self.request(route)[1]['Location'],PREFIX+'/login')
+        a,b=self.login('Jianheng'),self.login('Reader')
+        page=self.request('/proof/index.html',cookie=b)[2].decode()
+        menu=page.split('<details id="export-menu">',1)[1].split('</details>',1)[0]
+        self.assertEqual(menu.count('<a '),6)
+        self.assertIn('href="../contributions"',page)
+        self.assertEqual(self.save(b,action='draft',value='private-draft-value')[0],201)
+        first=self.save(a,action='confirm')
+        self.assertEqual(first[0],201)
+        self.assertEqual(self.save(a,action='confirm',expected_revision=json.loads(first[2])['revision'])[0],201)
+        board=self.request(route,cookie=b)
+        self.assertEqual(board[0],200)
+        text=board[2].decode()
+        self.assertNotIn('private-draft-value',text)
+        self.assertIn("Jianheng<small>jianheng</small></th><td>1</td><td>2</td>",text)
+        self.assertIn("Reader<small>reader</small></th><td>0</td><td>0</td>",text)
+        self.assertEqual(self.request(route,data='',cookie=b)[0],404)
 
     def test_concurrent_confirms_accept_only_one_writer(self):
         cookies = [self.login(name) for name in ('Jianheng', 'Reader')]

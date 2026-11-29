@@ -97,3 +97,8 @@ body {
 .member-panel select{display:block;padding:.5rem;width:100%;font:inherit}
 .member-panel input{display:block}
 .member-panel a,.login-content a{color:#276249}
+
+.contributions{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.contributions :is(th,td){padding:.65rem .4rem;border-bottom:1px solid #d9ddd2;text-align:right}
+.contributions th:first-child{text-align:left;overflow-wrap:anywhere}
+.contributions th small{display:block;font-weight:400;color:#54685f}

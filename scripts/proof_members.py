@@ -115,6 +115,23 @@ def input_field(title,key,attrs):
     return f'<label>{title}<input name="{key}" {attrs}></label>'
 
 
+def contribution_table(connection):
+    rows = connection.execute(
+        "SELECT u.id,u.name,COUNT(DISTINCT e.record_id) AS cells,COUNT(e.seq) AS confirmations "
+        "FROM users u LEFT JOIN account_access a ON a.user_id=u.id "
+        "LEFT JOIN review_events e ON e.user_id=u.id AND e.shared=1 "
+        "WHERE COALESCE(a.level,'user') <> 'pending' "
+        "GROUP BY u.id,u.name ORDER BY cells DESC,confirmations DESC,u.id")
+    body = ''.join(
+        f"<tr><th scope='row'>{esc(r['name'])}<small>{esc(r['id'])}</small></th>"
+        f"<td>{r['cells']:,}</td><td>{r['confirmations']:,}</td></tr>" for r in rows)
+    return ('<p>按账号累计共享人工确认。同一账号多次确认同一来源格，格数计一次，'
+            '确认次数逐次累计。私有草稿不计入。</p>'
+            '<table class="contributions"><thead><tr><th scope="col">用户</th>'
+            '<th scope="col">确认格数</th><th scope="col">确认次数</th>'
+            '</tr></thead><tbody>'+body+'</tbody></table>')
+
+
 def render(path, prefix, db, token, message=''):
     prefix=esc(prefix)
     new_password=input_field('新密码（8–20 个字符）','password','type="password" pattern=".{8,20}" autocomplete="new-password"')
@@ -136,7 +153,10 @@ def render(path, prefix, db, token, message=''):
             user=db.session_user(c,token)
             if not user:
                 raise AccessDenied('请先登录。')
-            if path=='/profile':
+            if path=='/contributions':
+                title='用户贡献'
+                content=contribution_table(c)
+            elif path=='/profile':
                 title='个人设置'
                 content=f"<p>账户 ID · {esc(user['id'])}</p>"+form(name_input(user['name'])+
                     input_field('当前密码','current','type="password" required autocomplete="current-password"')+
