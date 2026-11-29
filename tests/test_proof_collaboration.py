@@ -167,6 +167,46 @@ class CollaborationHttpTest(unittest.TestCase):
         row, = csv.DictReader(io.StringIO(csv_bytes.decode('utf-8-sig')))
         self.assertEqual((row['当前读音'], row['校对者'], row['备注']), ('m̩³⁵/?', 'Jianheng', "'=1+1"))
 
+    def test_presence_is_authenticated_and_reports_only_peer_location_and_activity(self):
+        route = '/api/presence'
+        update = dict(tab_id='a'*32, sequence=1, record_id='r1', activity='editing', value='private input')
+        self.assertEqual(self.request(route, data=update)[0], 401)
+        a, b = self.login('Jianheng'), self.login('Reader')
+        self.assertEqual(self.request(route, data=update, cookie=a, origin='https://example.com')[0], 403)
+        self.assertEqual(self.request(route, data=update | {'record_id': 'unknown'}, cookie=a)[0], 400)
+        status, _, _ = self.request(route, data=update, cookie=a)
+        self.assertEqual(status, 200)
+        observe = dict(tab_id='b'*32, sequence=1, record_id=None, activity='viewing')
+        status, _, response = self.request(route, data=observe, cookie=b)
+        self.assertEqual(status, 200)
+        snapshot = json.loads(response)
+        self.assertEqual(snapshot['online_count'], 2)
+        self.assertEqual([peer['name'] for peer in snapshot['peers']], ['Jianheng'])
+        cell, = snapshot['peers'][0]['cells']
+        self.assertEqual((cell['record_id'], cell['headword'], cell['activity']), ('r1', '天', 'editing'))
+        self.assertNotIn(b'private input', response)
+
+    def test_presence_collapses_tabs_and_rejects_stale_updates_until_expiry(self):
+        elapsed = [10]
+        tracker = SERVER['Presence']({'r1': RECORD}, clock=lambda: elapsed[0])
+        alice, bob = dict(id='a', name='A'), dict(id='b', name='B')
+        view = dict(tab_id='a'*32, sequence=1, record_id='r1', activity='viewing')
+        edit = view | {'tab_id': 'b'*32, 'activity': 'editing'}
+        observe = view | {'tab_id': 'c'*32, 'record_id': None}
+        tracker.update(alice, view)
+        tracker.update(alice, edit)
+        snapshot = tracker.update(bob, observe)
+        self.assertEqual(snapshot['online_count'], 2)
+        cells = snapshot['peers'][0]['cells']
+        self.assertEqual([cell['activity'] for cell in cells], ['editing'])
+        tracker.update(alice, edit | {'sequence': 2, 'activity': 'away', 'record_id': None})
+        tracker.update(alice, edit)
+        snapshot = tracker.update(bob, observe | {'sequence': 2})
+        self.assertEqual(snapshot['peers'][0]['cells'][0]['activity'], 'viewing')
+        elapsed[0] = 31
+        snapshot = tracker.update(bob, observe | {'sequence': 3})
+        self.assertEqual(snapshot, {'online_count': 1, 'peers': []})
+
     def test_concurrent_confirms_accept_only_one_writer(self):
         cookies = [self.login(name) for name in ('Jianheng', 'Reader')]
         with ThreadPoolExecutor(max_workers=2) as workers:

@@ -14,6 +14,24 @@ opener=build_opener(ProxyHandler({}))
 
 
 class ProofNavigationTests(unittest.TestCase):
+    def test_page_jump_returns_group_and_whole_word_counts(self):
+        rows = [dict(record_id=str(i), book_entry_id=str(i), headword_raw='word',
+                     printed_page=2+i//3, pdf_page=25+i//3, dialect_id='01',
+                     base_value='a', base_fingerprint=str(i)) for i in range(205)]
+        for rid, dialect, value in [('extra','02','x'), ('blank','03',' '), ('note',None,'x')]:
+            rows.append(dict(rows[102], record_id=rid, dialect_id=dialect, base_value=value))
+        with tempfile.TemporaryDirectory() as tmp:
+            store = proof.ReviewStore(rows, Path(tmp) / 'reviews.jsonl')
+            store.save(dict(record_id='extra', base_fingerprint='102', value='x', action='confirm'))
+            catalog = proof.Catalog(rows, store)
+            result = catalog.browse(dict(jump_page=['36'], filter=['pending']))
+            self.assertEqual(result['offset'], 100)
+            self.assertEqual(len(result['words']), 100)
+            self.assertEqual(result['selection']['book_entry_id'], '102')
+            self.assertEqual((result['words'][2]['remaining'],result['words'][2]['nonempty']), (1,2))
+            self.assertIsNone(catalog.browse(dict(jump_page=['1']))['selection'])
+            self.assertEqual(len(catalog.browse(dict(jump_page=['70']))['words']), 5)
+
     def test_blank_filter_hides_empty_values_even_with_warnings(self):
         rows = [
             dict(record_id=rid, book_entry_id='a', headword_raw='a', pdf_page=32,

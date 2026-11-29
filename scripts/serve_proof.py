@@ -252,6 +252,66 @@ class CollaborationStore:
             return event
 
 
+class Presence:
+    """Short-lived, per-tab activity. This state is kept out of the review database."""
+
+    def __init__(self, records, clock=time.monotonic, ttl=20):
+        self.records = records
+        self.clock = clock
+        self.ttl = ttl
+        self.tabs = {}
+        self.lock = threading.Lock()
+
+    def update(self, user, body):
+        tab = body.get('tab_id')
+        sequence = body.get('sequence')
+        activity = body.get('activity')
+        record_id = body.get('record_id')
+        if not isinstance(tab, str) or not re.fullmatch(r'[0-9a-f]{32}', tab):
+            raise ValueError('协作页面标识无效。')
+        if type(sequence) is not int or not 0 < sequence <= 2**53 - 1:
+            raise ValueError('协作状态序号无效。')
+        if activity not in ('viewing', 'editing', 'away'):
+            raise ValueError('协作状态无效。')
+        if ((record_id is not None and (not isinstance(record_id, str) or record_id not in self.records))
+                or (activity == 'editing' and record_id is None) or (activity == 'away' and record_id is not None)):
+            raise ValueError('协作状态的来源格无效。')
+
+        with self.lock:
+            now = self.clock()
+            self.tabs = {key: state for key, state in self.tabs.items() if state['expires'] > now}
+            user_id = user['id']
+            key = (user_id, tab)
+            prior = self.tabs.get(key)
+            if prior is None:
+                own_tabs = [entry for entry in self.tabs if entry[0] == user_id]
+                if len(own_tabs) >= 32:
+                    del self.tabs[min(own_tabs, key=lambda entry: self.tabs[entry]['expires'])]
+            # Keep away entries until expiry so a delayed heartbeat cannot reopen the tab.
+            if prior is None or sequence > prior['sequence']:
+                self.tabs[key] = dict(name=user['name'], sequence=sequence, expires=now + self.ttl,
+                                      activity=activity, record_id=record_id)
+
+            online = set()
+            peers = {}
+            for (peer_id, _), state in self.tabs.items():
+                if state['activity'] == 'away':
+                    continue
+                online.add(peer_id)
+                if peer_id == user_id:
+                    continue
+                peer = peers.setdefault(peer_id, dict(name=state['name'], cells={}))
+                rid = state['record_id']
+                if rid is not None and (rid not in peer['cells'] or state['activity'] == 'editing'):
+                    record = self.records[rid]
+                    peer['cells'][rid] = dict(record_id=rid, activity=state['activity'],
+                                              headword=record['headword_raw'], pdf_page=record['pdf_page'],
+                                              dialect_id=record.get('dialect_id'), dialect_name=record.get('dialect_name'),
+                                              source_row_number=record.get('source_row_number'))
+            return dict(online_count=len(online), peers=[dict(name=peer['name'], cells=list(peer['cells'].values()))
+                                                        for _, peer in sorted(peers.items())])
+
+
 class Catalog:
     """Query on the server; send only a small index/one word/one cell at a time."""
     CELL_FIELDS = ('record_id book_entry_id headword_raw dialect_id dialect_name pdf_page printed_page page_series word_column '
@@ -321,7 +381,12 @@ class Catalog:
             if not done and item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
         words=list(groups.values());anchor=query.get('word',[''])[0];selected=None
         after=query.get('after',[''])[0];next_pending=None
-        if after:
+        jump=query.get('jump_page',[''])[0]
+        if jump:
+            if not jump.isascii() or not jump.isdecimal() or len(jump)>6:
+                raise ValueError('正文页码格式无效')
+            selected=next((i for i,w in enumerate(words) if str(w['printed_page'])==str(int(jump))),None)
+        elif after:
             if after not in self.positions:raise ValueError('下一条定位来源格不存在')
             next_pending=next((r for r in pending if self.positions[r['record_id']]>self.positions[after]),None)
             if next_pending:selected=next(i for i,w in enumerate(words) if w['book_entry_id']==next_pending['book_entry_id'])
@@ -331,14 +396,25 @@ class Catalog:
             selected=next(i for i,w in enumerate(words) if w['book_entry_id']==anchor)
             move=query.get('navigate',[''])[0]
             if move in ('next','previous'):selected=max(0,min(len(words)-1,selected+(1 if move=='next' else -1)))
-        if selected is None and words and not after and query.get('locate',[''])[0]!='pending':selected=min(offset,len(words)-1)
+        if selected is None and words and not jump and not after and query.get('locate',[''])[0]!='pending':selected=min(offset,len(words)-1)
         if selected is not None:offset=(selected//limit)*limit
         elif after and words:offset=min(offset, ((len(words)-1)//limit)*limit)
         selection=None
         if selected is not None:
             w=words[selected];rid=next_pending['record_id'] if next_pending else w['first_pending_record_id'] if query.get('locate',[''])[0]=='pending' else None
             selection=dict(book_entry_id=w['book_entry_id'],record_id=rid or w['first_record_id'],word_index=selected)
-        return dict(words=words[offset:offset+limit],offset=offset,limit=limit,word_count=len(words),cell_count=filtered,
+        visible_words=words[offset:offset+limit]
+        for item in visible_words:
+            nonempty=remaining=0
+            for row in self.words[item['book_entry_id']]:
+                if not row.get('dialect_id') or row.get('dialect_association_status')=='not_asserted_source_position_only':
+                    continue
+                _,review,_,value=self.state(row)
+                if not BLANK_VALUE.fullmatch(value):
+                    nonempty+=1
+                    remaining+=not (review and review['action']=='confirm')
+            item.update(nonempty=nonempty,remaining=remaining)
+        return dict(words=visible_words,offset=offset,limit=limit,word_count=len(words),cell_count=filtered,
                     progress=dict(confirmed=confirmed,total=total),selection=selection,
                     revision=len(self.store.events))
 
@@ -451,6 +527,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
              ReviewStore(records, reviews or legacy_path))
     catalog=Catalog(records,store)
     pages=sorted({(r['pdf_page'],r.get('printed_page')) for r in records})
+    presence = Presence(store.records) if database else None
 
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *args):
@@ -727,7 +804,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 
         def do_POST(self):
             parsed = self.route()
-            if not parsed or parsed.path not in (('/api/reviews', '/login', '/logout') if database else ('/api/reviews',)):
+            if not parsed or parsed.path not in (('/api/reviews', '/api/presence', '/login', '/logout') if database else ('/api/reviews',)):
                 return self.respond(404, {'error': '未找到'})
             origin = self.headers.get('Origin')
             if database and origin != public_origin or not database and origin and origin != f'http://{self.headers.get("Host")}':
@@ -740,11 +817,14 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     return self.respond(303, b'', headers=(('Location', base_path + '/login'), self.cookie('', 0)))
                 if database:
                     if self.headers.get_content_type() != 'application/json':
-                        return self.respond(415, {'error': '仅支持 JSON 保存请求。'})
+                        return self.respond(415, {'error': '仅支持 JSON 请求。'})
                     token = self.session_token()
                     with database.connect() as connection:
-                        if not database.session_user(connection, token):
-                            raise Unauthorized
+                        user = database.session_user(connection, token)
+                    if user is None:
+                        raise Unauthorized
+                    if parsed.path == '/api/presence':
+                        return self.respond(200, presence.update(user, json.loads(self.read_body(2048))))
                     event = store.save(json.loads(self.read_body()), token)
                 else:
                     if not writable:
