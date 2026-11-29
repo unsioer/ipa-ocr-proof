@@ -75,3 +75,54 @@ test('page jump follows the active word and validates corpus ranges before brows
   vm.runInContext('syncJumpPage(null)',context);
   assert.equal(input.value,'');
 });
+
+test('confirmation requires visible evidence for this record; drafts remain enabled', async () => {
+  const nodes=new Map();
+  function element(id){
+    if(!nodes.has(id))nodes.set(id,{hidden:false,dataset:{},getAttribute(){return this.src;}});
+    return nodes.get(id);
+  }
+  const context=vm.createContext({window:{},document:{querySelector:()=>null,getElementById:element}});
+  const source=readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
+  vm.runInContext(source.replace(/init\(\);\s*$/,''),context);
+  const run=s=>vm.runInContext(s,context);
+  run("online=true;selected={record_id:'r',crop_path:'c.png',page_image:'p.png'}");
+  element('page-view').hidden=true;
+  function check(disabled){
+    run('editingState()');
+    assert.equal(element('confirm').disabled,disabled);
+    assert.equal(element('save').disabled,false);
+  }
+  check(true);
+  await run("save('confirm')");
+  Object.assign(element('crop'),{complete:true,naturalWidth:10,src:'../wrong.png'});
+  check(true);
+  element('crop').src='../c.png';check(false);
+  element('crop').hidden=true;check(true);
+  element('page-view').hidden=false;
+  Object.assign(element('page'),{complete:true,naturalWidth:10,src:'../p.png'});
+  element('page').dataset.locatedRecord='old';check(true);
+  element('page').dataset.locatedRecord='r';check(false);
+});
+
+test('saving a private draft updates the word without requesting an index', async () => {
+  const elements=new Map();
+  function element(id){
+    if(!elements.has(id))elements.set(id,{value:'',hidden:false,disabled:false});
+    return elements.get(id);
+  }
+  const requests=[];
+  const context=vm.createContext({window:{},document:{querySelector:()=>({}),getElementById:element},
+    fetch:async url=>{requests.push(url);return {ok:true,json:async()=>({revision:'saved',value:'draft'})};}});
+  const source=readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
+  vm.runInContext(source.replace(/init\(\);\s*$/,''),context);
+  await vm.runInContext(`
+    online=true;word='word';selected={book_entry_id:word,record_id:'r'};
+    editingState=()=>{};renderCells=()=>{window.rendered=true;};
+    renderWords=()=>{throw Error('unexpected full index refresh')};
+    save('draft')
+  `,context);
+  assert.deepEqual(requests,['../api/reviews']);
+  assert.equal(vm.runInContext('personalDrafts.r.revision',context),'saved');
+  assert.equal(context.window.rendered,true);
+});

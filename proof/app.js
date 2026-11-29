@@ -9,7 +9,7 @@ const localDrafts = new Map();
 const reloadBookmarkKey = 'ipa-ocr-proof-reload';
 const collaborative = !!document.querySelector('meta[name="proof-collaboration"]');
 let comparison = null;
-let sharedVersion=null, syncingWord=false;
+let sharedVersion=null, syncingWord=false, draftGeneration=0;
 let presenceTab=null, presenceSequence=0, presenceTimer=0, presenceLastState=null, presencePeers=[];
 window.prepareProofReload = () => {
  if (saving || dirty || localDrafts.size) return false;
@@ -38,7 +38,14 @@ function responseError(response,data){
  if(response.status===401&&collaborative)$('relogin').hidden=false;
  const error=Error(data.error||'请求未完成');error.status=response.status;return error;
 }
-function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('save').disabled=$('confirm').disabled=disabled;$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;if(presenceTab){renderCellPresence();schedulePresence();}}
+function currentEvidenceReady(){
+ if(!selected)return false;
+ const kind=$('page-view').hidden?'crop':'page', image=$(kind);
+ const path=kind==='crop'?selected.crop_path:selected.page_image;
+ return Boolean(path&&!image.hidden&&image.complete&&image.naturalWidth&&image.getAttribute('src')===asset(path)
+  &&(kind==='crop'||image.dataset.locatedRecord===selected.record_id));
+}
+function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('save').disabled=disabled;$('confirm').disabled=disabled||!currentEvidenceReady();$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;if(presenceTab){renderCellPresence();schedulePresence();}}
 function connectionMessage(){if(bootstrap)$('connection').textContent=`${bootstrap.user?'校对账号 '+bootstrap.user.name:bootstrap.writable===false?'本地历史只读 · 正式校对请连接远程服务':'本地测试保存已连接'} · ${bootstrap.records.toLocaleString()} 个来源格 · 按词目加载，来源与历史按需读取`;}
 function presenceActivity(activity){return activity==='editing'?'正在编辑':'正在查看';}
 function renderCellPresence(){
@@ -248,11 +255,13 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
  }catch(error){if(error.name!=='AbortError'&&seq===browseSeq){loading=false;refreshEvidenceImages();$('save-message').textContent=`读取未完成：${error.message}`;editingState();}}
 }
 async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryParams(),exactTarget=false){
+ const draftAtStart=draftGeneration;
  retainDraft();const seq=++wordSeq;wordAbort?.abort();wordAbort=new AbortController();loading=true;editingState();
  clearEvidenceImages('正在读取词目…');
  const params=new URLSearchParams(filters);params.set('word',key);
  try{
   const data=await getJSON('../api/word?'+params,wordAbort.signal);if(seq!==wordSeq||catalogToken!==browseSeq)return;
+  if(draftAtStart!==draftGeneration)return loadWord(key,preferred,catalogToken,filters,exactTarget);
   const rows=data.records.map(record=>({...record,corpus_version:data.corpus_version}));
   const target=rows.find(r=>r.record_id===preferred);
   if(exactTarget&&(!target||data.reviews[preferred]?.action==='confirm'&&data.reviews[preferred].base_fingerprint===target.base_fingerprint)){
@@ -268,13 +277,13 @@ async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryP
 }
 async function syncSharedWord(version){
  if(!word||loading||saving||syncingWord||!Number.isSafeInteger(version)||version<=sharedVersion)return;
- const sequence=wordSeq, pinned=selected?.record_id, params=queryParams();
+ const draftAtStart=draftGeneration, sequence=wordSeq, pinned=selected?.record_id, params=queryParams();
  params.set('word',word);
  if(pinned)params.set('pinned',pinned);
  syncingWord=true;
  try{
   const data=await getJSON('../api/word?'+params,AbortSignal.timeout(8000));
-  if(sequence!==wordSeq||loading||saving||pinned!==selected?.record_id)return;
+  if(draftAtStart!==draftGeneration||sequence!==wordSeq||loading||saving||pinned!==selected?.record_id)return;
   const rows=data.records.map(r=>({...r,corpus_version:data.corpus_version}));
   const preserve=pinned&&(dirty||localDrafts.has(pinned)||comparison);
   let next=rows.find(r=>r.record_id===pinned);
@@ -436,7 +445,7 @@ function useLatest(){
  $('save-message').textContent='已保留输入并采用最新版本。核对当前原图后，再保存草稿或确认。';
 }
 async function save(action){
- if(!online||!selected||$('save').disabled)return;
+ if(!online||!selected||$('save').disabled||(action==='confirm'&&!currentEvidenceReady()))return;
  const r=selected, base=localDrafts.get(r.record_id)||versionFor(r);
  const body={...form(),action,record_id:r.record_id,base_fingerprint:base._baseFingerprint,
   expected_revision:base._expectedRevision,expected_draft_revision:base._expectedDraftRevision,
@@ -448,8 +457,19 @@ async function save(action){
   const result=await response.json();
   if(!response.ok)throw responseError(response,result);
   $('relogin').hidden=true;
-  if(collaborative&&action==='draft')personalDrafts[r.record_id]=result;
-  else{reviews[r.record_id]=result;delete personalDrafts[r.record_id];}
+  if(collaborative&&action==='draft'){
+   draftGeneration++;
+   // Personal drafts do not change shared progress, default values or confirmation counts.
+   localDrafts.delete(r.record_id);detailCache.delete(r.record_id);
+   if(detailFlight?.rid===r.record_id){detailFlight.controller.abort();detailFlight=null;}
+   if(word===r.book_entry_id&&!loading){
+    personalDrafts[r.record_id]=result;
+    if(selected?.record_id===r.record_id){dirty=false;renderCells();$('save-message').textContent='已保存个人草稿。';}
+    else renderCellRows();
+   }
+   return;
+  }
+  reviews[r.record_id]=result;delete personalDrafts[r.record_id];
   detailCache.delete(r.record_id);detailFlight?.controller.abort();detailFlight=null;localDrafts.delete(r.record_id);dirty=false;
   if(!collaborative)sessionStorage.setItem('yi-reviewer',body.reviewer);
   const next=await renderWords(action==='confirm'?{afterConfirm:r.record_id,offset:indexPage.offset}:{});
@@ -536,12 +556,14 @@ function centerPageSelection(){
  if(!width||!stage.clientWidth)return;
  let polygon=r.polygon_image;
  if(!polygon&&r.bbox_image){const [x,y,xx,yy]=r.bbox_image;polygon=[[x,y],[xx,yy]];}
- if(!polygon?.length)return;
+ if(!polygon||polygon.length<2||!polygon.every(p=>p.length===2&&p.every(Number.isFinite)))return;
  const cy=polygon.reduce((sum,p)=>sum+p[1],0)/polygon.length;
  const scale=stage.clientWidth/width;
  // The page polygon remains in original pixels; only viewport scroll changes.
  const stageTop=stage.getBoundingClientRect().top-view.getBoundingClientRect().top+view.scrollTop;
  view.scrollTop=Math.max(0,stageTop+cy*scale-view.clientHeight/2);
+ $('page').dataset.locatedRecord=r.record_id;
+ editingState();
  $('page-tab').title='已定位当前格，可上下滚动查看原页';
  $('page-position').textContent='已定位当前格，可上下滚动查看原页';
 }
@@ -572,11 +594,13 @@ function setEvidenceImage(kind, path, emptyMessage){
   if($(kind)!==image)return;
   showImageState(image,'',true);
   if(kind==='page')centerPageSelection();
+  editingState();
  },{once:true});
  image.addEventListener('error',()=>{
   if($(kind)!==image)return;
   image.dataset.failed='true';
-  showImageState(image,`${label}加载失败，请重新选择当前格。`);
+  showImageState(image,`${label}加载失败，可重新选择当前格或切换证据视图。草稿仍可保存。`);
+  editingState();
  },{once:true});
  image.src=src;
 }
@@ -600,6 +624,7 @@ function showPage(show){
   requestAnimationFrame(centerPageSelection);
  }
  $('page-position').hidden=!show||$('page').hidden;
+ editingState();
 }
 function moveWord(delta){if(!word||loading)return;const i=wordSummaries.findIndex(r=>r.book_entry_id===word),next=wordSummaries[i+delta];if(next)loadWord(next.book_entry_id);else renderWords({navigate:delta>0?'next':'previous'});}
 init();

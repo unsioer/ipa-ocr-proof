@@ -330,6 +330,8 @@ class Catalog:
         # OCR rows can interleave word columns. Navigate in the displayed word order.
         self.records = [record for rows in self.words.values() for record in rows]
         self.printed_pages = {str(r['printed_page']) for r in self.records if r.get('printed_page') is not None}
+        self.human_ids = {r['record_id'] for r in self.records
+                          if re.search('human|manual|人工',str(r.get('base_provenance','')),re.I)}
         self.positions = {record['record_id']: i for i, record in enumerate(self.records)}
 
     @staticmethod
@@ -349,24 +351,27 @@ class Catalog:
         value=review['value'] if review else r.get('postprocessed_value',r['base_value'])
         return latest,review,conflict,value
 
-    def matches(self,r,opts,ignore_status=False):
-        latest,review,conflict,value=self.state(r)
-        confirmed=bool(review and review['action']=='confirm')
-        if opts['exclude_blank'] == '1' and BLANK_VALUE.fullmatch(value):
-            if ignore_status or opts['filter'] != 'drafts':
-                return False
+    def in_scope(self,r,opts,value):
         if opts['page']!='all' and str(r['pdf_page'])!=opts['page']:return False
         note=r.get('dialect_association_status')=='not_asserted_source_position_only'
-        human=bool(re.search('human|manual|人工',str(r.get('base_provenance','')),re.I))
+        human=r['record_id'] in self.human_ids
         kind=opts['kind']
         if not (kind=='all' or kind=='notes' and note or kind=='human' and human or kind=='ocr' and not human and not note):return False
         if opts['q'] and not any(opts['q'] in str(v or '').lower() for v in (r['book_entry_id'],r['headword_raw'],r.get('dialect_name'),r['record_id'],value)):return False
-        if ignore_status:return True
-        status=opts['filter']
+        return True
+
+    def matches_status(self,r,status,latest,conflict,value,confirmed):
         return (status=='all' or status=='issues' and (r.get('issues') or conflict or '/?' in value)
                 or status=='manual-doubt' and '/?' in value or status=='edited' and latest is not None
                 or status=='drafts' and r['record_id'] in getattr(self.store,'drafts',{})
                 or status=='confirmed' and confirmed or status=='pending' and not confirmed or status=='ai' and bool(r.get('ai_revision')))
+
+    def matches(self,r,opts):
+        latest,review,conflict,value=self.state(r)
+        confirmed=bool(review and review['action']=='confirm')
+        if opts['exclude_blank']=='1' and opts['filter']!='drafts' and BLANK_VALUE.fullmatch(value):
+            return False
+        return self.in_scope(r,opts,value) and self.matches_status(r,opts['filter'],latest,conflict,value,confirmed)
 
     def browse(self,query):
         opts=self.options(query);limit=int(query.get('limit',['100'])[0]);offset=int(query.get('offset',['0'])[0])
@@ -377,15 +382,36 @@ class Catalog:
                 raise ValueError('请输入有词目的正文页码')
             jump=str(int(jump))
         groups={};total=confirmed=filtered=0;pending=[]
-        for r in self.records:
-            review=self.state(r)[1];done=bool(review and review['action']=='confirm')
-            if self.matches(r,opts,True):total+=1;confirmed+=done
-            if not self.matches(r,opts):continue
-            filtered+=1;key=r['book_entry_id']
-            if not done:pending.append(r)
-            if key not in groups:groups[key]=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],printed_page=r.get('printed_page'),cells=0,confirmed=0,first_record_id=r['record_id'],first_pending_record_id=None)
-            item=groups[key];item['cells']+=1;item['confirmed']+=done
-            if not done and item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
+        for key,rows in self.words.items():
+            item=None
+            nonempty=remaining=0
+            for r in rows:
+                latest,review,conflict,value=self.state(r)
+                done=bool(review and review['action']=='confirm')
+                blank=bool(BLANK_VALUE.fullmatch(value))
+                if not blank and r.get('dialect_id') and r.get('dialect_association_status')!='not_asserted_source_position_only':
+                    nonempty+=1
+                    remaining+=not done
+                if not self.in_scope(r,opts,value):continue
+                if blank and opts['exclude_blank']=='1':
+                    if opts['filter']!='drafts':continue
+                else:
+                    total+=1
+                    confirmed+=done
+                if not self.matches_status(r,opts['filter'],latest,conflict,value,done):continue
+                filtered+=1
+                if item is None:
+                    item=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],
+                              printed_page=r.get('printed_page'),cells=0,confirmed=0,
+                              first_record_id=r['record_id'],first_pending_record_id=None)
+                    groups[key]=item
+                item['cells']+=1
+                item['confirmed']+=done
+                if not done:
+                    pending.append(r)
+                    if item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
+            if item is not None:
+                item.update(nonempty=nonempty,remaining=remaining)
         words=list(groups.values());anchor=query.get('word',[''])[0];selected=None
         after=query.get('after',[''])[0];next_pending=None
         if jump:
@@ -408,16 +434,6 @@ class Catalog:
             w=words[selected];rid=next_pending['record_id'] if next_pending else w['first_pending_record_id'] if query.get('locate',[''])[0]=='pending' else None
             selection=dict(book_entry_id=w['book_entry_id'],record_id=rid or w['first_record_id'],word_index=selected)
         visible_words=words[offset:offset+limit]
-        for item in visible_words:
-            nonempty=remaining=0
-            for row in self.words[item['book_entry_id']]:
-                if not row.get('dialect_id') or row.get('dialect_association_status')=='not_asserted_source_position_only':
-                    continue
-                _,review,_,value=self.state(row)
-                if not BLANK_VALUE.fullmatch(value):
-                    nonempty+=1
-                    remaining+=not (review and review['action']=='confirm')
-            item.update(nonempty=nonempty,remaining=remaining)
         return dict(words=visible_words,offset=offset,limit=limit,word_count=len(words),cell_count=filtered,
                     progress=dict(confirmed=confirmed,total=total),selection=selection,
                     revision=len(self.store.events))
