@@ -11,6 +11,10 @@ SCHEMA = (
         salt VARBINARY(16), verifier VARBINARY(32),
         active TINYINT NOT NULL DEFAULT 0
     )''',
+    '''CREATE TABLE IF NOT EXISTS account_access (
+        user_id VARCHAR(64) PRIMARY KEY, level VARCHAR(12) NOT NULL,
+        FOREIGN KEY (user_id) REFERENCES users(id)
+    )''',
     '''CREATE TABLE IF NOT EXISTS sessions (
         token_hash VARBINARY(32) PRIMARY KEY, user_id VARCHAR(64) NOT NULL,
         expires BIGINT NOT NULL, KEY sessions_user (user_id),

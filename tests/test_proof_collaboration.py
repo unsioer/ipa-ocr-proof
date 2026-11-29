@@ -93,6 +93,43 @@ class CollaborationHttpTest(unittest.TestCase):
                     expected_corpus_version=self.corpus_version)
         return self.request('/api/reviews', data=data | overrides, cookie=cookie)
 
+    def test_account_lifecycle(self):
+        with self.database.connect(write=True) as c:
+            c.execute("INSERT INTO account_access VALUES('jianheng','admin')")
+        admin=self.login('Jianheng')
+        reader=self.login('Reader')
+        def post(path, cookie=None, **fields):
+            return self.request(path,data=urlencode(fields),cookie=cookie)[0]
+        new=dict(id='_new',name='汉字名字',password=PASSWORD,repeat=PASSWORD)
+        self.assertEqual(post('/register',**(new | {'id':'Bad-ID'})),400)
+        self.assertEqual(post('/register',**new),303)
+        self.assertEqual(post('/register',**new),400)
+        self.assertEqual(post('/login',username='_new',password=PASSWORD),401)
+        self.assertEqual(json.loads(self.request('/api/membership',cookie=admin)[2])['pending'],1)
+        authorize=dict(id='_new',state='pending/0',action='authorize',level='user')
+        self.assertEqual(post('/admin',reader,**authorize),403)
+        self.assertEqual(self.request('/admin',cookie=reader)[0],403)
+        self.assertEqual(self.request('/admin',data=urlencode(authorize),cookie=admin,origin=None)[0],403)
+        self.assertEqual(post('/admin',admin,**authorize),303)
+        self.assertEqual(post('/admin',admin,**authorize),400)
+        token=self.login('_new')
+        self.assertEqual(post('/profile',token,name='新署名',current='wrong'),400)
+        self.assertEqual(post('/profile',token,name='新署名',current=PASSWORD),303)
+        self.assertEqual(json.loads(self.request('/api/bootstrap',cookie=token)[2])['user']['name'],'新署名')
+        changed=PASSWORD+'2'
+        self.assertEqual(post('/profile',token,name='新署名',current=PASSWORD,password=changed,repeat=changed),303)
+        self.assertEqual(self.request('/api/bootstrap',cookie=token)[0],401)
+        self.assertEqual(post('/login',username='_new',password=PASSWORD),401)
+        self.assertEqual(post('/login',username='_new',password=changed),303)
+        self.assertEqual(post('/admin',admin,id='_new',state='user/1',action='reset',password=PASSWORD,repeat=PASSWORD),303)
+        token=self.login('_new')
+        self.assertEqual(post('/admin',admin,id='_new',state='user/1',action='disable'),303)
+        self.assertEqual(self.request('/api/bootstrap',cookie=token)[0],401)
+        self.assertEqual(post('/login',username='_new',password=PASSWORD),401)
+        self.assertEqual(post('/admin',admin,id='jianheng',state='admin/1',action='disable'),400)
+        self.assertEqual(post('/admin',admin,id='_new',state='user/0',action='authorize',level='admin'),303)
+        self.assertEqual(self.request('/admin',cookie=self.login('_new'))[0],200)
+
     def test_mount_auth_origin_and_revocation(self):
         self.assertEqual(self.request('')[:2][1]['Location'], PREFIX + '/')
         self.assertEqual(self.request('/')[1]['Location'], PREFIX + '/login')

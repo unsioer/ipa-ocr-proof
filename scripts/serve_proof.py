@@ -498,7 +498,11 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
             raise ValueError('协作模式须指定 HTTPS 站点来源，例如 https://enatsu.top（不带路径）。')
         if not re.fullmatch(r'(?:/[a-zA-Z0-9][a-zA-Z0-9_-]*)+', base_path):
             raise ValueError('协作模式须指定子路径，例如 /ipa-ocr-proof（末尾不加斜线）。')
-        database = runpy.run_path(str(ROOT / 'scripts/proof_accounts.py'))['Database'](database_path)
+        accounts = runpy.run_path(str(ROOT / 'scripts/proof_accounts.py'))
+        database = accounts['Database'](database_path)
+        members = runpy.run_path(str(ROOT / 'scripts/proof_members.py'))
+        registration_times = []
+        registration_lock = threading.Lock()
     elif base_path or public_origin:
         raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
     login_slots = threading.BoundedSemaphore(2)
@@ -602,11 +606,53 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
       <input id="password" type="password" name="password" autocomplete="current-password" required maxlength="256">
       <button type="submit">登录</button>
     </form>
+    <a href="{prefix}/register">申请注册</a>
   </section>
 </main>
 </body>
 </html>"""
             return self.respond(code, page.encode('utf-8'), 'text/html; charset=utf-8')
+
+        def member_page(self, path, message='', code=200):
+            page = members['render'](path,base_path,database,self.session_token(),message)
+            return self.respond(code,page.encode('utf-8'),'text/html; charset=utf-8')
+
+        def membership(self, path):
+            if self.headers.get_content_type() != 'application/x-www-form-urlencoded':
+                return self.respond(415, {'error':'请使用账户表单。'})
+            if path == '/register':
+                with registration_lock:
+                    now = time.monotonic()
+                    registration_times[:] = [t for t in registration_times if now-t < 60]
+                    if len(registration_times) >= 20:
+                        return self.member_page(path,'申请过于频繁，请稍后再试。',429)
+                    registration_times.append(now)
+            else:
+                with database.connect() as c:
+                    actor = database.session_user(c,self.session_token())
+                    if not actor:
+                        return self.redirect('/login')
+                    if path == '/admin':
+                        members['admin'](c,actor['id'])
+            if not login_slots.acquire(blocking=False):
+                return self.member_page(path,'服务繁忙，请稍后再试。',429)
+            try:
+                pairs=parse_qs(self.read_body(8192),keep_blank_values=True,max_num_fields=8)
+                if any(len(values)!=1 for values in pairs.values()):
+                    raise ValueError('表单字段重复。')
+                fields={key:values[0] for key,values in pairs.items()}
+                members['change'](database,path,fields,self.session_token(),accounts['password_hash'])
+            except members['AccessDenied']:
+                raise
+            except ValueError as error:
+                return self.member_page(path,str(error),400)
+            finally:
+                login_slots.release()
+            if path == '/register':
+                return self.redirect('/login?registered=1')
+            if path == '/profile' and fields.get('password'):
+                return self.respond(303,b'',headers=(('Location',base_path+'/login?changed=1'),self.cookie('',0)))
+            return self.redirect(path+'?saved=1')
 
         def cookie(self, token, max_age):
             return ('Set-Cookie', f'{SESSION_COOKIE}={token}; Path={base_path}/; Max-Age={max_age}; '
@@ -632,7 +678,16 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 except sqlite3.OperationalError:
                     return self.respond(503, {'error': '协作数据库暂不可用，请稍后再试。'})
                 if parsed.path == '/login':
-                    return self.redirect('/') if user else self.login_page()
+                    return self.redirect('/') if user else self.login_page(message={'registered=1':'申请已提交，请等待管理员审批。','changed=1':'密码已更新，请重新登录。'}.get(parsed.query,''))
+                if parsed.path in ('/register','/profile','/admin'):
+                    if parsed.path != '/register' and not user:
+                        return self.redirect('/login')
+                    try:
+                        return self.member_page(parsed.path,'已保存。' if parsed.query=='saved=1' else '')
+                    except members['AccessDenied'] as error:
+                        return self.respond(403,{'error':str(error)})
+                    except sqlite3.DatabaseError:
+                        return self.respond(503,{'error':'账户服务暂不可用。'})
                 if user is None:
                     if parsed.path in ('/', '/proof/', '/proof/index.html'):
                         return self.redirect('/login')
@@ -643,6 +698,13 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return self.respond(503, {'error': '协作数据库暂不可用，请稍后再试。'})
 
         def get_route(self, parsed, user):
+            if database and parsed.path == '/api/membership':
+                with database.connect() as c:
+                    actor = database.session_user(c,self.session_token())
+                    if not actor:
+                        return self.respond(401,{'error':'请重新登录。'})
+                    is_admin = members['identity'](c,actor['id'])['level']=='admin'
+                    return self.respond(200,dict(admin=is_admin,pending=members['pending_count'](c) if is_admin else 0))
             if parsed.path == '/api/code-version':
                 return self.respond(200, {'version': self.code_version()})
             if parsed.path in ('/api/bootstrap','/api/words','/api/word','/api/cell'):
@@ -804,7 +866,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 
         def do_POST(self):
             parsed = self.route()
-            if not parsed or parsed.path not in (('/api/reviews', '/api/presence', '/login', '/logout') if database else ('/api/reviews',)):
+            if not parsed or parsed.path not in (('/api/reviews', '/api/presence', '/login', '/logout', '/register', '/admin', '/profile') if database else ('/api/reviews',)):
                 return self.respond(404, {'error': '未找到'})
             origin = self.headers.get('Origin')
             if database and origin != public_origin or not database and origin and origin != f'http://{self.headers.get("Host")}':
@@ -812,6 +874,13 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
             try:
                 if parsed.path == '/login':
                     return self.login()
+                if parsed.path in ('/register','/profile','/admin'):
+                    try:
+                        return self.membership(parsed.path)
+                    except members['AccessDenied'] as error:
+                        return self.respond(403,{'error':str(error)})
+                    except sqlite3.DatabaseError:
+                        return self.respond(503,{'error':'账户服务暂不可用。'})
                 if parsed.path == '/logout':
                     database.logout(self.session_token())
                     return self.respond(303, b'', headers=(('Location', base_path + '/login'), self.cookie('', 0)))
@@ -882,7 +951,7 @@ def enable_live_reload(server, root=ROOT, reviews=None):
     if not collaborative and reviews is None:
         reviews = server.review_store.path
     backend_files = (script, script.with_name('proof_ai_revisions.py'), script.with_name('proof_accounts.py'),
-                     script.with_name('proof_mysql.py'))
+                     script.with_name('proof_mysql.py'), script.with_name('proof_members.py'))
     paths = (*backend_files, manifest,
              manifest.with_name('corpus.jsonl'), manifest.with_name('ai-revisions.jsonl'),
              root / 'data/ocr/snapshots/current.json')

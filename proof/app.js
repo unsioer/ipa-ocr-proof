@@ -356,6 +356,20 @@ async function init(){
    if((saving||dirty||localDrafts.size)&&!window.confirm('有尚未保存的输入。退出登录？'))event.preventDefault();
   });
   $('compare-latest').onclick=compareLatest;$('use-latest').onclick=useLatest;
+  const profile=document.createElement('a'), management=document.createElement('a');
+  profile.href='../profile';profile.textContent='个人设置';
+  management.href='../admin';management.hidden=true;
+  $('logout').before(profile,management);
+  async function refreshMembership(){
+   if(document.hidden)return;
+   try{
+    const info=await getJSON('../api/membership');
+    management.hidden=!info.admin;
+    management.textContent=info.pending?'用户管理 · '+info.pending+' 条注册申请':'用户管理';
+   }catch{management.hidden=true;}
+  }
+  refreshMembership();setInterval(refreshMembership,30000);
+  document.addEventListener('visibilitychange',refreshMembership);
   startPresence();
  }
   const pageFilter=document.createElement('select');pageFilter.id='page-filter';pageFilter.setAttribute('aria-label','按原书页定位');

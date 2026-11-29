@@ -1,0 +1,164 @@
+"""Account forms and transactional membership changes."""
+import html
+import hmac
+import re
+import secrets
+import unicodedata
+
+
+class AccessDenied(ValueError):
+    pass
+
+
+def identity(c, uid):
+    return c.execute("SELECT u.id,u.name,u.active,COALESCE(a.level,'user') AS level "
+                     "FROM users u LEFT JOIN account_access a ON a.user_id=u.id WHERE u.id=?", (uid,)).fetchone()
+
+
+def admin(c, uid):
+    member = identity(c, uid)
+    if not member or not member['active'] or member['level'] != 'admin':
+        raise AccessDenied('需要管理员权限。')
+
+
+def pending_count(c):
+    return c.execute("SELECT COUNT(*) AS n FROM account_access WHERE level='pending'").fetchone()['n']
+
+
+def display_name(fields):
+    name = fields.get('name','').strip()
+    if not 1 <= len(name) <= 64 or any(unicodedata.category(ch).startswith('C') for ch in name):
+        raise ValueError('用户名须为 1–64 个可显示字符。')
+    return name
+
+
+def credentials(fields, hash_password):
+    password = fields.get('password','')
+    if not 12 <= len(password) <= 256 or password != fields.get('repeat'):
+        raise ValueError('请输入相同的两次新密码，长度为 12–256 个字符。')
+    salt = secrets.token_bytes(16)
+    return salt, hash_password(password, salt)
+
+
+def change(db, path, fields, token, hash_password):
+    # Expensive derivation happens outside the global database write lock.
+    new = None
+    if path == '/register' or path == '/profile' and (fields.get('password') or fields.get('repeat')) or path == '/admin' and fields.get('action') == 'reset':
+        new = credentials(fields, hash_password)
+    if path == '/profile':
+        with db.connect() as c:
+            who = db.session_user(c, token)
+            if not who:
+                raise AccessDenied('请重新登录。')
+            secret = c.execute('SELECT salt,verifier FROM users WHERE id=?',(who['id'],)).fetchone()
+        if not hmac.compare_digest(hash_password(fields.get('current',''),secret['salt']),secret['verifier']):
+            raise ValueError('当前密码有误。')
+    with db.connect(write=True) as c:
+        if path == '/register':
+            uid = fields.get('id','')
+            if not re.fullmatch('[a-z0-9_]{1,64}', uid):
+                raise ValueError('ID 限用小写英文字母、数字、下划线，长度为 1–64。')
+            name = display_name(fields)
+            if identity(c,uid):
+                raise ValueError('该 ID 无法注册。')
+            if pending_count(c) >= 200:
+                raise ValueError('待审批申请已满，请稍后再试。')
+            c.execute('INSERT INTO users(id,name,salt,verifier,active) VALUES(?,?,?,?,0)',(uid,name,*new))
+            c.execute('INSERT INTO account_access VALUES(?,?)',(uid,'pending'))
+            return
+        actor = db.session_user(c,token)
+        if not actor:
+            raise AccessDenied('登录已失效。')
+        if path == '/profile':
+            uid = actor['id']
+            c.execute('UPDATE users SET name=? WHERE id=?',(display_name(fields),uid))
+        else:
+            admin(c,actor['id'])
+            uid = fields.get('id','')
+            member = identity(c,uid)
+            if uid == actor['id'] or not member:
+                raise ValueError('请选择其他有效账户。')
+            if not c.execute('SELECT 1 FROM users WHERE id=? AND salt IS NOT NULL',(uid,)).fetchone():
+                raise ValueError('该账户仅用于历史署名。')
+            if fields.get('state') != state(member):
+                raise ValueError('账户状态已更改，请刷新后核对。')
+            action = fields.get('action')
+            if action == 'authorize':
+                level = fields.get('level')
+                if level not in ('user','admin'):
+                    raise ValueError('请选择有效权限。')
+                if c.execute('SELECT level FROM account_access WHERE user_id=?',(uid,)).fetchone():
+                    c.execute('UPDATE account_access SET level=? WHERE user_id=?',(level,uid))
+                else:
+                    c.execute('INSERT INTO account_access VALUES(?,?)',(uid,level))
+                c.execute('UPDATE users SET active=1 WHERE id=?',(uid,))
+            elif action == 'disable':
+                c.execute('UPDATE users SET active=0 WHERE id=?',(uid,))
+                c.execute("UPDATE account_access SET level='user' WHERE user_id=? AND level='pending'",(uid,))
+            elif action != 'reset':
+                raise ValueError('未知操作。')
+        if new:
+            c.execute('UPDATE users SET salt=?,verifier=? WHERE id=?',(*new,uid))
+        if new or path == '/admin':
+            c.execute('DELETE FROM sessions WHERE user_id=?',(uid,))
+
+
+def state(member):
+    return f"{member['level']}/{member['active']}"
+
+
+def esc(value):
+    return html.escape(str(value),quote=True)
+
+
+def input_field(title,key,attrs):
+    return f'<label>{title}<input name="{key}" {attrs}></label>'
+
+
+def render(path, prefix, db, token, message=''):
+    prefix=esc(prefix)
+    new_password=input_field('新密码（12–256 个字符）','password','type="password" minlength="12" maxlength="256" autocomplete="new-password"')
+    repeat=input_field('再次输入新密码','repeat','type="password" maxlength="256" autocomplete="new-password"')
+    def name_input(name):
+        return input_field('用户名','name',f'required maxlength="64" value="{esc(name)}" autocomplete="nickname"')
+    def form(content,button):
+        return f'<form method="post" action="{prefix}{path}">{content}<button>{button}</button></form>'
+    if path=='/register':
+        title='申请注册'
+        content='<p>提交后由管理员审批，获准后可使用 ID 登录。</p>'+form(
+            input_field('账户 ID','id','required pattern="[a-z0-9_]{1,64}" maxlength="64" autocomplete="username" title="小写英文、数字、下划线"')+
+            name_input('')+new_password+repeat,'提交申请')
+    else:
+        with db.connect() as c:
+            user=db.session_user(c,token)
+            if not user:
+                raise AccessDenied('请先登录。')
+            if path=='/profile':
+                title='个人设置'
+                content=f"<p>账户 ID · {esc(user['id'])}</p>"+form(name_input(user['name'])+
+                    input_field('当前密码','current','type="password" required autocomplete="current-password"')+
+                    '<p>仅修改用户名时，两项新密码留空。</p>'+new_password+repeat,'保存设置')
+            else:
+                admin(c,user['id'])
+                title='用户管理'
+                content=f'<p>待审批注册申请 · {pending_count(c)}</p>'
+                rows=c.execute("SELECT u.id,u.name,u.active,COALESCE(a.level,'user') AS level FROM users u "
+                               "LEFT JOIN account_access a ON a.user_id=u.id WHERE u.salt IS NOT NULL "
+                               "ORDER BY CASE WHEN a.level='pending' THEN 0 ELSE 1 END,u.id")
+                for r in rows:
+                    role={'user':'普通用户','admin':'管理员','pending':'待审批'}[r['level']]
+                    status=role if r['active'] or r['level']=='pending' else role+' · 已禁用'
+                    content+=f"<section><h2>{esc(r['name'])} <small>{esc(r['id'])} · {status}</small></h2>"
+                    if r['id']!=user['id']:
+                        hidden=f"""<input type="hidden" name="id" value="{esc(r['id'])}"><input type="hidden" name="state" value="{state(r)}">"""
+                        def action(key):
+                            return hidden+f'<input type="hidden" name="action" value="{key}">'
+                        selected=' selected' if r['level']=='admin' else ''
+                        content+=form(action('authorize')+f'<label>账户权限<select name="level"><option value="user">普通用户</option><option value="admin"{selected}>管理员</option></select></label>','授权并启用')
+                        if r['active'] or r['level']=='pending':
+                            content+=f"<details><summary>禁用账户</summary>{form(action('disable'),'确认禁用')}</details>"
+                        content+=f"<details><summary>重置密码</summary>{form(action('reset')+new_password+repeat,'确认重置密码')}</details>"
+                    content+='</section>'
+    return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · 原图校对台</title><link rel="stylesheet" href="{prefix}/login.css"></head><body><main class="member-panel login-content">
+<a href="{prefix}/">返回校对台</a><h1>{title}</h1><p role="status">{esc(message)}</p>{content}</main></body></html>"""

@@ -88,3 +88,12 @@ body {
     .login-panel { grid-template-columns: minmax(0, 1fr); }
     .login-intro h1 { font-size: 1.75rem; }
 }
+
+.member-panel{width:min(100%,640px);background:#fff;border:1px solid #d9ddd2;border-radius:12px}
+.member-panel section{border-top:1px solid #d9ddd2;padding:1rem 0}
+.member-panel h2 small{font-size:.85rem;font-weight:400;overflow-wrap:anywhere}
+.member-panel summary{cursor:pointer;padding:.5rem 0}
+.member-panel form{margin:1rem 0}
+.member-panel select{display:block;padding:.5rem;width:100%;font:inherit}
+.member-panel input{display:block}
+.member-panel a,.login-content a{color:#276249}

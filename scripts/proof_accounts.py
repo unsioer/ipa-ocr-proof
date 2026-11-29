@@ -24,6 +24,7 @@ CREATE TABLE IF NOT EXISTS users (
     id TEXT PRIMARY KEY, name TEXT NOT NULL, salt BLOB, verifier BLOB,
     active INTEGER NOT NULL DEFAULT 0
 );
+CREATE TABLE IF NOT EXISTS account_access (user_id TEXT PRIMARY KEY REFERENCES users(id), level TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS sessions (
     token_hash BLOB PRIMARY KEY, user_id TEXT NOT NULL REFERENCES users(id),
     expires INTEGER NOT NULL
@@ -49,6 +50,7 @@ CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 
 TRANSFER_FIELDS = {
     'users': ('id', 'name', 'salt', 'verifier', 'active'),
+    'account_access': ('user_id', 'level'),
     'sessions': ('token_hash', 'user_id', 'expires'),
     'review_events': ('seq', 'revision', 'record_id', 'user_id', 'shared', 'payload'),
     'drafts': ('user_id', 'record_id', 'revision'),
@@ -66,6 +68,10 @@ def transfer_rows(source, target):
             raise ValueError('目标数据库已有数据，停止复制。')
     counts = {}
     for table, fields in TRANSFER_FIELDS.items():
+        if table == 'account_access' and isinstance(source, sqlite3.Connection):
+            if not source.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='account_access'").fetchone():
+                counts[table] = 0
+                continue
         columns = ', '.join(f'`{field}`' for field in fields)
         parameters = ', '.join('?' for _ in fields)
         rows = iter(source.execute(f'SELECT {columns} FROM {table} ORDER BY `{fields[0]}`'))
@@ -79,7 +85,7 @@ def transfer_rows(source, target):
 
 
 def account_id(name):
-    if not isinstance(name, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,63}', name):
+    if not isinstance(name, str) or not re.fullmatch(r'(?:[a-z0-9_]{1,64}|[A-Za-z0-9][A-Za-z0-9_.-]{0,63})', name):
         raise ValueError('账号须为 1–64 个英文字母、数字、点、下划线或连字符，且以字母或数字开头。')
     return name.lower()
 
