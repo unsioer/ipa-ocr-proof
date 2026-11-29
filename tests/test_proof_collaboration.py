@@ -100,12 +100,19 @@ class CollaborationHttpTest(unittest.TestCase):
         reader=self.login('Reader')
         def post(path, cookie=None, **fields):
             return self.request(path,data=urlencode(fields),cookie=cookie)[0]
+        page=self.request('/register')[2].decode()
+        self.assertIn('a–z', page)
+        self.assertIn('空格或符号', page)
+        short='小写 a_12'
+        self.assertIn('8–20 个字符', page)
+        for value,code in ((short,400),('长'*21,400),(short+'!',303)):
+            self.assertEqual(post('/register',id='boundary',name='边界',password=value,repeat=value),code)
         new=dict(id='_new',name='汉字名字',password=PASSWORD,repeat=PASSWORD)
         self.assertEqual(post('/register',**(new | {'id':'Bad-ID'})),400)
         self.assertEqual(post('/register',**new),303)
         self.assertEqual(post('/register',**new),400)
         self.assertEqual(post('/login',username='_new',password=PASSWORD),401)
-        self.assertEqual(json.loads(self.request('/api/membership',cookie=admin)[2])['pending'],1)
+        self.assertEqual(json.loads(self.request('/api/membership',cookie=admin)[2])['pending'],2)
         authorize=dict(id='_new',state='pending/0',action='authorize',level='user')
         self.assertEqual(post('/admin',reader,**authorize),403)
         self.assertEqual(self.request('/admin',cookie=reader)[0],403)
@@ -116,7 +123,12 @@ class CollaborationHttpTest(unittest.TestCase):
         self.assertEqual(post('/profile',token,name='新署名',current='wrong'),400)
         self.assertEqual(post('/profile',token,name='新署名',current=PASSWORD),303)
         self.assertEqual(json.loads(self.request('/api/bootstrap',cookie=token)[2])['user']['name'],'新署名')
-        changed=PASSWORD+'2'
+        changed='读🙂'*10
+        over_limit=changed+'a'
+        self.assertEqual(post('/profile',token,name='新署名',current=PASSWORD,password=over_limit,repeat=over_limit),400)
+        self.assertEqual(post('/admin',admin,id='_new',state='user/1',action='reset',password=over_limit,repeat=over_limit),400)
+        with self.assertRaises(ValueError):
+            self.database.set_password('_new',over_limit)
         self.assertEqual(post('/profile',token,name='新署名',current=PASSWORD,password=changed,repeat=changed),303)
         self.assertEqual(self.request('/api/bootstrap',cookie=token)[0],401)
         self.assertEqual(post('/login',username='_new',password=PASSWORD),401)
@@ -185,6 +197,15 @@ class CollaborationHttpTest(unittest.TestCase):
         confirmed = self.save(a, action='confirm', value='m̩³⁵/?', note='=1+1', expected_draft_revision=a_draft['revision'])
         self.assertEqual(confirmed[0], 201)
         current = json.loads(confirmed[2])
+        pulse = dict(tab_id='b'*32, sequence=1, record_id='r1', activity='viewing')
+        version = json.loads(self.request('/api/presence', data=pulse, cookie=b)[2])['shared_version']
+        filtered = json.loads(self.request('/api/word?word=002-1&filter=pending&pinned=r1', cookie=b)[2])
+        self.assertEqual(word['shared_version'], 0)
+        self.assertGreater(version, word['shared_version'])
+        self.assertEqual(filtered['shared_version'], version)
+        self.assertEqual(filtered['records'], [])
+        self.assertEqual(filtered['pinned_review']['revision'], current['revision'])
+        self.assertEqual(filtered['pinned_draft']['value'], 'b-private')
         self.assertEqual(self.save(b, action='confirm', expected_draft_revision=b_draft['revision'])[0], 409)
         self.assertEqual(self.save(b, expected_revision=current['revision'],
                                    expected_draft_revision=b_draft['revision'], expected_author_id='jianheng')[0], 409)
@@ -243,6 +264,32 @@ class CollaborationHttpTest(unittest.TestCase):
         elapsed[0] = 31
         snapshot = tracker.update(bob, observe | {'sequence': 3})
         self.assertEqual(snapshot, {'online_count': 1, 'peers': []})
+
+    def test_exports_resolve_placeholder_from_event_owner(self):
+        cookie = self.login('Jianheng')
+        reader = self.login('Reader')
+        with self.database.connect(write=True) as c:
+            for revision, action, author, signature in [('old','confirm','jianheng','原署名'),
+                                                        ('shared','confirm','jianheng','未署名'),
+                                                        ('mine','draft','reader','')]:
+                self.database.add_event(c,dict(record_id='r1',revision=revision,action=action,
+                                              author_id=author,reviewer=signature,value='a',
+                                              base_fingerprint=RECORD['base_fingerprint']))
+        def export(fmt, token=cookie):
+            status, _, content = self.request('/api/export?format='+fmt,cookie=token)
+            self.assertEqual(status,200)
+            return content.decode('utf-8-sig')
+        for fmt in ('csv','confirmed'):
+            row=next(csv.DictReader(io.StringIO(export(fmt))))
+            self.assertEqual((row['校对者'],row['校对账号']),('Jianheng','jianheng'))
+        self.assertEqual(json.loads(export('jsonl'))['current_review']['reviewer'],'Jianheng')
+        self.assertEqual([json.loads(line)['reviewer'] for line in export('history').splitlines()],
+                         ['原署名','Jianheng'])
+        self.assertEqual(json.loads(export('drafts',reader))['reviewer'],'reader')
+        with self.database.connect() as c:
+            self.assertEqual([e['reviewer'] for e in self.database.shared_confirmations(c)],['原署名','Jianheng'])
+            raw=c.execute('SELECT payload FROM review_events WHERE revision=?',('shared',)).fetchone()
+            self.assertEqual(json.loads(raw['payload'])['reviewer'],'未署名')
 
     def test_concurrent_confirms_accept_only_one_writer(self):
         cookies = [self.login(name) for name in ('Jianheng', 'Reader')]

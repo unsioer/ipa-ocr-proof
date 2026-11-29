@@ -9,6 +9,7 @@ const localDrafts = new Map();
 const reloadBookmarkKey = 'ipa-ocr-proof-reload';
 const collaborative = !!document.querySelector('meta[name="proof-collaboration"]');
 let comparison = null;
+let sharedVersion=null, syncingWord=false;
 let presenceTab=null, presenceSequence=0, presenceTimer=0, presenceLastState=null, presencePeers=[];
 window.prepareProofReload = () => {
  if (saving || dirty || localDrafts.size) return false;
@@ -42,7 +43,7 @@ function connectionMessage(){if(bootstrap)$('connection').textContent=`${bootstr
 function presenceActivity(activity){return activity==='editing'?'正在编辑':'正在查看';}
 function renderCellPresence(){
  const entries=loading||!selected?[]:presencePeers.flatMap(peer=>peer.cells.filter(cell=>cell.record_id===selected.record_id)
-  .map(cell=>`${peer.name} ${presenceActivity(cell.activity)}`));
+  .map(cell=>`${peer.name}（${peer.id}） ${presenceActivity(cell.activity)}`));
  const status=$('cell-presence');
  const text=entries.length?`同格协作：${entries.join('、')}`:'';
  if(status.textContent!==text)status.textContent=text;
@@ -51,10 +52,13 @@ function renderCellPresence(){
 function renderPresence(snapshot){
  presencePeers=snapshot?.peers||[];
  $('presence-count').textContent=snapshot?`在线 ${snapshot.online_count} 人`:'协作状态暂不可用';
- const lines=presencePeers.flatMap(peer=>peer.cells.length?peer.cells.map(cell=>{
-  const position=cell.dialect_name||cell.dialect_id||(cell.source_row_number?`来源第 ${cell.source_row_number} 行`:'');
-  return `${peer.name} ${presenceActivity(cell.activity)} · ${[cell.headword,position,`PDF ${cell.pdf_page}`].filter(Boolean).join(' · ')}`;
- }):[`${peer.name} · 未选择来源格`]);
+ const lines=presencePeers.map(peer=>{
+  const locations=[...new Set(peer.cells.map(cell=>{
+   const position=cell.dialect_name||cell.dialect_id||(cell.source_row_number?`来源第 ${cell.source_row_number} 行`:'');
+   return `${presenceActivity(cell.activity)} · ${[cell.headword,position,`PDF ${cell.pdf_page}`].filter(Boolean).join(' · ')}`;
+  }))];
+  return `${peer.name}（${peer.id}） · ${locations.join('；')||'未选择来源格'}`;
+ });
  $('presence-peers').replaceChildren(...(lines.length?lines:[snapshot?'当前没有其他活跃账号。':'正在重试连接。']).map(text=>{
   const item=document.createElement('li');item.textContent=text;return item;
  }));
@@ -77,6 +81,7 @@ async function publishPresence(force=false,away=false){
   if(sequence!==presenceSequence)return;
   if(!response.ok)throw responseError(response,snapshot);
   renderPresence(snapshot);
+  syncSharedWord(snapshot.shared_version);
  }catch{
   if(!away&&sequence===presenceSequence){presenceLastState=null;renderPresence(null);}
  }
@@ -86,6 +91,7 @@ function schedulePresence(){
  presenceTimer=setTimeout(()=>{presenceTimer=0;publishPresence();},100);
 }
 function startPresence(){
+ if(presenceTab)return;
  presenceTab=crypto.randomUUID().replaceAll('-','');
  $('presence').hidden=false;
  publishPresence(true);
@@ -213,17 +219,62 @@ async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryP
   if(exactTarget&&(!target||data.reviews[preferred]?.action==='confirm'&&data.reviews[preferred].base_fingerprint===target.base_fingerprint)){
    throw Error('待复核记录已变动，请重新定位');
   }
+  sharedVersion=data.shared_version;
   retainDraft();records=visible=rows;reviews=data.reviews;personalDrafts=data.drafts||{};word=key;selected=target||records[0]||null;
   indexPage.currentWordIndex=indexPage.offset+wordSummaries.findIndex(r=>r.book_entry_id===key);
   online=true;loading=false;connectionMessage();$('words').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.word===key));renderCells();
   return true;
  }catch(error){if(error.name!=='AbortError'&&seq===wordSeq){loading=false;refreshEvidenceImages();$('save-message').textContent=`词目读取未完成：${error.message}`;editingState();}}
 }
-function renderCells(){
+async function syncSharedWord(version){
+ if(!word||loading||saving||syncingWord||!Number.isSafeInteger(version)||version<=sharedVersion)return;
+ const sequence=wordSeq, pinned=selected?.record_id, params=queryParams();
+ params.set('word',word);
+ if(pinned)params.set('pinned',pinned);
+ syncingWord=true;
+ try{
+  const data=await getJSON('../api/word?'+params,AbortSignal.timeout(8000));
+  if(sequence!==wordSeq||loading||saving||pinned!==selected?.record_id)return;
+  const rows=data.records.map(r=>({...r,corpus_version:data.corpus_version}));
+  const preserve=pinned&&(dirty||localDrafts.has(pinned)||comparison);
+  let next=rows.find(r=>r.record_id===pinned);
+  if(preserve&&!next){
+   next=selected;
+   rows.splice(Math.min(records.indexOf(selected),rows.length),0,next);
+   if(data.pinned_review)data.reviews[pinned]=data.pinned_review;
+   if(data.pinned_draft)data.drafts[pinned]=data.pinned_draft;
+  }
+  const changed=rows.length!==records.length||rows.some((r,i)=>r.record_id!==records[i]?.record_id||
+   data.reviews[r.record_id]?.revision!==reviews[r.record_id]?.revision||
+   data.drafts[r.record_id]?.revision!==personalDrafts[r.record_id]?.revision);
+  sharedVersion=data.shared_version;
+  detailCache.clear();detailFlight?.controller.abort();detailFlight=null;
+  if(!changed)return;
+  if(!rows.length){await renderWords({offset:indexPage.offset});return;}
+  const selectedChanged=!next||data.reviews[pinned]?.revision!==reviews[pinned]?.revision||
+   data.drafts[pinned]?.revision!==personalDrafts[pinned]?.revision;
+  if(preserve&&selectedChanged)retainDraft(); // Capture the version the user actually edited.
+  reviews=data.reviews;personalDrafts=data.drafts;records=visible=rows;
+  selected=next||rows[0];
+  renderCellRows();
+  if(selectedChanged){
+   if(!preserve){updateSelection();return;}
+   comparison=null;$('compare-panel').hidden=true;$('compare-latest').hidden=false;
+   $('save-message').textContent='共享确认已更新。你的输入已保留，请比较最新版本后保存。';
+   updateEvidence();
+  }
+ }catch{ /* Retry on the next heartbeat. */ }
+ finally{syncingWord=false;}
+}
+function renderCellRows(){
  const rows=visible.filter(r=>r.book_entry_id===word), first=rows[0];
  $('word-title').innerHTML=first?`${esc(first.headword_raw)}<small>${esc(word)} · PDF ${first.pdf_page} / 印刷页 ${first.printed_page}</small>`:'没有匹配的词目';
- $('cells').innerHTML=rows.map(r=>{const rev=currentReview(r),state=sourceConflict(r)?'来源已更新':localDrafts.has(r.record_id)?'未保存草稿':personalDraft(r)?'我的草稿':rev?.action==='confirm'?(rev.manual_uncertainty?'人工确认·存疑':'人工确认'):manualDoubt(r)?'人工存疑':rev?'已有草稿':r.ai_revision?'AI修订 · 待人工确认':(r.issues||[]).length?'有疑点':isHuman(r)?'人工未审':'OCR 未审';return `<tr data-id="${esc(r.record_id)}" class="${selected?.record_id===r.record_id?'selected':''}"><td>${esc(positionDisplay(r))}</td><td title="${esc(valueOf(r))}">${esc(valueOf(r))||'<span style="font-size:12px;color:#999">空格</span>'}</td><td><span class="badge ${rev?.action==='confirm'?'good':''}">${state}</span></td></tr>`;}).join('');
+ $('cells').innerHTML=rows.map(r=>{const rev=currentReview(r),state=sourceConflict(r)?'来源已更新':localDrafts.has(r.record_id)?(rev?.action==='confirm'?'人工确认 · 未保存草稿':'未保存草稿'):personalDraft(r)?(rev?.action==='confirm'?'人工确认 · 我的草稿':'我的草稿'):rev?.action==='confirm'?(rev.manual_uncertainty?'人工确认·存疑':'人工确认'):manualDoubt(r)?'人工存疑':rev?'已有草稿':r.ai_revision?'AI修订 · 待人工确认':(r.issues||[]).length?'有疑点':isHuman(r)?'人工未审':'OCR 未审';return `<tr data-id="${esc(r.record_id)}" class="${selected?.record_id===r.record_id?'selected':''}"><td>${esc(positionDisplay(r))}</td><td title="${esc(valueOf(r))}">${esc(valueOf(r))||'<span style="font-size:12px;color:#999">空格</span>'}</td><td><span class="badge ${rev?.action==='confirm'?'good':''}">${state}</span></td></tr>`;}).join('');
  $('cells').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>select(rows.find(r=>r.record_id===tr.dataset.id)));
+ return rows;
+}
+function renderCells(){
+ const rows=renderCellRows();
  if(rows.length){if(!rows.some(r=>r.record_id===selected?.record_id))select(rows[0]);else updateSelection();}
  else{selected=null;$('cell-title').textContent='没有匹配的来源格';$('location').textContent='';$('value').value=$('note').value='';$('sources').textContent=$('history').textContent=$('issues').textContent='';clearEvidenceImages('没有匹配的来源格。');$('overlay').querySelector('polygon').setAttribute('points','');}
  editingState();

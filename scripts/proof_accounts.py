@@ -146,8 +146,8 @@ class Database:
 
     def set_password(self, name, password, *, create=False):
         user_id = account_id(name)
-        if not 12 <= len(password) <= 256:
-            raise ValueError('密码须为 12–256 个字符。')
+        if not 8 <= len(password) <= 20:
+            raise ValueError('密码须为 8–20 个字符。')
         salt = secrets.token_bytes(16)
         verifier = password_hash(password, salt)
         with self.connect(write=True) as connection:
@@ -210,21 +210,30 @@ class Database:
                 connection.execute('DELETE FROM sessions WHERE token_hash=?', (token_hash(token),))
 
     @staticmethod
+    def attributed_event(row):
+        """Resolve missing signatures in a read projection, leaving the stored event intact."""
+        event = json.loads(row['payload'])
+        if (event.get('reviewer') or '').strip() in ('', '未署名'):
+            author_id = row['user_id']
+            event['reviewer'] = LEGACY_AUTHOR if author_id == LEGACY_AUTHOR.lower() else author_id
+        return event
+
+    @staticmethod
     def current_confirmations(connection, record_ids=None):
         if record_ids is not None and not record_ids:
             return {}
         scope = '' if record_ids is None else ' AND record_id IN (' + ','.join('?' for _ in record_ids) + ')'
-        rows = connection.execute('SELECT payload FROM review_events WHERE seq IN '
+        rows = connection.execute('SELECT payload,user_id FROM review_events WHERE seq IN '
                                   '(SELECT max(seq) FROM review_events WHERE shared=1' + scope + ' GROUP BY record_id)',
                                   record_ids or ())
-        events = (json.loads(row['payload']) for row in rows)
+        events = map(Database.attributed_event, rows)
         return {event['record_id']: event for event in events}
 
     @staticmethod
     def shared_confirmations(connection):
-        rows = connection.execute('SELECT payload FROM review_events WHERE shared=1 ORDER BY seq')
+        rows = connection.execute('SELECT payload,user_id FROM review_events WHERE shared=1 ORDER BY seq')
         for row in rows:
-            yield json.loads(row['payload'])
+            yield Database.attributed_event(row)
 
     @staticmethod
     def add_event(connection, event):

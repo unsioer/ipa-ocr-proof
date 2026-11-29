@@ -205,16 +205,16 @@ class CollaborationStore:
             latest = self.database.current_confirmations(connection, word_ids)
             if personal:
                 scope = '' if word_ids is None else ' AND drafts.record_id IN (' + ','.join('?' for _ in word_ids) + ')'
-                mine = connection.execute('SELECT payload FROM drafts JOIN review_events USING(revision) '
+                mine = connection.execute('SELECT payload,review_events.user_id FROM drafts JOIN review_events USING(revision) '
                                           'WHERE drafts.user_id=?' + scope, (user_id, *(word_ids or ())))
-                drafts = {event['record_id']: event for event in map(self.event, mine)}
+                drafts = {event['record_id']: event for event in map(self.database.attributed_event, mine)}
         else:
-            sql = 'SELECT payload FROM review_events WHERE (shared=1 OR user_id=?)'
+            sql = 'SELECT payload,user_id FROM review_events WHERE (shared=1 OR user_id=?)'
             params = (user_id,)
             if record_id is not None:
                 sql += ' AND record_id=?'
                 params += (record_id,)
-            events = list(map(self.event, connection.execute(sql + ' ORDER BY seq', params)))
+            events = list(map(self.database.attributed_event, connection.execute(sql + ' ORDER BY seq', params)))
         return SimpleNamespace(latest=latest, drafts=drafts, events=events)
 
     def save(self, body, token):
@@ -308,8 +308,8 @@ class Presence:
                                               headword=record['headword_raw'], pdf_page=record['pdf_page'],
                                               dialect_id=record.get('dialect_id'), dialect_name=record.get('dialect_name'),
                                               source_row_number=record.get('source_row_number'))
-            return dict(online_count=len(online), peers=[dict(name=peer['name'], cells=list(peer['cells'].values()))
-                                                        for _, peer in sorted(peers.items())])
+            return dict(online_count=len(online), peers=[dict(id=uid, name=peer['name'], cells=list(peer['cells'].values()))
+                                                        for uid, peer in sorted(peers.items())])
 
 
 class Catalog:
@@ -726,7 +726,15 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                             word_ids = [r['record_id'] for r in catalog.words[word]]
                         with database.connect() as connection:
                             view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
+                            if parsed.path == '/api/word':
+                                shared_version = self.shared_version(connection)
                         data = self.catalog_data(parsed.path, query, view)
+                        if parsed.path == '/api/word':
+                            data['shared_version'] = shared_version
+                            pinned = query.get('pinned',[''])[0]
+                            if pinned in word_ids:
+                                data['pinned_review'] = view.latest.get(pinned)
+                                data['pinned_draft'] = view.drafts.get(pinned)
                     else:
                         with store.lock:
                             data = self.catalog_data(parsed.path, query, store)
@@ -796,6 +804,10 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 
         def code_version(self):
             return self.server.backend_version + ':' + code_digest(root / 'proof', FRONTEND_FILES)
+
+        @staticmethod
+        def shared_version(connection):
+            return connection.execute('SELECT COALESCE(MAX(seq),0) AS version FROM review_events WHERE shared=1').fetchone()['version']
 
         def catalog_data(self, path, query, snapshot):
             if path == '/api/cell':
@@ -890,10 +902,12 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     token = self.session_token()
                     with database.connect() as connection:
                         user = database.session_user(connection, token)
+                        if user and parsed.path == '/api/presence':
+                            shared_version = self.shared_version(connection)
                     if user is None:
                         raise Unauthorized
                     if parsed.path == '/api/presence':
-                        return self.respond(200, presence.update(user, json.loads(self.read_body(2048))))
+                        return self.respond(200, dict(presence.update(user, json.loads(self.read_body(2048))), shared_version=shared_version))
                     event = store.save(json.loads(self.read_body()), token)
                 else:
                     if not writable:

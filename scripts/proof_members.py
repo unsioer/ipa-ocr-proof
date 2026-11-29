@@ -34,8 +34,8 @@ def display_name(fields):
 
 def credentials(fields, hash_password):
     password = fields.get('password','')
-    if not 12 <= len(password) <= 256 or password != fields.get('repeat'):
-        raise ValueError('请输入相同的两次新密码，长度为 12–256 个字符。')
+    if not 8 <= len(password) <= 20 or password != fields.get('repeat'):
+        raise ValueError('请输入相同的两次新密码，长度为 8–20 个字符。')
     salt = secrets.token_bytes(16)
     return salt, hash_password(password, salt)
 
@@ -117,8 +117,8 @@ def input_field(title,key,attrs):
 
 def render(path, prefix, db, token, message=''):
     prefix=esc(prefix)
-    new_password=input_field('新密码（12–256 个字符）','password','type="password" minlength="12" maxlength="256" autocomplete="new-password"')
-    repeat=input_field('再次输入新密码','repeat','type="password" maxlength="256" autocomplete="new-password"')
+    new_password=input_field('新密码（8–20 个字符）','password','type="password" pattern=".{8,20}" autocomplete="new-password"')
+    repeat=input_field('再次输入新密码','repeat','type="password" pattern=".{8,20}" autocomplete="new-password"')
     def name_input(name):
         return input_field('用户名','name',f'required maxlength="64" value="{esc(name)}" autocomplete="nickname"')
     def form(content,button):
@@ -126,8 +126,11 @@ def render(path, prefix, db, token, message=''):
     if path=='/register':
         title='申请注册'
         content='<p>提交后由管理员审批，获准后可使用 ID 登录。</p>'+form(
-            input_field('账户 ID','id','required pattern="[a-z0-9_]{1,64}" maxlength="64" autocomplete="username" title="小写英文、数字、下划线"')+
-            name_input('')+new_password+repeat,'提交申请')
+            input_field('账户 ID','id','required pattern="[a-z0-9_]{1,64}" maxlength="64" autocomplete="username" aria-describedby="id-help"')+
+            '<small id="id-help">1–64 位，仅限小写英文字母 a–z、数字 0–9 和下划线 _，例如 yun_01。</small>'+
+            name_input('')+new_password.replace('autocomplete=', 'required aria-describedby="pwd-help" autocomplete=')+
+            '<small id="pwd-help">8–20 个字符，可使用中文、英文字母、数字、空格或符号，无需混合字符类型。</small>'+
+            repeat.replace('autocomplete=', 'required autocomplete='),'提交申请')
     else:
         with db.connect() as c:
             user=db.session_user(c,token)
