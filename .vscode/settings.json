@@ -1,0 +1,23 @@
+{
+  "files.watcherExclude": {
+    "**/derived/**": true,
+    "**/data/proof/corpus.jsonl": true,
+    "**/proof/corpus.js": true,
+    "**/data/ocr/snapshots/**/ocr.{jsonl,csv}": true
+  },
+  "search.exclude": {
+    "**/derived": true,
+    "**/data/proof/corpus.jsonl": true,
+    "**/proof/corpus.js": true,
+    "**/data/ocr/snapshots/**/ocr.{jsonl,csv}": true
+  },
+  "files.exclude": {
+    "**/derived": true,
+    "**/data/proof/corpus.jsonl": true,
+    "**/proof/corpus.js": true,
+    "**/data/ocr/snapshots/**/ocr.{jsonl,csv}": true
+  },
+  "python.analysis.languageServerMode": "light",
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.indexing": false
+}

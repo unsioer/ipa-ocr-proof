@@ -50,3 +50,5 @@ __pycache__/
 /reports/pilot_review.html
 
 warnings.log
+
+*.sqlite3
