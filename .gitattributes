@@ -1,0 +1,7 @@
+proof/*.js text eol=lf
+proof/*.css text eol=lf
+proof/*.html text eol=lf
+scripts/*.py text eol=lf
+data/proof/*.jsonl text eol=lf
+data/targeted_reviews/**/*.json text eol=lf
+data/targeted_reviews/**/*.jsonl text eol=lf

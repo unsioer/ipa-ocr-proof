@@ -183,5 +183,5 @@ def render(path, prefix, db, token, message=''):
                         content+=f"<details><summary>重置密码</summary>{form(action('reset')+new_password+repeat,'确认重置密码')}</details>"
                     content+='</section>'
     return f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · 原图校对台</title><link rel="stylesheet" href="{prefix}/login.css"></head><body><main class="member-panel login-content">
-<a href="{prefix}/">返回校对台</a><h1>{title}</h1><p role="status">{esc(message)}</p>{content}</main></body></html>"""
+<title>{title} · 原图校对台</title><script src="{prefix}/theme.js"></script><link rel="stylesheet" href="{prefix}/theme.css"><link rel="stylesheet" href="{prefix}/login.css"></head><body><main class="member-panel login-content">
+<label class="theme-picker">外观 <select id="theme-mode"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></label><a href="{prefix}/">返回校对台</a><h1>{title}</h1><p role="status">{esc(message)}</p>{content}</main></body></html>"""

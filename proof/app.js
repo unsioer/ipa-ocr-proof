@@ -45,7 +45,7 @@ function currentEvidenceReady(){
  return Boolean(path&&!image.hidden&&image.complete&&image.naturalWidth&&image.getAttribute('src')===asset(path)
   &&(kind==='crop'||image.dataset.locatedRecord===selected.record_id));
 }
-function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('save').disabled=disabled;$('confirm').disabled=disabled||!currentEvidenceReady();$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;if(presenceTab){renderCellPresence();schedulePresence();}}
+function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('manual-doubt').disabled=disabled;$('save').disabled=disabled;$('confirm').disabled=disabled||!currentEvidenceReady();$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;if(presenceTab){renderCellPresence();schedulePresence();}}
 function connectionMessage(){if(bootstrap)$('connection').textContent=`${bootstrap.user?'校对账号 '+bootstrap.user.name:bootstrap.writable===false?'本地历史只读 · 正式校对请连接远程服务':'本地测试保存已连接'} · ${bootstrap.records.toLocaleString()} 个来源格 · 按词目加载，来源与历史按需读取`;}
 function presenceActivity(activity){return activity==='editing'?'正在编辑':'正在查看';}
 function renderCellPresence(){
@@ -350,7 +350,7 @@ function renderCellRows(){
 function renderCells(){
  const rows=renderCellRows();
  if(rows.length){if(!rows.some(r=>r.record_id===selected?.record_id))select(rows[0]);else updateSelection();}
- else{selected=null;$('cell-title').textContent='没有匹配的来源格';$('location').textContent='';$('value').value=$('note').value='';$('sources').textContent=$('history').textContent=$('issues').textContent='';clearEvidenceImages('没有匹配的来源格。');$('overlay').querySelector('polygon').setAttribute('points','');}
+ else{selected=null;$('cell-title').textContent='没有匹配的来源格';$('location').textContent='';$('value').value=$('note').value='';$('manual-doubt').checked=false;$('sources').textContent=$('history').textContent=$('issues').textContent='';clearEvidenceImages('没有匹配的来源格。');$('overlay').querySelector('polygon').setAttribute('points','');}
  editingState();
 }
 function select(r){if(loading)return;retainDraft();selected=r;updateSelection();}
@@ -393,7 +393,7 @@ function updateSelection(){
  let p=r.polygon_image;if(!p&&r.bbox_image){const [x,y,xx,yy]=r.bbox_image;p=[[x,y],[xx,y],[xx,yy],[x,yy]];}
  $('overlay').querySelector('polygon').setAttribute('points',(p||[]).map(p=>p.join(',')).join(' '));
  refreshEvidenceImages();
- $('value').value=latest.value??defaultValue(r)??'';$('note').value=latest.note||'';$('reviewer').value=bootstrap?.user?.name??(latest.reviewer&&latest.reviewer!=='未署名'?latest.reviewer:(sessionStorage.getItem('yi-reviewer')||''));
+ $('value').value=latest.value??defaultValue(r)??'';$('manual-doubt').checked=$('value').value.includes('/?');$('note').value=latest.note||'';$('reviewer').value=bootstrap?.user?.name??(latest.reviewer&&latest.reviewer!=='未署名'?latest.reviewer:(sessionStorage.getItem('yi-reviewer')||''));
  ['text_status','diacritic_status','tone_status'].forEach(k=>$(k).value=latest[k]||'unreviewed');
  $('provenance').textContent=r.ai_revision&&!rev?'AI修订 · 仅核查目标音节，待人工确认':isNote(r)?'原书说明 · 仅按来源行定位':isHuman(r)?'人工最新录入 · 尚未人工审定':'视觉 OCR 候选 · 代理核对，待人工审定';
  $('issues').innerHTML=(r.issues||[]).map(i=>`<div class="issue"><strong>${esc(i.code)}</strong> ${esc(i.message||i.note||'')}</div>`).join('');
@@ -480,6 +480,10 @@ async function save(action){
  }finally{saving=false;editingState();}
 }
 async function init(){
+ // Keep section links on the current document even under the mounted <base>.
+ for(const link of document.querySelectorAll('.mobile-jumps a')){
+   link.href=location.pathname+location.search+link.hash;
+ }
  loading=true;editingState();
  const fullPage=document.createElement('a');fullPage.id='full-page';fullPage.target='_blank';fullPage.rel='noopener';fullPage.textContent='打开全尺寸原图 ↗';$('page-caption').append(' ',fullPage);
  const positionHint=document.createElement('p');positionHint.id='page-position';positionHint.hidden=true;positionHint.textContent='已定位当前格，可上下滚动查看原页';$('page-view').before(positionHint);
@@ -527,7 +531,16 @@ async function init(){
  $('index-previous').onclick=()=>renderWords({offset:Math.max(0,indexPage.offset-indexPage.limit),keepSelection:false});
  $('index-next').onclick=()=>renderWords({offset:indexPage.offset+indexPage.limit,keepSelection:false});
  for(const id of ['sources','history'])$(id).closest('details').addEventListener('toggle',()=>{if(evidenceIsOpen())ensureEvidence();else{detailFlight?.controller.abort();detailFlight=null;}});
- ['value','note','reviewer','text_status','diacritic_status','tone_status'].forEach(k=>$(k).addEventListener('input',()=>{if(k==='value'){const t=$('value');if(ipaInputNeeds.test(t.value)){const [value,a,b]=normalizeIpaInput(t.value,[t.selectionStart,t.selectionEnd]);t.value=value;t.setSelectionRange(a,b);}}dirty=true;updateCellBadge();schedulePresence();$('save-message').textContent='尚未保存。';}));
+ $('manual-doubt').addEventListener('change',()=>{
+  const input=$('value');
+  if($('manual-doubt').checked){
+   if(!input.value.includes('/?'))input.value+='/?';
+  }else{
+   input.value=input.value.replaceAll('/?','');
+  }
+  input.dispatchEvent(new Event('input'));
+ });
+ ['value','note','reviewer','text_status','diacritic_status','tone_status'].forEach(k=>$(k).addEventListener('input',()=>{if(k==='value'){const t=$('value');$('manual-doubt').checked=t.value.includes('/?');if(ipaInputNeeds.test(t.value)){const [value,a,b]=normalizeIpaInput(t.value,[t.selectionStart,t.selectionEnd]);t.value=value;t.setSelectionRange(a,b);}}dirty=true;updateCellBadge();schedulePresence();$('save-message').textContent='尚未保存。';}));
  $('save').onclick=()=>save('draft');$('confirm').onclick=()=>save('confirm');
  $('crop-tab').onclick=()=>showPage(false);$('page-tab').onclick=()=>showPage(true);
  $('previous').onclick=()=>moveWord(-1);$('next').onclick=()=>moveWord(1);

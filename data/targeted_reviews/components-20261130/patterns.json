@@ -1,0 +1,1332 @@
+[
+ {
+  "point": "08",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "changed": 11,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0032-t01-r08-c03"
+ },
+ {
+  "point": "11",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "changed": 8,
+  "retained": 1,
+  "bodies": 1,
+  "example": "yndy2016-p0032-t01-r11-c03"
+ },
+ {
+  "point": "09",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "changed": 7,
+  "retained": 6,
+  "bodies": 5,
+  "example": "yndy2016-p0033-t01-r09-c01"
+ },
+ {
+  "point": "05",
+  "part": "rhyme",
+  "old": "ə",
+  "new": "ə˞",
+  "changed": 7,
+  "retained": 9,
+  "bodies": 4,
+  "example": "yndy2016-p0034-t01-r05-c04"
+ },
+ {
+  "point": "27",
+  "part": "rhyme",
+  "old": "er",
+  "new": "ɛr",
+  "changed": 7,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0052-t01-r27-c02"
+ },
+ {
+  "point": "08",
+  "part": "rhyme",
+  "old": "ɔ",
+  "new": "ɒ",
+  "changed": 6,
+  "retained": 0,
+  "bodies": 6,
+  "example": "yndy2016-p0050-t01-r08-c01"
+ },
+ {
+  "point": "18",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "changed": 6,
+  "retained": 10,
+  "bodies": 5,
+  "example": "yndy2016-p0032-t01-r18-c04"
+ },
+ {
+  "point": "15",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 6,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r15-c03"
+ },
+ {
+  "point": "17",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u̪",
+  "changed": 6,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r17-c03"
+ },
+ {
+  "point": "22",
+  "part": "rhyme",
+  "old": "ɪ",
+  "new": "ɿ",
+  "changed": 6,
+  "retained": 4,
+  "bodies": 1,
+  "example": "yndy2016-p0031-t01-r22-c03"
+ },
+ {
+  "point": "07",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 5,
+  "retained": 0,
+  "bodies": 4,
+  "example": "yndy2016-p0035-t01-r07-c01"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "changed": 5,
+  "retained": 8,
+  "bodies": 3,
+  "example": "yndy2016-p0034-t01-r07-c01"
+ },
+ {
+  "point": "08",
+  "part": "rhyme",
+  "old": "i̠",
+  "new": "i",
+  "changed": 5,
+  "retained": 3,
+  "bodies": 2,
+  "example": "yndy2016-p0032-t01-r08-c03"
+ },
+ {
+  "point": "13",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɷ",
+  "changed": 5,
+  "retained": 35,
+  "bodies": 2,
+  "example": "yndy2016-p0039-t01-r13-c02"
+ },
+ {
+  "point": "02",
+  "part": "rhyme",
+  "old": "o̠",
+  "new": "o̧",
+  "changed": 4,
+  "retained": 9,
+  "bodies": 5,
+  "example": "yndy2016-p0033-t01-r02-c01"
+ },
+ {
+  "point": "06",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "y",
+  "changed": 4,
+  "retained": 12,
+  "bodies": 4,
+  "example": "yndy2016-p0036-t01-r06-c01"
+ },
+ {
+  "point": "17",
+  "part": "rhyme",
+  "old": "ei",
+  "new": "ɛi",
+  "changed": 4,
+  "retained": 0,
+  "bodies": 4,
+  "example": "yndy2016-p0042-t01-r17-c02"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "i̠",
+  "new": "i",
+  "changed": 4,
+  "retained": 9,
+  "bodies": 3,
+  "example": "yndy2016-p0032-t01-r07-c02"
+ },
+ {
+  "point": "09",
+  "part": "rhyme",
+  "old": "i",
+  "new": "ɪ",
+  "changed": 4,
+  "retained": 2,
+  "bodies": 3,
+  "example": "yndy2016-p0027-t01-r09-c01"
+ },
+ {
+  "point": "10",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 4,
+  "retained": 2,
+  "bodies": 3,
+  "example": "yndy2016-p0034-t01-r10-c03"
+ },
+ {
+  "point": "17",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "y",
+  "changed": 4,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0033-t01-r17-c01"
+ },
+ {
+  "point": "18",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 4,
+  "retained": 2,
+  "bodies": 3,
+  "example": "yndy2016-p0035-t01-r18-c01"
+ },
+ {
+  "point": "03",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "ʏ",
+  "changed": 4,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0025-t01-r03-c01"
+ },
+ {
+  "point": "16",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 4,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0052-t01-r16-c03"
+ },
+ {
+  "point": "03",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "changed": 4,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0034-t01-r03-c03"
+ },
+ {
+  "point": "03",
+  "part": "onset",
+  "old": "ȵ",
+  "new": "ŋ",
+  "changed": 4,
+  "retained": 2,
+  "bodies": 1,
+  "example": "yndy2016-p0034-t01-r03-c03"
+ },
+ {
+  "point": "15",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "changed": 4,
+  "retained": 4,
+  "bodies": 1,
+  "example": "yndy2016-p0034-t01-r15-c03"
+ },
+ {
+  "point": "16",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 4,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0032-t01-r16-c03"
+ },
+ {
+  "point": "17",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 4,
+  "retained": 9,
+  "bodies": 1,
+  "example": "yndy2016-p0032-t01-r17-c03"
+ },
+ {
+  "point": "28",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 4,
+  "retained": 3,
+  "bodies": 1,
+  "example": "yndy2016-p0032-t01-r28-c03"
+ },
+ {
+  "point": "07",
+  "part": "onset",
+  "old": "s",
+  "new": "ʂ",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0027-t01-r07-c01"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "ɯ̠",
+  "changed": 3,
+  "retained": 3,
+  "bodies": 3,
+  "example": "yndy2016-p0033-t01-r07-c03"
+ },
+ {
+  "point": "07",
+  "part": "onset",
+  "old": "z",
+  "new": "ʐ",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0036-t01-r07-c04"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ʅ",
+  "changed": 3,
+  "retained": 2,
+  "bodies": 3,
+  "example": "yndy2016-p0036-t01-r07-c01"
+ },
+ {
+  "point": "09",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʑ",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0037-t01-r09-c02"
+ },
+ {
+  "point": "11",
+  "part": "onset",
+  "old": "z",
+  "new": "ʐ",
+  "changed": 3,
+  "retained": 3,
+  "bodies": 3,
+  "example": "yndy2016-p0034-t01-r11-c01"
+ },
+ {
+  "point": "13",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "changed": 3,
+  "retained": 34,
+  "bodies": 3,
+  "example": "yndy2016-p0034-t01-r13-c03"
+ },
+ {
+  "point": "16",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u̪",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0040-t01-r16-c01"
+ },
+ {
+  "point": "18",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "ɯ̠",
+  "changed": 3,
+  "retained": 1,
+  "bodies": 3,
+  "example": "yndy2016-p0034-t01-r18-c02"
+ },
+ {
+  "point": "28",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "y",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0036-t01-r28-c01"
+ },
+ {
+  "point": "05",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0039-t01-r05-c01"
+ },
+ {
+  "point": "06",
+  "part": "rhyme",
+  "old": "ɛ",
+  "new": "e",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0027-t01-r06-c02"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u̪",
+  "changed": 3,
+  "retained": 3,
+  "bodies": 2,
+  "example": "yndy2016-p0035-t01-r07-c02"
+ },
+ {
+  "point": "18",
+  "part": "onset",
+  "old": "ts",
+  "new": "tʂ",
+  "changed": 3,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0027-t01-r18-c02"
+ },
+ {
+  "point": "13",
+  "part": "rhyme",
+  "old": "ɔ",
+  "new": "ɒ",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0124-t01-r13-c01"
+ },
+ {
+  "point": "19",
+  "part": "rhyme",
+  "old": "ɪ",
+  "new": "ɿ",
+  "changed": 3,
+  "retained": 6,
+  "bodies": 1,
+  "example": "yndy2016-p0038-t01-r19-c02"
+ },
+ {
+  "point": "24",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 3,
+  "retained": 21,
+  "bodies": 1,
+  "example": "yndy2016-p0034-t01-r24-c03"
+ },
+ {
+  "point": "28",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u̪",
+  "changed": 3,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0040-t01-r28-c01"
+ },
+ {
+  "point": "11",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 3,
+  "example": "yndy2016-p0031-t01-r11-c03"
+ },
+ {
+  "point": "01",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0037-t01-r01-c02"
+ },
+ {
+  "point": "02",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "changed": 2,
+  "retained": 25,
+  "bodies": 2,
+  "example": "yndy2016-p0035-t01-r02-c02"
+ },
+ {
+  "point": "02",
+  "part": "onset",
+  "old": "s",
+  "new": "ʂ",
+  "changed": 2,
+  "retained": 4,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r02-c01"
+ },
+ {
+  "point": "02",
+  "part": "onset",
+  "old": "z",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0036-t01-r02-c04"
+ },
+ {
+  "point": "02",
+  "part": "onset",
+  "old": "ŋ",
+  "new": "ɳ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0052-t01-r02-c01"
+ },
+ {
+  "point": "02",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "changed": 2,
+  "retained": 10,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r02-c01"
+ },
+ {
+  "point": "04",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r04-c04"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "o̠",
+  "new": "o",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0032-t01-r07-c04"
+ },
+ {
+  "point": "07",
+  "part": "onset",
+  "old": "ts",
+  "new": "tʂ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0036-t01-r07-c01"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "changed": 2,
+  "retained": 3,
+  "bodies": 2,
+  "example": "yndy2016-p0054-t01-r07-c01"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɒ̠",
+  "changed": 2,
+  "retained": 9,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r07-c01"
+ },
+ {
+  "point": "07",
+  "part": "rhyme",
+  "old": "ə",
+  "new": "ə˞",
+  "changed": 2,
+  "retained": 6,
+  "bodies": 2,
+  "example": "yndy2016-p0474-t01-r07-c02"
+ },
+ {
+  "point": "07",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r07-c02"
+ },
+ {
+  "point": "08",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 2,
+  "retained": 25,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r08-c01"
+ },
+ {
+  "point": "08",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0042-t01-r08-c01"
+ },
+ {
+  "point": "10",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r10-c02"
+ },
+ {
+  "point": "10",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r10-c01"
+ },
+ {
+  "point": "10",
+  "part": "rhyme",
+  "old": "o̠",
+  "new": "o",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r10-c03"
+ },
+ {
+  "point": "11",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "changed": 2,
+  "retained": 24,
+  "bodies": 2,
+  "example": "yndy2016-p0032-t01-r11-c03"
+ },
+ {
+  "point": "11",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "ɯ̠",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r11-c01"
+ },
+ {
+  "point": "11",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ̠",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0042-t01-r11-c02"
+ },
+ {
+  "point": "11",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "changed": 2,
+  "retained": 9,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r11-c02"
+ },
+ {
+  "point": "12",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɒ̠",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r12-c01"
+ },
+ {
+  "point": "13",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0036-t01-r13-c01"
+ },
+ {
+  "point": "15",
+  "part": "onset",
+  "old": "ts",
+  "new": "tʂ",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r15-c01"
+ },
+ {
+  "point": "15",
+  "part": "rhyme",
+  "old": "u",
+  "new": "u̠",
+  "changed": 2,
+  "retained": 13,
+  "bodies": 2,
+  "example": "yndy2016-p0038-t01-r15-c04"
+ },
+ {
+  "point": "15",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "changed": 2,
+  "retained": 12,
+  "bodies": 2,
+  "example": "yndy2016-p0035-t01-r15-c01"
+ },
+ {
+  "point": "16",
+  "part": "rhyme",
+  "old": "a",
+  "new": "ɑ",
+  "changed": 2,
+  "retained": 10,
+  "bodies": 2,
+  "example": "yndy2016-p0029-t01-r16-c02"
+ },
+ {
+  "point": "16",
+  "part": "onset",
+  "old": "tʂ‘",
+  "new": "ts‘",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0032-t01-r16-c02"
+ },
+ {
+  "point": "16",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "y",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0053-t01-r16-c01"
+ },
+ {
+  "point": "17",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r17-c04"
+ },
+ {
+  "point": "18",
+  "part": "rhyme",
+  "old": "o",
+  "new": "o̠",
+  "changed": 2,
+  "retained": 18,
+  "bodies": 2,
+  "example": "yndy2016-p0054-t01-r18-c03"
+ },
+ {
+  "point": "18",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0035-t01-r18-c01"
+ },
+ {
+  "point": "19",
+  "part": "onset",
+  "old": "ts",
+  "new": "tʂ",
+  "changed": 2,
+  "retained": 4,
+  "bodies": 2,
+  "example": "yndy2016-p0034-t01-r19-c01"
+ },
+ {
+  "point": "19",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "y",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0039-t01-r19-c01"
+ },
+ {
+  "point": "20",
+  "part": "onset",
+  "old": "ts",
+  "new": "tʂ",
+  "changed": 2,
+  "retained": 4,
+  "bodies": 2,
+  "example": "yndy2016-p0035-t01-r20-c03"
+ },
+ {
+  "point": "20",
+  "part": "onset",
+  "old": "ts‘",
+  "new": "tʂ‘",
+  "changed": 2,
+  "retained": 3,
+  "bodies": 2,
+  "example": "yndy2016-p0027-t01-r20-c03"
+ },
+ {
+  "point": "20",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 2,
+  "retained": 26,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r20-c03"
+ },
+ {
+  "point": "20",
+  "part": "rhyme",
+  "old": "ɿ̠",
+  "new": "ɪ̠",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0052-t01-r20-c03"
+ },
+ {
+  "point": "21",
+  "part": "onset",
+  "old": "tʂ‘",
+  "new": "ts‘",
+  "changed": 2,
+  "retained": 4,
+  "bodies": 2,
+  "example": "yndy2016-p0033-t01-r21-c02"
+ },
+ {
+  "point": "21",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɷ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0036-t01-r21-c01"
+ },
+ {
+  "point": "22",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "z",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0036-t01-r22-c01"
+ },
+ {
+  "point": "26",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 2,
+  "example": "yndy2016-p0054-t01-r26-c01"
+ },
+ {
+  "point": "26",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "changed": 2,
+  "retained": 7,
+  "bodies": 2,
+  "example": "yndy2016-p0026-t01-r26-c01"
+ },
+ {
+  "point": "27",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "changed": 2,
+  "retained": 6,
+  "bodies": 2,
+  "example": "yndy2016-p0026-t01-r27-c01"
+ },
+ {
+  "point": "27",
+  "part": "rhyme",
+  "old": "ɪ",
+  "new": "i",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 2,
+  "example": "yndy2016-p0036-t01-r27-c01"
+ },
+ {
+  "point": "27",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "changed": 2,
+  "retained": 14,
+  "bodies": 2,
+  "example": "yndy2016-p0032-t01-r27-c03"
+ },
+ {
+  "point": "28",
+  "part": "rhyme",
+  "old": "ɛ",
+  "new": "ᴇ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 2,
+  "example": "yndy2016-p0223-t01-r28-c01"
+ },
+ {
+  "point": "01",
+  "part": "onset",
+  "old": "n",
+  "new": "ɳ",
+  "changed": 2,
+  "retained": 4,
+  "bodies": 1,
+  "example": "yndy2016-p0033-t01-r01-c02"
+ },
+ {
+  "point": "01",
+  "part": "onset",
+  "old": "t‘",
+  "new": "ʈ‘",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0029-t01-r01-c01"
+ },
+ {
+  "point": "02",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 2,
+  "retained": 7,
+  "bodies": 1,
+  "example": "yndy2016-p0040-t01-r02-c03"
+ },
+ {
+  "point": "03",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "changed": 2,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0033-t01-r03-c01"
+ },
+ {
+  "point": "04",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0038-t01-r04-c01"
+ },
+ {
+  "point": "04",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 2,
+  "retained": 20,
+  "bodies": 1,
+  "example": "yndy2016-p0033-t01-r04-c01"
+ },
+ {
+  "point": "04",
+  "part": "rhyme",
+  "old": "ɯ",
+  "new": "u",
+  "changed": 2,
+  "retained": 7,
+  "bodies": 1,
+  "example": "yndy2016-p0038-t01-r04-c01"
+ },
+ {
+  "point": "06",
+  "part": "onset",
+  "old": "n",
+  "new": "ȵ",
+  "changed": 2,
+  "retained": 4,
+  "bodies": 1,
+  "example": "yndy2016-p0026-t01-r06-c02"
+ },
+ {
+  "point": "06",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r06-c01"
+ },
+ {
+  "point": "08",
+  "part": "rhyme",
+  "old": "a",
+  "new": "ɑ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 1,
+  "example": "yndy2016-p0034-t01-r08-c01"
+ },
+ {
+  "point": "09",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0035-t01-r09-c01"
+ },
+ {
+  "point": "09",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0035-t01-r09-c01"
+ },
+ {
+  "point": "09",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r09-c01"
+ },
+ {
+  "point": "10",
+  "part": "rhyme",
+  "old": "ɪ",
+  "new": "i",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r10-c01"
+ },
+ {
+  "point": "10",
+  "part": "rhyme",
+  "old": "ɯ̠",
+  "new": "ɯ",
+  "changed": 2,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0054-t01-r10-c01"
+ },
+ {
+  "point": "10",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r10-c01"
+ },
+ {
+  "point": "11",
+  "part": "onset",
+  "old": "ŋ",
+  "new": "ȵ",
+  "changed": 2,
+  "retained": 2,
+  "bodies": 1,
+  "example": "yndy2016-p0042-t01-r11-c03"
+ },
+ {
+  "point": "11",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 1,
+  "example": "yndy2016-p0042-t01-r11-c03"
+ },
+ {
+  "point": "15",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "changed": 2,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0026-t01-r15-c01"
+ },
+ {
+  "point": "15",
+  "part": "onset",
+  "old": "n",
+  "new": "ȵ",
+  "changed": 2,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0027-t01-r15-c03"
+ },
+ {
+  "point": "16",
+  "part": "rhyme",
+  "old": "o̠",
+  "new": "o",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0198-t01-r16-c01"
+ },
+ {
+  "point": "16",
+  "part": "rhyme",
+  "old": "ɛ̠",
+  "new": "e",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0052-t01-r16-c03"
+ },
+ {
+  "point": "17",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "changed": 2,
+  "retained": 3,
+  "bodies": 1,
+  "example": "yndy2016-p0040-t01-r17-c01"
+ },
+ {
+  "point": "17",
+  "part": "rhyme",
+  "old": "ᴀ̠",
+  "new": "ᴀ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0040-t01-r17-c01"
+ },
+ {
+  "point": "18",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "changed": 2,
+  "retained": 6,
+  "bodies": 1,
+  "example": "yndy2016-p0033-t01-r18-c03"
+ },
+ {
+  "point": "19",
+  "part": "rhyme",
+  "old": "a",
+  "new": "ɑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0031-t01-r19-c01"
+ },
+ {
+  "point": "19",
+  "part": "onset",
+  "old": "tʂ‘",
+  "new": "ts‘",
+  "changed": 2,
+  "retained": 5,
+  "bodies": 1,
+  "example": "yndy2016-p0033-t01-r19-c01"
+ },
+ {
+  "point": "20",
+  "part": "rhyme",
+  "old": "a",
+  "new": "ɑ",
+  "changed": 2,
+  "retained": 20,
+  "bodies": 1,
+  "example": "yndy2016-p0031-t01-r20-c01"
+ },
+ {
+  "point": "21",
+  "part": "onset",
+  "old": "dʑ",
+  "new": "dʐ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0032-t01-r21-c01"
+ },
+ {
+  "point": "22",
+  "part": "rhyme",
+  "old": "ie",
+  "new": "iɛ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0037-t01-r22-c03"
+ },
+ {
+  "point": "24",
+  "part": "rhyme",
+  "old": "ɪ",
+  "new": "i",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r24-c01"
+ },
+ {
+  "point": "24",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r24-c01"
+ },
+ {
+  "point": "25",
+  "part": "rhyme",
+  "old": "ɑ",
+  "new": "ᴀ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0026-t01-r25-c02"
+ },
+ {
+  "point": "25",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "changed": 2,
+  "retained": 12,
+  "bodies": 1,
+  "example": "yndy2016-p0034-t01-r25-c03"
+ },
+ {
+  "point": "26",
+  "part": "rhyme",
+  "old": "ɑ",
+  "new": "ᴀ",
+  "changed": 2,
+  "retained": 1,
+  "bodies": 1,
+  "example": "yndy2016-p0026-t01-r26-c02"
+ },
+ {
+  "point": "27",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "changed": 2,
+  "retained": 0,
+  "bodies": 1,
+  "example": "yndy2016-p0036-t01-r27-c01"
+ }
+]

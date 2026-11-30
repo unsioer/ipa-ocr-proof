@@ -1,8 +1,7 @@
 :root {
-    color-scheme: light;
-    --ink: #203d35;
-    --paper: #f3f2eb;
-    --accent: #b75b2a;
+    --ink: var(--ui-ink, #203d35);
+    --paper: var(--ui-paper, #f3f2eb);
+    --accent: var(--ui-accent, #b75b2a);
     font: 16px/1.55 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
 }
 
@@ -23,10 +22,10 @@ body {
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
     width: min(100%, 760px);
-    border: 1px solid #d9ddd2;
+    border: 1px solid var(--ui-line, #d9ddd2);
     border-radius: 12px;
     overflow: hidden;
-    background: #fff;
+    background: var(--ui-surface, #fff);
     box-shadow: 0 18px 54px #203d3514;
 }
 
@@ -58,15 +57,15 @@ body {
 
 .login-content input {
     margin-bottom: 10px;
-    border: 1px solid #a0afa5;
-    background: #fcfcf9;
+    border: 1px solid var(--ui-border, #a0afa5);
+    background: var(--ui-surface, #fcfcf9);
     color: var(--ink);
 }
 
 .login-content button {
     border: 1px solid transparent;
     margin-top: 4px;
-    background: var(--ink);
+    background: #244b3c;
     color: #fff;
     font-weight: 600;
     cursor: pointer;
@@ -79,8 +78,8 @@ body {
     margin: 0 0 16px;
     padding: 9px 12px;
     border-left: 3px solid #a75530;
-    background: #fff1e9;
-    color: #843d21;
+    background: var(--ui-warn-bg, #fff1e9);
+    color: var(--ui-warn-fg, #843d21);
     font-size: 0.875rem;
 }
 
@@ -89,16 +88,27 @@ body {
     .login-intro h1 { font-size: 1.75rem; }
 }
 
-.member-panel{width:min(100%,640px);background:#fff;border:1px solid #d9ddd2;border-radius:12px}
-.member-panel section{border-top:1px solid #d9ddd2;padding:1rem 0}
+.member-panel{width:min(100%,640px);background:var(--ui-surface, #fff);border:1px solid var(--ui-line, #d9ddd2);border-radius:12px}
+.member-panel section{border-top:1px solid var(--ui-line, #d9ddd2);padding:1rem 0}
 .member-panel h2 small{font-size:.85rem;font-weight:400;overflow-wrap:anywhere}
 .member-panel summary{cursor:pointer;padding:.5rem 0}
 .member-panel form{margin:1rem 0}
 .member-panel select{display:block;padding:.5rem;width:100%;font:inherit}
 .member-panel input{display:block}
-.member-panel a,.login-content a{color:#276249}
+.member-panel a,.login-content a{color:var(--ui-good-fg, #276249)}
 
 .contributions{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.contributions :is(th,td){padding:.65rem .4rem;border-bottom:1px solid #d9ddd2;text-align:right}
+.contributions :is(th,td){padding:.65rem .4rem;border-bottom:1px solid var(--ui-line, #d9ddd2);text-align:right}
 .contributions th:first-child{text-align:left;overflow-wrap:anywhere}
-.contributions th small{display:block;font-weight:400;color:#54685f}
+.contributions th small{display:block;font-weight:400;color:var(--ui-muted, #54685f)}
+
+.login-content .theme-picker { display: flex; width: fit-content; margin: 0 0 12px auto; }
+.login-content .theme-picker select { width: auto; min-height: 44px; font: inherit; }
+@media (max-width: 580px) {
+    body { padding: 12px; }
+    .login-content, .login-intro { padding: 18px; min-width: 0; }
+    .member-panel { min-width: 0; overflow-wrap: anywhere; }
+    .member-panel summary, .login-content a { display: inline-block; padding-block: 10px; }
+    .contributions { font-size: 14px; }
+    .contributions :is(th,td) { padding-inline: 3px; }
+}

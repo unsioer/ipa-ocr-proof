@@ -1,0 +1,569 @@
+[
+ {
+  "point": "07",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑɻ̠",
+  "new": "ʐʅ",
+  "changed": 7,
+  "retained": 0,
+  "example": "yndy2016-p0037-t01-r07-c01"
+ },
+ {
+  "point": "27",
+  "agent": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mer",
+  "new": "mɛr",
+  "changed": 6,
+  "retained": 0,
+  "example": "yndy2016-p0052-t01-r27-c02"
+ },
+ {
+  "point": "11",
+  "agent": "agent:Codex-multimodal",
+  "old": "ʑi",
+  "new": "ʐi",
+  "changed": 5,
+  "retained": 0,
+  "example": "yndy2016-p0032-t01-r11-c03"
+ },
+ {
+  "point": "08",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑi",
+  "new": "ʐi",
+  "changed": 5,
+  "retained": 0,
+  "example": "yndy2016-p0037-t01-r08-c01"
+ },
+ {
+  "point": "22",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "zɪ",
+  "new": "zɿ",
+  "changed": 5,
+  "retained": 2,
+  "example": "yndy2016-p0038-t01-r22-c01"
+ },
+ {
+  "point": "08",
+  "agent": "agent:Codex-multimodal",
+  "old": "ʑi̠",
+  "new": "ʐi",
+  "changed": 4,
+  "retained": 0,
+  "example": "yndy2016-p0032-t01-r08-c03"
+ },
+ {
+  "point": "16",
+  "agent": "agent:Codex-multimodal",
+  "old": "ɣu",
+  "new": "ɣɯ",
+  "changed": 4,
+  "retained": 0,
+  "example": "yndy2016-p0032-t01-r16-c03"
+ },
+ {
+  "point": "17",
+  "agent": "agent:Codex-multimodal",
+  "old": "ɣu",
+  "new": "ɣɯ",
+  "changed": 4,
+  "retained": 0,
+  "example": "yndy2016-p0032-t01-r17-c03"
+ },
+ {
+  "point": "28",
+  "agent": "agent:Codex-multimodal",
+  "old": "ɣu",
+  "new": "ɣɯ",
+  "changed": 4,
+  "retained": 0,
+  "example": "yndy2016-p0032-t01-r28-c03"
+ },
+ {
+  "point": "03",
+  "agent": "agent:Codex-multimodal",
+  "old": "ȵe",
+  "new": "ŋe̠",
+  "changed": 4,
+  "retained": 0,
+  "example": "yndy2016-p0034-t01-r03-c03"
+ },
+ {
+  "point": "05",
+  "agent": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mə",
+  "new": "mə˞",
+  "changed": 4,
+  "retained": 0,
+  "example": "yndy2016-p0052-t01-r05-c02"
+ },
+ {
+  "point": "03",
+  "agent": "agent:Codex",
+  "old": "ɦo",
+  "new": "ɦ‘o",
+  "changed": 3,
+  "retained": 0,
+  "example": "yndy2016-p0031-t01-r03-c01"
+ },
+ {
+  "point": "07",
+  "agent": "agent:Codex-multimodal",
+  "old": "ni",
+  "new": "ni̠",
+  "changed": 3,
+  "retained": 0,
+  "example": "yndy2016-p0034-t01-r07-c03"
+ },
+ {
+  "point": "15",
+  "agent": "agent:Codex-multimodal",
+  "old": "dzu̠",
+  "new": "dʐu",
+  "changed": 3,
+  "retained": 0,
+  "example": "yndy2016-p0034-t01-r15-c03"
+ },
+ {
+  "point": "17",
+  "agent": "agent:Codex-multimodal",
+  "old": "p‘u̠",
+  "new": "p‘u̪",
+  "changed": 3,
+  "retained": 0,
+  "example": "yndy2016-p0034-t01-r17-c03"
+ },
+ {
+  "point": "24",
+  "agent": "agent:Codex-multimodal",
+  "old": "ȵu",
+  "new": "ȵɯ",
+  "changed": 3,
+  "retained": 0,
+  "example": "yndy2016-p0034-t01-r24-c03"
+ },
+ {
+  "point": "11",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑi̪",
+  "new": "ʐi",
+  "changed": 3,
+  "retained": 0,
+  "example": "yndy2016-p0037-t01-r11-c02"
+ },
+ {
+  "point": "11",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑi",
+  "new": "ʐi",
+  "changed": 3,
+  "retained": 1,
+  "example": "yndy2016-p0037-t01-r11-c01"
+ },
+ {
+  "point": "09",
+  "agent": "agent:Codex-multimodal",
+  "old": "ʑɿ",
+  "new": "ʑɪ",
+  "changed": 3,
+  "retained": 2,
+  "example": "yndy2016-p0033-t01-r09-c01"
+ },
+ {
+  "point": "19",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "zɪ",
+  "new": "zɿ",
+  "changed": 3,
+  "retained": 4,
+  "example": "yndy2016-p0038-t01-r19-c02"
+ },
+ {
+  "point": "03",
+  "agent": "agent:Codex",
+  "old": "mɤ",
+  "new": "mʏ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0025-t01-r03-c01"
+ },
+ {
+  "point": "04",
+  "agent": "agent:Codex",
+  "old": "sɛ",
+  "new": "sε",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0025-t01-r04-c03"
+ },
+ {
+  "point": "15",
+  "agent": "agent:Codex",
+  "old": "ȵe",
+  "new": "ȵe̠",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0026-t01-r15-c01"
+ },
+ {
+  "point": "25",
+  "agent": "agent:Codex",
+  "old": "ɑ",
+  "new": "ᴀ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0026-t01-r25-c02"
+ },
+ {
+  "point": "26",
+  "agent": "agent:Codex",
+  "old": "ɑ",
+  "new": "ᴀ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0026-t01-r26-c02"
+ },
+ {
+  "point": "10",
+  "agent": "agent:Codex",
+  "old": "tʂɛ",
+  "new": "tʂε",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0026-t01-r10-c04"
+ },
+ {
+  "point": "11",
+  "agent": "agent:Codex",
+  "old": "ʂɛ",
+  "new": "ʂε",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0026-t01-r11-c04"
+ },
+ {
+  "point": "25",
+  "agent": "agent:Codex",
+  "old": "vɛ",
+  "new": "vε",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0026-t01-r25-c04"
+ },
+ {
+  "point": "09",
+  "agent": "agent:Codex",
+  "old": "tɕ‘i",
+  "new": "tɕ‘ɪ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0027-t01-r09-c01"
+ },
+ {
+  "point": "15",
+  "agent": "agent:Codex",
+  "old": "ne̠",
+  "new": "ȵe̠",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0027-t01-r15-c03"
+ },
+ {
+  "point": "27",
+  "agent": "agent:Codex",
+  "old": "tɕɛr̠",
+  "new": "tsɛr̠",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0028-t01-r27-c02"
+ },
+ {
+  "point": "01",
+  "agent": "agent:Codex",
+  "old": "t‘u",
+  "new": "ʈ‘u",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0029-t01-r01-c01"
+ },
+ {
+  "point": "04",
+  "agent": "agent:Codex",
+  "old": "ɦu",
+  "new": "ɦ‘u",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0031-t01-r04-c01"
+ },
+ {
+  "point": "19",
+  "agent": "agent:Codex",
+  "old": "a",
+  "new": "ɑ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0031-t01-r19-c01"
+ },
+ {
+  "point": "20",
+  "agent": "agent:Codex",
+  "old": "a",
+  "new": "ɑ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0031-t01-r20-c01"
+ },
+ {
+  "point": "21",
+  "agent": "agent:Codex-multimodal",
+  "old": "dʑʌ",
+  "new": "dʐʌ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0032-t01-r21-c01"
+ },
+ {
+  "point": "03",
+  "agent": "agent:Codex-multimodal",
+  "old": "me",
+  "new": "mɛ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0033-t01-r03-c01"
+ },
+ {
+  "point": "04",
+  "agent": "agent:Codex-multimodal",
+  "old": "mu",
+  "new": "mɯ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0033-t01-r04-c01"
+ },
+ {
+  "point": "18",
+  "agent": "agent:Codex-multimodal",
+  "old": "mu",
+  "new": "mɯ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0033-t01-r18-c03"
+ },
+ {
+  "point": "19",
+  "agent": "agent:Codex-multimodal",
+  "old": "tʂ‘u",
+  "new": "ts‘u",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0033-t01-r19-c01"
+ },
+ {
+  "point": "10",
+  "agent": "agent:Codex-multimodal",
+  "old": "dzo",
+  "new": "dʐo",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0034-t01-r10-c04"
+ },
+ {
+  "point": "06",
+  "agent": "agent:ZCode-GLM-5.3-Flash",
+  "old": "ʐi",
+  "new": "ʑi",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0036-t01-r06-c01"
+ },
+ {
+  "point": "09",
+  "agent": "agent:ZCode-GLM-5.3-Flash",
+  "old": "ʐɪ",
+  "new": "ʑɪ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0036-t01-r09-c01"
+ },
+ {
+  "point": "10",
+  "agent": "agent:ZCode-GLM-5.3-Flash",
+  "old": "ʐɪ",
+  "new": "ʑi",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0036-t01-r10-c01"
+ },
+ {
+  "point": "24",
+  "agent": "agent:ZCode-GLM-5.3-Flash",
+  "old": "ʐɪ",
+  "new": "ʑi",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0036-t01-r24-c01"
+ },
+ {
+  "point": "27",
+  "agent": "agent:ZCode-GLM-5.3-Flash",
+  "old": "ʐɪ",
+  "new": "ʑi",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0036-t01-r27-c01"
+ },
+ {
+  "point": "21",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "dɑ̪",
+  "new": "ɖɑ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0037-t01-r21-c01"
+ },
+ {
+  "point": "22",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "nie",
+  "new": "niɛ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0037-t01-r22-c03"
+ },
+ {
+  "point": "28",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "nu",
+  "new": "ɪu",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0037-t01-r28-c01"
+ },
+ {
+  "point": "04",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "dzɯ",
+  "new": "dʑu",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0038-t01-r04-c01"
+ },
+ {
+  "point": "13",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "bɒ",
+  "new": "bɷ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0039-t01-r13-c02"
+ },
+ {
+  "point": "17",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "dzᴀ̪",
+  "new": "dʐᴀ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0039-t01-r17-c02"
+ },
+ {
+  "point": "11",
+  "agent": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋɿ",
+  "new": "ȵɪ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0042-t01-r11-c03"
+ },
+ {
+  "point": "16",
+  "agent": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dzɛ̠",
+  "new": "dʐe",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0052-t01-r16-c03"
+ },
+ {
+  "point": "02",
+  "agent": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋ̥e",
+  "new": "ȵe",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0053-t01-r02-c02"
+ },
+ {
+  "point": "10",
+  "agent": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dɯ̠",
+  "new": "dɯ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0054-t01-r10-c01"
+ },
+ {
+  "point": "08",
+  "agent": "agent:Codex-LA16",
+  "old": "xɔ",
+  "new": "xɒ",
+  "changed": 2,
+  "retained": 0,
+  "example": "yndy2016-p0831-t01-r08-c02"
+ },
+ {
+  "point": "04",
+  "agent": "agent:Codex",
+  "old": "hu",
+  "new": "h‘u",
+  "changed": 2,
+  "retained": 1,
+  "example": "yndy2016-p0026-t01-r04-c03"
+ },
+ {
+  "point": "07",
+  "agent": "agent:Codex-multimodal",
+  "old": "dʑi̠",
+  "new": "dʑi",
+  "changed": 2,
+  "retained": 1,
+  "example": "yndy2016-p0032-t01-r07-c03"
+ },
+ {
+  "point": "08",
+  "agent": "agent:Codex-multimodal",
+  "old": "ma",
+  "new": "mɑ",
+  "changed": 2,
+  "retained": 1,
+  "example": "yndy2016-p0034-t01-r08-c01"
+ },
+ {
+  "point": "25",
+  "agent": "agent:Codex-multimodal",
+  "old": "ts‘ᴀ",
+  "new": "ts‘ᴀ̠",
+  "changed": 2,
+  "retained": 1,
+  "example": "yndy2016-p0034-t01-r25-c03"
+ },
+ {
+  "point": "18",
+  "agent": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑi",
+  "new": "ʑi̠",
+  "changed": 2,
+  "retained": 2,
+  "example": "yndy2016-p0037-t01-r18-c03"
+ },
+ {
+  "point": "20",
+  "agent": "agent:Codex",
+  "old": "ŋ̩",
+  "new": "ŋ",
+  "changed": 2,
+  "retained": 4,
+  "example": "yndy2016-p0029-t01-r20-c03"
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "certain_cells": 2173,
+ "patterns": {
+  "onset": 46,
+  "rhyme": 87
+ },
+ "candidate_cells": 17467,
+ "by_part": {
+  "rhyme": 14847,
+  "onset": 3636
+ },
+ "sample": 32,
+ "snapshot_sha256": "ef68c09b66c76ddef3d852975a7fbd8968c3c5f93aa32258426ae4c7e9821fba",
+ "pipeline": "ipa_postprocessing_v14"
+}

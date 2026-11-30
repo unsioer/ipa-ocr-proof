@@ -1,0 +1,1026 @@
+[
+ {
+  "record_id": "yndy2016-p0736-t01-r08-c04",
+  "span": [
+   0,
+   1
+  ],
+  "pattern": {
+   "point": "08",
+   "part": "onset",
+   "old": "ʑ",
+   "new": "ʐ",
+   "changed": 11,
+   "retained": 0,
+   "bodies": 2,
+   "example": "yndy2016-p0032-t01-r08-c03"
+  },
+  "old_value": "ʑɒ⁵⁵",
+  "crop_path": "derived/ocr/p0736/crops/yndy2016-p0736-t01-r08-c04.png",
+  "crop_sha256": "50e5a9fce4540e83feacdbe60684be3341617bc0010bc25a154252f8f6dea3eb",
+  "base_fingerprint": "619635d9f20263acf2d5aa697d7b2eea9e25891b44b861ca4211c29752021cce",
+  "pdf_page": 736,
+  "bbox_image": [
+   631,
+   485,
+   815,
+   533
+  ],
+  "page_image": "derived/ocr/p0736/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0726-t01-r11-c02",
+  "span": [
+   4,
+   5
+  ],
+  "pattern": {
+   "point": "11",
+   "part": "onset",
+   "old": "ʑ",
+   "new": "ʐ",
+   "changed": 8,
+   "retained": 1,
+   "bodies": 1,
+   "example": "yndy2016-p0032-t01-r11-c03"
+  },
+  "old_value": "ɣo²²ʑɪ⁵⁵",
+  "crop_path": "derived/ocr/p0726/crops/yndy2016-p0726-t01-r11-c02.png",
+  "crop_sha256": "b126f4c4243df2331efc8b6ec98671a73819a86775c58ea36b8865e39c8a88dd",
+  "base_fingerprint": "48e752facddd4ca170d8e705fa824c4555a387fe061625c7cdfd342e715c081a",
+  "pdf_page": 726,
+  "bbox_image": [
+   311,
+   605,
+   595,
+   655
+  ],
+  "page_image": "derived/ocr/p0726/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0580-t01-r15-c04",
+  "span": [
+   10,
+   12
+  ],
+  "pattern": {
+   "point": "15",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 6,
+   "retained": 1,
+   "bodies": 2,
+   "example": "yndy2016-p0034-t01-r15-c03"
+  },
+  "old_value": "t‘ᴀ²¹p‘u³³dzᴀ²¹ɡu²¹",
+  "crop_path": "derived/ocr/p0580/crops/yndy2016-p0580-t01-r15-c04.png",
+  "crop_sha256": "8f880668501e0599ec7800909b12f6ef6c3678ecae71771cb07413d729d3a074",
+  "base_fingerprint": "e10f7cd085aa028e6ad6edb57ca8adc84145a3ce75b260d58cbaa339ec16b5e8",
+  "pdf_page": 580,
+  "bbox_image": [
+   688,
+   777,
+   908,
+   829
+  ],
+  "page_image": "derived/ocr/p0580/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0056-t01-r07-c02",
+  "span": [
+   5,
+   7
+  ],
+  "pattern": {
+   "point": "07",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 5,
+   "retained": 0,
+   "bodies": 4,
+   "example": "yndy2016-p0035-t01-r07-c01"
+  },
+  "old_value": "ʂɻ̠⁵¹dzɔ⁵⁵ɡɯ³³",
+  "crop_path": "derived/ocr/p0056/crops/yndy2016-p0056-t01-r07-c02.png",
+  "crop_sha256": "06852f4a169badea5d39d01c6edeb585213a46e8aae4c91501e859c90e3780e9",
+  "base_fingerprint": "66793ec3d329772a1b708a6fff68362c7c17009ba2b5ea87143361c9b5989203",
+  "pdf_page": 56,
+  "bbox_image": [
+   295,
+   441,
+   542,
+   494
+  ],
+  "page_image": "derived/ocr/p0056/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0723-t01-r10-c03",
+  "span": [
+   4,
+   6
+  ],
+  "pattern": {
+   "point": "10",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 3,
+   "example": "yndy2016-p0034-t01-r10-c03"
+  },
+  "old_value": "ɣo²¹dzo²¹",
+  "crop_path": "derived/ocr/p0723/crops/yndy2016-p0723-t01-r10-c03.png",
+  "crop_sha256": "e5ba77e4861c84869e48fae83b24e97e066f073cbd4ac8b6cf2a049b5ebb1d83",
+  "base_fingerprint": "e3986e04ab4bd50ce7e9531198b7c45d03a2a9dc84abf0c11faa8e68ad694540",
+  "pdf_page": 723,
+  "bbox_image": [
+   772,
+   569,
+   1000,
+   621
+  ],
+  "page_image": "derived/ocr/p0723/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0406-t01-r18-c01",
+  "span": [
+   0,
+   2
+  ],
+  "pattern": {
+   "point": "18",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 3,
+   "example": "yndy2016-p0035-t01-r18-c01"
+  },
+  "old_value": "dzo²¹",
+  "crop_path": "derived/ocr/p0406/crops/yndy2016-p0406-t01-r18-c01.png",
+  "crop_sha256": "df691dd2555aa570e991263904835a9cc4c950659d262ea9c8b69fa7944be169",
+  "base_fingerprint": "2648f6492e962ed4a1fb2f019fe71e11e39585727566f10dc0edad97e85b44eb",
+  "pdf_page": 406,
+  "bbox_image": [
+   42,
+   897,
+   269,
+   946
+  ],
+  "page_image": "derived/ocr/p0406/source.png",
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0151-t01-r16-c01",
+  "span": [
+   9,
+   11
+  ],
+  "pattern": {
+   "point": "16",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 2,
+   "example": "yndy2016-p0052-t01-r16-c03"
+  },
+  "old_value": "ɣɯ⁵⁵ ṃ²¹dzɪ⁵⁵",
+  "crop_path": "derived/ocr/p0151/crops/yndy2016-p0151-t01-r16-c01.png",
+  "crop_sha256": "5878c623970549422c2d9f4eaceca15442b7fd46d3391d719291b12fc4437626",
+  "base_fingerprint": "5a3563a3c264d688e1f4863982ee84448d5abb1d2e4a44ce112879f9b39dfa8d",
+  "pdf_page": 151,
+  "bbox_image": [
+   274,
+   817,
+   458,
+   866
+  ],
+  "page_image": "derived/ocr/p0151/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0668-t01-r03-c04",
+  "span": [
+   8,
+   9
+  ],
+  "pattern": {
+   "point": "03",
+   "part": "onset",
+   "old": "ȵ",
+   "new": "ŋ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 1,
+   "example": "yndy2016-p0034-t01-r03-c03"
+  },
+  "old_value": "ɣo³³kɒ³³ȵɛ³³",
+  "crop_path": "derived/ocr/p0668/crops/yndy2016-p0668-t01-r03-c04.png",
+  "crop_sha256": "2cea48f22efd2e4062121fdeb72b62246495fbcb5addef8ccc9037a54a37f521",
+  "base_fingerprint": "7f3c1758818510352f299e6a64695c8843d7f5617525bb8f0e400ef9ae558a61",
+  "pdf_page": 668,
+  "bbox_image": [
+   663,
+   281,
+   863,
+   330
+  ],
+  "page_image": "derived/ocr/p0668/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0602-t01-r08-c03",
+  "span": [
+   5,
+   6
+  ],
+  "pattern": {
+   "point": "08",
+   "part": "onset",
+   "old": "ʑ",
+   "new": "ʐ",
+   "changed": 11,
+   "retained": 0,
+   "bodies": 2,
+   "example": "yndy2016-p0032-t01-r08-c03"
+  },
+  "old_value": "s̪o²¹ʑɛ̠²¹",
+  "crop_path": "derived/ocr/p0602/crops/yndy2016-p0602-t01-r08-c03.png",
+  "crop_sha256": "9000b8ca179672d81f627fa14080ef9d809d16c9fae5aa98ac146260d3b4b281",
+  "base_fingerprint": "6c6aa230a9d9af943287883ce0ae5056c0ba9a967449104dbd399999d3082315",
+  "pdf_page": 602,
+  "bbox_image": [
+   484,
+   487,
+   692,
+   537
+  ],
+  "page_image": "derived/ocr/p0602/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0812-t01-r11-c02",
+  "span": [
+   9,
+   10
+  ],
+  "pattern": {
+   "point": "11",
+   "part": "onset",
+   "old": "ʑ",
+   "new": "ʐ",
+   "changed": 8,
+   "retained": 1,
+   "bodies": 1,
+   "example": "yndy2016-p0032-t01-r11-c03"
+  },
+  "old_value": "k‘ᴀ²²sɯ²²ʑɪ²²",
+  "crop_path": "derived/ocr/p0812/crops/yndy2016-p0812-t01-r11-c02.png",
+  "crop_sha256": "585eb574576bf52676caf5b96a440a3d28b845142631c1363533c4a93f8f6bc4",
+  "base_fingerprint": "4246dc47214b90b9bf3de7db4e4caeae086d3a9252cc5a4c01781c781e5b15bb",
+  "pdf_page": 812,
+  "bbox_image": [
+   289,
+   618,
+   501,
+   668
+  ],
+  "page_image": "derived/ocr/p0812/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0628-t01-r15-c01",
+  "span": [
+   9,
+   11
+  ],
+  "pattern": {
+   "point": "15",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 6,
+   "retained": 1,
+   "bodies": 2,
+   "example": "yndy2016-p0034-t01-r15-c03"
+  },
+  "old_value": "mu²¹t‘u³³dzɛ̠r²¹",
+  "crop_path": "derived/ocr/p0628/crops/yndy2016-p0628-t01-r15-c01.png",
+  "crop_sha256": "6b60ad67dbb4d2a5a133c93cbf015568aac7e508e859d06fa5f8c45ec75d70a9",
+  "base_fingerprint": "1cf732a093a75c62a0e50e4bb76f4508c28223bfa34888877a7a5a265fc47ec2",
+  "pdf_page": 628,
+  "bbox_image": [
+   39,
+   766,
+   268,
+   817
+  ],
+  "page_image": "derived/ocr/p0628/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0210-t01-r07-c03",
+  "span": [
+   0,
+   2
+  ],
+  "pattern": {
+   "point": "07",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 5,
+   "retained": 0,
+   "bodies": 4,
+   "example": "yndy2016-p0035-t01-r07-c01"
+  },
+  "old_value": "dzo̠⁵⁵ xa²¹vu̠²¹",
+  "crop_path": "derived/ocr/p0210/crops/yndy2016-p0210-t01-r07-c03.png",
+  "crop_sha256": "e6f8f3526667a4b682ac8585362a6cef55da93bbfaeaf3671418e7092da28dea",
+  "base_fingerprint": "b5550bf5885639aaf58949d44ff041fee5ac4154b7aa44cb0d7ec867266e5bce",
+  "pdf_page": 210,
+  "bbox_image": [
+   514,
+   440,
+   747,
+   491
+  ],
+  "page_image": "derived/ocr/p0210/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0662-t01-r10-c04",
+  "span": [
+   4,
+   6
+  ],
+  "pattern": {
+   "point": "10",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 3,
+   "example": "yndy2016-p0034-t01-r10-c03"
+  },
+  "old_value": "no²²dzɛ²¹",
+  "crop_path": "derived/ocr/p0662/crops/yndy2016-p0662-t01-r10-c04.png",
+  "crop_sha256": "2c3e24e7322f348c5e3591c00b968b7b404a8c3e2855392090f2db1950919d0b",
+  "base_fingerprint": "82a5f90399b278ab1ff17428d3039b3f11d17288fce1f00b1fb44ebab49752ce",
+  "pdf_page": 662,
+  "bbox_image": [
+   679,
+   576,
+   882,
+   628
+  ],
+  "page_image": "derived/ocr/p0662/source.png",
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0344-t01-r18-c03",
+  "span": [
+   18,
+   20
+  ],
+  "pattern": {
+   "point": "18",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 3,
+   "example": "yndy2016-p0035-t01-r18-c01"
+  },
+  "old_value": "dʑɪ³³ tɕi³³ tɕi⁵⁵ dza̠²¹",
+  "crop_path": "derived/ocr/p0344/crops/yndy2016-p0344-t01-r18-c03.png",
+  "crop_sha256": "5a8cf0bbc61c4471f9fcc8cdd374872f3ee9e092df05f1aa3ce3ed8610ffa98c",
+  "base_fingerprint": "d52c014268e17212ecd16adaf511c2f57f12dee03d61828fb1cfa7a317511ade",
+  "pdf_page": 344,
+  "bbox_image": [
+   490,
+   897,
+   756,
+   949
+  ],
+  "page_image": "derived/ocr/p0344/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0147-t01-r16-c02",
+  "span": [
+   0,
+   2
+  ],
+  "pattern": {
+   "point": "16",
+   "part": "onset",
+   "old": "dz",
+   "new": "dʐ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 2,
+   "example": "yndy2016-p0052-t01-r16-c03"
+  },
+  "old_value": "dzɿ̠²¹",
+  "crop_path": "derived/ocr/p0147/crops/yndy2016-p0147-t01-r16-c02.png",
+  "crop_sha256": "8ae534b90ff30bd489cc8d549338c67328a941ad78ee191cf8c87d2d78318585",
+  "base_fingerprint": "99bf9b8e7635be102d8f43a2352165665e349b9b2f2a2b29b4c108f5421c8738",
+  "pdf_page": 147,
+  "bbox_image": [
+   459,
+   819,
+   679,
+   870
+  ],
+  "page_image": "derived/ocr/p0147/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0610-t01-r03-c04",
+  "span": [
+   5,
+   6
+  ],
+  "pattern": {
+   "point": "03",
+   "part": "onset",
+   "old": "ȵ",
+   "new": "ŋ",
+   "changed": 4,
+   "retained": 2,
+   "bodies": 1,
+   "example": "yndy2016-p0034-t01-r03-c03"
+  },
+  "old_value": "k‘o³³ȵɛ³³",
+  "crop_path": "derived/ocr/p0610/crops/yndy2016-p0610-t01-r03-c04.png",
+  "crop_sha256": "57c8dd42d51b4da51f07dd3a7417d0256a809b6a21fe0f30b2e4b86b21f5e1a3",
+  "base_fingerprint": "47339ef1040097d067823ae705b3ff38419ee4e00db241dad586db92eb8b1f02",
+  "pdf_page": 610,
+  "bbox_image": [
+   682,
+   282,
+   897,
+   331
+  ],
+  "page_image": "derived/ocr/p0610/source.png",
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0078-t01-r09-c01",
+  "span": [
+   3,
+   4
+  ],
+  "pattern": {
+   "point": "09",
+   "part": "rhyme",
+   "old": "ɿ",
+   "new": "ɪ",
+   "changed": 7,
+   "retained": 6,
+   "bodies": 5,
+   "example": "yndy2016-p0033-t01-r09-c01"
+  },
+  "old_value": "tɕ‘ɿ⁵⁵",
+  "crop_path": "derived/ocr/p0078/crops/yndy2016-p0078-t01-r09-c01.png",
+  "crop_sha256": "a0a1dbc92d11192d18d01677d44efed55853ab167326c84895ac4adcf29c16f0",
+  "base_fingerprint": "a47eebc9973f8d2469ff1e180ce5f96cf292d9ed68ec45bee02e43c56cc9e857",
+  "pdf_page": 78,
+  "bbox_image": [
+   51,
+   527,
+   288,
+   577
+  ],
+  "page_image": "derived/ocr/p0078/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0766-t01-r05-c03",
+  "span": [
+   3,
+   4
+  ],
+  "pattern": {
+   "point": "05",
+   "part": "rhyme",
+   "old": "ə",
+   "new": "ə˞",
+   "changed": 7,
+   "retained": 9,
+   "bodies": 4,
+   "example": "yndy2016-p0034-t01-r05-c04"
+  },
+  "old_value": "tʂ‘ə⁵⁵",
+  "crop_path": "derived/ocr/p0766/crops/yndy2016-p0766-t01-r05-c03.png",
+  "crop_sha256": "27712e1ce4d3149a52ee44a58b14c9ed583f8fcde343d6b9a2a8e97b36331ba5",
+  "base_fingerprint": "db2eb87767b89f106ae7d33d30c6846abaac9ab16bf2ea2ca94577b6bb7648dd",
+  "pdf_page": 766,
+  "bbox_image": [
+   426,
+   364,
+   611,
+   414
+  ],
+  "page_image": "derived/ocr/p0766/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0742-t01-r27-c02",
+  "span": [
+   5,
+   7
+  ],
+  "pattern": {
+   "point": "27",
+   "part": "rhyme",
+   "old": "er",
+   "new": "ɛr",
+   "changed": 7,
+   "retained": 0,
+   "bodies": 2,
+   "example": "yndy2016-p0052-t01-r27-c02"
+  },
+  "old_value": "ŋi³³ɣer³³",
+  "crop_path": "derived/ocr/p0742/crops/yndy2016-p0742-t01-r27-c02.png",
+  "crop_sha256": "01aa950d809e69a081269e99d14dccc946242eaf36ad6b1753f6a7631b14c07f",
+  "base_fingerprint": "a65183a5f90724fa552bb68050e466215be28b843f8f847ca756c4c110fe9568",
+  "pdf_page": 742,
+  "bbox_image": [
+   237,
+   1274,
+   470,
+   1327
+  ],
+  "page_image": "derived/ocr/p0742/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0761-t01-r08-c01",
+  "span": [
+   2,
+   3
+  ],
+  "pattern": {
+   "point": "08",
+   "part": "rhyme",
+   "old": "ɔ",
+   "new": "ɒ",
+   "changed": 6,
+   "retained": 0,
+   "bodies": 6,
+   "example": "yndy2016-p0050-t01-r08-c01"
+  },
+  "old_value": "tɬɔ³³",
+  "crop_path": "derived/ocr/p0761/crops/yndy2016-p0761-t01-r08-c01.png",
+  "crop_sha256": "7fd359a1296c9cb98b0460d1abe3641f0a04a56f82779a9a5604c575497066dc",
+  "base_fingerprint": "7d954e5b2638cf2207b77902882dfcddfa941b5f2a6024c44f6a7033c67407ee",
+  "pdf_page": 761,
+  "bbox_image": [
+   315,
+   489,
+   543,
+   536
+  ],
+  "page_image": "derived/ocr/p0761/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0150-t01-r18-c01",
+  "span": [
+   11,
+   12
+  ],
+  "pattern": {
+   "point": "18",
+   "part": "rhyme",
+   "old": "i",
+   "new": "i̠",
+   "changed": 6,
+   "retained": 10,
+   "bodies": 5,
+   "example": "yndy2016-p0032-t01-r18-c04"
+  },
+  "old_value": "pə⁵⁵ mu²¹ ʂi³³",
+  "crop_path": "derived/ocr/p0150/crops/yndy2016-p0150-t01-r18-c01.png",
+  "crop_sha256": "d663e47154b9e7d8521b97424b23c8907531d5b8db36f084f24984ee2b8a5fd6",
+  "base_fingerprint": "873a99e35cbcb450008a5e8f4c6416b511410d545588fa1b19cc6beb1befcd6a",
+  "pdf_page": 150,
+  "bbox_image": [
+   51,
+   899,
+   264,
+   952
+  ],
+  "page_image": "derived/ocr/p0150/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0077-t01-r17-c01",
+  "span": [
+   1,
+   3
+  ],
+  "pattern": {
+   "point": "17",
+   "part": "rhyme",
+   "old": "u̠",
+   "new": "u̪",
+   "changed": 6,
+   "retained": 0,
+   "bodies": 2,
+   "example": "yndy2016-p0034-t01-r17-c03"
+  },
+  "old_value": "lu̠³⁴k‘o⁵³",
+  "crop_path": "derived/ocr/p0077/crops/yndy2016-p0077-t01-r17-c01.png",
+  "crop_sha256": "1c86fcc9eee3f1c23127f3af35393d21bf46e03f17a5b5dffef1b46684753d15",
+  "base_fingerprint": "f3399eb9f00fdfe56e184e95ba5266223d72a152b8b5b848fe02ab3b34d16f94",
+  "pdf_page": 77,
+  "bbox_image": [
+   279,
+   867,
+   459,
+   917
+  ],
+  "page_image": "derived/ocr/p0077/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0494-t01-r22-c04",
+  "span": [
+   2,
+   3
+  ],
+  "pattern": {
+   "point": "22",
+   "part": "rhyme",
+   "old": "ɪ",
+   "new": "ɿ",
+   "changed": 6,
+   "retained": 4,
+   "bodies": 1,
+   "example": "yndy2016-p0031-t01-r22-c03"
+  },
+  "old_value": "tsɪ³³",
+  "crop_path": "derived/ocr/p0494/crops/yndy2016-p0494-t01-r22-c04.png",
+  "crop_sha256": "990ab87aae951bd07735989a04de8bbdfce1d99dcfe276565679e38606266b19",
+  "base_fingerprint": "d523a9f398887caaa575a00a1250e7a487fbd3c79d382f407e46d6c60977e4e5",
+  "pdf_page": 494,
+  "bbox_image": [
+   719,
+   1070,
+   949,
+   1123
+  ],
+  "page_image": "derived/ocr/p0494/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0673-t01-r07-c01",
+  "span": [
+   1,
+   2
+  ],
+  "pattern": {
+   "point": "07",
+   "part": "rhyme",
+   "old": "i",
+   "new": "i̠",
+   "changed": 5,
+   "retained": 8,
+   "bodies": 3,
+   "example": "yndy2016-p0034-t01-r07-c01"
+  },
+  "old_value": "ʔi³³",
+  "crop_path": "derived/ocr/p0673/crops/yndy2016-p0673-t01-r07-c01.png",
+  "crop_sha256": "7fabff5a2217bc15581b0b9dbeeed8f416406763b7edde784aac094f5effda8b",
+  "base_fingerprint": "eac5c665021b8b2e81eca4f793627a4f4d705383b7916d4b82e5500a354f0055",
+  "pdf_page": 673,
+  "bbox_image": [
+   306,
+   440,
+   543,
+   489
+  ],
+  "page_image": "derived/ocr/p0673/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0209-t01-r09-c01",
+  "span": [
+   6,
+   7
+  ],
+  "pattern": {
+   "point": "09",
+   "part": "rhyme",
+   "old": "ɿ",
+   "new": "ɪ",
+   "changed": 7,
+   "retained": 6,
+   "bodies": 5,
+   "example": "yndy2016-p0033-t01-r09-c01"
+  },
+  "old_value": "lᴀ⁵⁵tʂɿ³³ zɪ³³",
+  "crop_path": "derived/ocr/p0209/crops/yndy2016-p0209-t01-r09-c01.png",
+  "crop_sha256": "ea9450124669252f143b0d15e2c27c0e4446ca6bbcd533bb94e728f688da5732",
+  "base_fingerprint": "78f01d97184ded2311e0d65af81542e3004a75106fd30e007902127e6b4c94d3",
+  "pdf_page": 209,
+  "bbox_image": [
+   304,
+   521,
+   505,
+   572
+  ],
+  "page_image": "derived/ocr/p0209/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0767-t01-r05-c01",
+  "span": [
+   3,
+   4
+  ],
+  "pattern": {
+   "point": "05",
+   "part": "rhyme",
+   "old": "ə",
+   "new": "ə˞",
+   "changed": 7,
+   "retained": 9,
+   "bodies": 4,
+   "example": "yndy2016-p0034-t01-r05-c04"
+  },
+  "old_value": "tʂ‘ə⁵⁵",
+  "crop_path": "derived/ocr/p0767/crops/yndy2016-p0767-t01-r05-c01.png",
+  "crop_sha256": "ff36567a8b03181ce57a805e7ebe3aea9b30036562ab1058e3c5b3882faa932c",
+  "base_fingerprint": "205d1a4f285393d5f5f79b5dbf762342292389304eb88347021e5d0f29f6898b",
+  "pdf_page": 767,
+  "bbox_image": [
+   301,
+   361,
+   529,
+   410
+  ],
+  "page_image": "derived/ocr/p0767/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0356-t01-r27-c01",
+  "span": [
+   3,
+   5
+  ],
+  "pattern": {
+   "point": "27",
+   "part": "rhyme",
+   "old": "er",
+   "new": "ɛr",
+   "changed": 7,
+   "retained": 0,
+   "bodies": 2,
+   "example": "yndy2016-p0052-t01-r27-c02"
+  },
+  "old_value": "ts‘er³³bɤ²¹",
+  "crop_path": "derived/ocr/p0356/crops/yndy2016-p0356-t01-r27-c01.png",
+  "crop_sha256": "a7036297c36121111a09d106911da1a74a7075020a2bb7d177bccdf0216c9ab4",
+  "base_fingerprint": "cfd4c247d9369167e404b19ccb618fff944cd431d51b9de6823eb2bc36492e07",
+  "pdf_page": 356,
+  "bbox_image": [
+   26,
+   1275,
+   271,
+   1328
+  ],
+  "page_image": "derived/ocr/p0356/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0758-t01-r08-c03",
+  "span": [
+   2,
+   3
+  ],
+  "pattern": {
+   "point": "08",
+   "part": "rhyme",
+   "old": "ɔ",
+   "new": "ɒ",
+   "changed": 6,
+   "retained": 0,
+   "bodies": 6,
+   "example": "yndy2016-p0050-t01-r08-c01"
+  },
+  "old_value": "q‘ɔ³³nɔ²¹",
+  "crop_path": "derived/ocr/p0758/crops/yndy2016-p0758-t01-r08-c03.png",
+  "crop_sha256": "7a22036d5717cf7b318b45d38229ef4484d7028da315d9c45d61822d2ba7a981",
+  "base_fingerprint": "8bf0ebeb17bf41f59709665bc528f1c311d3201581aa383543cff5152eb0bc92",
+  "pdf_page": 758,
+  "bbox_image": [
+   442,
+   486,
+   628,
+   537
+  ],
+  "page_image": "derived/ocr/p0758/source.png",
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0612-t01-r18-c03",
+  "span": [
+   1,
+   2
+  ],
+  "pattern": {
+   "point": "18",
+   "part": "rhyme",
+   "old": "i",
+   "new": "i̠",
+   "changed": 6,
+   "retained": 10,
+   "bodies": 5,
+   "example": "yndy2016-p0032-t01-r18-c04"
+  },
+  "old_value": "ni³³to̠⁵⁵",
+  "crop_path": "derived/ocr/p0612/crops/yndy2016-p0612-t01-r18-c03.png",
+  "crop_sha256": "2736a1e3921f9a902bd59d1fee5e4f5e359a8ae171fdfa68cdb0bb46e1df2f65",
+  "base_fingerprint": "e4b431703dadacfafd66ecac02b6a420b1a2904cbf5d46cefeffd3abe2b18989",
+  "pdf_page": 612,
+  "bbox_image": [
+   485,
+   893,
+   696,
+   943
+  ],
+  "page_image": "derived/ocr/p0612/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0656-t01-r17-c04",
+  "span": [
+   1,
+   3
+  ],
+  "pattern": {
+   "point": "17",
+   "part": "rhyme",
+   "old": "u̠",
+   "new": "u̪",
+   "changed": 6,
+   "retained": 0,
+   "bodies": 2,
+   "example": "yndy2016-p0034-t01-r17-c03"
+  },
+  "old_value": "xu̠⁵⁵xu̠³³",
+  "crop_path": "derived/ocr/p0656/crops/yndy2016-p0656-t01-r17-c04.png",
+  "crop_sha256": "667aa6b6879feb132b252275f9301eb39043d428a6f7016af50d4e3bd0ce5fde",
+  "base_fingerprint": "58c80caa21b7ca870e9a6fca1a41d09d3e0cafb8a77a05646073f46e945ab504",
+  "pdf_page": 656,
+  "bbox_image": [
+   673,
+   858,
+   876,
+   909
+  ],
+  "page_image": "derived/ocr/p0656/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review"
+ },
+ {
+  "record_id": "yndy2016-p0668-t01-r22-c02",
+  "span": [
+   1,
+   2
+  ],
+  "pattern": {
+   "point": "22",
+   "part": "rhyme",
+   "old": "ɪ",
+   "new": "ɿ",
+   "changed": 6,
+   "retained": 4,
+   "bodies": 1,
+   "example": "yndy2016-p0031-t01-r22-c03"
+  },
+  "old_value": "sɪ³³o³³",
+  "crop_path": "derived/ocr/p0668/crops/yndy2016-p0668-t01-r22-c02.png",
+  "crop_sha256": "b71e915c7f481c903284ab470ff678890a4eaaf562de21a0db4a4cc27bfba47a",
+  "base_fingerprint": "9ad18a113e2aa98f2ddf7d82732ddf12782a6a5b34768df07fdd5ac23d2be3fa",
+  "pdf_page": 668,
+  "bbox_image": [
+   240,
+   1064,
+   476,
+   1114
+  ],
+  "page_image": "derived/ocr/p0668/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ },
+ {
+  "record_id": "yndy2016-p0723-t01-r07-c01",
+  "span": [
+   5,
+   6
+  ],
+  "pattern": {
+   "point": "07",
+   "part": "rhyme",
+   "old": "i",
+   "new": "i̠",
+   "changed": 5,
+   "retained": 8,
+   "bodies": 3,
+   "example": "yndy2016-p0034-t01-r07-c01"
+  },
+  "old_value": "ʂʅ³³ɕi⁵¹ɕi⁵¹",
+  "crop_path": "derived/ocr/p0723/crops/yndy2016-p0723-t01-r07-c01.png",
+  "crop_sha256": "e2615f8dc070f1321cac68bf027b70b00b7be3c3bdc0a0829be80d24169fe780",
+  "base_fingerprint": "c230de77f88096e9efcb85644e94d18234664f98e59c0cd70abce1693ccd78ee",
+  "pdf_page": 723,
+  "bbox_image": [
+   306,
+   439,
+   544,
+   491
+  ],
+  "page_image": "derived/ocr/p0723/source.png",
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable"
+ }
+]

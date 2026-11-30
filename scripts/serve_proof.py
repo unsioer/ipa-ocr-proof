@@ -32,7 +32,7 @@ from urllib.parse import urlsplit, parse_qs, unquote
 ROOT = Path(__file__).absolute().parent.parent
 STATES = {'unreviewed', 'verified', 'needs_review', 'unreadable', 'not_applicable'}
 BLANK_VALUE = re.compile(r'[\s\u200b\ufeff]*')
-FRONTEND_FILES = ('index.html', 'style.css', 'ipa-symbols.js', 'app.js', 'live-reload.js')
+FRONTEND_FILES = ('index.html', 'style.css', 'ipa-symbols.js', 'app.js', 'live-reload.js', 'theme.js', 'theme.css')
 SESSION_COOKIE = 'yi_proof_session'
 BUILD_INPUTS = (
     'scripts/build_proof_corpus.py', 'scripts/postprocess_ipa.py',
@@ -620,7 +620,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>登录 · 彝语原图校对台</title>
-<link rel="stylesheet" href="{prefix}/login.css">
+<script src="{prefix}/theme.js"></script><link rel="stylesheet" href="{prefix}/theme.css"><link rel="stylesheet" href="{prefix}/login.css">
 </head>
 <body>
 <main class="login-panel">
@@ -629,7 +629,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
     <h1>原图校对台</h1>
   </div>
   <section class="login-content" aria-labelledby="login-title">
-    <h2 id="login-title">登录</h2>
+    <label class="theme-picker">外观 <select id="theme-mode"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></label><h2 id="login-title">登录</h2>
     {error}
     <form action="{prefix}/login" method="post">
       <label for="username">账号</label>
@@ -698,12 +698,13 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return self.respond(404, {'error': '未找到'})
             user = None
             if database:
-                if parsed.path == '/login.css':
+                if parsed.path in ('/login.css', '/theme.css', '/theme.js'):
                     try:
-                        stylesheet = (root / 'proof/login.css').read_bytes()
+                        asset = (root / 'proof' / parsed.path[1:]).read_bytes()
                     except OSError:
                         return self.respond(404, {'error': '未找到'})
-                    return self.respond(200, stylesheet, 'text/css; charset=utf-8')
+                    mime = 'text/javascript' if parsed.path.endswith('.js') else 'text/css'
+                    return self.respond(200, asset, mime + '; charset=utf-8')
                 try:
                     with database.connect() as connection:
                         user = database.session_user(connection, self.session_token())

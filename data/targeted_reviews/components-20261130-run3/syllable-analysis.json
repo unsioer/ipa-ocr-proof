@@ -1,0 +1,887 @@
+{
+ "snapshot_sha256": "4ad61d429a5c5991cb1e199984d14de0630a180c52190383e3d0d43a58f21a5e",
+ "stats": {
+  "certain": 2232,
+  "raw_diff": 848,
+  "post_diff": 696,
+  "fixed_by_post": 169,
+  "introduced_by_post": 17
+ },
+ "by_agent": {
+  "agent:Codex": {
+   "raw_diff": 83,
+   "post_diff": 93,
+   "fixed_by_post": 1,
+   "introduced_by_post": 11
+  },
+  "agent:Codex-multimodal": {
+   "raw_diff": 201,
+   "post_diff": 190,
+   "fixed_by_post": 11,
+   "introduced_by_post": 0
+  },
+  "agent:ZCode-GLM-5.3-Flash": {
+   "raw_diff": 59,
+   "post_diff": 53,
+   "fixed_by_post": 6,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-ocr_body14_16-multimodal": {
+   "raw_diff": 112,
+   "post_diff": 72,
+   "fixed_by_post": 40,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-ocr_body17_18-multimodal": {
+   "raw_diff": 61,
+   "post_diff": 32,
+   "fixed_by_post": 29,
+   "introduced_by_post": 0
+  },
+  "agent:Codex/ocr_body19_20-multimodal": {
+   "raw_diff": 131,
+   "post_diff": 95,
+   "fixed_by_post": 36,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-lane-A-multimodal": {
+   "raw_diff": 52,
+   "post_diff": 33,
+   "fixed_by_post": 19,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-lane_B-multimodal": {
+   "raw_diff": 32,
+   "post_diff": 26,
+   "fixed_by_post": 7,
+   "introduced_by_post": 1
+  },
+  "agent:Codex-A3-multimodal": {
+   "raw_diff": 11,
+   "post_diff": 10,
+   "fixed_by_post": 1,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-C4-multimodal": {
+   "raw_diff": 16,
+   "post_diff": 13,
+   "fixed_by_post": 3,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-A4-multimodal": {
+   "raw_diff": 25,
+   "post_diff": 24,
+   "fixed_by_post": 1,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-B4-multimodal": {
+   "raw_diff": 1,
+   "post_diff": 1,
+   "fixed_by_post": 0,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-B8": {
+   "raw_diff": 1,
+   "post_diff": 1,
+   "fixed_by_post": 0,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-C12": {
+   "raw_diff": 2,
+   "post_diff": 2,
+   "fixed_by_post": 1,
+   "introduced_by_post": 1
+  },
+  "agent:Codex-LA4": {
+   "raw_diff": 15,
+   "post_diff": 11,
+   "fixed_by_post": 4,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-LB10": {
+   "raw_diff": 7,
+   "post_diff": 6,
+   "fixed_by_post": 1,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-LC17": {
+   "raw_diff": 16,
+   "post_diff": 14,
+   "fixed_by_post": 2,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-LA15": {
+   "raw_diff": 0,
+   "post_diff": 0,
+   "fixed_by_post": 0,
+   "introduced_by_post": 0
+  },
+  "agent:Codex-LA16": {
+   "raw_diff": 23,
+   "post_diff": 20,
+   "fixed_by_post": 7,
+   "introduced_by_post": 4
+  }
+ },
+ "patterns": [
+  {
+   "point": "07",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "ʑɻ̠³³",
+   "human": "ʐʅ³³",
+   "changed": 7,
+   "pages": 3,
+   "words": 7,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r07-c01"
+  },
+  {
+   "point": "27",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "mer³³",
+   "human": "mɛr³³",
+   "changed": 6,
+   "pages": 3,
+   "words": 6,
+   "retained": 0,
+   "example": "yndy2016-p0052-t01-r27-c02"
+  },
+  {
+   "point": "11",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ʑi²²",
+   "human": "ʐi²²",
+   "changed": 5,
+   "pages": 3,
+   "words": 5,
+   "retained": 0,
+   "example": "yndy2016-p0032-t01-r11-c03"
+  },
+  {
+   "point": "08",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "ʑi³³",
+   "human": "ʐi³³",
+   "changed": 5,
+   "pages": 2,
+   "words": 5,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r08-c01"
+  },
+  {
+   "point": "08",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ʑi̠³³",
+   "human": "ʐi³³",
+   "changed": 4,
+   "pages": 2,
+   "words": 4,
+   "retained": 0,
+   "example": "yndy2016-p0032-t01-r08-c03"
+  },
+  {
+   "point": "16",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ɣu⁵⁵",
+   "human": "ɣɯ⁵⁵",
+   "changed": 4,
+   "pages": 2,
+   "words": 4,
+   "retained": 0,
+   "example": "yndy2016-p0032-t01-r16-c03"
+  },
+  {
+   "point": "28",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ɣu⁵⁵",
+   "human": "ɣɯ⁵⁵",
+   "changed": 4,
+   "pages": 2,
+   "words": 4,
+   "retained": 0,
+   "example": "yndy2016-p0032-t01-r28-c03"
+  },
+  {
+   "point": "05",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "mə²¹",
+   "human": "mə˞²¹",
+   "changed": 4,
+   "pages": 2,
+   "words": 4,
+   "retained": 0,
+   "example": "yndy2016-p0052-t01-r05-c02"
+  },
+  {
+   "point": "03",
+   "agent": "agent:Codex",
+   "ocr": "ɦo³³",
+   "human": "ɦ‘o³³",
+   "changed": 3,
+   "pages": 1,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0031-t01-r03-c01"
+  },
+  {
+   "point": "17",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ɣu¹³",
+   "human": "ɣɯ¹³",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0032-t01-r17-c03"
+  },
+  {
+   "point": "09",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ʑɿ²¹",
+   "human": "ʑɪ²¹",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 2,
+   "example": "yndy2016-p0033-t01-r09-c01"
+  },
+  {
+   "point": "03",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ȵe³³",
+   "human": "ŋe̠³³",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0034-t01-r03-c03"
+  },
+  {
+   "point": "07",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ni³³",
+   "human": "ni̠³³",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0034-t01-r07-c03"
+  },
+  {
+   "point": "15",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "dzu̠⁵⁵",
+   "human": "dʐu⁵⁵",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0034-t01-r15-c03"
+  },
+  {
+   "point": "24",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ȵu⁵⁵",
+   "human": "ȵɯ⁵⁵",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0034-t01-r24-c03"
+  },
+  {
+   "point": "11",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "ʑi²¹",
+   "human": "ʐi²¹",
+   "changed": 3,
+   "pages": 1,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r11-c01"
+  },
+  {
+   "point": "11",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "ʑi̪²²",
+   "human": "ʐi²²",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r11-c02"
+  },
+  {
+   "point": "19",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "zɪ⁵⁵",
+   "human": "zɿ⁵⁵",
+   "changed": 3,
+   "pages": 2,
+   "words": 3,
+   "retained": 4,
+   "example": "yndy2016-p0038-t01-r19-c02"
+  },
+  {
+   "point": "22",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "zɪ⁴⁴",
+   "human": "zɿ⁴⁴",
+   "changed": 3,
+   "pages": 1,
+   "words": 3,
+   "retained": 1,
+   "example": "yndy2016-p0038-t01-r22-c01"
+  },
+  {
+   "point": "13",
+   "agent": "agent:Codex-ocr_body17_18-multimodal",
+   "ocr": "bɒ²¹",
+   "human": "bɷ²¹",
+   "changed": 3,
+   "pages": 1,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0040-t01-r13-c01"
+  },
+  {
+   "point": "13",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "ŋɔ⁵⁵",
+   "human": "ŋɒ⁵⁵",
+   "changed": 3,
+   "pages": 1,
+   "words": 3,
+   "retained": 0,
+   "example": "yndy2016-p0124-t01-r13-c01"
+  },
+  {
+   "point": "03",
+   "agent": "agent:Codex",
+   "ocr": "mɤ³³",
+   "human": "mʏ³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0025-t01-r03-c01"
+  },
+  {
+   "point": "04",
+   "agent": "agent:Codex",
+   "ocr": "sɛ³³",
+   "human": "sε³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0025-t01-r04-c03"
+  },
+  {
+   "point": "15",
+   "agent": "agent:Codex",
+   "ocr": "ȵe²¹",
+   "human": "ȵe̠²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0026-t01-r15-c01"
+  },
+  {
+   "point": "25",
+   "agent": "agent:Codex",
+   "ocr": "ɑ⁵⁵",
+   "human": "ᴀ⁵⁵",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0026-t01-r25-c02"
+  },
+  {
+   "point": "04",
+   "agent": "agent:Codex",
+   "ocr": "hu²¹",
+   "human": "h‘u²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 1,
+   "example": "yndy2016-p0026-t01-r04-c03"
+  },
+  {
+   "point": "10",
+   "agent": "agent:Codex",
+   "ocr": "tʂɛ²²",
+   "human": "tʂε²²",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0026-t01-r10-c04"
+  },
+  {
+   "point": "11",
+   "agent": "agent:Codex",
+   "ocr": "ʂɛ³³",
+   "human": "ʂε³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0026-t01-r11-c04"
+  },
+  {
+   "point": "25",
+   "agent": "agent:Codex",
+   "ocr": "vɛ³³",
+   "human": "vε³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0026-t01-r25-c04"
+  },
+  {
+   "point": "09",
+   "agent": "agent:Codex",
+   "ocr": "tɕ‘i³³",
+   "human": "tɕ‘ɪ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0027-t01-r09-c01"
+  },
+  {
+   "point": "27",
+   "agent": "agent:Codex",
+   "ocr": "tɕɛr̠⁵⁵",
+   "human": "tsɛr̠⁵⁵",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0028-t01-r27-c02"
+  },
+  {
+   "point": "01",
+   "agent": "agent:Codex",
+   "ocr": "t‘u³³",
+   "human": "ʈ‘u³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0029-t01-r01-c01"
+  },
+  {
+   "point": "20",
+   "agent": "agent:Codex",
+   "ocr": "ŋ̩²¹",
+   "human": "ŋ²¹",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 4,
+   "example": "yndy2016-p0029-t01-r20-c03"
+  },
+  {
+   "point": "04",
+   "agent": "agent:Codex",
+   "ocr": "ɦu³³",
+   "human": "ɦ‘u³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0031-t01-r04-c01"
+  },
+  {
+   "point": "19",
+   "agent": "agent:Codex",
+   "ocr": "a⁵⁵",
+   "human": "ɑ⁵⁵",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0031-t01-r19-c01"
+  },
+  {
+   "point": "20",
+   "agent": "agent:Codex",
+   "ocr": "a³³",
+   "human": "ɑ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0031-t01-r20-c01"
+  },
+  {
+   "point": "07",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "dʑi̠⁵¹",
+   "human": "dʑi⁵¹",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 1,
+   "example": "yndy2016-p0032-t01-r07-c03"
+  },
+  {
+   "point": "21",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "dʑʌ³³",
+   "human": "dʐʌ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0032-t01-r21-c01"
+  },
+  {
+   "point": "03",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "me³³",
+   "human": "mɛ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0033-t01-r03-c01"
+  },
+  {
+   "point": "04",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "mu³³",
+   "human": "mɯ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0033-t01-r04-c01"
+  },
+  {
+   "point": "19",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "tʂ‘u⁵⁵",
+   "human": "ts‘u⁵⁵",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0033-t01-r19-c01"
+  },
+  {
+   "point": "08",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ma³³",
+   "human": "mɑ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 1,
+   "example": "yndy2016-p0034-t01-r08-c01"
+  },
+  {
+   "point": "10",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "dzo²¹",
+   "human": "dʐo²¹",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0034-t01-r10-c04"
+  },
+  {
+   "point": "17",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "p‘u̠¹³",
+   "human": "p‘u̪¹³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0034-t01-r17-c03"
+  },
+  {
+   "point": "25",
+   "agent": "agent:Codex-multimodal",
+   "ocr": "ts‘ᴀ³³",
+   "human": "ts‘ᴀ̠³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 1,
+   "example": "yndy2016-p0034-t01-r25-c03"
+  },
+  {
+   "point": "06",
+   "agent": "agent:ZCode-GLM-5.3-Flash",
+   "ocr": "ʐi²¹",
+   "human": "ʑi²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0036-t01-r06-c01"
+  },
+  {
+   "point": "09",
+   "agent": "agent:ZCode-GLM-5.3-Flash",
+   "ocr": "ʐɪ²¹",
+   "human": "ʑɪ²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0036-t01-r09-c01"
+  },
+  {
+   "point": "24",
+   "agent": "agent:ZCode-GLM-5.3-Flash",
+   "ocr": "ʐɪ²¹",
+   "human": "ʑi²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0036-t01-r24-c01"
+  },
+  {
+   "point": "27",
+   "agent": "agent:ZCode-GLM-5.3-Flash",
+   "ocr": "ʐɪ²¹",
+   "human": "ʑi²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0036-t01-r27-c01"
+  },
+  {
+   "point": "18",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "ʑi³³",
+   "human": "ʑi̠³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 2,
+   "example": "yndy2016-p0037-t01-r18-c03"
+  },
+  {
+   "point": "21",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "dɑ̪³³",
+   "human": "ɖɑ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r21-c01"
+  },
+  {
+   "point": "22",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "nie³³",
+   "human": "niɛ³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r22-c03"
+  },
+  {
+   "point": "28",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "nu⁵⁵",
+   "human": "ɪu⁵⁵",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0037-t01-r28-c01"
+  },
+  {
+   "point": "04",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "dzɯ²¹",
+   "human": "dʑu²¹",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0038-t01-r04-c01"
+  },
+  {
+   "point": "22",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "zɪ³³",
+   "human": "zɿ³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 1,
+   "example": "yndy2016-p0038-t01-r22-c02"
+  },
+  {
+   "point": "13",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "bɒ²¹",
+   "human": "bɷ²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0039-t01-r13-c02"
+  },
+  {
+   "point": "17",
+   "agent": "agent:Codex-ocr_body14_16-multimodal",
+   "ocr": "dzᴀ̪²¹",
+   "human": "dʐᴀ²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0039-t01-r17-c02"
+  },
+  {
+   "point": "17",
+   "agent": "agent:Codex-ocr_body17_18-multimodal",
+   "ocr": "dzᴀ̠²¹",
+   "human": "dʐᴀ²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0040-t01-r17-c01"
+  },
+  {
+   "point": "17",
+   "agent": "agent:Codex-ocr_body17_18-multimodal",
+   "ocr": "k‘u̠¹³",
+   "human": "k‘u̪¹³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0040-t01-r17-c01"
+  },
+  {
+   "point": "28",
+   "agent": "agent:Codex-ocr_body17_18-multimodal",
+   "ocr": "dzɭ²¹",
+   "human": "dʐʅ²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0040-t01-r28-c01"
+  },
+  {
+   "point": "28",
+   "agent": "agent:Codex-ocr_body17_18-multimodal",
+   "ocr": "k‘u̠⁵⁵",
+   "human": "k‘u̪⁵⁵",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0040-t01-r28-c01"
+  },
+  {
+   "point": "11",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "ŋɿ²¹",
+   "human": "ȵɪ²¹",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0042-t01-r11-c03"
+  },
+  {
+   "point": "16",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "dzɛ̠²¹",
+   "human": "dʐe²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0052-t01-r16-c03"
+  },
+  {
+   "point": "02",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "ŋ̥e³³",
+   "human": "ȵe³³",
+   "changed": 2,
+   "pages": 2,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0053-t01-r02-c02"
+  },
+  {
+   "point": "10",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "dɯ̠²¹",
+   "human": "dɯ²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0054-t01-r10-c01"
+  },
+  {
+   "point": "07",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "kṵ³³",
+   "human": "ku̪³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0124-t01-r07-c02"
+  },
+  {
+   "point": "16",
+   "agent": "agent:Codex/ocr_body19_20-multimodal",
+   "ocr": "k‘ṵ³³",
+   "human": "k‘u̪³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0124-t01-r16-c02"
+  },
+  {
+   "point": "06",
+   "agent": "agent:Codex-LC17",
+   "ocr": "ŋo²¹",
+   "human": "ɳo²¹",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0758-t01-r06-c01"
+  },
+  {
+   "point": "08",
+   "agent": "agent:Codex-LA16",
+   "ocr": "xɔ³³",
+   "human": "xɒ³³",
+   "changed": 2,
+   "pages": 1,
+   "words": 2,
+   "retained": 0,
+   "example": "yndy2016-p0831-t01-r08-c02"
+  }
+ ]
+}

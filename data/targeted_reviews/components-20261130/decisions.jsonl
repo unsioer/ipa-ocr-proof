@@ -1,0 +1,32 @@
+{"record_id": "yndy2016-p0736-t01-r08-c04", "part": "onset", "status": "retained", "old_value": "ʑɒ⁵⁵", "value": "ʑɒ⁵⁵", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0726-t01-r11-c02", "part": "onset", "status": "retained", "old_value": "ɣo²²ʑɪ⁵⁵", "value": "ɣo²²ʑɪ⁵⁵", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0580-t01-r15-c04", "part": "onset", "status": "corrected", "old_value": "t‘ᴀ²¹p‘u³³dzᴀ²¹ɡu²¹", "value": "t‘ᴀ²¹p‘u³³dʐᴀ²¹ɡu²¹", "note": "z 右端有下伸钩"}
+{"record_id": "yndy2016-p0056-t01-r07-c02", "part": "onset", "status": "corrected", "old_value": "ʂɻ̠⁵¹dzɔ⁵⁵ɡɯ³³", "value": "ʂɻ̠⁵¹dʐɔ⁵⁵ɡɯ³³", "note": "z 右端有下伸钩"}
+{"record_id": "yndy2016-p0723-t01-r10-c03", "part": "onset", "status": "retained", "old_value": "ɣo²¹dzo²¹", "value": "ɣo²¹dzo²¹", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0406-t01-r18-c01", "part": "onset", "status": "retained", "old_value": "dzo²¹", "value": "dzo²¹", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0151-t01-r16-c01", "part": "onset", "status": "retained", "old_value": "ɣɯ⁵⁵ ṃ²¹dzɪ⁵⁵", "value": "ɣɯ⁵⁵ ṃ²¹dzɪ⁵⁵", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0668-t01-r03-c04", "part": "onset", "status": "retained", "old_value": "ɣo³³kɒ³³ȵɛ³³", "value": "ɣo³³kɒ³³ȵɛ³³", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0602-t01-r08-c03", "part": "onset", "status": "retained", "old_value": "s̪o²¹ʑɛ̠²¹", "value": "s̪o²¹ʑɛ̠²¹", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0812-t01-r11-c02", "part": "onset", "status": "retained", "old_value": "k‘ᴀ²²sɯ²²ʑɪ²²", "value": "k‘ᴀ²²sɯ²²ʑɪ²²", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0628-t01-r15-c01", "part": "onset", "status": "corrected", "old_value": "mu²¹t‘u³³dzɛ̠r²¹", "value": "mu²¹t‘u³³dʐɛ̠r²¹", "note": "z 下伸钩与后续元音下线分立"}
+{"record_id": "yndy2016-p0210-t01-r07-c03", "part": "onset", "status": "corrected", "old_value": "dzo̠⁵⁵ xa²¹vu̠²¹", "value": "dʐo̠⁵⁵ xa²¹vu̠²¹", "note": "z 右端下伸成钩"}
+{"record_id": "yndy2016-p0662-t01-r10-c04", "part": "onset", "status": "retained", "old_value": "no²²dzɛ²¹", "value": "no²²dzɛ²¹", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0344-t01-r18-c03", "part": "onset", "status": "needs_review", "old_value": "dʑɪ³³ tɕi³³ tɕi⁵⁵ dza̠²¹", "value": "dʑɪ³³ tɕi³³ tɕi⁵⁵ dza̠²¹", "note": "目标字形或附标的归属仍需复核"}
+{"record_id": "yndy2016-p0147-t01-r16-c02", "part": "onset", "status": "corrected", "old_value": "dzɿ̠²¹", "value": "dʐɿ̠²¹", "note": "塞擦音的 z 下方可辨钩形"}
+{"record_id": "yndy2016-p0610-t01-r03-c04", "part": "onset", "status": "corrected", "old_value": "k‘o³³ȵɛ³³", "value": "k‘o³³ŋɛ³³", "note": "鼻音右侧下伸形与同点 ŋ 对照吻合"}
+{"record_id": "yndy2016-p0078-t01-r09-c01", "part": "rhyme", "status": "corrected", "old_value": "tɕ‘ɿ⁵⁵", "value": "tɕ‘ɪ⁵⁵", "note": "调值前为小型大写 I 字形"}
+{"record_id": "yndy2016-p0766-t01-r05-c03", "part": "rhyme", "status": "corrected", "old_value": "tʂ‘ə⁵⁵", "value": "tʂ‘ə˞⁵⁵", "note": "ə 右侧有卷舌钩"}
+{"record_id": "yndy2016-p0742-t01-r27-c02", "part": "rhyme", "status": "corrected", "old_value": "ŋi³³ɣer³³", "value": "ŋi³³ɣɛr³³", "note": "r 前的元音为开口 ɛ"}
+{"record_id": "yndy2016-p0761-t01-r08-c01", "part": "rhyme", "status": "corrected", "old_value": "tɬɔ³³", "value": "tɬɒ³³", "note": "辅音后元音为单层反转的 ɒ"}
+{"record_id": "yndy2016-p0150-t01-r18-c01", "part": "rhyme", "status": "corrected", "old_value": "pə⁵⁵ mu²¹ ʂi³³", "value": "pə⁵⁵ mu²¹ ʂi̠³³", "note": "目标 i 下有短横"}
+{"record_id": "yndy2016-p0077-t01-r17-c01", "part": "rhyme", "status": "corrected", "old_value": "lu̠³⁴k‘o⁵³", "value": "lu̪³⁴k‘o⁵³", "note": "u 下为齿化附标"}
+{"record_id": "yndy2016-p0494-t01-r22-c04", "part": "rhyme", "status": "retained", "old_value": "tsɪ³³", "value": "tsɪ³³", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0673-t01-r07-c01", "part": "rhyme", "status": "retained", "old_value": "ʔi³³", "value": "ʔi³³", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0209-t01-r09-c01", "part": "rhyme", "status": "needs_review", "old_value": "lᴀ⁵⁵tʂɿ³³ zɪ³³", "value": "lᴀ⁵⁵tʂɿ³³ zɪ³³", "note": "目标字形或附标的归属仍需复核"}
+{"record_id": "yndy2016-p0767-t01-r05-c01", "part": "rhyme", "status": "corrected", "old_value": "tʂ‘ə⁵⁵", "value": "tʂ‘ə˞⁵⁵", "note": "ə 右侧有卷舌钩"}
+{"record_id": "yndy2016-p0356-t01-r27-c01", "part": "rhyme", "status": "corrected", "old_value": "ts‘er³³bɤ²¹", "value": "ts‘ɛr³³bɤ²¹", "note": "r 前的元音为开口 ɛ"}
+{"record_id": "yndy2016-p0758-t01-r08-c03", "part": "rhyme", "status": "corrected", "old_value": "q‘ɔ³³nɔ²¹", "value": "q‘ɒ³³nɒ²¹", "note": "两处元音均为同形 ɒ"}
+{"record_id": "yndy2016-p0612-t01-r18-c03", "part": "rhyme", "status": "corrected", "old_value": "ni³³to̠⁵⁵", "value": "ni̠³³to̠⁵⁵", "note": "i 下可见短横"}
+{"record_id": "yndy2016-p0656-t01-r17-c04", "part": "rhyme", "status": "corrected", "old_value": "xu̠⁵⁵xu̠³³", "value": "xu̪⁵⁵xu̪³³", "note": "两处 u 下均为齿化附标"}
+{"record_id": "yndy2016-p0668-t01-r22-c02", "part": "rhyme", "status": "retained", "old_value": "sɪ³³o³³", "value": "sɪ³³o³³", "note": "目标字形支持保留当前声母或韵母"}
+{"record_id": "yndy2016-p0723-t01-r07-c01", "part": "rhyme", "status": "needs_review", "old_value": "ʂʅ³³ɕi⁵¹ɕi⁵¹", "value": "ʂʅ³³ɕi⁵¹ɕi⁵¹", "note": "目标字形或附标的归属仍需复核"}

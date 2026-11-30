@@ -1,0 +1,15 @@
+{
+ "certain": 2214,
+ "patterns": {
+  "onset": 49,
+  "rhyme": 90
+ },
+ "candidates": {
+  "rhyme": 15204,
+  "onset": 3826
+ },
+ "unique": 17970,
+ "sample": 2000,
+ "snapshot_sha256": "e770b85f9ab99bdc561b3e3a1e0fa705e1bed89f422556aec336fa179f134efa",
+ "pipeline": "ipa_postprocessing_v14"
+}
