@@ -4,6 +4,8 @@ import hmac
 import re
 import secrets
 import unicodedata
+import json
+from datetime import datetime, timedelta, timezone
 
 
 class AccessDenied(ValueError):
@@ -115,21 +117,51 @@ def input_field(title,key,attrs):
     return f'<label>{title}<input name="{key}" {attrs}></label>'
 
 
-def contribution_table(connection):
+def contribution_table(connection, now=None):
+    local_zone = timezone(timedelta(hours=8))
+    today = (now or datetime.now(local_zone)).astimezone(local_zone).date()
+    week_start = today - timedelta(days=6)
     rows = connection.execute(
-        "SELECT u.id,u.name,COUNT(DISTINCT e.record_id) AS cells,COUNT(e.seq) AS confirmations "
+        "SELECT u.id,u.name,e.record_id,json_extract(e.payload,'$.timestamp') AS stamp "
         "FROM users u LEFT JOIN account_access a ON a.user_id=u.id "
         "LEFT JOIN review_events e ON e.user_id=u.id AND e.shared=1 "
-        "WHERE COALESCE(a.level,'user') <> 'pending' "
-        "GROUP BY u.id,u.name ORDER BY cells DESC,confirmations DESC,u.id")
-    body = ''.join(
-        f"<tr><th scope='row'>{esc(r['name'])}<small>{esc(r['id'])}</small></th>"
-        f"<td>{r['cells']:,}</td><td>{r['confirmations']:,}</td></tr>" for r in rows)
-    return ('<p>按账号累计共享人工确认。同一账号多次确认同一来源格，格数计一次，'
-            '确认次数逐次累计。私有草稿不计入。</p>'
-            '<table class="contributions"><thead><tr><th scope="col">用户</th>'
-            '<th scope="col">确认格数</th><th scope="col">确认次数</th>'
-            '</tr></thead><tbody>'+body+'</tbody></table>')
+        "WHERE COALESCE(a.level,'user') <> 'pending'")
+    names = {}
+    periods = [{}, {}, {}]
+    for row in rows:
+        uid, rid = row['id'], row['record_id']
+        names[uid] = row['name']
+        if rid is None:
+            continue
+        stamp = row['stamp']
+        # MySQL returns a JSON string literal; SQLite returns its text value.
+        if isinstance(stamp, str) and stamp.startswith('"'):
+            stamp = json.loads(stamp)
+        try:
+            instant = datetime.fromisoformat(stamp.replace('Z', '+00:00')) if isinstance(stamp, str) else None
+            day = instant.astimezone(local_zone).date() if instant and instant.tzinfo else None
+        except ValueError:
+            day = None
+        for counts, include in zip(periods, (day == today, day and week_start <= day <= today, True)):
+            if include:
+                cells = counts.setdefault(uid, {})
+                cells[rid] = cells.get(rid, 0) + 1
+
+    tables = []
+    for title, counts in zip(('今日贡献', '近 7 日贡献', '累计贡献'), periods):
+        stats = [(uid, len(counts.get(uid, {})), sum(counts.get(uid, {}).values())) for uid in names]
+        stats.sort(key=lambda item: (-item[1], -item[2], item[0]))
+        body = ''.join(f"<tr><th scope='row'>{esc(names[uid])}<small>{esc(uid)}</small></th>"
+                       f"<td>{cells:,}</td><td>{events:,}</td></tr>" for uid, cells, events in stats)
+        total_cells = len({rid for cells in counts.values() for rid in cells})
+        total_events = sum(events for _, _, events in stats)
+        tables.append(f'<h2>{title}</h2><table class="contributions"><thead><tr><th scope="col">用户</th>'
+                      '<th scope="col">确认格数</th><th scope="col">确认次数</th></tr></thead>'
+                      f'<tbody>{body}</tbody><tfoot><tr><th scope="row">全体用户</th>'
+                      f'<td>{total_cells:,}</td><td>{total_events:,}</td></tr></tfoot></table>')
+    return ('<p>按台北时间统计共享人工确认。近 7 日含今天及前 6 天。'
+            '同一格重复确认按格去重，确认次数逐次累计。全体用户的格数也跨账号去重。</p>'
+            + ''.join(tables))
 
 
 def render(path, prefix, db, token, message=''):

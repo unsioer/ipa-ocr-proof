@@ -8,6 +8,37 @@ from postprocess_ipa import postprocess
 
 
 class PostprocessingTests(unittest.TestCase):
+    def test_greek_gamma_preserves_requested_target_in_rhyme_position(self):
+        raw = 'kγ̠³³ γa²¹ kɣ³³ Γ'
+        result = postprocess(raw)
+        self.assertEqual(result['value'], 'kɣ̠³³ ɣa²¹ kɤ³³ Γ')
+        replay = raw
+        for change in reversed(result['changes']):
+            start, end = change['span']
+            self.assertEqual(raw[start:end], change['old'])
+            replay = replay[:start] + change['new'] + replay[end:]
+        self.assertEqual(replay, result['value'])
+
+    def test_omega_exact_mapping(self):
+        raw = 'ω̠³³ω Ω ɷ'
+        result = postprocess(raw)
+        self.assertEqual(result['value'], 'ɷ̠³³ɷ Ω ɷ')
+        self.assertEqual([c['span'] for c in result['changes']], [[0, 1], [4, 5]])
+        self.assertEqual(postprocess(result['value'])['changes'], [])
+
+    def test_dental_n_exact_sequence(self):
+        raw = 'n̪i33 ñ̪²¹ n n̩ ɲ ŋ̪ ȵ'
+        result = postprocess(raw)
+        expected = 'ȵi³³ ȵ̃²¹ n n̩ ɲ ŋ̪ ȵ'
+        self.assertEqual(result['value'], expected)
+        self.assertEqual(postprocess(expected)['value'], expected)
+        replay = raw
+        for change in reversed(result['changes']):
+            start, end = change['span']
+            self.assertEqual(raw[start:end], change['old'])
+            replay = replay[:start] + change['new'] + replay[end:]
+        self.assertEqual(replay, expected)
+
     def test_retroflex_lateral_in_rhyme_position(self):
         raw = 'ts̠‘ɭ̱33ɭa²¹tɭ‘ɭ⁵⁵ aɭ³³ ɭ̩³³ ʂɭ；ɭ⁵⁵'
         result = postprocess(raw, '16')

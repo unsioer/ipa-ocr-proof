@@ -1,0 +1,7 @@
+{
+  "source_values_and_fingerprints_unchanged": true,
+  "source_value_fingerprint_sha256": "3f24571840bfc20f7759e180ec0ed223d4bf0b6667164aeac2211c16ea121619",
+  "manual_working_csv_unchanged": true,
+  "manual_sha256": "318ee213a95618eba64fb202beebdcfca2648cd3fa1d995c91b6562c515ee8f4",
+  "human_reviews_and_ocr_sources": "never read as normalization inputs or written; existing web reviews retain priority"
+}

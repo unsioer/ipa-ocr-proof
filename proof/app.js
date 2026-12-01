@@ -233,7 +233,13 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
   $('counts').textContent=`${data.word_count} 项 · ${data.cell_count} 格`;
   $('index-range').textContent=data.word_count?`${data.offset+1}–${data.offset+data.words.length} / ${data.word_count}`:'0 / 0';
   $('index-previous').disabled=!data.offset;$('index-next').disabled=data.offset+data.words.length>=data.word_count;
-  $('words').innerHTML=wordSummaries.map(r=>`<button data-word="${esc(r.book_entry_id)}"><span>${esc(r.headword_raw)}</span><small>${esc(r.book_entry_id)} <span title="待人工确认的非空方言点 / 全部非空方言点">${r.remaining}/${r.nonempty}</span></small></button>`).join('');
+  const searching=Boolean(params.get('q'));
+  $('words').innerHTML=wordSummaries.map(r=>{
+   const progress=searching
+    ? `<span title="已人工确认的匹配格 / 当前匹配格">${r.confirmed}/${r.cells}</span>`
+    : `<span title="待人工确认的非空方言点 / 全部非空方言点">${r.remaining}/${r.nonempty}</span>`;
+   return `<button data-word="${esc(r.book_entry_id)}"><span>${esc(r.headword_raw)}</span><small>${esc(r.book_entry_id)} ${progress}</small></button>`;
+  }).join('');
   $('words').querySelectorAll('button').forEach(b=>b.onclick=()=>loadWord(b.dataset.word));
   const target=data.selection;
   if(target){

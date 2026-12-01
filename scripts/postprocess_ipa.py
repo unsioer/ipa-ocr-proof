@@ -12,7 +12,9 @@ from parse_phonology import csv_rows, inventory, parse_cell
 ROOT = Path(__file__).absolute().parents[1]
 RULE = 'rhyme_gamma_to_rams_horn_v1'
 G_RULE = 'ascii_g_to_ipa_g_v1'
-PIPELINE = 'ipa_postprocessing_v15'
+PIPELINE = 'ipa_postprocessing_v18'
+GREEK_GAMMA_RULE = 'greek_gamma_to_ipa_gamma_v1'
+DENTAL_N_RULE = 'dental_n_to_curled_n_v1'
 RHYME_L_RULE = 'rhyme_retroflex_lateral_to_apical_vowel_v1'
 FINAL_B_RULE = 'pre_tone_b_to_open_back_rounded_v1'
 ASCII_TONE_RULE = 'ascii_tone_digits_to_superscript_v1'
@@ -26,7 +28,7 @@ U_RHYME_SOURCE = 'u̠ɯ̠'
 U_RHYME_TARGET = 'ɯ̠'
 CHAR_RULES = {'ε':('ɛ','greek_epsilon_to_latin_open_e_v1'), 'g':('ɡ',G_RULE), 'ç':('ɕ','c_cedilla_to_ipa_curl_c_v1'),
               'A':('ᴀ','ascii_A_to_small_capital_A_v1'), 'E':('ᴇ','ascii_E_to_small_capital_E_v1'),
-              '\u0331':('\u0320',LOW_LINE_RULE)}
+              '\u0331':('\u0320',LOW_LINE_RULE), 'ω':('ɷ','greek_omega_to_closed_omega_v1')}
 # One-codepoint-to-two expansions: ɚ→ə+U+02DE and the IPA affricate ligature
 # digraphs. The rhotic hook U+02DE is a spacing modifier, matching the encoding
 # already used in the corpus and the reference tables. None of these seven
@@ -39,7 +41,7 @@ EXPANSION_RULES = {'\u025a':('ə\u02de','r_colored_schwa_to_schwa_rhotic_hook_v1
                    '\u02a7':('tʃ','tesh_digraph_to_letter_pair_v1'),
                    '\u02a8':('tɕ','tcurl_digraph_to_letter_pair_v1')}
 RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE, ASCII_TONE_RULE, FINAL_B_RULE, SUPERSCRIPT_U_RULE,
-            *(rule for _,rule in EXPANSION_RULES.values()), RHYME_L_RULE]
+            *(rule for _,rule in EXPANSION_RULES.values()), RHYME_L_RULE, DENTAL_N_RULE, GREEK_GAMMA_RULE]
 VOWELS = set('aeiouyæɑɒɔəɛεɤɪɯɷɸɿʅʉʌʏᴀᴇœʊᴅω')
 CONSONANTS = set('bcdfghjklmnpqrstvwxzŋȵɕɖɟɡɣɦɬɲɳʂʈʐʑʔχçʝʃʒɭɽɾɹɻɱɴɢʁʋʎθðẓ')
 
@@ -176,6 +178,13 @@ def postprocess(raw, dialect_id=None):
                     changes.append(dict(rule_id=ASCII_TONE_RULE,span=[index,index+1],old=raw[index],new=new,basis='ASCII_digit_in_phonetic_syllable_tone_position; digit_value_unchanged'))
     result = gamma_postprocess(''.join(value), dialect_id)
     result['changes'].extend(changes)
+    # Apply the literal Greek mapping after the positional rule for source IPA ɣ.
+    if 'γ' in raw:
+        result['value'] = result['value'].replace('γ', 'ɣ')
+        for index, char in enumerate(raw):
+            if char == 'γ':
+                result['changes'].append(dict(rule_id=GREEK_GAMMA_RULE, span=[index,index+1],
+                                              old='γ', new='ɣ', basis='user_authorized_exact_character_mapping'))
     collapse_u=False
     if 'u̠' in result['value'] and 'ɯ̠' in result['value']:
         _, inventories, _, _ = context()
@@ -184,9 +193,11 @@ def postprocess(raw, dialect_id=None):
     sequence_pattern = r's̠|(?:u̠|u)+ɯ̠|u+ɯ' if collapse_u else r's̠|u+ɯ'
     if 'uᵘ' in raw and not reference_has_rhyme_text('uᵘ'):
         sequence_pattern += '|uᵘ'
-    pattern = re.compile(sequence_pattern)
+    pattern = re.compile(sequence_pattern + '|n̪')
     def sequence_mapping(match):
         text=match.group()
+        if text == 'n̪':
+            return DENTAL_N_RULE, 'ȵ'
         if text == 'uᵘ':
             return SUPERSCRIPT_U_RULE, 'ɯ'
         if text=='s̠':return S_RETRACTED_RULE,'ʂ'
