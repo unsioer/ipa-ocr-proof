@@ -333,6 +333,22 @@ class CollaborationHttpTest(unittest.TestCase):
         self.assertIn("Reader<small>reader</small></th><td>0</td><td>0</td>",text)
         self.assertEqual(self.request(route,data='',cookie=b)[0],404)
 
+    def test_contribution_windows_use_taipei_midnight(self):
+        from datetime import datetime, timezone
+        from proof_members import contribution_table
+        events = [('jianheng', 'a', '2026-11-30T16:00:00Z'),
+                  ('reader', 'a', '2026-12-01T09:00:00+08:00'),
+                  ('reader', 'b', '2026-11-30T15:59:59Z'),
+                  ('reader', 'c', '2026-11-24T16:00:00Z'),
+                  ('reader', 'd', '2026-11-24T15:59:59Z')]
+        with self.database.connect(write=True) as c:
+            for i, (user, rid, stamp) in enumerate(events):
+                c.execute('INSERT INTO review_events(revision,record_id,user_id,shared,payload) VALUES(?,?,?,?,?)',
+                          (str(i), rid, user, 1, json.dumps({'timestamp': stamp})))
+            page = contribution_table(c, datetime(2026, 12, 1, 3, tzinfo=timezone.utc))
+        totals = re.findall(r'全体用户</th><td>(\d+)</td><td>(\d+)</td>', page)
+        self.assertEqual(totals, [('1', '2'), ('3', '4'), ('4', '5')])
+
     def test_concurrent_confirms_accept_only_one_writer(self):
         cookies = [self.login(name) for name in ('Jianheng', 'Reader')]
         with ThreadPoolExecutor(max_workers=2) as workers:

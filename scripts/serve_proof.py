@@ -20,6 +20,7 @@ import tempfile
 import threading
 import time
 import traceback
+import unicodedata
 import uuid
 from functools import lru_cache
 from http.cookies import CookieError, SimpleCookie
@@ -41,6 +42,27 @@ BUILD_INPUTS = (
     'data/excel_csv/词汇表.csv', 'data/excel_csv/音系.csv',
     'data/phonology_rules.json', 'data/cells.jsonl', 'data/revisions.jsonl',
 )
+
+
+def input_diagnostics(value, dialect):
+    from parse_phonology import parse_cell
+    from postprocess_ipa import context
+    if not isinstance(value, str) or len(value) > 10000:
+        raise ValueError('读音过长或格式无效')
+    issues = []
+    glyphs = sorted(set(value).intersection('γɣɤɒɑAᴀɿʅɷʌȵɬçuɯ'))
+    if glyphs:
+        issues.append(dict(code='LEGACY_GLYPH_CHECK', message='请对照原书区分字形：' + '、'.join(glyphs)))
+    marks = sorted({c for c in value if unicodedata.combining(c)})
+    if marks:
+        issues.append(dict(code='DIACRITIC_ENCODING_CHECK', message='请核对附标位置及编码：' +
+                           '、'.join(f'◌{c} (U+{ord(c):04X})' for c in marks)))
+    rules, inventories, _, _ = context()
+    for warning in parse_cell(value, dialect, inventories, rules)['warnings']:
+        start, end = warning.get('span', (0, 0))
+        fragment = value[start:end]
+        issues.append(dict(code=warning['code'], message=(fragment + '：' if fragment else '') + warning['message']))
+    return dict(issues=issues)
 
 
 def file_stamp(path):
@@ -932,7 +954,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 
         def do_POST(self):
             parsed = self.route()
-            if not parsed or parsed.path not in (('/api/reviews', '/api/presence', '/login', '/logout', '/register', '/admin', '/profile') if database else ('/api/reviews',)):
+            if not parsed or parsed.path not in (('/api/reviews', '/api/input-check', '/api/presence', '/login', '/logout', '/register', '/admin', '/profile') if database else ('/api/reviews', '/api/input-check')):
                 return self.respond(404, {'error': '未找到'})
             origin = self.headers.get('Origin')
             if database and origin != public_origin or not database and origin and origin != f'http://{self.headers.get("Host")}':
@@ -962,6 +984,15 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                         raise Unauthorized
                     if parsed.path == '/api/presence':
                         return self.respond(200, dict(presence.update(user, json.loads(self.read_body(2048))), shared_version=shared_version, code_version=self.code_version()))
+                if parsed.path == '/api/input-check':
+                    data = json.loads(self.read_body())
+                    record = store.records.get(data.get('record_id'))
+                    if not record:
+                        return self.respond(404, {'error': '来源格不存在'})
+                    if record.get('dialect_association_status') == 'not_asserted_source_position_only':
+                        return self.respond(200, {'issues': []})
+                    return self.respond(200, input_diagnostics(data.get('value'), record.get('dialect_id')))
+                if database:
                     event = store.save(json.loads(self.read_body()), token)
                 else:
                     if not writable:
