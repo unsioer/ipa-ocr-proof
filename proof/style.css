@@ -158,3 +158,6 @@ aside{scroll-padding-top:95px}
 
 .save-row .doubt-option { display: inline-flex; align-items: center; gap: 6px; margin: 0; white-space: nowrap; cursor: pointer; }
 .doubt-option input[type="checkbox"] { width: auto; margin: 0; }
+
+.cell-nav { display: inline-flex; gap: 4px; }
+.cell-nav button { min-width: 44px; min-height: 44px; font-size: 18px; }

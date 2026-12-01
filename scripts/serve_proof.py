@@ -159,6 +159,9 @@ def review_event(record, latest, body, reviewer):
     if action == 'confirm':
         statuses = {key: 'not_applicable' if record.get(key) == 'not_applicable' else 'verified'
                     for key in statuses}
+    chinese_loanword = body.get('chinese_loanword', (latest or {}).get('chinese_loanword', False))
+    if not isinstance(chinese_loanword, bool):
+        raise ValueError('汉借词标记须为布尔值')
     manual_uncertainty = '/?' in value
     if manual_uncertainty:
         statuses = {key: 'not_applicable' if status=='not_applicable' else 'needs_review'
@@ -171,7 +174,7 @@ def review_event(record, latest, body, reviewer):
                  previous_review_value=latest['value'] if latest else None,
                  value=value, note=note, reviewer=reviewer or '未署名', action=action,
                  reviewed_by='human' if action == 'confirm' else None,
-                 manual_uncertainty=manual_uncertainty,
+                 manual_uncertainty=manual_uncertainty, chinese_loanword=chinese_loanword,
                  confirmation_scope='whole_cell' if action == 'confirm' else None,
                  timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
 
@@ -320,7 +323,7 @@ class Catalog:
                    'tone_status blank_status base_value base_provenance base_fingerprint postprocessed_value record_type '
                    'source_row_number dialect_association_status context_crop_path layout_geometry_status ai_revision').split()
     REVIEW_FIELDS = ('record_id revision previous_revision base_fingerprint value note reviewer action reviewed_by '
-                     'timestamp text_status diacritic_status tone_status manual_uncertainty author_id previous_shared_revision').split()
+                     'timestamp text_status diacritic_status tone_status manual_uncertainty chinese_loanword author_id previous_shared_revision').split()
 
     def __init__(self, records, store):
         self.store = store
@@ -487,7 +490,7 @@ def export_csv(output, records, latest_by_record, confirmed, collaboration):
     columns = ['record_id', '编号', '词目', '语言点', 'PDF页', '印刷页', '来源原值', '当前读音', '保存方式',
                '文字状态', '附标状态', '调值状态', '校对者', '备注', 'revision', 'base_fingerprint',
                'source_conflict', 'stale_review_value', 'stale_revision', '记录类型', '来源行', '调查点关联状态', '人工存疑']
-    writer.writerow(columns + (['校对账号'] if collaboration else []))
+    writer.writerow(columns + (['校对账号'] if collaboration else []) + ['汉借词'])
     for record in records:
         fields = export_fields(record, latest_by_record.get(record['record_id']))
         review = fields['current_review'] or {}
@@ -502,9 +505,9 @@ def export_csv(output, records, latest_by_record, confirmed, collaboration):
                fields['source_conflict'], stale.get('value', ''), stale.get('revision', ''), record.get('record_type', 'dialect_reading'),
                record.get('source_row_number', ''), record.get('dialect_association_status', ''), fields['manual_uncertainty']]
         if collaboration:
-            writer.writerow([*map(excel_text, row), review.get('author_id', '')])
+            writer.writerow([*map(excel_text, row), review.get('author_id', ''), review.get('chinese_loanword', False)])
         else:
-            writer.writerow(row)
+            writer.writerow([*row, review.get('chinese_loanword', False)])
 
 
 def make_handler(root, reviews=None, *, database_path=None, base_path='', public_origin=None):

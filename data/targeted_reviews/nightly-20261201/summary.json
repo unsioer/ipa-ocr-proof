@@ -1,0 +1,40 @@
+{
+  "reference": {
+    "raw_placeholder_cells": 44,
+    "certain": 3550,
+    "raw_diff": 1423,
+    "post_diff": 1057,
+    "ambiguous_or_unparsed_pairs": 1068
+  },
+  "candidates": {
+    "onset": 115,
+    "rhyme": 321,
+    "syllable": 106
+  },
+  "sampled": {
+    "onset": 115,
+    "rhyme": 290,
+    "syllable": 53
+  },
+  "unique": 458,
+  "date_taipei": "2026-12-01",
+  "pipeline": "ipa_postprocessing_v14",
+  "review_snapshot_sha256": "db2f8afb7bffe8437e6c308a03a8cfba091d1efd06a2f5a737230edfedaadd53",
+  "results": {
+    "retained": 190,
+    "corrected": 247,
+    "uncertain": 21
+  },
+  "positions": {
+    "retained": 224,
+    "corrected": 264,
+    "uncertain": 23
+  },
+  "pages": 86,
+  "points": 20,
+  "remaining_sampled_ids": 0,
+  "pattern_classes": {
+    "base": 163,
+    "diacritic": 68
+  }
+}

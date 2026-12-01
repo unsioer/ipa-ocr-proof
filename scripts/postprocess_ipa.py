@@ -12,7 +12,8 @@ from parse_phonology import csv_rows, inventory, parse_cell
 ROOT = Path(__file__).absolute().parents[1]
 RULE = 'rhyme_gamma_to_rams_horn_v1'
 G_RULE = 'ascii_g_to_ipa_g_v1'
-PIPELINE = 'ipa_postprocessing_v14'
+PIPELINE = 'ipa_postprocessing_v15'
+RHYME_L_RULE = 'rhyme_retroflex_lateral_to_apical_vowel_v1'
 FINAL_B_RULE = 'pre_tone_b_to_open_back_rounded_v1'
 ASCII_TONE_RULE = 'ascii_tone_digits_to_superscript_v1'
 LOW_LINE_RULE = 'macron_below_to_combining_minus_v1'
@@ -38,7 +39,7 @@ EXPANSION_RULES = {'\u025a':('ə\u02de','r_colored_schwa_to_schwa_rhotic_hook_v1
                    '\u02a7':('tʃ','tesh_digraph_to_letter_pair_v1'),
                    '\u02a8':('tɕ','tcurl_digraph_to_letter_pair_v1')}
 RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE, ASCII_TONE_RULE, FINAL_B_RULE, SUPERSCRIPT_U_RULE,
-            *(rule for _,rule in EXPANSION_RULES.values())]
+            *(rule for _,rule in EXPANSION_RULES.values()), RHYME_L_RULE]
 VOWELS = set('aeiouyæɑɒɔəɛεɤɪɯɷɸɿʅʉʌʏᴀᴇœʊᴅω')
 CONSONANTS = set('bcdfghjklmnpqrstvwxzŋȵɕɖɟɡɣɦɬɲɳʂʈʐʑʔχçʝʃʒɭɽɾɹɻɱɴɢʁʋʎθðẓ')
 
@@ -137,7 +138,7 @@ def postprocess(raw, dialect_id=None):
                                 basis='user_authorized_mapping_when_character_absent_from_rhyme_reference' if rule==IOTA_RULE else 'user_authorized_exact_character_mapping'))
     # Both rules require a phonetic body followed by a tone, rather than a
     # standalone number or an annotation containing a number.
-    if 'b' in raw or re.search('[0-9]', raw):
+    if 'ɭ' in raw or 'b' in raw or re.search('[0-9]', raw):
         rules,inventories,_,_=context()
         parsed=parse_cell(''.join(value),dialect_id,inventories,rules)
         superscripts=str.maketrans('0123456789','⁰¹²³⁴⁵⁶⁷⁸⁹')
@@ -147,6 +148,19 @@ def postprocess(raw, dialect_id=None):
             phonetic=all(c in VOWELS|CONSONANTS or 0x0250<=ord(c)<=0x02af or 0x1d00<=ord(c)<=0x1dbf or ud.category(c).startswith('M') or c in "‘’'ʼʰ˞ᵘːˑβθδφ" for c in body)
             if not phonetic or (end<len(raw) and raw[end] in '.．') or (start and raw[start-1] in '.．'):
                 continue
+            if 'ɭ' in body and syllable['span'][0] + len(body) == start:
+                index = body.rindex('ɭ')
+                prefix = without_marks(body[:index]).rstrip("‘’'ʼʰ")
+                marks = body[index+1:]
+                # A lateral before a vowel or after a vowel is not the nucleus.
+                # For an onsetless syllable, require the point's attested ʅ rhyme.
+                onset_ok = (all(c in CONSONANTS for c in prefix) if prefix else
+                            'ʅ' in inventories.get(dialect_id, {}).get('rhymes', set()))
+                if onset_ok and all(ud.category(c).startswith('M') for c in marks) and '̩' not in marks:
+                    pos = syllable['span'][0] + index
+                    value[pos] = 'ʅ'
+                    changes.append(dict(rule_id=RHYME_L_RULE, span=[pos,pos+1], old='ɭ', new='ʅ',
+                                        basis='sole_nucleus_of_toned_syllable'))
             # A final combining mark belongs to the vowel and stays attached.
             # The body must actually touch the tone, even if the parser trimmed it.
             if 'b' in body and syllable['span'][0] + len(body) == start:

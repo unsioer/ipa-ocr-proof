@@ -1,0 +1,18 @@
+{
+ "reference": {
+  "certain": 2601,
+  "raw_diff": 1030,
+  "post_diff": 828,
+  "ambiguous_or_unparsed_pairs": 836
+ },
+ "candidates": {
+  "onset": 7,
+  "rhyme": 30,
+  "syllable": 0
+ },
+ "sampled": {
+  "onset": 7,
+  "rhyme": 30
+ },
+ "unique": 37
+}

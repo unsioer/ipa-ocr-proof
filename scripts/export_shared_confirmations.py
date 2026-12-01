@@ -14,7 +14,7 @@ from proof_file_io import replace_proof_file
 FIELDS = (
     'record_id', 'revision', 'previous_shared_revision', 'base_fingerprint',
     'corpus_version', 'action', 'value', 'note', 'reviewer', 'timestamp',
-    'reviewed_by', 'confirmation_scope', 'manual_uncertainty',
+    'reviewed_by', 'confirmation_scope', 'manual_uncertainty', 'chinese_loanword',
     'text_status', 'diacritic_status', 'tone_status',
 )
 

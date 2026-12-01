@@ -1,0 +1,2306 @@
+[
+ {
+  "point": "03",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "mɤ³³",
+  "new": "mʏ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0025-t01-r03-c01",
+   "mʏ³³",
+   "derived/pilot/crops/yndy2016-p0025-t01-r03-c01.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "ʏ",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0025-t01-r03-c01",
+   "mʏ³³",
+   "derived/pilot/crops/yndy2016-p0025-t01-r03-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "sɛ³³",
+  "new": "sε³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0025-t01-r04-c03",
+   "m̩³³sε³³",
+   "derived/pilot/crops/yndy2016-p0025-t01-r04-c03.png"
+  ]
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "ȵe²¹",
+  "new": "ȵe̠²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0026-t01-r15-c01",
+   "ȵe̠²¹dʑi²¹mo²¹",
+   "derived/pilot/crops/yndy2016-p0026-t01-r15-c01.png"
+  ]
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "ɑ⁵⁵",
+  "new": "ᴀ⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0026-t01-r25-c02",
+   "ᴀ⁵⁵ts‘u̠²¹ʑi³³mo²¹",
+   "derived/pilot/crops/yndy2016-p0026-t01-r25-c02.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "hu²¹",
+  "new": "h‘u²¹",
+  "count": 2,
+  "retained": 1,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0026-t01-r04-c03",
+   "h‘u²¹bu²¹",
+   "derived/pilot/crops/yndy2016-p0026-t01-r04-c03.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "tʂɛ²²",
+  "new": "tʂε²²",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0026-t01-r10-c04",
+   "ɬo²²bo³³ʂᴀ³³tʂε²²",
+   "derived/pilot/crops/yndy2016-p0026-t01-r10-c04.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "ʂɛ³³",
+  "new": "ʂε³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0026-t01-r11-c04",
+   "lo²²bo²²ʂε³³kɯ²²",
+   "derived/pilot/crops/yndy2016-p0026-t01-r11-c04.png"
+  ]
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "vɛ³³",
+  "new": "vε³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0026-t01-r25-c04",
+   "xo²¹bo²¹lo²¹vε³³",
+   "derived/pilot/crops/yndy2016-p0026-t01-r25-c04.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "tɕ‘i³³",
+  "new": "tɕ‘ɪ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0027-t01-r09-c01",
+   "lu²¹bu²¹tɕ‘ɪ³³tɕ‘io⁵⁵",
+   "derived/pilot/crops/yndy2016-p0027-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex",
+  "part": "rhyme",
+  "old": "i",
+  "new": "ɪ",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0027-t01-r09-c01",
+   "lu²¹bu²¹tɕ‘ɪ³³tɕ‘io⁵⁵",
+   "derived/pilot/crops/yndy2016-p0027-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "tɕɛr̠⁵⁵",
+  "new": "tsɛr̠⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0028-t01-r27-c02",
+   "tsɛr̠⁵⁵mo²¹",
+   "derived/pilot/crops/yndy2016-p0028-t01-r27-c02.png"
+  ]
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "t‘u³³",
+  "new": "ʈ‘u³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0029-t01-r01-c01",
+   "tʂɿ⁵⁵ʈ‘u³³dʑo̠²¹",
+   "derived/pilot/crops/yndy2016-p0029-t01-r01-c01.png"
+  ]
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex",
+  "part": "onset",
+  "old": "t‘",
+  "new": "ʈ‘",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0029-t01-r01-c01",
+   "tʂɿ⁵⁵ʈ‘u³³dʑo̠²¹",
+   "derived/pilot/crops/yndy2016-p0029-t01-r01-c01.png"
+  ]
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "ŋ̩²¹",
+  "new": "ŋ²¹",
+  "count": 2,
+  "retained": 4,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0029-t01-r20-c03",
+   "ŋ²¹dzɿ̠²¹bia²¹",
+   "derived/pilot/crops/yndy2016-p0029-t01-r20-c03.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "ɦo³³",
+  "new": "ɦ‘o³³",
+  "count": 3,
+  "retained": 0,
+  "pages": 1,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0031-t01-r03-c01",
+   "mʏ³³ɦ‘o³³",
+   "derived/pilot/crops/yndy2016-p0031-t01-r03-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "ɦu³³",
+  "new": "ɦ‘u³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0031-t01-r04-c01",
+   "m̩³³ɦ‘u³³",
+   "derived/pilot/crops/yndy2016-p0031-t01-r04-c01.png"
+  ]
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "a⁵⁵",
+  "new": "ɑ⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0031-t01-r19-c01",
+   "ɑ⁵⁵hu⁵⁵",
+   "derived/pilot/crops/yndy2016-p0031-t01-r19-c01.png"
+  ]
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex",
+  "part": "syllable",
+  "old": "a³³",
+  "new": "ɑ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0031-t01-r20-c01",
+   "ɑ³³hu⁵⁵",
+   "derived/pilot/crops/yndy2016-p0031-t01-r20-c01.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "i̠",
+  "new": "i",
+  "count": 3,
+  "retained": 1,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0032-t01-r07-c02",
+   "va̠²¹vi⁵¹",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r07-c02.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "dʑi̠⁵¹",
+  "new": "dʑi⁵¹",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r07-c03",
+   "ʔə⁵¹dʑi⁵¹",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r07-c03.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ʑi̠³³",
+  "new": "ʐi³³",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r08-c03",
+   "ʐi³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r08-c03.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "count": 5,
+  "retained": 0,
+  "pages": 3,
+  "words": 5,
+  "ref": [
+   "yndy2016-p0032-t01-r08-c03",
+   "ʐi³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r08-c03.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "i̠",
+  "new": "i",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r08-c03",
+   "ʐi³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r08-c03.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ʑi²²",
+  "new": "ʐi²²",
+  "count": 5,
+  "retained": 0,
+  "pages": 3,
+  "words": 5,
+  "ref": [
+   "yndy2016-p0032-t01-r11-c03",
+   "ʐi²²tɕi̠³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "count": 5,
+  "retained": 0,
+  "pages": 3,
+  "words": 5,
+  "ref": [
+   "yndy2016-p0032-t01-r11-c03",
+   "ʐi²²tɕi̠³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "count": 2,
+  "retained": 7,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r11-c03",
+   "ʐi²²tɕi̠³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "tʂ‘",
+  "new": "ts‘",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r16-c02",
+   "vɑ²¹sɑ⁵⁵lɑ²¹bi²¹ts‘ɿ²¹",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r16-c02.png"
+  ]
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ɣu⁵⁵",
+  "new": "ɣɯ⁵⁵",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r16-c03",
+   "ɣɯ⁵⁵",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r16-c03.png"
+  ]
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r16-c03",
+   "ɣɯ⁵⁵",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r16-c03.png"
+  ]
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ɣu¹³",
+  "new": "ɣɯ¹³",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0032-t01-r17-c03",
+   "ɣɯ¹³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r17-c03.png"
+  ]
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r17-c03",
+   "ɣɯ¹³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r17-c03.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "count": 2,
+  "retained": 6,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r18-c04",
+   "ʑi³³tɕ‘i̠²¹",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r18-c04.png"
+  ]
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "dʑʌ³³",
+  "new": "dʐʌ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r21-c01",
+   "ɣœ³³dʐʌ³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r21-c01.png"
+  ]
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "dʑ",
+  "new": "dʐ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r21-c01",
+   "ɣœ³³dʐʌ³³",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r21-c01.png"
+  ]
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "count": 2,
+  "retained": 2,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0032-t01-r27-c03",
+   "ʑᴀ̠²¹",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r27-c03.png"
+  ]
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ɣu⁵⁵",
+  "new": "ɣɯ⁵⁵",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r28-c03",
+   "ɣɯ⁵⁵",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r28-c03.png"
+  ]
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0032-t01-r28-c03",
+   "ɣɯ⁵⁵",
+   "derived/ocr/p0032/crops/yndy2016-p0032-t01-r28-c03.png"
+  ]
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "o̠",
+  "new": "o̧",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r02-c01",
+   "ʑi²¹ɬᴀ̠²¹tʂ‘o̧²¹",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r02-c01.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "me³³",
+  "new": "mɛ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r03-c01",
+   "ʑi²¹lo²¹mɛ³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r03-c01.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r03-c01",
+   "ʑi²¹lo²¹mɛ³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r03-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "mu³³",
+  "new": "mɯ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r04-c01",
+   "ʑi³³mɯ³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r04-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "count": 2,
+  "retained": 6,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r04-c01",
+   "ʑi³³mɯ³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r04-c01.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "ɯ̠",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r07-c03",
+   "mɯ̠²¹ʂʅ̠³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r07-c03.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r08-c01",
+   "ʐi³³mɯ⁵⁵",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r08-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ʑɿ²¹",
+  "new": "ʑɪ²¹",
+  "count": 3,
+  "retained": 2,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0033-t01-r09-c01",
+   "ʑɪ²¹mə³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "count": 3,
+  "retained": 2,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0033-t01-r09-c01",
+   "ʑɪ²¹mə³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "e",
+  "new": "ɛ",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r10-c01",
+   "ʑi²²lɛ⁵⁵",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r10-c01.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r10-c02",
+   "ʑi²²ɬe̠³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r10-c02.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u",
+  "new": "ɯ",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r18-c03",
+   "ʑi³³lə³³li³³mɯ²¹",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r18-c03.png"
+  ]
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "tʂ‘u⁵⁵",
+  "new": "ts‘u⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r19-c01",
+   "zɪ⁵⁵ts‘u⁵⁵",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r19-c01.png"
+  ]
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "tʂ‘",
+  "new": "ts‘",
+  "count": 2,
+  "retained": 1,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r19-c01",
+   "zɪ⁵⁵ts‘u⁵⁵",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r19-c01.png"
+  ]
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "tʂ‘",
+  "new": "ts‘",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0033-t01-r21-c02",
+   "ʑi²¹ts‘ɑ³³",
+   "derived/ocr/p0033/crops/yndy2016-p0033-t01-r21-c02.png"
+  ]
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "s",
+  "new": "ʂ",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r02-c01",
+   "ʑi²¹ʂɿ³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r02-c01.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ȵe³³",
+  "new": "ŋe̠³³",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r03-c03",
+   "vo³³ŋe̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r03-c03.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "ȵ",
+  "new": "ŋ",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0034-t01-r03-c03",
+   "vo³³ŋe̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r03-c03.png"
+  ]
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "e",
+  "new": "e̠",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0034-t01-r03-c03",
+   "vo³³ŋe̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r03-c03.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "count": 5,
+  "retained": 1,
+  "pages": 2,
+  "words": 5,
+  "ref": [
+   "yndy2016-p0034-t01-r07-c01",
+   "ʂua⁵¹li̠³³ku̠³³tu̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r07-c01.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ni³³",
+  "new": "ni̠³³",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r07-c03",
+   "ni̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r07-c03.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ma³³",
+  "new": "mɑ³³",
+  "count": 2,
+  "retained": 1,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r08-c01",
+   "ʐi³³lɒ²¹ʂi⁵⁵mɑ³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r08-c01.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r10-c03",
+   "ɣo²¹dʐo²¹",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r10-c03.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "dzo²¹",
+  "new": "dʐo²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r10-c04",
+   "ɣo²¹dʐo²¹ᴀ⁵⁵te̠³³mo³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r10-c04.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "count": 2,
+  "retained": 1,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r11-c02",
+   "tʂᴀ̠²¹po²²",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r11-c02.png"
+  ]
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɒ̠",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r12-c01",
+   "ʑe̠³³tsɒ̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r12-c01.png"
+  ]
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "dzu̠⁵⁵",
+  "new": "dʐu⁵⁵",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r15-c03",
+   "ɣo³³dʐu⁵⁵",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r15-c03.png"
+  ]
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-multimodal",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r15-c03",
+   "ɣo³³dʐu⁵⁵",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r15-c03.png"
+  ]
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r15-c03",
+   "ɣo³³dʐu⁵⁵",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r15-c03.png"
+  ]
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "p‘u̠¹³",
+  "new": "p‘u̪¹³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r17-c03",
+   "ni³³p‘u̪¹³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r17-c03.png"
+  ]
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ȵu⁵⁵",
+  "new": "ȵɯ⁵⁵",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0034-t01-r24-c03",
+   "ȵɯ⁵⁵",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r24-c03.png"
+  ]
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-multimodal",
+  "part": "syllable",
+  "old": "ts‘ᴀ³³",
+  "new": "ts‘ᴀ̠³³",
+  "count": 2,
+  "retained": 1,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r25-c03",
+   "nie⁵⁵ts‘ᴀ̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r25-c03.png"
+  ]
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "ᴀ",
+  "new": "ᴀ̠",
+  "count": 2,
+  "retained": 2,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0034-t01-r25-c03",
+   "nie⁵⁵ts‘ᴀ̠³³",
+   "derived/ocr/p0034/crops/yndy2016-p0034-t01-r25-c03.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-multimodal",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0035-t01-r18-c01",
+   "ɣo²¹dʐu²¹",
+   "derived/ocr/p0035/crops/yndy2016-p0035-t01-r18-c01.png"
+  ]
+ },
+ {
+  "point": "06",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "syllable",
+  "old": "ʐi²¹",
+  "new": "ʑi²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r06-c01",
+   "tʂy⁵⁵ʑi²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r06-c01.png"
+  ]
+ },
+ {
+  "point": "06",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r06-c01",
+   "tʂy⁵⁵ʑi²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r06-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "syllable",
+  "old": "ʐɪ²¹",
+  "new": "ʑɪ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r09-c01",
+   "ʑɪ²¹tʂʅ²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r09-c01",
+   "ʑɪ²¹tʂʅ²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "24",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "syllable",
+  "old": "ʐɪ²¹",
+  "new": "ʑi²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r24-c01",
+   "tʂɤ²¹ʑi²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r24-c01.png"
+  ]
+ },
+ {
+  "point": "24",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "onset",
+  "old": "ʐ",
+  "new": "ʑ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r24-c01",
+   "tʂɤ²¹ʑi²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r24-c01.png"
+  ]
+ },
+ {
+  "point": "24",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "rhyme",
+  "old": "ɪ",
+  "new": "i",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r24-c01",
+   "tʂɤ²¹ʑi²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r24-c01.png"
+  ]
+ },
+ {
+  "point": "27",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "part": "syllable",
+  "old": "ʐɪ²¹",
+  "new": "ʑi²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0036-t01-r27-c01",
+   "tsɤ²¹ʑi²¹",
+   "derived/ocr/p0036/crops/yndy2016-p0036-t01-r27-c01.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "ʑɻ̠³³",
+  "new": "ʐʅ³³",
+  "count": 7,
+  "retained": 0,
+  "pages": 3,
+  "words": 7,
+  "ref": [
+   "yndy2016-p0037-t01-r07-c01",
+   "ʐʅ³³ʂa̠²¹ba̠²¹",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r07-c01.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "ʑi³³",
+  "new": "ʐi³³",
+  "count": 5,
+  "retained": 0,
+  "pages": 2,
+  "words": 5,
+  "ref": [
+   "yndy2016-p0037-t01-r08-c01",
+   "pɪ²¹ʐi³³bu³³",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r08-c01.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "count": 5,
+  "retained": 0,
+  "pages": 2,
+  "words": 5,
+  "ref": [
+   "yndy2016-p0037-t01-r08-c01",
+   "pɪ²¹ʐi³³bu³³",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r08-c01.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "ʑi²¹",
+  "new": "ʐi²¹",
+  "count": 3,
+  "retained": 0,
+  "pages": 1,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0037-t01-r11-c01",
+   "ʐi²¹bo²²dzɪ²²",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r11-c01.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "onset",
+  "old": "ʑ",
+  "new": "ʐ",
+  "count": 3,
+  "retained": 1,
+  "pages": 1,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0037-t01-r11-c01",
+   "ʐi²¹bo²²dzɪ²²",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r11-c01.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "ʑi̪²²",
+  "new": "ʐi²²",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0037-t01-r11-c02",
+   "ʐi²¹bo²²ʐi²²",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r11-c02.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "ʑi³³",
+  "new": "ʑi̠³³",
+  "count": 2,
+  "retained": 2,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0037-t01-r18-c03",
+   "le̠³³ʑi̠³³",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r18-c03.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "count": 2,
+  "retained": 2,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0037-t01-r18-c03",
+   "le̠³³ʑi̠³³",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r18-c03.png"
+  ]
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "dɑ̪³³",
+  "new": "ɖɑ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0037-t01-r21-c01",
+   "ɖɑ³³kv̠³³k‘ɤ³³le³³",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r21-c01.png"
+  ]
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "nie³³",
+  "new": "niɛ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0037-t01-r22-c03",
+   "niɛ³³zɪ³³",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r22-c03.png"
+  ]
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "nu⁵⁵",
+  "new": "ɪu⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0037-t01-r28-c01",
+   "ɪu⁵⁵tʂɑ³³dʑy⁵⁵nɑ²¹",
+   "derived/ocr/p0037/crops/yndy2016-p0037-t01-r28-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "dzɯ²¹",
+  "new": "dʑu²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0038-t01-r04-c01",
+   "ʑi²¹dʑu²¹",
+   "derived/ocr/p0038/crops/yndy2016-p0038-t01-r04-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʑ",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0038-t01-r04-c01",
+   "ʑi²¹dʑu²¹",
+   "derived/ocr/p0038/crops/yndy2016-p0038-t01-r04-c01.png"
+  ]
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "rhyme",
+  "old": "ɯ",
+  "new": "u",
+  "count": 2,
+  "retained": 3,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0038-t01-r04-c01",
+   "ʑi²¹dʑu²¹",
+   "derived/ocr/p0038/crops/yndy2016-p0038-t01-r04-c01.png"
+  ]
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "zɪ⁵⁵",
+  "new": "zɿ⁵⁵",
+  "count": 3,
+  "retained": 4,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0038-t01-r19-c02",
+   "nᴀ³³zɿ⁵⁵",
+   "derived/ocr/p0038/crops/yndy2016-p0038-t01-r19-c02.png"
+  ]
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "zɪ⁴⁴",
+  "new": "zɿ⁴⁴",
+  "count": 3,
+  "retained": 1,
+  "pages": 1,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0038-t01-r22-c01",
+   "zɿ⁴⁴tɕ‘i³³zɤ³³",
+   "derived/ocr/p0038/crops/yndy2016-p0038-t01-r22-c01.png"
+  ]
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "zɪ³³",
+  "new": "zɿ³³",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0038-t01-r22-c02",
+   "p‘u²¹mo²¹niɛ³³zɿ³³",
+   "derived/ocr/p0038/crops/yndy2016-p0038-t01-r22-c02.png"
+  ]
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "bɒ²¹",
+  "new": "bɷ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0039-t01-r13-c02",
+   "bɷ²¹",
+   "derived/ocr/p0039/crops/yndy2016-p0039-t01-r13-c02.png"
+  ]
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɷ",
+  "count": 2,
+  "retained": 6,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0039-t01-r13-c02",
+   "bɷ²¹",
+   "derived/ocr/p0039/crops/yndy2016-p0039-t01-r13-c02.png"
+  ]
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "part": "syllable",
+  "old": "dzᴀ̪²¹",
+  "new": "dʐᴀ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0039-t01-r17-c02",
+   "k‘u̪³³dʐᴀ²¹",
+   "derived/ocr/p0039/crops/yndy2016-p0039-t01-r17-c02.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "onset",
+  "old": "z",
+  "new": "ʑ",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r09-c01",
+   "bə²¹³ʑɪ³³ɡo²¹",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "count": 3,
+  "retained": 1,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0040-t01-r09-c01",
+   "bə²¹³ʑɪ³³ɡo²¹",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "rhyme",
+  "old": "ɯ",
+  "new": "ɯ̠",
+  "count": 2,
+  "retained": 7,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r11-c02",
+   "bɯ²²ɡɯ̠²¹tʂ‘i²²",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r11-c02.png"
+  ]
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "syllable",
+  "old": "bɒ²¹",
+  "new": "bɷ²¹",
+  "count": 6,
+  "retained": 0,
+  "pages": 2,
+  "words": 6,
+  "ref": [
+   "yndy2016-p0040-t01-r13-c01",
+   "bɷ²¹ʔɪ⁵⁵kɯ³³",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r13-c01.png"
+  ]
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɷ",
+  "count": 6,
+  "retained": 0,
+  "pages": 2,
+  "words": 6,
+  "ref": [
+   "yndy2016-p0040-t01-r13-c01",
+   "bɷ²¹ʔɪ⁵⁵kɯ³³",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r13-c01.png"
+  ]
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r16-c01",
+   "ṃ²¹du̪⁵⁵dzɪ⁵⁵",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r16-c01.png"
+  ]
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "syllable",
+  "old": "k‘u̠¹³",
+  "new": "k‘u̪¹³",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0040-t01-r17-c01",
+   "k‘u̪¹³dʐᴀ²¹dzɪ³³",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r17-c01.png"
+  ]
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "syllable",
+  "old": "dzᴀ̠²¹",
+  "new": "dʐᴀ²¹",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0040-t01-r17-c01",
+   "k‘u̪¹³dʐᴀ²¹dzɪ³³",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r17-c01.png"
+  ]
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "syllable",
+  "old": "ʔɿ⁵⁵",
+  "new": "ʔɪ⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r19-c04",
+   "ʔɪ⁵⁵ts‘ɿ⁵⁵lɑ⁵⁵tʂ‘ɑ²¹",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r19-c04.png"
+  ]
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "rhyme",
+  "old": "ɒ",
+  "new": "ɷ",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0040-t01-r21-c02",
+   "ɣoe³³dzɤ⁵³dɷ³³",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r21-c02.png"
+  ]
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "rhyme",
+  "old": "u̠",
+  "new": "u",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r24-c03",
+   "bɤ²¹dzu²¹",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r24-c03.png"
+  ]
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "syllable",
+  "old": "k‘u̠⁵⁵",
+  "new": "k‘u̪⁵⁵",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r28-c01",
+   "k‘u̪⁵⁵dʐʅ²¹ʔu²¹dy⁵⁵",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r28-c01.png"
+  ]
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "syllable",
+  "old": "dzɭ²¹",
+  "new": "dʐʅ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0040-t01-r28-c01",
+   "k‘u̪⁵⁵dʐʅ²¹ʔu²¹dy⁵⁵",
+   "derived/ocr/p0040/crops/yndy2016-p0040-t01-r28-c01.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʑ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0041-t01-r09-c01",
+   "bə²¹³dʑɪ³³",
+   "derived/ocr/p0041/crops/yndy2016-p0041-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "06",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "rhyme",
+  "old": "ɤ",
+  "new": "y",
+  "count": 3,
+  "retained": 1,
+  "pages": 3,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0042-t01-r06-c03",
+   "bie²¹t‘y³³",
+   "derived/ocr/p0042/crops/yndy2016-p0042-t01-r06-c03.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ̠",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0042-t01-r11-c02",
+   "bɯ²²tɪ̠³³",
+   "derived/ocr/p0042/crops/yndy2016-p0042-t01-r11-c02.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "ŋɿ²¹",
+  "new": "ȵɪ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0042-t01-r11-c03",
+   "bɯ²²tu⁵⁵ȵɪ²¹",
+   "derived/ocr/p0042/crops/yndy2016-p0042-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "onset",
+  "old": "ŋ",
+  "new": "ȵ",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0042-t01-r11-c03",
+   "bɯ²²tu⁵⁵ȵɪ²¹",
+   "derived/ocr/p0042/crops/yndy2016-p0042-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0042-t01-r11-c03",
+   "bɯ²²tu⁵⁵ȵɪ²¹",
+   "derived/ocr/p0042/crops/yndy2016-p0042-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_B-multimodal",
+  "part": "rhyme",
+  "old": "ɿ",
+  "new": "ɪ",
+  "count": 2,
+  "retained": 1,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0049-t01-r09-c01",
+   "dʑɪ³³",
+   "derived/ocr/p0049/crops/yndy2016-p0049-t01-r09-c01.png"
+  ]
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "mə²¹",
+  "new": "mə˞²¹",
+  "count": 4,
+  "retained": 0,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0052-t01-r05-c02",
+   "mə˞²¹to²¹",
+   "derived/ocr/p0052/crops/yndy2016-p0052-t01-r05-c02.png"
+  ]
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "rhyme",
+  "old": "ə",
+  "new": "ə˞",
+  "count": 4,
+  "retained": 3,
+  "pages": 2,
+  "words": 4,
+  "ref": [
+   "yndy2016-p0052-t01-r05-c02",
+   "mə˞²¹to²¹",
+   "derived/ocr/p0052/crops/yndy2016-p0052-t01-r05-c02.png"
+  ]
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "dzɛ̠²¹",
+  "new": "dʐe²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0052-t01-r16-c03",
+   "ɑ⁵⁵to²¹ṃ²¹dʐe²¹",
+   "derived/ocr/p0052/crops/yndy2016-p0052-t01-r16-c03.png"
+  ]
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "mer³³",
+  "new": "mɛr³³",
+  "count": 6,
+  "retained": 0,
+  "pages": 3,
+  "words": 6,
+  "ref": [
+   "yndy2016-p0052-t01-r27-c02",
+   "mɛr³³tu̠²¹",
+   "derived/ocr/p0052/crops/yndy2016-p0052-t01-r27-c02.png"
+  ]
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "ŋ̥e³³",
+  "new": "ȵe³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0053-t01-r02-c02",
+   "mu²¹ȵe³³",
+   "derived/ocr/p0053/crops/yndy2016-p0053-t01-r02-c02.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "dɯ̠²¹",
+  "new": "dɯ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0054-t01-r10-c01",
+   "si̠³³mᴀ⁵⁵dɯ²¹t‘ɯ²²",
+   "derived/ocr/p0054/crops/yndy2016-p0054-t01-r10-c01.png"
+  ]
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "rhyme",
+  "old": "ɯ̠",
+  "new": "ɯ",
+  "count": 2,
+  "retained": 5,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0054-t01-r10-c01",
+   "si̠³³mᴀ⁵⁵dɯ²¹t‘ɯ²²",
+   "derived/ocr/p0054/crops/yndy2016-p0054-t01-r10-c01.png"
+  ]
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0054-t01-r15-c01",
+   "mer³³dʐer²¹t‘ə²¹",
+   "derived/ocr/p0054/crops/yndy2016-p0054-t01-r15-c01.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "rhyme",
+  "old": "i",
+  "new": "i̠",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0054-t01-r18-c01",
+   "si̠³³dzo²¹mɛ⁵⁵",
+   "derived/ocr/p0054/crops/yndy2016-p0054-t01-r18-c01.png"
+  ]
+ },
+ {
+  "point": "26",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0054-t01-r26-c01",
+   "mɛ³³dʐu²¹t‘ɤ²¹",
+   "derived/ocr/p0054/crops/yndy2016-p0054-t01-r26-c01.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "kṵ³³",
+  "new": "ku̪³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0124-t01-r07-c02",
+   "ʔa̠²¹ku̪³³",
+   "derived/ocr/p0124/crops/yndy2016-p0124-t01-r07-c02.png"
+  ]
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "ŋɔ⁵⁵",
+  "new": "ŋɒ⁵⁵",
+  "count": 3,
+  "retained": 0,
+  "pages": 1,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0124-t01-r13-c01",
+   "ŋɒ⁵⁵",
+   "derived/ocr/p0124/crops/yndy2016-p0124-t01-r13-c01.png"
+  ]
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "part": "syllable",
+  "old": "k‘ṵ³³",
+  "new": "k‘u̪³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0124-t01-r16-c02",
+   "ᴀ⁵⁵k‘u̪³³",
+   "derived/ocr/p0124/crops/yndy2016-p0124-t01-r16-c02.png"
+  ]
+ },
+ {
+  "point": "06",
+  "source": "agent:Codex-LC17",
+  "part": "syllable",
+  "old": "ŋo²¹",
+  "new": "ɳo²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0758-t01-r06-c01",
+   "k‘o²¹ɳo²¹",
+   "derived/ocr/p0758/crops/yndy2016-p0758-t01-r06-c01.png"
+  ]
+ },
+ {
+  "point": "06",
+  "source": "agent:Codex-LC17",
+  "part": "onset",
+  "old": "ŋ",
+  "new": "ɳ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0758-t01-r06-c01",
+   "k‘o²¹ɳo²¹",
+   "derived/ocr/p0758/crops/yndy2016-p0758-t01-r06-c01.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LC17",
+  "part": "syllable",
+  "old": "q‘ɔ³³",
+  "new": "q‘ɒ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0758-t01-r08-c01",
+   "q‘ɒ³³nɒ²¹",
+   "derived/ocr/p0758/crops/yndy2016-p0758-t01-r08-c01.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LC17",
+  "part": "syllable",
+  "old": "nɔ²¹",
+  "new": "nɒ²¹",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0758-t01-r08-c01",
+   "q‘ɒ³³nɒ²¹",
+   "derived/ocr/p0758/crops/yndy2016-p0758-t01-r08-c01.png"
+  ]
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-LC17",
+  "part": "onset",
+  "old": "n",
+  "new": "ȵ",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0758-t01-r22-c01",
+   "ha²¹ȵo⁴⁴ȵo⁴⁴",
+   "derived/ocr/p0758/crops/yndy2016-p0758-t01-r22-c01.png"
+  ]
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LB19",
+  "part": "syllable",
+  "old": "z̠i³³",
+  "new": "ʑi̠³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0827-t01-r07-c01",
+   "ʑi̠³³",
+   "derived/ocr/p0827/crops/yndy2016-p0827-t01-r07-c01.png"
+  ]
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-LB19",
+  "part": "syllable",
+  "old": "dz̠ʉ²²",
+  "new": "dʐʉ²²",
+  "count": 2,
+  "retained": 0,
+  "pages": 2,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0827-t01-r11-c03",
+   "dʐʉ²²",
+   "derived/ocr/p0827/crops/yndy2016-p0827-t01-r11-c03.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-LB19",
+  "part": "syllable",
+  "old": "dzɑ̠³³",
+  "new": "dʐɑ³³",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0827-t01-r18-c02",
+   "dʐɑ³³",
+   "derived/ocr/p0827/crops/yndy2016-p0827-t01-r18-c02.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-LB19",
+  "part": "onset",
+  "old": "dz",
+  "new": "dʐ",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0827-t01-r18-c02",
+   "dʐɑ³³",
+   "derived/ocr/p0827/crops/yndy2016-p0827-t01-r18-c02.png"
+  ]
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-LB19",
+  "part": "rhyme",
+  "old": "ɑ̠",
+  "new": "ɑ",
+  "count": 3,
+  "retained": 0,
+  "pages": 2,
+  "words": 3,
+  "ref": [
+   "yndy2016-p0827-t01-r18-c02",
+   "dʐɑ³³",
+   "derived/ocr/p0827/crops/yndy2016-p0827-t01-r18-c02.png"
+  ]
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LA16",
+  "part": "syllable",
+  "old": "xɔ³³",
+  "new": "xɒ³³",
+  "count": 2,
+  "retained": 0,
+  "pages": 1,
+  "words": 2,
+  "ref": [
+   "yndy2016-p0831-t01-r08-c02",
+   "xɒ³³",
+   "derived/ocr/p0831/crops/yndy2016-p0831-t01-r08-c02.png"
+  ]
+ }
+]
