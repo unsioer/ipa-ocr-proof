@@ -8,6 +8,19 @@ from postprocess_ipa import postprocess
 
 
 class PostprocessingTests(unittest.TestCase):
+    def test_retroflex_lateral_in_rhyme_position(self):
+        raw = 'ts̠‘ɭ̱33ɭa²¹tɭ‘ɭ⁵⁵ aɭ³³ ɭ̩³³ ʂɭ；ɭ⁵⁵'
+        result = postprocess(raw, '16')
+        expected = 'tʂ‘ʅ̠³³ɭa²¹tɭ‘ʅ⁵⁵ aɭ³³ ɭ̩³³ ʂɭ；ʅ⁵⁵'
+        self.assertEqual(result['value'], expected)
+        self.assertEqual(postprocess(expected, '16')['value'], expected)
+        replay = raw
+        for change in reversed(result['changes']):
+            a,b = change['span']
+            self.assertEqual(raw[a:b], change['old'])
+            replay = replay[:a] + change['new'] + replay[b:]
+        self.assertEqual(replay, expected)
+
     def test_ascii_tones_and_existing_capital_rules(self):
         raw='gA33kE²1mu̠ɯ̠55（共3个，PDF25，第2页）/?'
         r=postprocess(raw)

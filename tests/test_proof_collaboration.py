@@ -199,19 +199,21 @@ class CollaborationHttpTest(unittest.TestCase):
     def test_private_drafts_shared_confirmation_and_exports(self):
         a = self.login('Jianheng')
         b = self.login('Reader')
-        saved = self.save(a, value='a-private')
+        saved = self.save(a, value='a-private', chinese_loanword=True)
         self.assertEqual(saved[0], 201)
         a_draft = json.loads(saved[2])
+        self.assertIs(a_draft['chinese_loanword'], True)
         self.assertEqual(a_draft['reviewer'], 'Jianheng')
         b_saved = self.save(b, value='b-private')
         self.assertEqual(b_saved[0], 201)
         b_draft = json.loads(b_saved[2])
+        self.assertIs(b_draft['chinese_loanword'], False)
         word = json.loads(self.request('/api/word?word=002-1', cookie=b)[2])
         self.assertEqual(word['reviews'], {})
         self.assertEqual(word['drafts']['r1']['value'], 'b-private')
         initial = json.loads(self.request('/api/export?format=jsonl', cookie=a)[2])
         self.assertEqual(initial['current_value'], RECORD['base_value'])
-        confirmed = self.save(a, action='confirm', value='m̩³⁵/?', note='=1+1', expected_draft_revision=a_draft['revision'])
+        confirmed = self.save(a, action='confirm', value='m̩³⁵/?', note='=1+1', chinese_loanword=True, expected_draft_revision=a_draft['revision'])
         self.assertEqual(confirmed[0], 201)
         current = json.loads(confirmed[2])
         pulse = dict(tab_id='b'*32, sequence=1, record_id='r1', activity='viewing')
@@ -228,6 +230,7 @@ class CollaborationHttpTest(unittest.TestCase):
                                    expected_draft_revision=b_draft['revision'], expected_author_id='jianheng')[0], 409)
         word = json.loads(self.request('/api/word?word=002-1', cookie=b)[2])
         self.assertEqual(word['reviews']['r1']['value'], 'm̩³⁵/?')
+        self.assertIs(word['reviews']['r1']['chinese_loanword'], True)
         self.assertEqual(word['drafts']['r1']['value'], 'b-private')
         detail = self.request('/api/cell?record_id=r1', cookie=b)[2]
         self.assertIn(b'b-private', detail)
@@ -240,6 +243,7 @@ class CollaborationHttpTest(unittest.TestCase):
         csv_bytes = self.request('/api/export?format=confirmed', cookie=b)[2]
         self.assertTrue(csv_bytes.startswith(b'\xef\xbb\xbf'))
         row, = csv.DictReader(io.StringIO(csv_bytes.decode('utf-8-sig')))
+        self.assertEqual(row['汉借词'], 'True')
         self.assertEqual((row['当前读音'], row['校对者'], row['备注']), ('m̩³⁵/?', 'Jianheng', "'=1+1"))
 
     def test_presence_is_authenticated_and_reports_only_peer_location_and_activity(self):
