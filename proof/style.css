@@ -27,7 +27,7 @@ td:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overfl
 #save-message{margin:3px 0;min-height:18px}
 .inspector .footnote{margin:5px 0}
 .inspector details{padding:6px 0}
-#issues{max-height:110px;overflow:auto}
+#input-check,#issues{max-height:110px;overflow:auto}
 #sources,#history{max-height:240px;overflow:auto}
 @media(min-width:851px){header{height:76px;padding:10px 22px}h1{font-size:22px}#connection{padding:5px 22px}#page-view{height:clamp(120px,22vh,220px);max-height:220px}}
 @media(max-width:500px){.note-reviewer{grid-template-columns:1fr}.save-dock{bottom:0}}
