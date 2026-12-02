@@ -167,7 +167,7 @@ function ipaButton(item){
 }
 function setupIpaPalette(){
  const toolbar=$('symbols');
- const data=window.IPA_PALETTE, quick=new Map(['‘','¹','²','³','⁴','⁵','\u0329','\u0323','\u0325','\u0320','\u032a','\u0330','\u0303','[?]','/?'].map(s=>[s,s]));
+ const data=window.IPA_PALETTE, quick=new Map(['‘','¹','²','³','⁴','⁵','\u0329','\u0323','\u0325','\u0320','\u032a','\u0330','\u0303','\u0361','[?]','/?'].map(s=>[s,s]));
  for(const item of data?.groups.find(g=>g.id==='marks')?.items||[])quick.set(item.value,item);
  for(const [symbol,item] of quick){const b=ipaButton(item);if(symbol==='/?')b.dataset.ipaDescription='人工存疑 /?：审核过仍算人工确认，保留此标记';toolbar.append(b);}
  document.addEventListener('pointerdown',hideIpaTooltip,true);document.addEventListener('scroll',hideIpaTooltip,true);window.addEventListener('resize',hideIpaTooltip);
