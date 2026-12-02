@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-02T14:40:36.077854+08:00",
+  "deployed": 130,
+  "positions": 132,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/ngi-20261202-2gczelw0",
+  "before_sha256": "38ee9779f413895db484330ec9ffd6bcc8fa526a698b41d2f8c65d0e761acfbb",
+  "sha256": "0a996afc8fd82fca7efd8e9876c95d49e640faaa050a703c17695700515d2b26",
+  "ai_revisions_total": 5209,
+  "mysql_max_seq_at_deploy": 6941
+}

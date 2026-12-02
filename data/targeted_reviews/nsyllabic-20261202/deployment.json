@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-02T09:05:44.780364+08:00",
+  "deployed": 352,
+  "positions": 365,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/nsyllabic-20261202-f_3ps71y",
+  "before_sha256": "3affa257f0cde0b160e902ea430e2345aa845b2da17089614de53c01caa64f3e",
+  "sha256": "cf8e2a04fb138427caa3095a3e8bc52c8dacaeaa58747aeed4ef0b1ffbfb9d2a",
+  "ai_revisions_total": 2982,
+  "mysql_max_seq_at_deploy": 6441
+}

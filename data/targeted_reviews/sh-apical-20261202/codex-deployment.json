@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-02T15:12:35.644348+08:00",
+  "deployed": 180,
+  "positions": 183,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/sh-apical-20261202-72ac_2ty",
+  "before_sha256": "92e0ac5ca474089ee07edd6e934c8f7b30b5946e29eb2af77b0f198d839b09fa",
+  "sha256": "9aee422c33cbc82db05a90fee8466e9c23724a13a752f5301692db9ba958de22",
+  "ai_revisions_total": 5547,
+  "mysql_max_seq_at_deploy": 7071
+}

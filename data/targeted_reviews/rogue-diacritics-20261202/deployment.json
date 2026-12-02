@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-02T02:23:59.598727+08:00",
+  "deployed": 353,
+  "positions": 364,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/rogue-diacritics-1202-5sfauxqb",
+  "before_sha256": "4d39116cc5dff15cf1ecc5d86426ea3ff0602758774a5d359e6e719ab6076d8a",
+  "sha256": "3f5c1440c772f1f746c0afefbf11f4eee420431b3f10617cffac7c7c900480ef",
+  "ai_revisions_total": 2592,
+  "mysql_max_seq_at_deploy": 6101
+}

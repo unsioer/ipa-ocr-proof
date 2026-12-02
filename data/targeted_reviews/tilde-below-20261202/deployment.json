@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-02T01:47:50.195326+08:00",
+  "deployed": 329,
+  "positions": 347,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/tilde-below-1202-urtl7p7s",
+  "before_sha256": "c940b95f9baf45d8cbedef821e46b9671918b1daca3a010c243d1aa693c2a89f",
+  "sha256": "4d39116cc5dff15cf1ecc5d86426ea3ff0602758774a5d359e6e719ab6076d8a",
+  "ai_revisions_total": 2239,
+  "mysql_max_seq_at_deploy": 5999
+}

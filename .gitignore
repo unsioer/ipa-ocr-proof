@@ -52,3 +52,6 @@ __pycache__/
 warnings.log
 
 *.sqlite3
+# 2026-12-02 专项核查的工作资料保留在工作树
+/data/targeted_reviews/*-20261202/
+/data/targeted_reviews/nightly-20261202-run2/

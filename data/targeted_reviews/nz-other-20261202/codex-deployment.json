@@ -1,0 +1,81 @@
+{
+  "deployed_at": "2026-12-02T14:29:27.690942+08:00",
+  "deployed": 774,
+  "positions": 792,
+  "skipped": [
+    {
+      "record_id": "yndy2016-p0451-t01-r06-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0451-t01-r08-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0425-t01-r09-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0425-t01-r11-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0444-t01-r15-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r03-c04",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0067-t01-r03-c01",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r04-c04",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r11-c03",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r15-c03",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r15-c04",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r18-c03",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r22-c03",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r22-c04",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r23-c04",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r27-c03",
+      "reason": "human_review_appeared"
+    },
+    {
+      "record_id": "yndy2016-p0066-t01-r28-c03",
+      "reason": "human_review_appeared"
+    }
+  ],
+  "skipped_count": 17,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/nz-other-20261202-4webmzme",
+  "before_sha256": "3884b2f4a5960fc5ba00c54ceedca34f722617f1643b00a4cb80119f3724a71c",
+  "sha256": "38ee9779f413895db484330ec9ffd6bcc8fa526a698b41d2f8c65d0e761acfbb",
+  "ai_revisions_total": 5079,
+  "mysql_max_seq_at_deploy": 6847
+}

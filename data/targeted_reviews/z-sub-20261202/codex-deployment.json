@@ -1,0 +1,449 @@
+{
+  "deployed_at": "2026-12-02T12:14:02.238277+08:00",
+  "deployed": 1208,
+  "positions": 1235,
+  "skipped": [
+    {
+      "record_id": "yndy2016-p0122-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0210-t01-r01-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0212-t01-r01-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0304-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0307-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0340-t01-r01-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r01-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r01-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0422-t01-r01-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0424-t01-r01-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0473-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0503-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0565-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0571-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0593-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0595-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0595-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0596-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0613-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0722-t01-r01-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0727-t01-r01-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0796-t01-r01-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0796-t01-r01-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0102-t01-r02-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0113-t01-r02-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0122-t01-r02-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0356-t01-r02-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0356-t01-r02-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0369-t01-r02-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r02-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r02-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r02-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0473-t01-r02-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0555-t01-r02-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0595-t01-r02-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0613-t01-r02-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0745-t01-r02-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0113-t01-r03-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0122-t01-r03-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0304-t01-r03-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0307-t01-r03-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r03-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r03-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r03-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0557-t01-r03-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0558-t01-r03-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0593-t01-r03-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0595-t01-r03-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0613-t01-r03-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0113-t01-r04-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0154-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0210-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0212-t01-r04-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0305-t01-r04-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0314-t01-r04-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0449-t01-r04-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0557-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0558-t01-r04-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0574-t01-r04-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0576-t01-r04-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0594-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0595-t01-r04-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0595-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0596-t01-r04-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0596-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0613-t01-r04-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0724-t01-r04-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0747-t01-r04-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0115-t01-r05-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0130-t01-r05-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0153-t01-r05-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0369-t01-r05-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0436-t01-r05-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0538-t01-r05-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0557-t01-r05-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0574-t01-r05-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0627-t01-r05-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0682-t01-r05-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0804-t01-r05-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0804-t01-r05-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0804-t01-r05-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0122-t01-r06-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0235-t01-r06-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0246-t01-r06-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0247-t01-r06-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0252-t01-r06-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0292-t01-r06-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0348-t01-r06-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0368-t01-r06-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0369-t01-r06-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0371-t01-r06-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0483-t01-r06-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0557-t01-r06-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0558-t01-r06-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0560-t01-r06-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0574-t01-r06-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0613-t01-r06-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0078-t01-r07-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0559-t01-r18-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0604-t01-r18-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0626-t01-r18-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0712-t01-r18-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0725-t01-r18-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0748-t01-r18-c02",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0376-t01-r26-c04",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0379-t01-r26-c03",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0632-t01-r26-c01",
+      "reason": "duplicate_revision"
+    },
+    {
+      "record_id": "yndy2016-p0724-t01-r26-c03",
+      "reason": "duplicate_revision"
+    }
+  ],
+  "skipped_count": 109,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/z-sub-20261202-4w1fadt8",
+  "before_sha256": "a7a774749fd115a22afb008433039d48efcb11fd11683a921098d552f08817e7",
+  "sha256": "15faa884896b5aec6484d206959f4ac26116305b6bb13ae175e2e3ef135e7e58",
+  "ai_revisions_total": 4299,
+  "mysql_max_seq_at_deploy": 6616
+}

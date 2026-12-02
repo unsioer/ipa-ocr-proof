@@ -1,0 +1,17 @@
+{
+  "deployed_at": "2026-12-02T14:50:10.929467+08:00",
+  "deployed": 158,
+  "positions": 188,
+  "skipped": [
+    {
+      "record_id": "yndy2016-p0364-t01-r12-c04",
+      "reason": "human_review_appeared"
+    }
+  ],
+  "skipped_count": 1,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/upsilon-20261202-_n5d0q4p",
+  "before_sha256": "0a996afc8fd82fca7efd8e9876c95d49e640faaa050a703c17695700515d2b26",
+  "sha256": "92e0ac5ca474089ee07edd6e934c8f7b30b5946e29eb2af77b0f198d839b09fa",
+  "ai_revisions_total": 5367,
+  "mysql_max_seq_at_deploy": 6970
+}
