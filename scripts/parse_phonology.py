@@ -19,6 +19,7 @@ BOOK_ID = re.compile(r'^\d{3,}-[1-9]\d*$')
 OPEN = {'(': ')', '（': '）', '[': ']', '【': '】'}
 CLOSE = set(OPEN.values())
 SEPARATORS = set('或;；,，/、')
+UNCERTAINTY = re.compile(r'/[?？]|\[[?？]\]|【[?？]】|[?？]')
 
 
 def csv_rows(path):
@@ -160,10 +161,6 @@ def parse_cell(raw, did, inventories, rules):
     inv = inventories.get(did, dict(onsets=set(), rhymes=set()))
     all_onsets = set().union(*(v['onsets'] for v in inventories.values()))
     all_rhymes = set().union(*(v['rhymes'] for v in inventories.values()))
-    if '?' in raw or '？' in raw:
-        warn(warnings, 'UNCERTAINTY_MARKER', '含原有疑问标记；保留，不能视为已确定读音。')
-    for marker in re.finditer(re.escape('/?'),raw):
-        warn(warnings, 'MANUAL_UNCERTAINTY', '/?表示人工存疑；审核完成仍可人工确认，疑问标记原样保留。', list(marker.span()))
     for i, ch in enumerate(raw):
         if ud.category(ch) in ['Cf', 'Cc'] and ch not in '\r\n\t':
             warn(warnings, 'INVISIBLE_CHARACTER', '含零宽/控制字符。', [i, i+1], codepoint=f'U+{ord(ch):04X}')
@@ -181,6 +178,17 @@ def parse_cell(raw, did, inventories, rules):
         buffer = ''
     while i < len(raw):
         ch = raw[i]
+        marker = UNCERTAINTY.match(raw, i)
+        if marker:
+            text = marker.group()
+            span = list(marker.span())
+            annotations.append(dict(text=text, span=span, group_depth=len(stack)))
+            if text == '/?':
+                warn(warnings, 'MANUAL_UNCERTAINTY', '此标记表示人工存疑；审核后仍可确认，标记原样保留。', span)
+            else:
+                warn(warnings, 'UNCERTAINTY_MARKER', '疑问标记原样保留。', span)
+            i = marker.end()
+            continue
         tm = TONES.match(raw, i)
         if tm:
             body = buffer.strip()
@@ -201,7 +209,7 @@ def parse_cell(raw, did, inventories, rules):
             else:
                 stack.pop()
             start = i+1
-        elif ch in SEPARATORS and not (ch == '/' and i+1 < len(raw) and raw[i+1] in '?？'):
+        elif ch in SEPARATORS:
             flush(i);branch += 1;start = i+1
         elif '\u4e00' <= ch <= '\u9fff':
             flush(i)
@@ -220,7 +228,7 @@ def parse_cell(raw, did, inventories, rules):
     flush(len(raw))
     for _, pos in stack:
         warn(warnings, 'UNBALANCED_BRACKET', '左括号没有配对的右括号。', [pos, pos+1])
-    if not syllables:
+    if not syllables and UNCERTAINTY.sub('', raw).strip():
         warn(warnings, 'NO_SYLLABLE', '非空格未解析到带调音节。')
     return dict(raw=raw, status='warning' if warnings else 'parsed_reference_only',
                 syllables=syllables, annotations=annotations, warnings=warnings)

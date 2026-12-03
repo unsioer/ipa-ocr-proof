@@ -252,6 +252,18 @@ class CollaborationStore:
                 raise Unauthorized
             if body.get('expected_author_id', user['id']) != user['id']:
                 raise Conflict('登录账号已更换，请切回原账号，或打开新页面重新开始。')
+            if body.get('action') == 'discard_draft':
+                rid = body.get('record_id')
+                if rid not in self.records or 'expected_draft_revision' not in body:
+                    raise ValueError('草稿位置或版本缺失。')
+                key = (user['id'], rid)
+                row = connection.execute('SELECT revision FROM drafts WHERE user_id=? AND record_id=?', key).fetchone()
+                if (row['revision'] if row else None) != body['expected_draft_revision']:
+                    raise Conflict('个人草稿已更新，请刷新后再放弃。')
+                if row:
+                    connection.execute('DELETE FROM drafts WHERE user_id=? AND record_id=? AND revision=?',
+                                       (*key, row['revision']))
+                return {'discarded': True}
             if body.get('expected_corpus_version') != self.corpus_version:
                 raise Conflict('语料版本已更新，请比较最新来源和默认读音后再保存。')
             rid = body.get('record_id')
@@ -338,6 +350,28 @@ class Presence:
                                                         for uid, peer in sorted(peers.items())])
 
 
+def regex_matcher(pattern):
+    import regex
+
+    try:
+        compiled = regex.compile(pattern, regex.IGNORECASE)
+    except regex.error as error:
+        raise ValueError(f'正则表达式无效：{error}') from error
+    deadline = time.monotonic() + 3
+
+    @lru_cache(maxsize=32768)
+    def matches(text):
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise ValueError('正则搜索超时，请简化表达式或缩小筛选范围。')
+        try:
+            return compiled.search(text, timeout=min(remaining, 0.025)) is not None
+        except TimeoutError as error:
+            raise ValueError('正则搜索超时，请简化表达式或缩小筛选范围。') from error
+
+    return matches
+
+
 class Catalog:
     """Query on the server; send only a small index/one word/one cell at a time."""
     CELL_FIELDS = ('record_id book_entry_id headword_raw dialect_id dialect_name pdf_page printed_page page_series word_column '
@@ -362,7 +396,16 @@ class Catalog:
     @staticmethod
     def options(query):
         opts={k:query.get(k,[default])[0] for k,default in [('q',''),('kind','all'),('filter','all'),('page','all'),('exclude_blank','1')]}
-        opts['q']=opts['q'].strip().lower()
+        regex_mode = query.get('regex', ['0'])[0]
+        if regex_mode not in ('0', '1'):
+            raise ValueError('正则筛选格式无效')
+        if regex_mode == '1':
+            if len(opts['q']) > 500:
+                raise ValueError('正则表达式最多 500 个字符。')
+            if opts['q']:
+                opts['regex_match'] = regex_matcher(opts['q'])
+        else:
+            opts['q'] = opts['q'].strip().lower()
         if len(opts['q'])>500 or opts['kind'] not in ('all','human','ocr','notes') or opts['filter'] not in ('all','issues','edited','manual-doubt','confirmed','pending','ai','drafts'):
             raise ValueError('未知筛选条件')
         if opts['page']!='all' and not opts['page'].isdigit():raise ValueError('页码格式无效')
@@ -382,7 +425,12 @@ class Catalog:
         human=r['record_id'] in self.human_ids
         kind=opts['kind']
         if not (kind=='all' or kind=='notes' and note or kind=='human' and human or kind=='ocr' and not human and not note):return False
-        if opts['q'] and not any(opts['q'] in str(v or '').lower() for v in (r['book_entry_id'],r['headword_raw'],r.get('dialect_name'),r['record_id'],value)):return False
+        if opts['q']:
+            fields = (r['book_entry_id'], r['headword_raw'], r.get('dialect_name'), r['record_id'], value)
+            match = opts.get('regex_match')
+            if match:
+                return any(match(str(field or '')) for field in fields)
+            return any(opts['q'] in str(field or '').lower() for field in fields)
         return True
 
     def matches_status(self,r,status,latest,conflict,value,confirmed):
@@ -505,6 +553,28 @@ def excel_text(value):
     if isinstance(value, str) and value.lstrip().startswith(('=', '+', '-', '@')):
         return "'" + value
     return value
+
+
+def export_wide_csv(output, records, latest_by_record):
+    dialects = {}
+    words = {}
+    for record in records:
+        word_id = record['book_entry_id']
+        _, readings = words.setdefault(word_id, (record['headword_raw'], {}))
+        if record.get('record_type', 'dialect_reading') != 'dialect_reading':
+            continue
+        dialect_id = record['dialect_id']
+        dialects.setdefault(dialect_id, record.get('dialect_name') or dialect_id)
+        if dialect_id in readings:
+            raise ValueError(f'词目 {word_id} 的调查点 {dialect_id} 有多格读音。')
+        fields = export_fields(record, latest_by_record.get(record['record_id']))
+        readings[dialect_id] = fields['current_value']
+
+    order = sorted(dialects, key=int)
+    writer = csv.writer(output)
+    writer.writerow(['编号', '词义', *(dialects[key] for key in order)])
+    for word_id, (headword, readings) in words.items():
+        writer.writerow(map(excel_text, (word_id, headword, *(readings.get(key, '') for key in order))))
 
 
 def export_csv(output, records, latest_by_record, confirmed, collaboration):
@@ -723,7 +793,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return self.respond(404, {'error': '未找到'})
             user = None
             if database:
-                if parsed.path in ('/login.css', '/theme.css', '/theme.js'):
+                if parsed.path in ('/login.css', '/theme.css', '/theme.js', '/contributions.js'):
                     try:
                         asset = (root / 'proof' / parsed.path[1:]).read_bytes()
                     except OSError:
@@ -822,7 +892,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                                     'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson', f'ocr-source.{fmt}')
             if parsed.path == '/api/export':
                 fmt = parse_qs(parsed.query).get('format', ['csv'])[0]
-                if fmt not in ('csv', 'jsonl', 'history', 'confirmed', 'drafts') or fmt == 'drafts' and not user:
+                if fmt not in ('csv', 'wide', 'jsonl', 'history', 'confirmed', 'drafts') or fmt == 'drafts' and not user:
                     return self.respond(400, {'error': '未知导出格式'})
                 if user:
                     with database.connect() as connection:
@@ -901,8 +971,8 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
         def export(self, fmt, snapshot):
             names = {'history': 'review-history.jsonl', 'drafts': 'proof-my-drafts.jsonl',
                      'jsonl': 'proof-current.jsonl', 'csv': 'proof-current.csv',
-                     'confirmed': 'proof-confirmed.csv'}
-            csv_output = fmt in ('csv', 'confirmed')
+                     'confirmed': 'proof-confirmed.csv', 'wide': 'proof-current-by-dialect.csv'}
+            csv_output = fmt in ('csv', 'wide', 'confirmed')
             kind = 'text/csv; charset=utf-8' if csv_output else 'application/x-ndjson'
             with tempfile.TemporaryFile(mode='w+b') as raw:
                 with io.TextIOWrapper(raw, encoding='utf-8-sig' if csv_output else 'utf-8', newline='') as output:
@@ -910,6 +980,8 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                         events = snapshot.events if fmt == 'history' else snapshot.drafts.values()
                         for event in events:
                             output.write(json.dumps(event, ensure_ascii=False) + '\n')
+                    elif fmt == 'wide':
+                        export_wide_csv(output, records, snapshot.latest)
                     elif csv_output:
                         export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
                     else:
