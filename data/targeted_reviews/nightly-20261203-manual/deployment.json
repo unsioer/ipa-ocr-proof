@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-03T21:46:52.437596+08:00",
+  "deployed": 6,
+  "positions": 8,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/nightly-1203-0dodf_kv",
+  "before_sha256": "0e8577830bd440c7a859e08725753a82c00dca84e95853621fdbede25bae4b84",
+  "sha256": "ddbea5f394df4c279ff51b36b8a4ae68112584ee504fd3ccbcb5f8aaae31f51e",
+  "ai_revisions_total": 6708,
+  "mysql_max_seq_at_deploy": 12711
+}
