@@ -22,6 +22,7 @@ import time
 import traceback
 import unicodedata
 import uuid
+from collections import Counter
 from functools import lru_cache
 from http.cookies import CookieError, SimpleCookie
 from types import SimpleNamespace
@@ -29,6 +30,8 @@ from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs, unquote
+
+from postprocess_ipa import normalize_current_reading
 
 ROOT = Path(__file__).absolute().parent.parent
 STATES = {'unreviewed', 'verified', 'needs_review', 'unreadable', 'not_applicable'}
@@ -173,6 +176,9 @@ def review_event(record, latest, body, reviewer):
     revision = latest['revision'] if latest else None
     if not isinstance(value, str) or len(value) > 10000 or not isinstance(note, str) or len(note) > 20000:
         raise ValueError('读音或备注格式无效')
+    value = normalize_current_reading(value)
+    if len(value) > 10000:
+        raise ValueError('规范化后的读音过长')
     if action not in ('draft', 'confirm'):
         raise ValueError('未知保存方式')
     statuses = {key: body.get(key, 'unreviewed') for key in ('text_status', 'diacritic_status', 'tone_status')}
@@ -384,8 +390,13 @@ class Catalog:
     def __init__(self, records, store):
         self.store = store
         self.words = {}
+        dialects = {}
         for record in records:
             self.words.setdefault(record['book_entry_id'], []).append(record)
+            did = record.get('dialect_id')
+            if did and record.get('dialect_association_status') != 'not_asserted_source_position_only':
+                dialects.setdefault(did, record.get('dialect_name') or did)
+        self.dialects = [dict(id=did, label=dialects[did]) for did in sorted(dialects)]
         # OCR rows can interleave word columns. Navigate in the displayed word order.
         self.records = [record for rows in self.words.values() for record in rows]
         self.printed_pages = {str(r['printed_page']) for r in self.records if r.get('printed_page') is not None}
@@ -394,8 +405,43 @@ class Catalog:
         self.positions = {record['record_id']: i for i, record in enumerate(self.records)}
 
     @staticmethod
+    def reviewer_key(review):
+        if not review or review.get('action') != 'confirm':
+            return ''
+        author = review.get('author_id')
+        if author:
+            return 'account:' + str(author)
+        return 'name:' + (review.get('reviewer') or '未署名')
+
+    def reviewer_options(self, latest):
+        reviewers = {}
+        for rid, review in latest.items():
+            pos = self.positions.get(rid)
+            if pos is None or self.records[pos]['base_fingerprint'] != review['base_fingerprint']:
+                continue
+            key = self.reviewer_key(review)
+            if key:
+                label = review.get('reviewer') or key.split(':', 1)[1]
+                timestamp = review.get('timestamp') or ''
+                if key not in reviewers or timestamp > reviewers[key][0]:
+                    reviewers[key] = (timestamp, label)
+        options = [dict(id=key, label=label) for key, (_, label) in reviewers.items()]
+        labels = Counter(option['label'] for option in options)
+        for option in options:
+            if labels[option['label']] > 1:
+                option['label'] += f"（{option['id'].split(':', 1)[1]}）"
+        return sorted(options, key=lambda option: (option['label'].casefold(), option['id']))
+
+    @staticmethod
     def options(query):
         opts={k:query.get(k,[default])[0] for k,default in [('q',''),('kind','all'),('filter','all'),('page','all'),('exclude_blank','1')]}
+        opts['dialect'] = query.get('dialect', [''])[0]
+        opts['reviewer'] = query.get('reviewer', [''])[0]
+        if opts['dialect'] and not re.fullmatch(r'[0-9]{1,3}', opts['dialect']):
+            raise ValueError('调查点编号无效')
+        if len(opts['reviewer']) > 250:
+            raise ValueError('校对者筛选条件过长')
+        opts['q'] = unicodedata.normalize('NFD', opts['q'].replace('\u0331', '\u0320'))
         regex_mode = query.get('regex', ['0'])[0]
         if regex_mode not in ('0', '1'):
             raise ValueError('正则筛选格式无效')
@@ -405,7 +451,7 @@ class Catalog:
             if opts['q']:
                 opts['regex_match'] = regex_matcher(opts['q'])
         else:
-            opts['q'] = opts['q'].strip().lower()
+            opts['q'] = normalize_current_reading(opts['q'].strip().lower())
         if len(opts['q'])>500 or opts['kind'] not in ('all','human','ocr','notes') or opts['filter'] not in ('all','issues','edited','manual-doubt','confirmed','pending','ai','drafts'):
             raise ValueError('未知筛选条件')
         if opts['page']!='all' and not opts['page'].isdigit():raise ValueError('页码格式无效')
@@ -416,12 +462,16 @@ class Catalog:
         latest=self.store.latest.get(r['record_id'])
         conflict=bool(latest and latest['base_fingerprint']!=r['base_fingerprint'])
         review=None if conflict else latest
-        value=review['value'] if review else r.get('postprocessed_value',r['base_value'])
+        value=current_reading(r, review)
         return latest,review,conflict,value
 
-    def in_scope(self,r,opts,value):
+    def in_scope(self,r,opts,value,review):
         if opts['page']!='all' and str(r['pdf_page'])!=opts['page']:return False
         note=r.get('dialect_association_status')=='not_asserted_source_position_only'
+        if opts['dialect'] and (note or r.get('dialect_id') != opts['dialect']):
+            return False
+        if opts['reviewer'] and self.reviewer_key(review) != opts['reviewer']:
+            return False
         human=r['record_id'] in self.human_ids
         kind=opts['kind']
         if not (kind=='all' or kind=='notes' and note or kind=='human' and human or kind=='ocr' and not human and not note):return False
@@ -429,8 +479,8 @@ class Catalog:
             fields = (r['book_entry_id'], r['headword_raw'], r.get('dialect_name'), r['record_id'], value)
             match = opts.get('regex_match')
             if match:
-                return any(match(str(field or '')) for field in fields)
-            return any(opts['q'] in str(field or '').lower() for field in fields)
+                return any(match(unicodedata.normalize('NFD', str(field or ''))) for field in fields)
+            return any(opts['q'] in unicodedata.normalize('NFD', str(field or '').lower()) for field in fields)
         return True
 
     def matches_status(self,r,status,latest,conflict,value,confirmed):
@@ -444,7 +494,7 @@ class Catalog:
         confirmed=bool(review and review['action']=='confirm')
         if opts['exclude_blank']=='1' and opts['filter']!='drafts' and BLANK_VALUE.fullmatch(value):
             return False
-        return self.in_scope(r,opts,value) and self.matches_status(r,opts['filter'],latest,conflict,value,confirmed)
+        return self.in_scope(r,opts,value,review) and self.matches_status(r,opts['filter'],latest,conflict,value,confirmed)
 
     def browse(self,query):
         opts=self.options(query);limit=int(query.get('limit',['100'])[0]);offset=int(query.get('offset',['0'])[0])
@@ -465,7 +515,7 @@ class Catalog:
                 if not blank and r.get('dialect_id') and r.get('dialect_association_status')!='not_asserted_source_position_only':
                     nonempty+=1
                     remaining+=not done
-                if not self.in_scope(r,opts,value):continue
+                if not self.in_scope(r,opts,value,review):continue
                 if blank and opts['exclude_blank']=='1':
                     if opts['filter']!='drafts':continue
                 else:
@@ -518,6 +568,7 @@ class Catalog:
         result=[];reviews={}
         for r in rows:
             small={k:r[k] for k in self.CELL_FIELDS if k in r}
+            small['postprocessed_value'] = current_reading(r, None)
             small['issues']=[dict(code=i.get('code'),message=i.get('message') or i.get('note','')) for i in r.get('issues',[])]
             warnings=r.get('postprocessing',{}).get('warnings',[])
             if warnings:small['postprocessing']={'warnings':[{k:w[k] for k in ('code','message') if k in w} for w in warnings]}
@@ -541,10 +592,15 @@ class ProofHTTPServer(ThreadingHTTPServer):
         super().server_bind()
 
 
+def current_reading(record, review):
+    value = review['value'] if review else record.get('postprocessed_value', record['base_value'])
+    return normalize_current_reading(value)
+
+
 def export_fields(record, latest):
     conflict = bool(latest and latest['base_fingerprint'] != record['base_fingerprint'])
     current = None if conflict else latest
-    value = current['value'] if current else record.get('postprocessed_value', record['base_value'])
+    value = current_reading(record, current)
     return dict(current_review=current, stale_review=latest if conflict else None,
                 source_conflict=conflict, manual_uncertainty='/?' in value, current_value=value)
 
@@ -841,9 +897,15 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     if parsed.path == '/api/bootstrap':
                         data = dict(api_version=2, records=len(records), words=len(catalog.words),
                                     writable=writable, corpus_version=corpus_version,
-                                    pages=[dict(pdf_page=p, printed_page=n) for p, n in pages], index_page_size=100)
+                                    pages=[dict(pdf_page=p, printed_page=n) for p, n in pages], index_page_size=100,
+                                    dialects=catalog.dialects)
                         if user:
                             data['user'] = dict(user)
+                            with database.connect() as connection:
+                                data['reviewers'] = catalog.reviewer_options(database.current_confirmations(connection))
+                        else:
+                            with store.lock:
+                                data['reviewers'] = catalog.reviewer_options(store.latest)
                     elif user:
                         rid = query.get('record_id', [''])[0] if parsed.path == '/api/cell' else None
                         word_ids = None

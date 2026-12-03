@@ -50,6 +50,9 @@ td:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overfl
 .ipa-tooltip-description{font:11px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--muted);overflow-wrap:anywhere}
 .search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;gap:6px;margin-bottom:8px}
 .search-row #search{min-width:0;margin:0}
+.index-scope-filters{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 8px;align-items:center;margin-bottom:8px}
+.index-scope-filters label{color:var(--muted);font-size:12px}
+.index-scope-filters select{min-width:0;width:100%;margin:0}
 .regex-toggle{display:flex;align-items:center;gap:4px;padding:0 6px;color:var(--muted);font-size:12px;white-space:nowrap;cursor:pointer}
 .search-row .regex-toggle input{width:auto;margin:0;accent-color:var(--ink)}
 #search-error:not(:empty){margin:4px 0;color:var(--ink);font-size:12px;overflow-wrap:anywhere}

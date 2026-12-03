@@ -12,13 +12,17 @@ from parse_phonology import csv_rows, inventory, parse_cell
 ROOT = Path(__file__).absolute().parents[1]
 RULE = 'rhyme_gamma_to_rams_horn_v1'
 G_RULE = 'ascii_g_to_ipa_g_v1'
-PIPELINE = 'ipa_postprocessing_v18'
+PIPELINE = 'ipa_postprocessing_v20'
 GREEK_GAMMA_RULE = 'greek_gamma_to_ipa_gamma_v1'
 DENTAL_N_RULE = 'dental_n_to_curled_n_v1'
 RHYME_L_RULE = 'rhyme_retroflex_lateral_to_apical_vowel_v1'
 FINAL_B_RULE = 'pre_tone_b_to_open_back_rounded_v1'
 ASCII_TONE_RULE = 'ascii_tone_digits_to_superscript_v1'
 LOW_LINE_RULE = 'macron_below_to_combining_minus_v1'
+RHOTIC_SCHWA_RULE = 'rhotic_schwa_to_r_colored_schwa_v1'
+RHOTIC_SCHWA = re.compile(r'ə[\u0320\u0331]˞|ə˞[\u0320\u0331]?|ɚ\u0331')
+SYLLABIC_M_RULE = 'syllabic_m_dot_to_vertical_line_v1'
+SYLLABIC_M = re.compile(r'(?:m[\u0300-\u036f]*\u0323|ṃ)[\u0300-\u036f]*(?=[⁰¹²³⁴⁵⁶⁷⁸⁹0-9])')
 PLAIN_U_RULE = 'u_back_unrounded_to_back_unrounded_v1'
 SUPERSCRIPT_U_RULE = 'u_superscript_u_to_back_unrounded_v1'
 IOTA_RULE = 'latin_iota_to_retroflex_hook_v1'
@@ -29,25 +33,36 @@ U_RHYME_TARGET = 'ɯ̠'
 CHAR_RULES = {'ε':('ɛ','greek_epsilon_to_latin_open_e_v1'), 'g':('ɡ',G_RULE), 'ç':('ɕ','c_cedilla_to_ipa_curl_c_v1'),
               'A':('ᴀ','ascii_A_to_small_capital_A_v1'), 'E':('ᴇ','ascii_E_to_small_capital_E_v1'),
               '\u0331':('\u0320',LOW_LINE_RULE), 'ω':('ɷ','greek_omega_to_closed_omega_v1')}
-# One-codepoint-to-two expansions: ɚ→ə+U+02DE and the IPA affricate ligature
-# digraphs. The rhotic hook U+02DE is a spacing modifier, matching the encoding
-# already used in the corpus and the reference tables. None of these seven
-# characters occur in 音系.csv; they are exact user-authorized mappings.
-EXPANSION_RULES = {'\u025a':('ə\u02de','r_colored_schwa_to_schwa_rhotic_hook_v1'),
-                   '\u02a3':('dz','dz_digraph_to_letter_pair_v1'),
+EXPANSION_RULES = {'\u02a3':('dz','dz_digraph_to_letter_pair_v1'),
                    '\u02a4':('dʒ','dezh_digraph_to_letter_pair_v1'),
                    '\u02a5':('dʑ','dzcurl_digraph_to_letter_pair_v1'),
                    '\u02a6':('ts','ts_digraph_to_letter_pair_v1'),
                    '\u02a7':('tʃ','tesh_digraph_to_letter_pair_v1'),
                    '\u02a8':('tɕ','tcurl_digraph_to_letter_pair_v1')}
 RULE_IDS = [RULE, *(rule for _,rule in CHAR_RULES.values()), U_RHYME_RULE, S_RETRACTED_RULE, IOTA_RULE, PLAIN_U_RULE, ASCII_TONE_RULE, FINAL_B_RULE, SUPERSCRIPT_U_RULE,
-            *(rule for _,rule in EXPANSION_RULES.values()), RHYME_L_RULE, DENTAL_N_RULE, GREEK_GAMMA_RULE]
+            *(rule for _,rule in EXPANSION_RULES.values()), RHYME_L_RULE, DENTAL_N_RULE, GREEK_GAMMA_RULE,
+            RHOTIC_SCHWA_RULE, SYLLABIC_M_RULE]
 VOWELS = set('aeiouyæɑɒɔəɛεɤɪɯɷɸɿʅʉʌʏᴀᴇœʊᴅω')
 CONSONANTS = set('bcdfghjklmnpqrstvwxzŋȵɕɖɟɡɣɦɬɲɳʂʈʐʑʔχçʝʃʒɭɽɾɹɻɱɴɢʁʋʎθðẓ')
 
 
 def without_marks(text):
     return ''.join(c for c in text if not ud.category(c).startswith('M'))
+
+
+def rhotic_schwa_replacement(text):
+    return 'ɚ' if text == 'ə˞' else 'ɚ\u0320'
+
+
+def syllabic_m_replacement(text):
+    return text.replace('ṃ', 'm\u0329').replace('\u0323', '\u0329')
+
+
+def normalize_current_reading(text):
+    text = text.replace('\u0331', '\u0320')
+    text = RHOTIC_SCHWA.sub(lambda match: rhotic_schwa_replacement(match.group()), text)
+    text = SYLLABIC_M.sub(lambda match: syllabic_m_replacement(match.group()), text)
+    return ud.normalize('NFD', text)
 
 
 @lru_cache(maxsize=1)
@@ -81,6 +96,13 @@ def gamma_postprocess(raw, dialect_id=None):
         body = syllable['body_raw']; start = syllable['span'][0]
         positions = [i for i,c in enumerate(body) if c=='ɣ']
         if not positions: continue
+        end = syllable['span'][1]
+        if raw[start:start+len(body)] != body or (start and raw[start-1] in '?？'):
+            covered.update(i for i in range(start, end) if raw[i] == 'ɣ')
+            warnings.append(dict(code='GAMMA_POSITION_UNRESOLVED', span=syllable['span'],
+                                 fragment=raw[start:end],
+                                 message='疑问标记邻接ɣ所在音节，保留原串待核。'))
+            continue
         covered.update(start+i for i in positions)
         plain = without_marks(body)
         analyses = []
@@ -193,9 +215,13 @@ def postprocess(raw, dialect_id=None):
     sequence_pattern = r's̠|(?:u̠|u)+ɯ̠|u+ɯ' if collapse_u else r's̠|u+ɯ'
     if 'uᵘ' in raw and not reference_has_rhyme_text('uᵘ'):
         sequence_pattern += '|uᵘ'
-    pattern = re.compile(sequence_pattern + '|n̪')
+    pattern = re.compile(sequence_pattern + '|n̪|' + RHOTIC_SCHWA.pattern + '|' + SYLLABIC_M.pattern)
     def sequence_mapping(match):
         text=match.group()
+        if text.startswith(('m', 'ṃ')):
+            return SYLLABIC_M_RULE, syllabic_m_replacement(text)
+        if RHOTIC_SCHWA.fullmatch(text):
+            return RHOTIC_SCHWA_RULE, rhotic_schwa_replacement(text)
         if text == 'n̪':
             return DENTAL_N_RULE, 'ȵ'
         if text == 'uᵘ':

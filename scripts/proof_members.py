@@ -163,12 +163,13 @@ def _contribution_chart(days, daily_counts, names):
     plot_w = w - left - right
     plot_h = h - top - bottom
     xs = [left + (plot_w * i / max(1, len(days) - 1)) for i in range(len(days))]
-    col_step = plot_w / max(1, len(days) - 1)
 
     def y_pos(val):
         return top + plot_h - (plot_h * val / y_top)
 
-    svg = [f'<svg class="contrib-chart" viewBox="0 0 {w} {h}" role="img" aria-label="近 7 日各用户每日确认格数折线图（北京时间）">']
+    svg = [f'<svg class="contrib-chart" viewBox="0 0 {w} {h}" tabindex="0" role="img" '
+           'aria-label="近 7 日各用户每日确认格数（北京时间）。可点击图表或用左右方向键选择日期。">',
+           f'<rect width="{w}" height="{h}" fill="transparent"/>']
     for i in range(5):
         v = y_step * i
         y = y_pos(v)
@@ -180,18 +181,13 @@ def _contribution_chart(days, daily_counts, names):
 
     svg.append(f'<line class="chart-guide" x1="0" y1="{top}" x2="0" y2="{top + plot_h}" hidden/>')
 
-    for i, x in enumerate(xs):
-        rx = max(left - col_step / 2, x - col_step / 2)
-        rw = col_step
-        svg.append(f'<rect class="chart-hit" data-day-index="{i}" x="{rx:.1f}" y="{top}" width="{rw:.1f}" height="{plot_h}"/>')
-
     for uid, uname, _, color, pts in series:
         coords = ' '.join(f'{x:.1f},{y_pos(c):.1f}' for x, (_, c, _) in zip(xs, pts))
         svg.append(f'<polyline class="chart-line" fill="none" stroke="{color}" points="{coords}"/>')
-        for i, (x, (d, c, ev)) in enumerate(zip(xs, pts)):
+        for x, (_, c, _) in zip(xs, pts):
             y = y_pos(c)
             svg.append(
-                f'<circle class="chart-dot" data-day-index="{i}" cx="{x:.1f}" cy="{y:.1f}" r="3.8" fill="{color}"/>'
+                f'<circle class="chart-dot" cx="{x:.1f}" cy="{y:.1f}" r="3.8" fill="{color}"/>'
             )
     svg.append('</svg>')
 
@@ -222,7 +218,7 @@ def _contribution_chart(days, daily_counts, names):
         '<h2>近 7 日每日趋势</h2>'
         f'<div class="chart-wrap" data-chart="{esc(chart_json)}">'
         + ''.join(svg)
-        + '<div class="chart-tooltip" hidden></div>'
+        + '<div class="chart-tooltip" role="status" aria-atomic="true" hidden></div>'
         + f'<ul class="chart-legend">{legend_items}</ul></div>'
     )
 

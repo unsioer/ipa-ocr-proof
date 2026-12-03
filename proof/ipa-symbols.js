@@ -1,7 +1,7 @@
 window.IPA_PALETTE = {
   "source": "data/excel_csv/音系.csv",
   "source_sha256": "6c9e2c894f1fc9ac0e781585580e5cbe0d55c8401026d0569798d6351687cb29",
-  "note": "参考音系表输入候选，U+0331按用户约定映射为U+0320；不表示已经对图审定。",
+  "note": "参考音系表输入候选，U+0331用U+0320表示，儿化央元音用ɚ表示；不表示已经对图审定。",
   "groups": [
     {
       "id": "letters",
@@ -42,6 +42,10 @@ window.IPA_PALETTE = {
         {
           "value": "ə",
           "names": "LATIN SMALL LETTER SCHWA"
+        },
+        {
+          "value": "ɚ",
+          "names": "LATIN SMALL LETTER SCHWA WITH HOOK"
         },
         {
           "value": "ɛ",
@@ -488,8 +492,8 @@ window.IPA_PALETTE = {
           "names": "LATIN SMALL LETTER O + COMBINING CEDILLA + COMBINING MINUS SIGN BELOW"
         },
         {
-          "value": "uə˞",
-          "names": "LATIN SMALL LETTER U + LATIN SMALL LETTER SCHWA + MODIFIER LETTER RHOTIC HOOK"
+          "value": "uɚ",
+          "names": "LATIN SMALL LETTER U + LATIN SMALL LETTER SCHWA WITH HOOK"
         },
         {
           "value": "uɛ",
@@ -600,16 +604,16 @@ window.IPA_PALETTE = {
           "names": "LATIN SMALL LETTER SCHWA + LATIN SMALL LETTER N"
         },
         {
-          "value": "ə˞",
-          "names": "LATIN SMALL LETTER SCHWA + MODIFIER LETTER RHOTIC HOOK"
-        },
-        {
           "value": "ə̠",
           "names": "LATIN SMALL LETTER SCHWA + COMBINING MINUS SIGN BELOW"
         },
         {
-          "value": "ə̠˞",
-          "names": "LATIN SMALL LETTER SCHWA + COMBINING MINUS SIGN BELOW + MODIFIER LETTER RHOTIC HOOK"
+          "value": "ɚ",
+          "names": "LATIN SMALL LETTER SCHWA WITH HOOK"
+        },
+        {
+          "value": "ɚ̠",
+          "names": "LATIN SMALL LETTER SCHWA WITH HOOK + COMBINING MINUS SIGN BELOW"
         },
         {
           "value": "ɛ",
@@ -784,7 +788,7 @@ window.IPA_PALETTE = {
         {
           "value": "˞",
           "names": "MODIFIER LETTER RHOTIC HOOK",
-          "label": "儿化标记，如 ə˞"
+          "label": "儿化钩，置于元音后"
         }
       ]
     }

@@ -16,6 +16,8 @@
     if (!days.length) return;
 
     let activeIdx = -1;
+    let selectedIdx = -1;
+    if (window.matchMedia('(hover: none)').matches) wrap.dataset.touch = '';
 
     function renderTooltip(idx) {
         const day = days[idx];
@@ -72,8 +74,9 @@
         const margin = 12;
         let left = anchorX + margin;
         if (left + tipW > wrapRect.width - 8) {
-            left = Math.max(8, anchorX - tipW - margin);
+            left = anchorX - tipW - margin;
         }
+        left = Math.max(8, Math.min(left, wrapRect.width - tipW - 8));
         tip.style.left = `${Math.round(left)}px`;
         tip.style.top = '14px';
     }
@@ -93,12 +96,39 @@
         if (guide) guide.setAttribute('hidden', '');
     }
 
-    svg.addEventListener('pointermove', (event) => {
-        const target = event.target.closest('[data-day-index]');
-        if (!target) return;
-        const idx = Number(target.getAttribute('data-day-index'));
-        if (Number.isInteger(idx)) show(idx);
-    });
+    function dayAt(clientX) {
+        const rect = svg.getBoundingClientRect();
+        const x = (clientX - rect.left) * data.width / rect.width;
+        return days.reduce((nearest, day, idx) =>
+            Math.abs(day.x - x) < Math.abs(days[nearest].x - x) ? idx : nearest, 0);
+    }
 
-    svg.addEventListener('pointerleave', hide);
+    svg.addEventListener('pointermove', (event) => {
+        if (event.pointerType === 'mouse' && !('touch' in wrap.dataset)) show(dayAt(event.clientX));
+    });
+    svg.addEventListener('pointerdown', (event) => {
+        if (event.pointerType === 'touch') wrap.dataset.touch = '';
+    });
+    svg.addEventListener('click', (event) => {
+        selectedIdx = dayAt(event.clientX);
+        show(selectedIdx);
+    });
+    svg.addEventListener('pointerleave', () => {
+        if (selectedIdx >= 0) show(selectedIdx);
+        else hide();
+    });
+    svg.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+            selectedIdx = -1;
+            hide();
+            return;
+        }
+        let next = activeIdx < 0 ? days.length - 1 : activeIdx;
+        if (event.key === 'ArrowLeft' && activeIdx >= 0) next--;
+        else if (event.key === 'ArrowRight' && activeIdx >= 0) next++;
+        else if (!['ArrowLeft', 'ArrowRight', 'Enter', ' '].includes(event.key)) return;
+        event.preventDefault();
+        selectedIdx = Math.min(days.length - 1, Math.max(0, next));
+        show(selectedIdx);
+    });
 })();

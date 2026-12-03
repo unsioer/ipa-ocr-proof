@@ -120,7 +120,8 @@ body {
     border-radius: 8px;
     background: var(--ui-surface, #fff);
 }
-.contrib-chart { display: block; width: 100%; height: auto; overflow: visible; }
+.contrib-chart { display: block; width: 100%; height: auto; overflow: visible; cursor: crosshair; touch-action: pan-y pinch-zoom; }
+.contrib-chart:focus-visible { outline: 2px solid var(--ui-ink, #223d36); outline-offset: 2px; }
 .chart-grid { stroke: var(--ui-line, #d9ddd2); stroke-width: 1; }
 .chart-axis { fill: var(--ui-muted, #54685f); font-size: 11px; font-variant-numeric: tabular-nums; }
 .chart-line { stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -140,14 +141,14 @@ body {
 .legend-swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
 .chart-empty { color: var(--ui-muted, #54685f); font-size: 0.9rem; margin: 0 0 20px; }
 .chart-wrap { position: relative; }
-.chart-hit { fill: transparent; cursor: crosshair; }
 .chart-guide { stroke: var(--ui-muted, #54685f); stroke-dasharray: 3 3; stroke-width: 1; opacity: 0.6; pointer-events: none; }
+.chart-guide[hidden] { display: none; }
 .chart-line { pointer-events: none; }
 .chart-tooltip {
     position: absolute;
     z-index: 10;
     min-width: 168px;
-    max-width: 260px;
+    max-width: min(260px, calc(100% - 16px));
     padding: 8px 10px;
     border: 1px solid var(--ui-line, #d9ddd2);
     border-radius: 8px;
@@ -184,3 +185,16 @@ body {
     white-space: nowrap;
 }
 .chart-tip-empty { color: var(--ui-muted, #54685f); }
+body:has(.chart-wrap[data-touch]) { align-items: start; }
+.chart-wrap[data-touch] .chart-tooltip {
+    position: static;
+    min-width: 0;
+    max-width: none;
+    margin-top: 8px;
+    box-shadow: none;
+}
+.chart-wrap[data-touch] .chart-tip-name {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.chart-wrap[data-touch] .chart-axis { font-size: 16px; }
