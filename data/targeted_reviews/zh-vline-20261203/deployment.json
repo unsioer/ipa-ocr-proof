@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-03T10:08:45.102586+08:00",
+  "deployed": 88,
+  "positions": 88,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/zh-vline-1203-p59ksw2x",
+  "before_sha256": "fe4b001081ec7c0698c927bd1d100af7095d9bbebd9c002815e6eeac73ebecbc",
+  "sha256": "2ad6bbdc44be5076f0439fa815c8c87a144691f06d9d2cfd24aef53cfde2f045",
+  "ai_revisions_total": 6677,
+  "mysql_max_seq_at_deploy": 9845
+}

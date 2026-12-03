@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-03T09:49:53.174410+08:00",
+  "deployed": 214,
+  "positions": 219,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/s-dental-1203-b50l2wpm",
+  "before_sha256": "60434f2328127de555a4e88342c17a3fabc29753e3a90d5afdc26e9726780fe3",
+  "sha256": "fe4b001081ec7c0698c927bd1d100af7095d9bbebd9c002815e6eeac73ebecbc",
+  "ai_revisions_total": 6589,
+  "mysql_max_seq_at_deploy": 9757
+}
