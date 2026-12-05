@@ -59,6 +59,8 @@ def syllabic_m_replacement(text):
 
 
 def normalize_current_reading(text):
+    text = text.replace('\u200b', '').replace('\u00a0', ' ')
+    text = text.replace('\u03b5', '\u025b')
     text = text.replace('\u0331', '\u0320')
     text = RHOTIC_SCHWA.sub(lambda match: rhotic_schwa_replacement(match.group()), text)
     text = SYLLABIC_M.sub(lambda match: syllabic_m_replacement(match.group()), text)

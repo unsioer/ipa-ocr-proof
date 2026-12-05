@@ -441,14 +441,20 @@ async function ensureEvidence(){
  }catch(error){if(error.name!=='AbortError'&&selected?.record_id===rid)$('sources').textContent=$('history').textContent=`详情读取未完成：${error.message}`;}
  finally{if(detailFlight===flight)detailFlight=null;}
 }
+function formatReviewTime(value){
+ if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:?\d{2})$/i.test(value))return value??'';
+ const time=Date.parse(value);
+ if(!Number.isFinite(time))return value;
+ return new Date(time+8*60*60*1000).toISOString().slice(0,19).replace('T',' ')+' UTC+8';
+}
 function renderEvidence(r,cellEvents=[]){
  $('sources').innerHTML=(r.sources||[]).map(s=>`<div class="source"><strong>${esc(s.method||s.source||'来源')}</strong><div class="ipa">${s.provenance==='not_run'?'（未运行）':esc(s.raw)||'（空）'}</div>${s.cell?`<small>${esc(s.cell)}</small>`:''}</div>`).join('')+(r.source_annotations?.length?`<div class="source"><strong>原书符号注记</strong><pre>${esc(JSON.stringify(r.source_annotations,null,2))}</pre></div>`:'')+(r.historical_review?`<div class="source"><strong>历史核查（不等于当前值已审定）</strong><pre>${esc(JSON.stringify(r.historical_review,null,2))}</pre></div>`:'');
  if(r.context_crop_path)$('sources').innerHTML+=`<div class="source"><a href="${esc(asset(r.context_crop_path))}" target="_blank" rel="noopener">查看完整上下文切片 ↗</a></div>`;
  if(r.postprocessing?.changes?.length){const rules=[...new Set(r.postprocessing.changes.map(c=>c.rule_id==='rhyme_gamma_to_rams_horn_v1'?'韵母位置 ɣ → ɤ':`${c.old} → ${c.new}`))].join('；');$('sources').innerHTML+=`<div class="source"><strong>后处理：${esc(rules)}（非人工审定）</strong><div class="ipa">${esc(r.base_value)} → ${esc(r.pre_ai_postprocessed_value??r.postprocessed_value)}</div><small>OCR与人工原值保留；已有网页修订优先。</small></div>`;}
  if(r.layout_status==='needs_review')$('sources').innerHTML+='<div class="source"><strong>扫描边界待核</strong><p>原书外框超出扫描范围；当前高亮只定位可见图像区域，不能据此确定原边界。</p></div>';
  if(r.historical_layout_revisions?.length)$('sources').innerHTML+=`<div class="source"><strong>定位修订（非读音修订）</strong><pre>${esc(JSON.stringify(r.historical_layout_revisions,null,2))}</pre></div>`;
- const savedHistory=cellEvents.slice().reverse().map(e=>`<div class="history-event"><strong>${esc(e.timestamp)} · ${esc(e.reviewer)} · ${e.action==='confirm'?'人工确认':'草稿'}</strong><div class="ipa">${esc(e.old_value)} → ${esc(e.value)}</div><div>${esc(e.note)}</div></div>`).join('');
- const sourceHistory=(r.historical_revisions||[]).slice().reverse().map(e=>`<div class="history-event"><strong>${esc(e.date)} · ${esc(e.reviewer)} · ${esc(e.layer)}</strong><div class="ipa">${esc(e.old_value)} → ${esc(e.new_value)}</div><div>${esc(e.reason)}</div></div>`).join('');
+ const savedHistory=cellEvents.slice().reverse().map(e=>`<div class="history-event"><strong>${esc(formatReviewTime(e.timestamp))} · ${esc(e.reviewer)} · ${e.action==='confirm'?'人工确认':'草稿'}</strong><div class="ipa">${esc(e.old_value)} → ${esc(e.value)}</div><div>${esc(e.note)}</div></div>`).join('');
+ const sourceHistory=(r.historical_revisions||[]).slice().reverse().map(e=>`<div class="history-event"><strong>${esc(formatReviewTime(e.date))} · ${esc(e.reviewer)} · ${esc(e.layer)}</strong><div class="ipa">${esc(e.old_value)} → ${esc(e.new_value)}</div><div>${esc(e.reason)}</div></div>`).join('');
  $('history').innerHTML=savedHistory+sourceHistory||'尚无已落盘修订。';
 }
 let inputCheckTimer, inputCheckRequest;
@@ -508,7 +514,7 @@ function updateSelection(){
  const draftConflict=(draft||savedDraft)&&(base._expectedRevision!==(reviews[r.record_id]?.revision??null)||
    base._expectedDraftRevision!==(savedDraft?.revision??null)||base._baseFingerprint!==r.base_fingerprint||base._corpusVersion!==r.corpus_version);
  $('compare-latest').hidden=!collaborative||!draftConflict;
- $('save-message').textContent=draftConflict?'草稿基于较早的修订或来源，请比较最新版本。':draft?'有未保存草稿，关闭网页前请保存。':savedDraft?`个人草稿 · ${savedDraft.timestamp}`:sourceConflict(r)?'需重新校对：已显示更新后的来源值，旧确认已失效。':rev?`已保存 · ${rev.timestamp}`:'尚无修订。原有来源值完整保留。';
+ $('save-message').textContent=draftConflict?'草稿基于较早的修订或来源，请比较最新版本。':draft?'有未保存草稿，关闭网页前请保存。':savedDraft?`个人草稿 · ${formatReviewTime(savedDraft.timestamp)}`:sourceConflict(r)?'需重新校对：已显示更新后的来源值，旧确认已失效。':rev?`已保存 · ${formatReviewTime(rev.timestamp)}`:'尚无修订。原有来源值完整保留。';
  editingState();
  if(!$('page-view').hidden){document.querySelector('.inspector').scrollTop=0;requestAnimationFrame(centerPageSelection);}
 }

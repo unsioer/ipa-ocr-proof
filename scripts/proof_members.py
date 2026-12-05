@@ -202,6 +202,8 @@ def _contribution_chart(days, daily_counts, names):
         day_payload.append({
             'date': d.isoformat(),
             'x': round(xs[i], 1),
+            'totalCells': len({rid for uid in names for rid in daily_counts.get(uid, {}).get(d, {})}),
+            'totalEvents': sum(ev for _, ev, _, _, _ in active),
             'items': [
                 {'name': uname, 'color': color, 'cells': c, 'events': ev}
                 for c, ev, _, uname, color in active
@@ -265,14 +267,14 @@ def contribution_table(connection, now=None):
                        f"<td>{cells:,}</td><td>{events:,}</td></tr>" for uid, cells, events in stats)
         total_cells = len({rid for cells in counts.values() for rid in cells})
         total_events = sum(events for _, _, events in stats)
-        tables.append(f'<h2>{title}</h2><table class="contributions"><thead><tr><th scope="col">用户</th>'
+        tables.append(f'<section><h2>{title}</h2><table class="contributions"><thead><tr><th scope="col">用户</th>'
                       '<th scope="col">确认格数</th><th scope="col">确认次数</th></tr></thead>'
                       f'<tbody>{body}</tbody><tfoot><tr><th scope="row">全体用户</th>'
-                      f'<td>{total_cells:,}</td><td>{total_events:,}</td></tr></tfoot></table>')
+                      f'<td>{total_cells:,}</td><td>{total_events:,}</td></tr></tfoot></table></section>')
     chart = _contribution_chart(days, daily_counts, names)
-    return ('<p>按北京时间统计共享人工确认。近 7 日含今天及前 6 天。'
+    return ('<div class="contribution-content"><p>按北京时间统计共享人工确认。近 7 日含今天及前 6 天。'
             '同一格重复确认按格去重，确认次数逐次累计。全体用户的格数也跨账号去重。</p>'
-            + chart + ''.join(tables))
+            + '<section>' + chart + '</section>' + ''.join(tables) + '</div>')
 
 def render(path, prefix, db, token, message=''):
     prefix=esc(prefix)

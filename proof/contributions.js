@@ -28,6 +28,11 @@
         head.textContent = day.date;
         tip.appendChild(head);
 
+        const total = document.createElement('div');
+        total.className = 'chart-tip-total';
+        total.textContent = `当日总计 ${day.totalCells.toLocaleString()} 格（${day.totalEvents.toLocaleString()} 次）`;
+        tip.appendChild(total);
+
         if (!day.items || !day.items.length) {
             const empty = document.createElement('div');
             empty.className = 'chart-tip-empty';

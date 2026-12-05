@@ -36,7 +36,8 @@ from postprocess_ipa import normalize_current_reading
 ROOT = Path(__file__).absolute().parent.parent
 STATES = {'unreviewed', 'verified', 'needs_review', 'unreadable', 'not_applicable'}
 BLANK_VALUE = re.compile(r'[\s\u200b\ufeff]*')
-FRONTEND_FILES = ('index.html', 'style.css', 'ipa-symbols.js', 'app.js', 'live-reload.js', 'theme.js', 'theme.css')
+IPA_WEBFONT = 'CharisSIL-Regular-6.200.woff2'
+FRONTEND_FILES = ('index.html', 'style.css', 'ipa-symbols.js', 'app.js', 'live-reload.js', 'theme.js', 'theme.css', IPA_WEBFONT)
 SESSION_COOKIE = 'yi_proof_session'
 BUILD_INPUTS = (
     'scripts/build_proof_corpus.py', 'scripts/postprocess_ipa.py',
@@ -848,6 +849,8 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
             if parsed is None:
                 return self.respond(404, {'error': '未找到'})
             user = None
+            if parsed.path == f'/proof/{IPA_WEBFONT}':
+                return self.get_route(parsed, user)
             if database:
                 if parsed.path in ('/login.css', '/theme.css', '/theme.js', '/contributions.js'):
                     try:
@@ -992,7 +995,8 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     base = f'<base href="{base_path}/proof/"><meta name="proof-collaboration" content="1">'.encode()
                     raw = raw.replace(b'<head>', b'<head>' + base, 1)
                 raw = raw.replace(b'</head>', meta + b'</head>', 1)
-            return self.respond(200, raw, mimetypes.guess_type(str(target))[0] or 'application/octet-stream')
+            mime = 'font/woff2' if target.name == IPA_WEBFONT else mimetypes.guess_type(str(target))[0]
+            return self.respond(200, raw, mime or 'application/octet-stream')
 
         def serve_image(self, target):
             with target.open('rb') as source:
