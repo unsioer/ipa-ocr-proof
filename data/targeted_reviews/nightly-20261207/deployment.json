@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-07T10:57:29.869456+08:00",
+  "deployed": 7,
+  "positions": 7,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/nightly-1207-eos8m1_3",
+  "before_sha256": "ddbea5f394df4c279ff51b36b8a4ae68112584ee504fd3ccbcb5f8aaae31f51e",
+  "sha256": "a01f35d4c472eca9bc2eb0249c4da7a6e4e8035e7153a54496d3a0c5ed68fd59",
+  "ai_revisions_total": 6715,
+  "mysql_max_seq_at_deploy": 21146
+}

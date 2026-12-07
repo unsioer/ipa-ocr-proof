@@ -1,0 +1,12 @@
+{
+  "deployed_at": "2026-12-07T15:11:11.081809+08:00",
+  "deployed": 206,
+  "positions": 237,
+  "skipped": [],
+  "skipped_count": 0,
+  "backup": "/root/ipa-ocr-proof-deployment-backups/small-cap-d-1207-rarttmx1",
+  "before_sha256": "a01f35d4c472eca9bc2eb0249c4da7a6e4e8035e7153a54496d3a0c5ed68fd59",
+  "sha256": "64ef027b879e16a3c5acc6f8afa1c36b6a2a9dd2514da8874fe755d601c1302b",
+  "ai_revisions_total": 6921,
+  "mysql_max_seq_at_deploy": 22911
+}
