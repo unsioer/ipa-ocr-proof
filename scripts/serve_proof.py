@@ -22,6 +22,7 @@ import time
 import traceback
 import unicodedata
 import uuid
+import weakref
 from collections import Counter
 from functools import lru_cache
 from http.cookies import CookieError, SimpleCookie
@@ -106,8 +107,9 @@ def code_digest(folder, names):
 
 
 class ReviewStore:
-    def __init__(self, records, path):
+    def __init__(self, records, path, read_record=None):
         self.records = {r['record_id']: r for r in records}
+        self.read_record = read_record or self.records.__getitem__
         self.path = Path(path)
         self.lock = threading.Lock()
         self.retired = False
@@ -150,7 +152,7 @@ class ReviewStore:
             rid = body.get('record_id')
             if rid not in self.records:
                 raise ValueError('未知来源格')
-            record = self.records[rid]
+            record = self.read_record(rid)
             latest = self.latest.get(rid)
             revision = latest['revision'] if latest else None
             if body.get('expected_revision') != revision:
@@ -221,8 +223,9 @@ class Unauthorized(Exception):
 
 
 class CollaborationStore:
-    def __init__(self, records, database, corpus_version):
+    def __init__(self, records, database, corpus_version, read_record=None):
         self.records = {r['record_id']: r for r in records}
+        self.read_record = read_record or self.records.__getitem__
         self.database = database
         self.corpus_version = corpus_version
         self.lock = threading.Lock()
@@ -276,7 +279,7 @@ class CollaborationStore:
             rid = body.get('record_id')
             if rid not in self.records:
                 raise ValueError('未知来源格')
-            record = self.records[rid]
+            record = self.read_record(rid)
             if body.get('base_fingerprint') != record['base_fingerprint']:
                 raise Conflict('来源已更新，请比较最新来源后再保存。')
             latest = self.event(connection.execute(
@@ -388,8 +391,9 @@ class Catalog:
     REVIEW_FIELDS = ('record_id revision previous_revision base_fingerprint value note reviewer action reviewed_by '
                      'timestamp text_status diacritic_status tone_status manual_uncertainty chinese_loanword author_id previous_shared_revision').split()
 
-    def __init__(self, records, store):
+    def __init__(self, records, store, read_record=None):
         self.store = store
+        self.read_record = read_record
         self.words = {}
         dialects = {}
         for record in records:
@@ -568,6 +572,8 @@ class Catalog:
         opts=self.options(query);rows=[r for r in self.words[key] if self.matches(r,opts)]
         result=[];reviews={}
         for r in rows:
+            if self.read_record is not None:
+                r = self.read_record(r['record_id'])
             small={k:r[k] for k in self.CELL_FIELDS if k in r}
             small['postprocessed_value'] = current_reading(r, None)
             small['issues']=[dict(code=i.get('code'),message=i.get('message') or i.get('note','')) for i in r.get('issues',[])]
@@ -659,6 +665,81 @@ def export_csv(output, records, latest_by_record, confirmed, collaboration):
             writer.writerow([*row, review.get('chinese_loanword', False)])
 
 
+class CorpusSnapshot:
+    """Keep the search index in memory and pin full records to this corpus version."""
+
+    INDEX_FIELDS = (
+        'record_id', 'book_entry_id', 'headword_raw', 'dialect_id', 'dialect_name',
+        'pdf_page', 'printed_page', 'base_provenance', 'base_fingerprint', 'base_value',
+        'postprocessed_value', 'record_type', 'source_row_number', 'dialect_association_status',
+        'text_status', 'diacritic_status', 'tone_status',
+    )
+
+    def __init__(self, corpus_path, ai_path):
+        self.records = []
+        self.offsets = {}
+        self.lock = threading.Lock()
+        self.file = tempfile.TemporaryFile(mode='w+b')
+        self.close = weakref.finalize(self, self.file.close)
+        try:
+            self.load(corpus_path, ai_path)
+        except BaseException:
+            self.close()
+            raise
+
+    def load(self, corpus_path, ai_path):
+        try:
+            ai_source = ai_path.read_bytes()
+        except FileNotFoundError:
+            ai_source = b''
+        ai_text = ai_source.decode('utf-8')
+        ai_ids = {json.loads(line)['record_id'] for line in ai_text.splitlines() if line.strip()}
+        pending = {}
+        digest = hashlib.sha256()
+        with corpus_path.open('rb') as source:
+            for line in source:
+                digest.update(line)
+                if not line.strip():
+                    continue
+                record = json.loads(line)
+                rid = record['record_id']
+                if rid in ai_ids:
+                    pending[rid] = (len(self.records), record)
+                else:
+                    self.write_record(rid, line)
+                self.records.append(self.index_record(record))
+        self.version = hashlib.sha256(digest.digest() + hashlib.sha256(ai_source).digest()).hexdigest()
+        self.ai_revision_count = 0
+        if ai_text:
+            apply_ai_revisions = runpy.run_path(str(ROOT / 'scripts/proof_ai_revisions.py'))['apply_ai_revisions']
+            self.ai_revision_count = apply_ai_revisions((r for _, r in pending.values()), ai_text)
+            for rid, (position, record) in pending.items():
+                self.write_record(rid, json.dumps(record, ensure_ascii=False).encode('utf-8') + b'\n')
+                self.records[position] = self.index_record(record)
+        self.file.flush()
+
+    @classmethod
+    def index_record(cls, record):
+        summary = {key: record[key] for key in cls.INDEX_FIELDS if key in record}
+        summary.update(issues=bool(record.get('issues')), ai_revision=bool(record.get('ai_revision')))
+        return summary
+
+    def write_record(self, rid, line):
+        self.offsets[rid] = (self.file.tell(), len(line))
+        self.file.write(line)
+
+    def read_record(self, rid):
+        offset, length = self.offsets[rid]
+        with self.lock:
+            self.file.seek(offset)
+            raw = self.file.read(length)
+        return json.loads(raw)
+
+    def full_records(self):
+        for summary in self.records:
+            yield self.read_record(summary['record_id'])
+
+
 def make_handler(root, reviews=None, *, database_path=None, base_path='', public_origin=None):
     database = None
     if database_path is not None:
@@ -678,35 +759,19 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
     elif base_path or public_origin:
         raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
     login_slots = threading.BoundedSemaphore(2)
-    # Hash the same bytes the handler loads, with no second read during a release change.
-    records = []
-    corpus_digest = hashlib.sha256()
-    with (root / 'data/proof/corpus.jsonl').open('rb') as snapshot:
-        for line in snapshot:
-            corpus_digest.update(line)
-            if line.strip():
-                records.append(json.loads(line.decode('utf-8')))
-    version = hashlib.sha256(corpus_digest.digest())
-    ai_path = root / 'data/proof/ai-revisions.jsonl'
-    try:
-        ai_source = ai_path.read_bytes()
-    except FileNotFoundError:
-        ai_source = b''
-    version.update(hashlib.sha256(ai_source).digest())
-    corpus_version = version.hexdigest()
-    ai_revision_count = 0
-    if ai_source:
-        apply_ai_revisions = runpy.run_path(str(ROOT / 'scripts/proof_ai_revisions.py'))['apply_ai_revisions']
-        ai_revision_count = apply_ai_revisions(records, ai_source.decode('utf-8'))
+    corpus = CorpusSnapshot(root / 'data/proof/corpus.jsonl', root / 'data/proof/ai-revisions.jsonl')
+    records = corpus.records
+    corpus_version = corpus.version
+    ai_revision_count = corpus.ai_revision_count
     manifest_path = root / 'data/proof/manifest.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
     if manifest.get('records', len(records)) != len(records):
         raise ValueError('语料与清单格数不一致')
     legacy_path = root / 'data/proof/reviews.jsonl'
     writable = database is not None or (reviews is not None and Path(reviews).resolve() != legacy_path.resolve())
-    store = (CollaborationStore(records, database, corpus_version) if database else
-             ReviewStore(records, reviews or legacy_path))
-    catalog=Catalog(records,store)
+    store = (CollaborationStore(records, database, corpus_version, corpus.read_record) if database else
+             ReviewStore(records, reviews or legacy_path, corpus.read_record))
+    catalog=Catalog(records,store,corpus.read_record)
     pages=sorted({(r['pdf_page'],r.get('printed_page')) for r in records})
     presence = Presence(store.records) if database else None
 
@@ -1027,7 +1092,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 if rid not in store.records:
                     raise KeyError('来源格不存在')
                 events = snapshot.events if database else list(store.by_record.get(rid, []))
-                return dict(record=store.records[rid], events=events)
+                return dict(record=corpus.read_record(rid), events=events)
             scoped = copy.copy(catalog)
             scoped.store = snapshot
             if path == '/api/words':
@@ -1051,7 +1116,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     elif csv_output:
                         export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
                     else:
-                        for record in records:
+                        for record in corpus.full_records():
                             fields = export_fields(record, snapshot.latest.get(record['record_id']))
                             output.write(json.dumps(dict(record, **fields), ensure_ascii=False) + '\n')
                     output.flush()

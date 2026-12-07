@@ -29,16 +29,22 @@ class ProofServerTest(unittest.TestCase):
                            sources=[{'method':'human_entered_unverified','raw':'m̩³³'}])
         (self.root / 'data/proof/corpus.jsonl').write_text(json.dumps(self.record, ensure_ascii=False)+'\n', encoding='utf-8')
         self.reviews = self.root / 'test-reviews.jsonl'
+        self.start_server()
+
+    def start_server(self):
         self.server = MODULE.make_server(self.root, 0, reviews=self.reviews)
         self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.thread.start()
         self.url = f'http://127.0.0.1:{self.server.server_port}'
 
     def tearDown(self):
+        self.stop_server()
+        self.tmp.cleanup()
+
+    def stop_server(self):
         self.server.shutdown()
         self.server.server_close()
         self.thread.join()
-        self.tmp.cleanup()
 
     def post(self, **overrides):
         body = dict(record_id='r1', expected_revision=None, base_fingerprint='hash1', value='ṃ³³', note='下点待核', action='draft')
@@ -121,14 +127,17 @@ class ProofServerTest(unittest.TestCase):
         self.assertEqual(current['base_value'], self.record['base_value'])
 
     def test_postprocessed_default_yields_to_human_review(self):
-        stored=self.server.review_store.records['r1']
-        stored['postprocessed_value']='derived default'
-        stored['postprocessing']={'rule_id':'test', 'changes':[{'old':'x','new':'y'}]}
+        stored = dict(self.record, postprocessed_value='derived default',
+                      postprocessing={'rule_id':'test', 'changes':[{'old':'x','new':'y'}]})
+        self.stop_server()
+        (self.root / 'data/proof/corpus.jsonl').write_text(json.dumps(stored) + '\n', encoding='utf-8')
+        self.start_server()
         current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
         self.assertEqual(current['current_value'], 'derived default')
         event=json.load(self.post(value='human keeps own spelling'))
         self.assertEqual(event['old_value'],'derived default')
         self.assertEqual(event['source_base_value'],self.record['base_value'])
+        self.assertEqual(event['postprocessing'], stored['postprocessing'])
         current=json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
         self.assertEqual(current['current_value'],'human keeps own spelling')
 
@@ -136,12 +145,13 @@ class ProofServerTest(unittest.TestCase):
         self.post().close()
         raw = urlopen(self.url+'/api/export?format=csv').read()
         self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
-        self.assertIn('ṃ³³', raw.decode('utf-8-sig'))
-        self.assertEqual(next(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))['人工存疑'],'False')
+        row = next(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
+        self.assertEqual(row['当前读音'], 'm̩³³')
+        self.assertEqual(row['人工存疑'], 'False')
         current = json.loads(urlopen(self.url+'/api/export?format=jsonl').read())
         self.assertEqual(current['sources'], self.record['sources'])
         self.assertEqual(current['base_value'], 'm̩³³')
-        self.assertEqual(current['current_value'], 'ṃ³³')
+        self.assertEqual(current['current_value'], 'm̩³³')
         self.assertEqual(len(urlopen(self.url+'/api/export?format=history').read().splitlines()), 1)
 
     def test_confirmation_and_static_boundaries(self):
