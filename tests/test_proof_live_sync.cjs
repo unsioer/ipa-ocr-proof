@@ -4,6 +4,51 @@ const path = require('node:path');
 const vm = require('node:vm');
 const test = require('node:test');
 
+test('input normalization decomposes NFD and adjusts the selection', () => {
+  const context = vm.createContext({window:{},document:{querySelector:()=>null}});
+  const source = readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
+  vm.runInContext(source.replace(/init\(\);\s*$/, ''),context);
+  const run = code => vm.runInContext(code,context);
+  assert.equal(run("JSON.stringify(normalizeIpaInput('õ³³',[1,2]))"),
+    JSON.stringify(['o\u0303³³',2,3]));
+  assert.equal(run("normalizeIpaInput('^ũʦ$',null,{ipa:false})"),'^u\u0303ʦ$');
+  assert.equal(run("normalizeIpaInput('õ\u0331ʦ')"),'o\u0320\u0303ts');
+  assert.equal(run("normalizeIpaInput('^u\u0331$',null,{ipa:false})"),'^u\u0320$');
+  assert.equal(run("normalizeCurrentReading('u\u0331³³')"),'u\u0320³³');
+  assert.equal(run("normalizeIpaInput('ə̠˞ ə˞̠ ɚ̠ ə˞ ɚ')"),'ɚ̠ ɚ̠ ɚ̠ ɚ ɚ');
+  assert.equal(run("JSON.stringify(normalizeIpaInput('ə˞̠³',[3,4]))"),JSON.stringify(['ɚ̠³',2,3]));
+});
+
+test('undo to saved input clears the unsaved badge and keeps saved drafts discardable', () => {
+  const elements = new Map();
+  const element = id => {
+    if (!elements.has(id)) elements.set(id, {value:'', checked:false, querySelector:()=>null});
+    return elements.get(id);
+  };
+  const context = vm.createContext({window:{},document:{querySelector:()=>({}),getElementById:element}});
+  const source = readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
+  vm.runInContext(source.replace(/init\(\);\s*$/, ''), context);
+  const run = code => vm.runInContext(code, context);
+  run(`
+    selected={record_id:'r',base_fingerprint:'f'};online=true;
+    reviews.r={action:'confirm',base_fingerprint:'f',value:'mu³³'};
+    updateCellNav=()=>{};schedulePresence=()=>{};
+    $('page-view').hidden=true;$('crop').hidden=true;
+    $('value').value='mu³³';savedForm=form();
+    $('value').value='mu³⁵';updateDraftState();
+  `);
+  assert.equal(element('discard-draft').disabled,false);
+  assert.match(element('save-message').textContent,/mu³³.*→.*mu³⁵/);
+  assert.equal(element('cell-status').textContent,'人工确认 · 未保存草稿');
+  run("localDrafts.set('r',form());$('value').value='mu³³';updateDraftState();");
+  assert.equal(run('dirty||localDrafts.has("r")'),false);
+  assert.equal(element('discard-draft').disabled,true);
+  assert.equal(element('cell-status').textContent,'人工确认');
+  run("personalDrafts.r=form();updateDraftState();");
+  assert.equal(element('discard-draft').disabled,false);
+  assert.equal(element('cell-status').textContent,'人工确认 · 我的草稿');
+});
+
 test('shared confirmation updates the table and keeps the edited value and base revision', async () => {
   const elements = new Map();
   const element = id => {

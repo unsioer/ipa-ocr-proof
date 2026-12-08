@@ -595,7 +595,11 @@ async function save(action){
   detailCache.delete(r.record_id);detailFlight?.controller.abort();detailFlight=null;localDrafts.delete(r.record_id);dirty=false;
   if(!collaborative)sessionStorage.setItem('yi-reviewer',body.reviewer);
   const next=await renderWords(action==='confirm'?{afterConfirm:r.record_id,offset:indexPage.offset}:{});
-  $('save-message').textContent=action==='confirm'?(next?(next.selection?'已确认上一格，已跳至下一条未人工确认记录。':'已确认，当前记录之后没有符合筛选条件的待确认格。'):'已确认，但下一条读取未完成，请刷新或重试定位。')+(result.manual_uncertainty?' /?存疑标记已保留。':''):(collaborative?'已保存个人草稿。':'草稿已写入修订记录。');
+  if(action==='confirm'){
+   const status=result.unchanged?'上一格已确认，无需重复保存。':'已确认上一格。';
+   const navigation=next?(next.selection?'已跳至下一条未人工确认记录。':'当前记录之后没有符合筛选条件的待确认格。'):'下一条读取未完成，请刷新或重试定位。';
+   $('save-message').textContent=status+navigation+(result.manual_uncertainty?' /?存疑标记已保留。':'');
+  }else $('save-message').textContent=collaborative?'已保存个人草稿。':'草稿已写入修订记录。';
  }catch(error){
   $('save-message').textContent=`保存未完成：${error.message}`;
   if(collaborative&&error.status===409){$('compare-latest').hidden=false;$('compare-panel').hidden=true;comparison=null;}

@@ -83,6 +83,17 @@ class ParserTests(unittest.TestCase):
         result=self.parse('mu/?³³')
         self.assertEqual(result['raw'],'mu/?³³')
         self.assertIn('MANUAL_UNCERTAINTY',self.codes(result))
+        self.assertEqual(result['annotations'][0]['span'], [2, 4])
+        self.assertEqual(result['syllables'][0]['body_raw'], 'mu')
+
+    def test_question_markers_are_annotations_and_keep_source_offsets(self):
+        result = self.parse('mu[?]³³ / pu²¹/?')
+        self.assertEqual([s['body_raw'] for s in result['syllables']], ['mu', 'pu'])
+        self.assertEqual([s['branch_index'] for s in result['syllables']], [0, 1])
+        self.assertEqual([s['span'] for s in result['syllables']], [[0, 7], [10, 14]])
+        self.assertEqual(self.codes(self.parse('mu³³/?')), {'MANUAL_UNCERTAINTY'})
+        self.assertEqual(self.codes(self.parse('/? [?] 【？】')), {'MANUAL_UNCERTAINTY', 'UNCERTAINTY_MARKER'})
+        self.assertIn('MISSING_TONE', self.codes(self.parse('mu/?')))
 
     def test_tone_inventory_only_when_configured(self):
         self.assertFalse(self.parse('mu²¹')['syllables'][0]['tone_inventory_checked'])
@@ -93,7 +104,7 @@ class ParserTests(unittest.TestCase):
     def test_unknown_blank_and_invisible_and_question(self):
         self.assertEqual(self.parse('')['status'],'empty_unknown')
         self.assertIn('INVISIBLE_CHARACTER',self.codes(self.parse('mu³³\u200bpu²¹')))
-        self.assertIn('UNCERTAINTY_MARKER',self.codes(self.parse('mu/?³³')))
+        self.assertIn('UNCERTAINTY_MARKER',self.codes(self.parse('mu？³³')))
         self.assertIn('MISSING_TONE',self.codes(self.parse('mu')))
 
     def test_cli_log_bom_hashes_and_warning_exit(self):

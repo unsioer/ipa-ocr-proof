@@ -217,9 +217,22 @@ class PostprocessingTests(unittest.TestCase):
             i,j=c['span'];self.assertEqual(raw[i:j],c['old']);rebuilt=rebuilt[:i]+c['new']+rebuilt[j:]
         self.assertEqual(rebuilt,r['value'])
 
-    def test_r_colored_schwa_expansion_on_real_cell_shapes(self):
-        for raw,expected in [('bɚ⁵⁵p‘ʊ²¹','bə˞⁵⁵p‘ʊ²¹'),('dɚ³³','də˞³³'),
-                             ('tʂɚ⁵⁵','tʂə˞⁵⁵'),('ndɚ²¹','ndə˞²¹'),('ʑi²¹ dɚ³³','ʑi²¹ də˞³³')]:
+    def test_syllabic_m_dot_changes_only_before_a_tone(self):
+        raw = 'ṃ²¹ ṃ³³ ʔṃ̱⁵⁵ m̠̣²¹ ṃɤ¹³ ṇ²¹'
+        result = postprocess(raw)
+        self.assertEqual(result['value'], 'm̩²¹ m̩³³ ʔm̩̠⁵⁵ m̠̩²¹ ṃɤ¹³ ṇ²¹')
+        rebuilt = raw
+        for change in reversed(result['changes']):
+            start, end = change['span']
+            self.assertEqual(raw[start:end], change['old'])
+            rebuilt = rebuilt[:start] + change['new'] + rebuilt[end:]
+        self.assertEqual(rebuilt, result['value'])
+        self.assertEqual(postprocess(rebuilt)['changes'], [])
+
+    def test_r_colored_schwa_canonical_forms_keep_original_spans(self):
+        for raw,expected in [('bɚ⁵⁵p‘ʊ²¹','bɚ⁵⁵p‘ʊ²¹'),('də˞³³','dɚ³³'),
+                             ('tʂə\u0320˞⁵⁵','tʂɚ\u0320⁵⁵'),('ndə˞\u0320²¹','ndɚ\u0320²¹'),
+                             ('ʑi²¹ də\u0331˞³³','ʑi²¹ dɚ\u0320³³'),('ɚ\u0320³³','ɚ\u0320³³')]:
             r=postprocess(raw);self.assertEqual(r['value'],expected)
             rebuilt=raw
             for c in reversed(r['changes']):

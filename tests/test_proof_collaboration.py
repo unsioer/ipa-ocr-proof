@@ -94,6 +94,27 @@ class CollaborationHttpTest(unittest.TestCase):
                     expected_corpus_version=self.corpus_version)
         return self.request('/api/reviews', data=data | overrides, cookie=cookie)
 
+    def test_wide_export_uses_shared_current_value(self):
+        path = '/api/export?format=wide'
+        self.assertEqual(self.request(path)[0], 401)
+        cookie = self.login('Jianheng')
+        status, _, body = self.save(cookie)
+        self.assertEqual(status, 201)
+        draft_revision = json.loads(body)['revision']
+
+        def download(expected):
+            status, headers, body = self.request(path, cookie=cookie)
+            self.assertEqual(status, 200)
+            self.assertIn('proof-current-by-dialect.csv', headers['Content-Disposition'])
+            self.assertTrue(body.startswith(b'\xef\xbb\xbf'))
+            self.assertEqual(list(csv.reader(io.StringIO(body.decode('utf-8-sig')))),
+                             [['编号', '词义', '01'], ['002-1', '天', expected]])
+
+        download('m̩³³')
+        self.assertEqual(self.save(cookie, action='confirm', value='',
+                                   expected_draft_revision=draft_revision)[0], 201)
+        download('')
+
     def test_account_lifecycle(self):
         with self.database.connect(write=True) as c:
             c.execute("INSERT INTO account_access VALUES('jianheng','admin')")
@@ -295,7 +316,8 @@ class CollaborationHttpTest(unittest.TestCase):
                                                         ('shared','confirm','jianheng','未署名'),
                                                         ('mine','draft','reader','')]:
                 self.database.add_event(c,dict(record_id='r1',revision=revision,action=action,
-                                              author_id=author,reviewer=signature,value='a',
+                                              author_id=author,reviewer=signature,
+                                              value='b' if revision=='shared' else 'a',
                                               base_fingerprint=RECORD['base_fingerprint']))
         def export(fmt, token=cookie):
             status, _, content = self.request('/api/export?format='+fmt,cookie=token)
@@ -319,19 +341,44 @@ class CollaborationHttpTest(unittest.TestCase):
         a,b=self.login('Jianheng'),self.login('Reader')
         page=self.request('/proof/index.html',cookie=b)[2].decode()
         menu=page.split('<details id="export-menu">',1)[1].split('</details>',1)[0]
-        self.assertEqual(menu.count('<a '),6)
+        self.assertEqual(menu.count('<a '),7)
+        self.assertIn('../api/export?format=wide', menu)
         self.assertIn('href="../contributions"',page)
-        self.assertEqual(self.save(b,action='draft',value='private-draft-value')[0],201)
+        draft_status,_,draft_body=self.save(b,action='draft',value='private-draft-value')
+        self.assertEqual(draft_status,201)
         first=self.save(a,action='confirm')
         self.assertEqual(first[0],201)
-        self.assertEqual(self.save(a,action='confirm',expected_revision=json.loads(first[2])['revision'])[0],201)
+        revision=json.loads(first[2])['revision']
+        status,_,body=self.save(a,action='confirm',expected_revision=revision)
+        self.assertEqual(status,200)
+        self.assertEqual(json.loads(body)['revision'],revision)
+        self.assertTrue(json.loads(body)['unchanged'])
+        status,_,body=self.save(b,action='confirm',expected_revision=revision,
+                                expected_draft_revision=json.loads(draft_body)['revision'])
+        self.assertEqual(status,200)
+        self.assertEqual(json.loads(body)['revision'],revision)
+        self.assertEqual(json.loads(body)['reviewer'],'Jianheng')
+        self.assertEqual(self.request('/api/export?format=drafts',cookie=b)[2],b'')
         board=self.request(route,cookie=b)
         self.assertEqual(board[0],200)
         text=board[2].decode()
         self.assertNotIn('private-draft-value',text)
-        self.assertIn("Jianheng<small>jianheng</small></th><td>1</td><td>2</td>",text)
+        self.assertIn("Jianheng<small>jianheng</small></th><td>1</td><td>1</td>",text)
         self.assertIn("Reader<small>reader</small></th><td>0</td><td>0</td>",text)
         self.assertEqual(self.request(route,data='',cookie=b)[0],404)
+        original=json.loads(first[2])
+        duplicate=dict(original,revision='historical-duplicate',author_id='reader',reviewer='Reader',
+                       previous_revision=revision,previous_shared_revision=revision)
+        with self.database.connect(write=True) as connection:
+            self.database.add_event(connection,duplicate)
+        status,_,body=self.save(a,action='confirm',note='补充说明',expected_revision=duplicate['revision'])
+        self.assertEqual(status,201)
+        changed=json.loads(body)['revision']
+        for events in (json.loads(self.request('/api/cell?record_id=r1',cookie=a)[2])['events'],
+                       map(json.loads,self.request('/api/export?format=history',cookie=a)[2].splitlines())):
+            shared=[event for event in events if event['action']=='confirm']
+            self.assertEqual([event['revision'] for event in shared],[revision,changed])
+            self.assertEqual(shared[-1]['previous_shared_revision'],revision)
 
     def test_contribution_windows_use_taipei_midnight(self):
         from datetime import datetime, timezone

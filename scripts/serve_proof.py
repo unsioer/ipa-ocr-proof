@@ -160,6 +160,8 @@ class ReviewStore:
             if body.get('base_fingerprint') != record['base_fingerprint']:
                 raise Conflict('来源已更新，请刷新并比较后再保存。')
             event = review_event(record, latest, body, body.get('reviewer', '').strip())
+            if unchanged_confirmation(latest, event):
+                return dict(latest, unchanged=True)
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open('a', encoding='utf-8', newline='\n') as handle:
                 handle.write(json.dumps(event, ensure_ascii=False) + '\n')
@@ -208,6 +210,33 @@ def review_event(record, latest, body, reviewer):
                  manual_uncertainty=manual_uncertainty, chinese_loanword=chinese_loanword,
                  confirmation_scope='whole_cell' if action == 'confirm' else None,
                  timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
+
+
+def unchanged_confirmation(latest, event):
+    if not latest or latest.get('action') != 'confirm' or event['action'] != 'confirm':
+        return False
+    fields = ('base_fingerprint', 'text_status', 'diacritic_status', 'tone_status')
+    return (all(latest.get(key) == event.get(key) for key in fields)
+            and normalize_current_reading(latest['value']) == normalize_current_reading(event['value'])
+            and latest.get('note', '') == event.get('note', '')
+            and latest.get('chinese_loanword', False) == event.get('chinese_loanword', False))
+
+
+def substantive_history(events):
+    latest_confirmation = {}
+    skipped_revisions = {}
+    for event in events:
+        if event['action'] == 'confirm':
+            rid = event['record_id']
+            latest = latest_confirmation.get(rid)
+            if unchanged_confirmation(latest, event):
+                skipped_revisions[event['revision']] = latest['revision']
+                continue
+            latest_confirmation[rid] = event
+        links = {key: skipped_revisions[event[key]]
+                 for key in ('previous_revision', 'previous_shared_revision')
+                 if event.get(key) in skipped_revisions}
+        yield dict(event, **links) if links else event
 
 
 class Conflict(Exception):
@@ -296,6 +325,11 @@ class CollaborationStore:
             event = review_event(record, (draft or latest) if action == 'draft' else latest, body, user['name'])
             event.update(author_id=user['id'], previous_shared_revision=revision,
                          previous_draft_revision=draft_revision, corpus_version=self.corpus_version)
+            if unchanged_confirmation(latest, event):
+                if draft_revision is not None:
+                    connection.execute('DELETE FROM drafts WHERE user_id=? AND record_id=? AND revision=?',
+                                       (user['id'], rid, draft_revision))
+                return dict(latest, unchanged=True)
             self.database.add_event(connection, event)
             return event
 
@@ -1092,7 +1126,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 if rid not in store.records:
                     raise KeyError('来源格不存在')
                 events = snapshot.events if database else list(store.by_record.get(rid, []))
-                return dict(record=corpus.read_record(rid), events=events)
+                return dict(record=corpus.read_record(rid), events=list(substantive_history(events)))
             scoped = copy.copy(catalog)
             scoped.store = snapshot
             if path == '/api/words':
@@ -1108,7 +1142,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
             with tempfile.TemporaryFile(mode='w+b') as raw:
                 with io.TextIOWrapper(raw, encoding='utf-8-sig' if csv_output else 'utf-8', newline='') as output:
                     if fmt in ('history', 'drafts'):
-                        events = snapshot.events if fmt == 'history' else snapshot.drafts.values()
+                        events = substantive_history(snapshot.events) if fmt == 'history' else snapshot.drafts.values()
                         for event in events:
                             output.write(json.dumps(event, ensure_ascii=False) + '\n')
                     elif fmt == 'wide':
@@ -1201,7 +1235,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                     if not writable:
                         return self.respond(403, {'error': '本地历史日志为只读，正式校对请连接远程服务。'})
                     event = store.save(json.loads(self.read_body()))
-                return self.respond(201, event)
+                return self.respond(200 if event.get('unchanged') else 201, event)
             except Unauthorized:
                 return self.respond(401, {'error': '登录已失效，请重新登录。'})
             except Conflict as error:

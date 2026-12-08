@@ -14,6 +14,62 @@ opener=build_opener(ProxyHandler({}))
 
 
 class ProofNavigationTests(unittest.TestCase):
+    def test_dialect_and_current_reviewer_filters_combine(self):
+        from types import SimpleNamespace
+
+        rows = [
+            dict(record_id=rid, book_entry_id=word, dialect_id=dialect, headword_raw='天',
+                 pdf_page=25, base_value='a³³', base_fingerprint='f')
+            for rid, word, dialect in [('r1','002-1','01'), ('r2','002-1','02'),
+                                       ('r3','002-2','01'), ('r4','002-3','01')]
+        ]
+        confirmed = dict(value='a³³', base_fingerprint='f', action='confirm',
+                         reviewer='甲', author_id='a', timestamp='2026-12-03')
+        latest = {'r1': confirmed, 'r2': dict(confirmed, author_id='b', reviewer='乙'),
+                  'r3': dict(confirmed, base_fingerprint='stale'),
+                  'r4': dict(confirmed, author_id='draft', action='draft')}
+        catalog = proof.Catalog(rows, SimpleNamespace(latest=latest, events=[]))
+        self.assertEqual([item['id'] for item in catalog.dialects], ['01','02'])
+        self.assertEqual({item['id'] for item in catalog.reviewer_options(latest)}, {'account:a','account:b'})
+        self.assertEqual(catalog.browse({'dialect':['01']})['cell_count'],3)
+        query = {'dialect':['01'], 'reviewer':['account:a'], 'word':['002-1'], 'q':['a']}
+        self.assertEqual(catalog.browse(query)['cell_count'],1)
+        self.assertEqual([item['record_id'] for item in catalog.word(query)['records']],['r1'])
+        self.assertEqual(catalog.browse(dict(query, reviewer=['account:b']))['cell_count'],0)
+
+    def test_current_reading_search_and_export_use_nfd(self):
+        row = dict(record_id='r', book_entry_id='002-1', headword_raw='天', pdf_page=25,
+                   base_value='õ³³', base_fingerprint='f')
+        with tempfile.TemporaryDirectory() as tmp:
+            store = proof.ReviewStore([row], Path(tmp) / 'reviews.jsonl')
+            catalog = proof.Catalog([row], store)
+            self.assertEqual(catalog.browse({'q': ['õ³³']})['cell_count'], 1)
+            self.assertEqual(catalog.word({'word': ['002-1']})['records'][0]['postprocessed_value'], 'o\u0303³³')
+            historical = {'value': 'ũ\u0331³³', 'base_fingerprint': 'f'}
+            result = proof.export_fields(row, historical)
+            self.assertEqual(result['current_value'], 'u\u0320\u0303³³')
+            self.assertEqual(result['current_review']['value'], 'ũ\u0331³³')
+            event = store.save(dict(record_id='r', base_fingerprint='f', value='ṃ\u0331²¹', action='confirm'))
+            self.assertEqual(event['value'], 'm\u0329\u0320²¹')
+
+    def test_optional_regex_filters_index_and_word(self):
+        rows = [
+            dict(record_id=rid, book_entry_id='002-1', headword_raw='天', pdf_page=25,
+                 base_value=value, base_fingerprint=rid)
+            for rid, value in [('first', 'ȵo³³'), ('second', 'ȵo³⁵')]
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            catalog = proof.Catalog(rows, proof.ReviewStore(rows, Path(tmp) / 'reviews.jsonl'))
+            query = {'q': [r'^ȵ\w³³$'], 'word': ['002-1'], 'page': ['25']}
+            self.assertEqual(catalog.browse(query)['cell_count'], 0)
+            regex_query = dict(query, regex=['1'])
+            self.assertEqual(catalog.browse(regex_query)['cell_count'], 1)
+            self.assertEqual([r['record_id'] for r in catalog.word(regex_query)['records']], ['first'])
+            with self.assertRaisesRegex(ValueError, '正则表达式无效'):
+                catalog.browse(dict(regex_query, q=['[']))
+            with self.assertRaisesRegex(ValueError, '正则搜索超时'):
+                proof.regex_matcher(r'^(a+)+$')('a' * 10000 + '!')
+
     def test_page_jump_returns_group_and_whole_word_counts(self):
         rows = [dict(record_id=str(i), book_entry_id=str(i), headword_raw='word',
                      printed_page=2+i//3, pdf_page=25+i//3, dialect_id='01',
