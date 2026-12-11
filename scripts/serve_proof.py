@@ -380,18 +380,20 @@ class Presence:
                 if state['activity'] == 'away':
                     continue
                 online.add(peer_id)
-                if peer_id == user_id:
-                    continue
                 peer = peers.setdefault(peer_id, dict(name=state['name'], cells={}))
                 rid = state['record_id']
                 if rid is not None and (rid not in peer['cells'] or state['activity'] == 'editing'):
                     record = self.records[rid]
                     peer['cells'][rid] = dict(record_id=rid, activity=state['activity'],
                                               headword=record['headword_raw'], pdf_page=record['pdf_page'],
+                                              printed_page=record.get('printed_page'),
                                               dialect_id=record.get('dialect_id'), dialect_name=record.get('dialect_name'),
                                               source_row_number=record.get('source_row_number'))
-            return dict(online_count=len(online), peers=[dict(id=uid, name=peer['name'], cells=list(peer['cells'].values()))
-                                                        for uid, peer in sorted(peers.items())])
+            users = [dict(id=uid, name=peer['name'], cells=list(peer['cells'].values()))
+                     for uid, peer in sorted(peers.items())]
+            return dict(online_count=len(online),
+                        self_location=next((entry for entry in users if entry['id'] == user_id), None),
+                        peers=[entry for entry in users if entry['id'] != user_id])
 
 
 def regex_matcher(pattern):
@@ -580,7 +582,13 @@ class Catalog:
             selected=next((i for i,w in enumerate(words) if str(w['printed_page'])==jump),None)
         elif after:
             if after not in self.positions:raise ValueError('下一条定位来源格不存在')
-            next_pending=next((r for r in pending if self.positions[r['record_id']]>self.positions[after]),None)
+            position = self.positions[after]
+            if query.get('pending_from_page', ['0'])[0] == '1':
+                page = self.records[position]['pdf_page']
+                next_pending = min((r for r in pending if r['pdf_page'] >= page),
+                                   key=lambda r: r['pdf_page'], default=None)
+            else:
+                next_pending=next((r for r in pending if self.positions[r['record_id']]>position),None)
             if next_pending:selected=next(i for i,w in enumerate(words) if w['book_entry_id']==next_pending['book_entry_id'])
         elif query.get('locate',[''])[0]=='pending':
             selected=next((i for i,w in enumerate(words) if w['first_pending_record_id']),None)
@@ -1018,11 +1026,12 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                             word_ids = [r['record_id'] for r in catalog.words[word]]
                         with database.connect() as connection:
                             view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
-                            if parsed.path == '/api/word':
+                            if parsed.path in ('/api/words', '/api/word'):
                                 shared_version = self.shared_version(connection)
                         data = self.catalog_data(parsed.path, query, view)
-                        if parsed.path == '/api/word':
+                        if parsed.path in ('/api/words', '/api/word'):
                             data['shared_version'] = shared_version
+                        if parsed.path == '/api/word':
                             pinned = query.get('pinned',[''])[0]
                             if pinned in word_ids:
                                 data['pinned_review'] = view.latest.get(pinned)

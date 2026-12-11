@@ -1,0 +1,542 @@
+[
+ {
+  "record_id": "yndy2016-p0226-t01-r24-c02",
+  "old_value": "dʑi²¹",
+  "dialect_id": "24",
+  "dialect_name": "24. 红河",
+  "headword_raw": "男性生殖器",
+  "book_entry_id": "203-2",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "d3fbcaf6fadf6e51643b7eddf7170c22b8513da4dabbe37a92fa635c58d598ec",
+  "crop_path": "derived/ocr/p0226/crops/yndy2016-p0226-t01-r24-c02.png",
+  "pdf_page": 226,
+  "page_image": "derived/ocr/p0226/source.png",
+  "bbox_image": [
+   241,
+   1144,
+   505,
+   1196
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    0,
+    2
+   ]
+  ],
+  "j": 1496,
+  "index": 0
+ },
+ {
+  "record_id": "yndy2016-p0227-t01-r25-c03",
+  "old_value": "dʑi³³",
+  "dialect_id": "25",
+  "dialect_name": "25. 石屏",
+  "headword_raw": "疮（疥疮）",
+  "book_entry_id": "204-3",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "689d75378beb66017ec04212ce638d96bac05da960fbbebbe9315478f49013e5",
+  "crop_path": "derived/ocr/p0227/crops/yndy2016-p0227-t01-r25-c03.png",
+  "pdf_page": 227,
+  "page_image": "derived/ocr/p0227/source.png",
+  "bbox_image": [
+   784,
+   1194,
+   1055,
+   1244
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    0,
+    2
+   ]
+  ],
+  "j": 1534,
+  "index": 1
+ },
+ {
+  "record_id": "yndy2016-p0225-t01-r16-c02",
+  "old_value": "ʐɿ²¹",
+  "dialect_id": "16",
+  "dialect_name": "16. 巍山",
+  "headword_raw": "尿",
+  "book_entry_id": "202-2",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "6d7decac009982fad4352a3f75092219ea92b77260b6298ed06a568302260c9c",
+  "crop_path": "derived/ocr/p0225/crops/yndy2016-p0225-t01-r16-c02.png",
+  "pdf_page": 225,
+  "page_image": "derived/ocr/p0225/source.png",
+  "bbox_image": [
+   459,
+   817,
+   690,
+   865
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 1050,
+  "index": 2
+ },
+ {
+  "record_id": "yndy2016-p0225-t01-r16-c03",
+  "old_value": "ʐʅ²¹ ts‘ɿ²¹",
+  "dialect_id": "16",
+  "dialect_name": "16. 巍山",
+  "headword_raw": "屁",
+  "book_entry_id": "202-3",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "71bb682efa6f8ced554a337dfa490fdd2a476af38267b84e8d72ada115ba7848",
+  "crop_path": "derived/ocr/p0225/crops/yndy2016-p0225-t01-r16-c03.png",
+  "pdf_page": 225,
+  "page_image": "derived/ocr/p0225/source.png",
+  "bbox_image": [
+   683,
+   817,
+   952,
+   866
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    8,
+    9
+   ]
+  ],
+  "j": 1050,
+  "index": 3
+ },
+ {
+  "record_id": "yndy2016-p0225-t01-r04-c02",
+  "old_value": "zɿ³³",
+  "dialect_id": "04",
+  "dialect_name": "4. 路南 (黑彝)",
+  "headword_raw": "尿",
+  "book_entry_id": "202-2",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "8117af14a3bcae8bcdd09a5416c0a6a3752db8c496c9c4168d77d5077c01ed46",
+  "crop_path": "derived/ocr/p0225/crops/yndy2016-p0225-t01-r04-c02.png",
+  "pdf_page": 225,
+  "page_image": "derived/ocr/p0225/source.png",
+  "bbox_image": [
+   467,
+   324,
+   696,
+   373
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 317,
+  "index": 4
+ },
+ {
+  "record_id": "yndy2016-p0225-t01-r28-c02",
+  "old_value": "zɿ²¹",
+  "dialect_id": "28",
+  "dialect_name": "28. 南涧",
+  "headword_raw": "尿",
+  "book_entry_id": "202-2",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "2274469fba6184640992b8a82c3ddb96ac6dcec58f3285a33f85cb4ff81a5885",
+  "crop_path": "derived/ocr/p0225/crops/yndy2016-p0225-t01-r28-c02.png",
+  "pdf_page": 225,
+  "page_image": "derived/ocr/p0225/source.png",
+  "bbox_image": [
+   451,
+   1320,
+   685,
+   1370
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 1659,
+  "index": 5
+ },
+ {
+  "record_id": "yndy2016-p0225-t01-r28-c03",
+  "old_value": "zɿ²¹ tᴇ³³",
+  "dialect_id": "28",
+  "dialect_name": "28. 南涧",
+  "headword_raw": "屁",
+  "book_entry_id": "202-3",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "712264f97036f759d21f15ba3bdca2d13d153d3c9d884b3940514f52705df827",
+  "crop_path": "derived/ocr/p0225/crops/yndy2016-p0225-t01-r28-c03.png",
+  "pdf_page": 225,
+  "page_image": "derived/ocr/p0225/source.png",
+  "bbox_image": [
+   677,
+   1320,
+   949,
+   1370
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 1659,
+  "index": 6
+ },
+ {
+  "record_id": "yndy2016-p0226-t01-r11-c01",
+  "old_value": "mɛ⁵⁵ bu̠²¹ po⁵⁵",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "肛门",
+  "book_entry_id": "203-1",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "884a1e9f8d4127131e10d161e4b86184a98b5b7c7f6d0b04a811cf6921876309",
+  "crop_path": "derived/ocr/p0226/crops/yndy2016-p0226-t01-r11-c01.png",
+  "pdf_page": 226,
+  "page_image": "derived/ocr/p0226/source.png",
+  "bbox_image": [
+   30,
+   601,
+   252,
+   651
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    6,
+    8
+   ]
+  ],
+  "j": 772,
+  "index": 7
+ },
+ {
+  "record_id": "yndy2016-p0226-t01-r27-c02",
+  "old_value": "tsɿ²¹",
+  "dialect_id": "27",
+  "dialect_name": "27. 峨山",
+  "headword_raw": "男性生殖器",
+  "book_entry_id": "203-2",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "1390ecd177e0602afa5b04c17a7f4915ca87654c7d36e8dab516e7606898ebab",
+  "crop_path": "derived/ocr/p0226/crops/yndy2016-p0226-t01-r27-c02.png",
+  "pdf_page": 226,
+  "page_image": "derived/ocr/p0226/source.png",
+  "bbox_image": [
+   240,
+   1273,
+   505,
+   1325
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    2,
+    3
+   ]
+  ],
+  "j": 1603,
+  "index": 8
+ },
+ {
+  "record_id": "yndy2016-p0228-t01-r20-c01",
+  "old_value": "dɑ⁵⁵ p‘u̠⁵⁵ zu²¹",
+  "dialect_id": "20",
+  "dialect_name": "20. 永胜 (拉务)",
+  "headword_raw": "疔疮",
+  "book_entry_id": "205-1",
+  "ocr_source": "agent:Codex-A4-multimodal",
+  "base_fingerprint": "d8d097a25751b39eeec83e8b73d3c3a394bf164eb1e39672e8699e08851b0f0e",
+  "crop_path": "derived/ocr/p0228/crops/yndy2016-p0228-t01-r20-c01.png",
+  "pdf_page": 228,
+  "page_image": "derived/ocr/p0228/source.png",
+  "bbox_image": [
+   24,
+   968,
+   252,
+   1023
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    7,
+    9
+   ]
+  ],
+  "j": 1317,
+  "index": 9
+ },
+ {
+  "record_id": "yndy2016-p0228-t01-r20-c02",
+  "old_value": "bɑ⁵⁵p‘u̠⁵⁵tʂ‘a²¹",
+  "dialect_id": "20",
+  "dialect_name": "20. 永胜 (拉务)",
+  "headword_raw": "大毒疮",
+  "book_entry_id": "205-2",
+  "ocr_source": "agent:Codex-A4-multimodal",
+  "base_fingerprint": "558132c724788740a455e75dfbeffee2231bc1587b58fa8a426c0dca8bf5b623",
+  "crop_path": "derived/ocr/p0228/crops/yndy2016-p0228-t01-r20-c02.png",
+  "pdf_page": 228,
+  "page_image": "derived/ocr/p0228/source.png",
+  "bbox_image": [
+   244,
+   974,
+   504,
+   1031
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    6,
+    8
+   ]
+  ],
+  "j": 1317,
+  "index": 10
+ },
+ {
+  "record_id": "yndy2016-p0222-t01-r28-c03",
+  "old_value": "ɕɛ²¹ṇ²¹pi²¹",
+  "dialect_id": "28",
+  "dialect_name": "28. 南涧",
+  "headword_raw": "膀胱",
+  "book_entry_id": "199-3",
+  "ocr_source": "agent:Codex-A4-multimodal",
+  "base_fingerprint": "d2e83ce55b6ce808b39f03af49bf5da3828a916702eff3911b56c9c6bb99f505",
+  "crop_path": "derived/ocr/p0222/crops/yndy2016-p0222-t01-r28-c03.png",
+  "pdf_page": 222,
+  "page_image": "derived/ocr/p0222/source.png",
+  "bbox_image": [
+   512,
+   1321,
+   745,
+   1375
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 1650,
+  "index": 11
+ },
+ {
+  "record_id": "yndy2016-p0226-t01-r25-c02",
+  "old_value": "dzɿ²¹",
+  "dialect_id": "25",
+  "dialect_name": "25. 石屏",
+  "headword_raw": "男性生殖器",
+  "book_entry_id": "203-2",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "429284edc711a3ca887e1f34c2f7988ed4206f6e0686c93a54a00d536397f4a4",
+  "crop_path": "derived/ocr/p0226/crops/yndy2016-p0226-t01-r25-c02.png",
+  "pdf_page": 226,
+  "page_image": "derived/ocr/p0226/source.png",
+  "bbox_image": [
+   240,
+   1187,
+   505,
+   1239
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    2,
+    3
+   ]
+  ],
+  "j": 1535,
+  "index": 12
+ },
+ {
+  "record_id": "yndy2016-p0643-t01-r26-c03",
+  "old_value": "li²¹",
+  "dialect_id": "26",
+  "dialect_name": "26. 江城",
+  "headword_raw": "碾（车子碾压）",
+  "book_entry_id": "620-3",
+  "ocr_source": "agent:Codex-LC11",
+  "base_fingerprint": "ece107a9069e649c18164e46311a3eed5301ab5ec57ed0f1b69bb2250646e0d2",
+  "crop_path": "derived/ocr/p0643/crops/yndy2016-p0643-t01-r26-c03.png",
+  "pdf_page": 643,
+  "page_image": "derived/ocr/p0643/source.png",
+  "bbox_image": [
+   773,
+   1240,
+   1000,
+   1294
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 1584,
+  "index": 13
+ },
+ {
+  "record_id": "yndy2016-p0644-t01-r26-c04",
+  "old_value": "tɕ‘i³³",
+  "dialect_id": "26",
+  "dialect_name": "26. 江城",
+  "headword_raw": "断（绳子断）",
+  "book_entry_id": "621-4",
+  "ocr_source": "agent:Codex-LC11",
+  "base_fingerprint": "090ec8f37f187b6f5858a72586eb714b029b83b4f53ac721be5d3ae160d46906",
+  "crop_path": "derived/ocr/p0644/crops/yndy2016-p0644-t01-r26-c04.png",
+  "pdf_page": 644,
+  "page_image": "derived/ocr/p0644/source.png",
+  "bbox_image": [
+   664,
+   1233,
+   872,
+   1286
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    3,
+    4
+   ]
+  ],
+  "j": 1584,
+  "index": 14
+ },
+ {
+  "record_id": "yndy2016-p0226-t01-r07-c03",
+  "old_value": "tu̪²¹ bi̠²¹",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "女性生殖器",
+  "book_entry_id": "203-3",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "9325ce63e8b43aed3a873a5440f98f6412eafb57676b041e78fb1fec6bb12134",
+  "crop_path": "derived/ocr/p0226/crops/yndy2016-p0226-t01-r07-c03.png",
+  "pdf_page": 226,
+  "page_image": "derived/ocr/p0226/source.png",
+  "bbox_image": [
+   499,
+   442,
+   734,
+   491
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    3
+   ]
+  ],
+  "j": 467,
+  "index": 15
+ },
+ {
+  "record_id": "yndy2016-p0226-t01-r27-c01",
+  "old_value": "dᴀ²¹ bɤ²¹",
+  "dialect_id": "27",
+  "dialect_name": "27. 峨山",
+  "headword_raw": "肛门",
+  "book_entry_id": "203-1",
+  "ocr_source": "agent:Codex-B4-multimodal",
+  "base_fingerprint": "664bb21db1642dd8e2b1a7af757d5f312022f80ca2ba881bbe691e7273ed240e",
+  "crop_path": "derived/ocr/p0226/crops/yndy2016-p0226-t01-r27-c01.png",
+  "pdf_page": 226,
+  "page_image": "derived/ocr/p0226/source.png",
+  "bbox_image": [
+   22,
+   1270,
+   247,
+   1322
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    6,
+    7
+   ]
+  ],
+  "j": 1602,
+  "index": 16
+ },
+ {
+  "record_id": "yndy2016-p0643-t01-r12-c02",
+  "old_value": "tɔ¹³",
+  "dialect_id": "12",
+  "dialect_name": "12.砚山",
+  "headword_raw": "撞（车子撞树）",
+  "book_entry_id": "620-2",
+  "ocr_source": "agent:Codex-LC11",
+  "base_fingerprint": "142dc949c2655039808c105a898c1070ce91ce855b2aa8616403d998753a9147",
+  "crop_path": "derived/ocr/p0643/crops/yndy2016-p0643-t01-r12-c02.png",
+  "pdf_page": 643,
+  "page_image": "derived/ocr/p0643/source.png",
+  "bbox_image": [
+   547,
+   652,
+   795,
+   705
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    0,
+    4
+   ]
+  ],
+  "j": 876,
+  "index": 17
+ }
+]

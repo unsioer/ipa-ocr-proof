@@ -1,0 +1,562 @@
+[
+ {
+  "record_id": "yndy2016-p0026-t01-r19-c02",
+  "dialect_id": "19",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "ts‘u⁵⁵ʑɿ̠/?³³",
+  "postprocessed": "ts‘u⁵⁵ʑɿ̠/?³³",
+  "human_value": "ts‘u⁵⁵ʑɿ̠/?³³"
+ },
+ {
+  "record_id": "yndy2016-p0026-t01-r01-c04",
+  "dialect_id": "01",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "ɳo̠²¹bo̠²¹sʅ/?³³tʂɔ̠⁵⁵",
+  "postprocessed": "ɳo̠²¹bo̠²¹sʅ/?³³tʂɔ̠⁵⁵",
+  "human_value": "ɳo̠²¹bo̠²¹sʅ/?³³tʂɔ̠⁵⁵"
+ },
+ {
+  "record_id": "yndy2016-p0027-t01-r22-c01",
+  "dialect_id": "22",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "ɬo²¹bo²¹ts‘ʅ³³dzɤ³³",
+  "postprocessed": "ɬo²¹bo²¹ts‘ʅ³³dzɤ³³",
+  "human_value": "ɬo²¹bo²¹ts‘ɿ/?³³dzɤ³³"
+ },
+ {
+  "record_id": "yndy2016-p0027-t01-r22-c02",
+  "dialect_id": "22",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "dʑʅ/?¹³ʐɔ³³",
+  "postprocessed": "dʑʅ/?¹³ʐɔ³³",
+  "human_value": "dzɿ/?¹³ʐɔ³³"
+ },
+ {
+  "record_id": "yndy2016-p0027-t01-r22-c03",
+  "dialect_id": "22",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "dzʅ/?³³sʅ/?³³",
+  "postprocessed": "dzʅ/?³³sʅ/?³³",
+  "human_value": "dzɿ/?³³sɿ/?³³"
+ },
+ {
+  "record_id": "yndy2016-p0027-t01-r23-c03",
+  "dialect_id": "23",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "ho³³bu³³sʅ/?³³",
+  "postprocessed": "ho³³bu³³sʅ/?³³",
+  "human_value": "ho³³bu³³sɿ/?³³"
+ },
+ {
+  "record_id": "yndy2016-p0028-t01-r15-c01",
+  "dialect_id": "15",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "vie̠²¹mo²¹ʂer⁵⁵ʑɪ/?⁵⁵",
+  "postprocessed": "vie̠²¹mo²¹ʂer⁵⁵ʑɪ/?⁵⁵",
+  "human_value": "vie̠²¹mo²¹ʂer⁵⁵zɿ/?⁵⁵"
+ },
+ {
+  "record_id": "yndy2016-p0029-t01-r23-c02",
+  "dialect_id": "23",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "mu³³tʂɿ̠³³",
+  "postprocessed": "mu³³tʂɿ̠³³",
+  "human_value": "mu³³tsɿ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0029-t01-r26-c03",
+  "dialect_id": "26",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "mu³³ȵɛ̠/?³³tɕi̠³³",
+  "postprocessed": "mu³³ȵɛ̠/?³³tɕi̠³³",
+  "human_value": "mu³³ȵɛ̠/?³³tɕi̠³³"
+ },
+ {
+  "record_id": "yndy2016-p0030-t01-r12-c03",
+  "dialect_id": "12",
+  "ocr_source": "agent:Codex",
+  "ocr_raw": "mɤ¹³ŋᴀ̠²¹",
+  "postprocessed": "mɤ¹³ŋᴀ̠²¹",
+  "human_value": "ṃɤ¹³/?ŋᴀ̠²¹"
+ },
+ {
+  "record_id": "yndy2016-p0044-t01-r01-c01",
+  "dialect_id": "01",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "mi³³tɕ‘i³³t‘u̠⁵⁵",
+  "postprocessed": "mi³³tɕ‘i³³t‘u̠⁵⁵",
+  "human_value": "mi³³tɕ‘i³³t‘ɑ̠⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0055-t01-r22-c03",
+  "dialect_id": "22",
+  "ocr_source": "agent:Codex/ocr_body19_20-multimodal",
+  "ocr_raw": "dzɿ⁴⁴dɒ³³",
+  "postprocessed": "dzɿ⁴⁴dɒ³³",
+  "human_value": "dzɿ⁴⁴dɒ³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0056-t01-r04-c01",
+  "dialect_id": "04",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "dʑi²¹dɯ²¹bo⁵⁵",
+  "postprocessed": "dʑi²¹dɯ²¹bo⁵⁵",
+  "human_value": "dʑi²¹ɖɯ²¹bo⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0057-t01-r13-c02",
+  "dialect_id": "13",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "k‘ɯ²²ɯd⁴⁴lɪ²²",
+  "postprocessed": "k‘ɯ²²ɯd⁴⁴lɪ²²",
+  "human_value": "k‘ɯ²²dɯ⁴⁴lɪ²²/?"
+ },
+ {
+  "record_id": "yndy2016-p0057-t01-r16-c03",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "ce⁵⁵ʑi²¹çi⁵⁵",
+  "postprocessed": "ce⁵⁵ʑi²¹ɕi⁵⁵",
+  "human_value": "ce⁵⁵ʑi²¹ɕi⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0058-t01-r16-c01",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "ce⁵⁵wu²¹çi⁵⁵",
+  "postprocessed": "ce⁵⁵wu²¹ɕi⁵⁵",
+  "human_value": "ce⁵⁵wu²¹ɕi⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0063-t01-r07-c03",
+  "dialect_id": "07",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "k‘u³³lu³³",
+  "postprocessed": "k‘u³³lu³³",
+  "human_value": "k‘u³³lu³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0063-t01-r08-c03",
+  "dialect_id": "08",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "k‘ɯ⁵⁵lɣ̣⁵⁵",
+  "postprocessed": "k‘ɯ⁵⁵lɤ̣⁵⁵",
+  "human_value": "k‘ɯ⁵⁵lɤ̠⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0070-t01-r16-c01",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "ocr_raw": "ŋɑ²¹lɑ³³toŋwu²¹",
+  "postprocessed": "ŋɑ²¹lɑ³³toŋwu²¹",
+  "human_value": "ŋɑ²¹lɑ³³toŋwu²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0072-t01-r26-c04",
+  "dialect_id": "26",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "ocr_raw": "bu³³sɭ³³xo²¹",
+  "postprocessed": "bu³³sʅ³³xo²¹",
+  "human_value": "bu³³sʅ³³/?xo²¹"
+ },
+ {
+  "record_id": "yndy2016-p0073-t01-r02-c03",
+  "dialect_id": "02",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "ocr_raw": "ŋo³¹no̠",
+  "postprocessed": "ŋo³¹no̠",
+  "human_value": "ŋo³¹ɳo̠/?"
+ },
+ {
+  "record_id": "yndy2016-p0074-t01-r13-c02",
+  "dialect_id": "13",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "ocr_raw": "çi̠⁵⁵ɔ⁴⁴t‘ɔ²²mɔ²¹",
+  "postprocessed": "ɕi̠⁵⁵ɔ⁴⁴t‘ɔ²²mɔ²¹",
+  "human_value": "ɕi̠⁵⁵ɒ⁴⁴t‘ɒ²²mɒ²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0074-t01-r27-c02",
+  "dialect_id": "27",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "ocr_raw": "sɭ²¹xo²¹",
+  "postprocessed": "sʅ²¹xo²¹",
+  "human_value": "sʅ²¹/?xo²¹"
+ },
+ {
+  "record_id": "yndy2016-p0091-t01-r16-c03",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex/ocr_body19_20-multimodal",
+  "ocr_raw": "ce⁵⁵ʑi²¹çi⁵⁵",
+  "postprocessed": "ce⁵⁵ʑi²¹ɕi⁵⁵",
+  "human_value": "ce⁵⁵ʑi²¹ɕi⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0123-t01-r15-c01",
+  "dialect_id": "15",
+  "ocr_source": "agent:Codex-lane-A-multimodal",
+  "ocr_raw": "ᴀ⁵⁵pɔ³³tsɪ⁵⁵lie͜⁵⁵",
+  "postprocessed": "ᴀ⁵⁵pɔ³³tsɪ⁵⁵lie͜⁵⁵",
+  "human_value": "ᴀ⁵⁵pɔ³³tsɪ⁵⁵lie͜⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0125-t01-r24-c03",
+  "dialect_id": "24",
+  "ocr_source": "agent:Codex/ocr_body19_20-multimodal",
+  "ocr_raw": "do³³dzɿ²¹",
+  "postprocessed": "do³³dzɿ²¹",
+  "human_value": "do³³dzʅ²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0125-t01-r26-c03",
+  "dialect_id": "26",
+  "ocr_source": "agent:Codex/ocr_body19_20-multimodal",
+  "ocr_raw": "do³³dzɿ³³me²¹",
+  "postprocessed": "do³³dzɿ³³me²¹",
+  "human_value": "do³³dzʅ³³/?mɛ²¹"
+ },
+ {
+  "record_id": "yndy2016-p0142-t01-r19-c03",
+  "dialect_id": "19",
+  "ocr_source": "agent:Codex/ocr_body19_20-multimodal",
+  "ocr_raw": "ᴀ⁵⁵na³³mu²¹mɑ²¹tsy⁵⁵",
+  "postprocessed": "ᴀ⁵⁵na³³mu²¹mɑ²¹tsy⁵⁵",
+  "human_value": "ᴀ⁵⁵na³³mu²¹mɑ²¹ts‘y⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0150-t01-r08-c03",
+  "dialect_id": "08",
+  "ocr_source": "agent:Codex-lane_A2-multimodal",
+  "ocr_raw": "tsɪɒ⁵⁵ɬɛ³³ s̠i³³",
+  "postprocessed": "tsɪɒ⁵⁵ɬɛ³³ ʂi³³",
+  "human_value": "tsɪɒ⁵⁵ɬɛ³³ si̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0150-t01-r11-c03",
+  "dialect_id": "11",
+  "ocr_source": "agent:Codex-lane_A2-multimodal",
+  "ocr_raw": "ts⁵⁵p‘ɯ²¹ dzɪ²²",
+  "postprocessed": "ts⁵⁵p‘ɯ²¹ dzɪ²²",
+  "human_value": "ts⁵⁵p‘ɯ²¹ dzɪ²²/?"
+ },
+ {
+  "record_id": "yndy2016-p0155-t01-r09-c01",
+  "dialect_id": "09",
+  "ocr_source": "agent:Codex-lane_A2-multimodal",
+  "ocr_raw": "szu̠²¹³ s̠ʅ²¹",
+  "postprocessed": "szu̠²¹³ ʂʅ²¹",
+  "human_value": "szu̠²¹³ ʂʅ²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0157-t01-r04-c03",
+  "dialect_id": "04",
+  "ocr_source": "agent:Codex-B2-multimodal",
+  "ocr_raw": "tɕ‘ɪ³³ tɭɑ̠³³",
+  "postprocessed": "tɕ‘ɪ³³ tɭɑ̠³³",
+  "human_value": "tɕ‘ɪ³³ ʈɭɑ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0161-t01-r23-c03",
+  "dialect_id": "23",
+  "ocr_source": "agent:Codex-C2-multimodal",
+  "ocr_raw": "ts‘i⁵⁵ tsʅ²¹",
+  "postprocessed": "ts‘i⁵⁵ tsʅ²¹",
+  "human_value": "ts‘i⁵⁵ tsʅ²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0163-t01-r20-c03",
+  "dialect_id": "20",
+  "ocr_source": "agent:Codex-C2-multimodal",
+  "ocr_raw": "a⁵⁵ ta⁵⁵ ʂu⁵⁵ te³³ts⁵⁵",
+  "postprocessed": "a⁵⁵ ta⁵⁵ ʂu⁵⁵ te³³ts⁵⁵",
+  "human_value": "a⁵⁵ ta⁵⁵ ʂu⁵⁵ te³³ts⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0165-t01-r04-c01",
+  "dialect_id": "04",
+  "ocr_source": "agent:Codex-B2-multimodal",
+  "ocr_raw": "ŋε zu³³",
+  "postprocessed": "ŋɛ zu³³",
+  "human_value": "ŋɛ zu³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0170-t01-r22-c02",
+  "dialect_id": "22",
+  "ocr_source": "agent:Codex-C2-multimodal",
+  "ocr_raw": "nɒ³³ ni ɕo³³",
+  "postprocessed": "nɒ³³ ni ɕo³³",
+  "human_value": "nɒ³³ ni ɕo³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0180-t01-r25-c01",
+  "dialect_id": "25",
+  "ocr_source": "agent:Codex-lane_A2-multimodal",
+  "ocr_raw": "sᴀ²¹mie²¹tç[?]³³",
+  "postprocessed": "sᴀ²¹mie²¹tɕ[?]³³",
+  "human_value": "sᴀ²¹mie²¹tɕɪ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0187-t01-r27-c03",
+  "dialect_id": "27",
+  "ocr_source": "agent:Codex-C3-multimodal",
+  "ocr_raw": "zᴀ³³ tb‘i²¹ bu³³ mu⁵⁵",
+  "postprocessed": "zᴀ³³ tb‘i²¹ bu³³ mu⁵⁵",
+  "human_value": "zᴀ³³ tb‘i²¹ bu³³ mu⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0194-t01-r24-c01",
+  "dialect_id": "24",
+  "ocr_source": "agent:Codex-B3-multimodal",
+  "ocr_raw": "ʔu³³tɕ‘[?]³³bo³³",
+  "postprocessed": "ʔu³³tɕ‘[?]³³bo³³",
+  "human_value": "ʔu³³tɕ‘³³/?bo³³"
+ },
+ {
+  "record_id": "yndy2016-p0206-t01-r23-c03",
+  "dialect_id": "23",
+  "ocr_source": "agent:Codex-A3-multimodal",
+  "ocr_raw": "lo⁵⁵ tsʅ³³",
+  "postprocessed": "lo⁵⁵ tsʅ³³",
+  "human_value": "lo⁵⁵ tsʅ³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0238-t01-r01-c04",
+  "dialect_id": "01",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "ocr_raw": "ʔᴀ²¹mo̠³³tɕ‘ɪ⁵⁵ɕɪ⁵⁵；tɕ‘ɪ⁵⁵ɬʌ³³ɕɪ⁵⁵[?]",
+  "postprocessed": "ʔᴀ²¹mo̠³³tɕ‘ɪ⁵⁵ɕɪ⁵⁵；tɕ‘ɪ⁵⁵ɬʌ³³ɕɪ⁵⁵[?]",
+  "human_value": "ʔᴀ²¹mo̧³³tɕ‘i⁵⁵ɕi⁵⁵；tɕ‘i⁵⁵ɬᴀ̠³³ɕi̠⁵⁵[?]"
+ },
+ {
+  "record_id": "yndy2016-p0270-t01-r05-c02",
+  "dialect_id": "05",
+  "ocr_source": "agent:Codex-C6-multimodal",
+  "ocr_raw": "vi̠³⁴ ŋʁ²¹",
+  "postprocessed": "vi̠³⁴ ŋʁ²¹",
+  "human_value": "vi̠³⁴ ŋʁ²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0342-t01-r25-c03",
+  "dialect_id": "25",
+  "ocr_source": "agent:Codex-C10",
+  "ocr_raw": "çe⁵⁵dʐe⁵⁵dʐʅ²¹ɣɣ²¹",
+  "postprocessed": "ɕe⁵⁵dʐe⁵⁵dʐʅ²¹ɣɤ²¹",
+  "human_value": "ɕe⁵⁵dʑe⁵⁵dzʅ̠²¹/?ɣɤ̠²¹"
+ },
+ {
+  "record_id": "yndy2016-p0357-t01-r04-c01",
+  "dialect_id": "04",
+  "ocr_source": "agent:Codex-B8",
+  "ocr_raw": "mu³³sɪ³³tɭɑ̠³³",
+  "postprocessed": "mu³³sɪ³³tɭɑ̠³³",
+  "human_value": "mu³³sɪ³³ʈɭɑ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0414-t01-r26-c01",
+  "dialect_id": "26",
+  "ocr_source": "agent:Codex-LB1",
+  "ocr_raw": "tsʅ²¹",
+  "postprocessed": "tsʅ²¹",
+  "human_value": "tsʅ²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0425-t01-r19-c02",
+  "dialect_id": "19",
+  "ocr_source": "agent:Codex-LB2",
+  "ocr_raw": "ʔi̠²¹",
+  "postprocessed": "ʔi̠²¹",
+  "human_value": "ʔi̠²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0426-t01-r24-c01",
+  "dialect_id": "24",
+  "ocr_source": "agent:Codex-LB2",
+  "ocr_raw": "k‘[?]⁵⁵ts‘ɪ²¹",
+  "postprocessed": "k‘[?]⁵⁵ts‘ɪ²¹",
+  "human_value": "k‘ɪ⁵⁵/?ts‘ɪ²¹"
+ },
+ {
+  "record_id": "yndy2016-p0434-t01-r19-c04",
+  "dialect_id": "19",
+  "ocr_source": "agent:Codex-LA2",
+  "ocr_raw": "tsɭ̠³³",
+  "postprocessed": "tsʅ̠³³",
+  "human_value": "tsʅ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0434-t01-r20-c04",
+  "dialect_id": "20",
+  "ocr_source": "agent:Codex-LA2",
+  "ocr_raw": "tsɭ³³",
+  "postprocessed": "tsʅ³³",
+  "human_value": "tsʅ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0434-t01-r21-c04",
+  "dialect_id": "21",
+  "ocr_source": "agent:Codex-LA2",
+  "ocr_raw": "tsɭ⁵³",
+  "postprocessed": "tsʅ⁵³",
+  "human_value": "tsʅ̠⁵³/?"
+ },
+ {
+  "record_id": "yndy2016-p0434-t01-r25-c01",
+  "dialect_id": "25",
+  "ocr_source": "agent:Codex-LA2",
+  "ocr_raw": "zɭ²¹",
+  "postprocessed": "zʅ²¹",
+  "human_value": "zʅ̠²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0435-t01-r14-c01",
+  "dialect_id": "14",
+  "ocr_source": "agent:Codex-LA2",
+  "ocr_raw": "ŋdei⁴⁴ʑu⁴⁴",
+  "postprocessed": "ŋdei⁴⁴ʑu⁴⁴",
+  "human_value": "ŋdei⁴⁴/?ʐu⁴⁴"
+ },
+ {
+  "record_id": "yndy2016-p0436-t01-r12-c03",
+  "dialect_id": "12",
+  "ocr_source": "agent:Codex-LA2",
+  "ocr_raw": "lᴀ̠²¹ɣo⁵⁵",
+  "postprocessed": "lᴀ̠²¹ɣo⁵⁵",
+  "human_value": "lᴀ̠²¹ɣo⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0438-t01-r07-c03",
+  "dialect_id": "07",
+  "ocr_source": "agent:Codex-LB2",
+  "ocr_raw": "tsʅ⁵¹",
+  "postprocessed": "tsʅ⁵¹",
+  "human_value": "tsʅ⁵¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0438-t01-r07-c04",
+  "dialect_id": "07",
+  "ocr_source": "agent:Codex-LB2",
+  "ocr_raw": "tsʅ⁵¹",
+  "postprocessed": "tsʅ⁵¹",
+  "human_value": "tsʅ⁵¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0446-t01-r20-c01",
+  "dialect_id": "20",
+  "ocr_source": "agent:Codex-LC2",
+  "ocr_raw": "tsɭ̠³³",
+  "postprocessed": "tsʅ̠³³",
+  "human_value": "tsʅ̠³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0462-t01-r04-c02",
+  "dialect_id": "04",
+  "ocr_source": "agent:Codex-LA3",
+  "ocr_raw": "nd‘ɯ̱²¹",
+  "postprocessed": "nd‘ɯ̠²¹",
+  "human_value": "nd‘ɯ̠²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0473-t01-r15-c01",
+  "dialect_id": "15",
+  "ocr_source": "agent:Codex-LA4",
+  "ocr_raw": "ʐɩ̠²¹mu⁵⁵ku³³",
+  "postprocessed": "ʐʅ̠²¹mu⁵⁵ku³³",
+  "human_value": "zʅ̠²¹/?mu⁵⁵ku³³"
+ },
+ {
+  "record_id": "yndy2016-p0479-t01-r16-c01",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-LB4",
+  "ocr_raw": "tɭ‘in²¹",
+  "postprocessed": "tɭ‘in²¹",
+  "human_value": "tɭ‘in²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0554-t01-r07-c04",
+  "dialect_id": "07",
+  "ocr_source": "agent:Codex-LA6",
+  "ocr_raw": "ɣu³³tsʅ²¹",
+  "postprocessed": "ɣu³³tsʅ²¹",
+  "human_value": "ɣu³³tsʅ̠²¹/?"
+ },
+ {
+  "record_id": "yndy2016-p0559-t01-r04-c02",
+  "dialect_id": "04",
+  "ocr_source": "agent:Codex-LC8",
+  "ocr_raw": "dɭɿ⁵⁵",
+  "postprocessed": "dɭɿ⁵⁵",
+  "human_value": "ɖlʅ⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0605-t01-r21-c03",
+  "dialect_id": "21",
+  "ocr_source": "agent:Codex-LC10",
+  "ocr_raw": "ga⁵³sʅ³³",
+  "postprocessed": "ɡa⁵³sʅ³³",
+  "human_value": "ɡa⁵³sʅ³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0610-t01-r16-c03",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-LB10",
+  "ocr_raw": "ʔm̥³³ma³³tu̠⁵⁵",
+  "postprocessed": "ʔm̥³³ma³³tu̠⁵⁵",
+  "human_value": "ʔm̥³³ma³³tu̪⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0649-t01-r19-c01",
+  "dialect_id": "19",
+  "ocr_source": "agent:Codex-LA10",
+  "ocr_raw": "tsʅ³³",
+  "postprocessed": "tsʅ³³",
+  "human_value": "tsʅ³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0649-t01-r23-c01",
+  "dialect_id": "23",
+  "ocr_source": "agent:Codex-LA10",
+  "ocr_raw": "tsʅ³³",
+  "postprocessed": "tsʅ³³",
+  "human_value": "tsʅ³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0732-t01-r08-c03",
+  "dialect_id": "08",
+  "ocr_source": "agent:Codex-LB15",
+  "ocr_raw": "dlɒ³³",
+  "postprocessed": "dlɒ³³",
+  "human_value": "dlɒ³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0802-t01-r22-c04",
+  "dialect_id": "22",
+  "ocr_source": "agent:Codex-LB18",
+  "ocr_raw": "ts‘³³",
+  "postprocessed": "ts‘³³",
+  "human_value": "ts‘³³/?"
+ },
+ {
+  "record_id": "yndy2016-p0812-t01-r16-c02",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-LC19",
+  "ocr_raw": "ɑ²¹sʅ⁵⁵c‘e⁵⁵",
+  "postprocessed": "ɑ²¹sʅ⁵⁵c‘e⁵⁵",
+  "human_value": "ɑ²¹sʅ⁵⁵/?c‘e⁵⁵"
+ },
+ {
+  "record_id": "yndy2016-p0814-t01-r16-c04",
+  "dialect_id": "16",
+  "ocr_source": "agent:Codex-LB19",
+  "ocr_raw": "ṇ²¹dzɩ⁵⁵",
+  "postprocessed": "ṇ²¹dzʅ⁵⁵",
+  "human_value": "n̩²¹dzʅ⁵⁵/?"
+ },
+ {
+  "record_id": "yndy2016-p0824-t01-r14-c02",
+  "dialect_id": "14",
+  "ocr_source": "agent:Codex-LC20",
+  "ocr_raw": "ia⁴⁴ma²¹b¹³ne¹³",
+  "postprocessed": "ia⁴⁴ma²¹ɒ¹³ne¹³",
+  "human_value": "ia⁴⁴ma²¹ɒ¹³ne¹³/?"
+ }
+]

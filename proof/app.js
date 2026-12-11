@@ -10,6 +10,7 @@ const reloadBookmarkKey = 'ipa-ocr-proof-reload';
 const collaborative = !!document.querySelector('meta[name="proof-collaboration"]');
 let comparison = null;
 let sharedVersion=null, syncingWord=false, draftGeneration=0;
+let indexSharedVersion=null, syncingIndex=false;
 let presenceTab=null, presenceSequence=0, presenceTimer=0, presenceLastState=null, presencePeers=[];
 window.prepareProofReload = () => {
  if (saving || dirty || localDrafts.size) return false;
@@ -53,7 +54,7 @@ function currentEvidenceReady(){
 function hasDraftChanges(){
  return Boolean(selected&&(dirty||localDrafts.has(selected.record_id)||personalDraft(selected)));
 }
-function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('manual-doubt').disabled=disabled;$('chinese-loanword').disabled=disabled;updateCellNav();$('save').disabled=disabled;$('discard-draft').hidden=!collaborative;$('discard-draft').disabled=disabled||!hasDraftChanges();$('confirm').disabled=disabled||!currentEvidenceReady();$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;if(presenceTab){renderCellPresence();schedulePresence();}}
+function editingState(){const disabled=!online||!selected||loading||saving||bootstrap?.writable===false;$('manual-doubt').disabled=disabled;$('chinese-loanword').disabled=disabled;updateCellNav();$('jump-pending').disabled=!online||!selected||loading||saving;$('save').disabled=disabled;$('discard-draft').hidden=!collaborative;$('discard-draft').disabled=disabled||!hasDraftChanges();$('confirm').disabled=disabled||!currentEvidenceReady();$('value').readOnly=$('note').readOnly=disabled;$('reviewer').disabled=collaborative||disabled;$('symbols').hidden=bootstrap?.writable===false;$('previous').disabled=loading||!indexPage.currentWordIndex;$('next').disabled=loading||indexPage.currentWordIndex==null||indexPage.currentWordIndex>=indexPage.word_count-1;if(presenceTab){renderCellPresence();schedulePresence();}}
 function connectionMessage(){if(bootstrap)$('connection').textContent=`${bootstrap.user?'校对账号 '+bootstrap.user.name:bootstrap.writable===false?'本地历史只读 · 正式校对请连接远程服务':'本地测试保存已连接'} · ${bootstrap.records.toLocaleString()} 个来源格 · 按词目加载，来源与历史按需读取`;}
 function presenceActivity(activity){return activity==='editing'?'正在编辑':'正在查看';}
 function renderCellPresence(){
@@ -67,14 +68,16 @@ function renderCellPresence(){
 function renderPresence(snapshot){
  presencePeers=snapshot?.peers||[];
  $('presence-count').textContent=snapshot?`在线 ${snapshot.online_count} 人`:'协作状态暂不可用';
- const lines=presencePeers.map(peer=>{
+ const selfLocation=snapshot?.self_location;
+ const lines=(selfLocation?[selfLocation,...presencePeers]:presencePeers).map(peer=>{
   const locations=[...new Set(peer.cells.map(cell=>{
    const position=cell.dialect_name||cell.dialect_id||(cell.source_row_number?`来源第 ${cell.source_row_number} 行`:'');
-   return `${presenceActivity(cell.activity)} · ${[cell.headword,position,`PDF ${cell.pdf_page}`].filter(Boolean).join(' · ')}`;
+   const page=cell.printed_page==null?`PDF${cell.pdf_page}`:`正文${cell.printed_page} PDF${cell.pdf_page}`;
+   return `${presenceActivity(cell.activity)} · ${[cell.headword,position,page].filter(Boolean).join(' · ')}`;
   }))];
-  return `${peer.name}（${peer.id}） · ${locations.join('；')||'未选择来源格'}`;
+  return `${peer.name}（${peer===selfLocation?'自己':peer.id}） · ${locations.join('；')||'未选择来源格'}`;
  });
- $('presence-peers').replaceChildren(...(lines.length?lines:[snapshot?'当前没有其他活跃账号。':'正在重试连接。']).map(text=>{
+ $('presence-peers').replaceChildren(...(lines.length?lines:[snapshot?'当前没有活跃账号。':'正在重试连接。']).map(text=>{
   const item=document.createElement('li');item.textContent=text;return item;
  }));
  renderCellPresence();
@@ -98,6 +101,7 @@ async function publishPresence(force=false,away=false){
   renderPresence(snapshot);
   window.checkProofVersion?.(snapshot.code_version);
   syncSharedWord(snapshot.shared_version);
+  syncWordIndex(snapshot.shared_version);
  }catch{
   if(!away&&sequence===presenceSequence){presenceLastState=null;renderPresence(null);}
  }
@@ -257,23 +261,14 @@ function setupPageJump(pages){
   clearTimeout(searchTimer);
   renderWords({jumpPage:String(Number(input.value)),keepSelection:false});
  };
+ $('jump-pending').onclick=()=>{
+  if(!selected||loading||saving)return;
+  clearTimeout(searchTimer);
+  renderWords({afterConfirm:selected.record_id,offset:indexPage.offset,pendingJump:true});
+ };
 }
-async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,keepSelection=true,navigate=null,lastCell=false,restore=null,jumpPage=null}={}){
- retainDraft();const seq=++browseSeq;browseAbort?.abort();wordAbort?.abort();++wordSeq;browseAbort=new AbortController();loading=true;editingState();
- clearEvidenceImages('正在读取词目…');
- $('search-error').textContent='';
- $('search').removeAttribute('aria-invalid');
- const params=queryParams();params.set('offset',offset);params.set('limit',100);
- if(jumpPage){params.set('jump_page',jumpPage);params.set('page','all');}
- else if(afterConfirm){params.set('locate','pending');params.set('after',afterConfirm);}else if(locateFirstPending)params.set('locate','pending');else if(restore?.word){params.set('word',restore.word);}else if(word&&(keepSelection||navigate)){params.set('word',word);if(navigate)params.set('navigate',navigate);}
- try{
-  const data=await getJSON('../api/words?'+params,browseAbort.signal);if(seq!==browseSeq)return;
-  if(jumpPage&&!data.selection){
-   syncJumpPage(selected);$('jump-status').textContent='当前筛选下第 '+jumpPage+' 页没有词目';loading=false;refreshEvidenceImages();editingState();return;
-  }
-  if(jumpPage)$('page-filter').value='all';
-  $('jump-status').textContent='';
-  indexPage=data;wordSummaries=data.words;const {confirmed,total}=data.progress;
+function renderWordIndex(data,params){
+  indexPage=data;wordSummaries=data.words;indexSharedVersion=data.shared_version;const {confirmed,total}=data.progress;
   $('review-progress-text').textContent=`人工核对进度：已确认 ${confirmed.toLocaleString()} / ${total.toLocaleString()} 格（${total?(confirmed/total*100).toFixed(2):'0.00'}%）`;
   $('review-progress-bar').max=total||1;$('review-progress-bar').value=confirmed;$('review-progress-scope').textContent=$('exclude-blank').checked?'已排除空白格':'包含空白格';
   $('counts').textContent=`${data.word_count} 项 · ${data.cell_count} 格`;
@@ -284,9 +279,44 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
    const progress=searching
     ? `<span title="已人工确认的匹配格 / 当前匹配格">${r.confirmed}/${r.cells}</span>`
     : `<span title="待人工确认的非空方言点 / 全部非空方言点">${r.remaining}/${r.nonempty}</span>`;
-   return `<button data-word="${esc(r.book_entry_id)}"><span>${esc(r.headword_raw)}</span><small>${esc(r.book_entry_id)} ${progress}</small></button>`;
+   return `<button class="${r.book_entry_id===word?'active':''}" data-word="${esc(r.book_entry_id)}"><span>${esc(r.headword_raw)}</span><small>${esc(r.book_entry_id)} ${progress}</small></button>`;
   }).join('');
   $('words').querySelectorAll('button').forEach(b=>b.onclick=()=>loadWord(b.dataset.word));
+  const active=wordSummaries.findIndex(r=>r.book_entry_id===word);
+  indexPage.currentWordIndex=active<0?null:indexPage.offset+active;
+}
+
+async function syncWordIndex(version){
+ if(loading||saving||syncingIndex||!Number.isSafeInteger(version)||version<=(indexSharedVersion??-1))return;
+ const seq=browseSeq, filters=queryParams().toString(), params=new URLSearchParams(filters);
+ params.set('offset',indexPage.offset);params.set('limit',indexPage.limit);
+ if(word)params.set('word',word);
+ syncingIndex=true;
+ try{
+  const data=await getJSON('../api/words?'+params,AbortSignal.timeout(8000));
+  if(seq!==browseSeq||loading||saving||params.get('word')!==(word||null)||filters!==queryParams().toString())return;
+  renderWordIndex(data,params);
+  editingState();
+ }catch{ /* Retry on the next heartbeat. */ }
+ finally{syncingIndex=false;}
+}
+async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,keepSelection=true,navigate=null,lastCell=false,restore=null,jumpPage=null,pendingJump=false}={}){
+ retainDraft();const seq=++browseSeq;browseAbort?.abort();wordAbort?.abort();++wordSeq;browseAbort=new AbortController();loading=true;editingState();
+ clearEvidenceImages('正在读取词目…');
+ $('search-error').textContent='';
+ $('search').removeAttribute('aria-invalid');
+ const params=queryParams();params.set('offset',offset);params.set('limit',100);
+ if(jumpPage){params.set('jump_page',jumpPage);params.set('page','all');}
+ else if(afterConfirm){params.set('locate','pending');params.set('after',afterConfirm);}else if(locateFirstPending)params.set('locate','pending');else if(restore?.word){params.set('word',restore.word);}else if(word&&(keepSelection||navigate)){params.set('word',word);if(navigate)params.set('navigate',navigate);}
+ if(pendingJump)params.set('pending_from_page','1');
+ try{
+  const data=await getJSON('../api/words?'+params,browseAbort.signal);if(seq!==browseSeq)return;
+  if((jumpPage||pendingJump)&&!data.selection){
+   syncJumpPage(selected);$('jump-status').textContent=pendingJump?'当前筛选下，本页及之后没有待核记录。':'当前筛选下第 '+jumpPage+' 页没有词目';loading=false;refreshEvidenceImages();editingState();return;
+  }
+  if(jumpPage)$('page-filter').value='all';
+  $('jump-status').textContent='';
+  renderWordIndex(data,params);
   const target=data.selection;
   if(target){
    const exactTarget=Boolean(afterConfirm||locateFirstPending);

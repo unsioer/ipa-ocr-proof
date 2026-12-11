@@ -1,0 +1,222 @@
+[
+  {
+    "part": "onset",
+    "point": "07",
+    "source": "agent:Codex-A8",
+    "old": "dʑ",
+    "new": "dʐ",
+    "corrected": 3,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "onset",
+    "point": "10",
+    "source": "agent:Codex-C9",
+    "old": "t‘",
+    "new": "ʈ‘",
+    "corrected": 1,
+    "retained": 4,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "onset",
+    "point": "16",
+    "source": "agent:Codex-LA10",
+    "old": "dʐ",
+    "new": "dʑ",
+    "corrected": 1,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "02",
+    "source": "agent:Codex-A8",
+    "old": "o̠",
+    "new": "o̧",
+    "corrected": 2,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "02",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "o̠",
+    "new": "o̧",
+    "corrected": 2,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "04",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "ɑ",
+    "new": "ɑ̠",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "04",
+    "source": "agent:Codex-C9",
+    "old": "ɑ",
+    "new": "ɑ̠",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "07",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "a",
+    "new": "a̠",
+    "corrected": 0,
+    "retained": 3,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "07",
+    "source": "agent:Codex-C5-multimodal",
+    "old": "ʅ",
+    "new": "ʅ̠",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "11",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "u̠",
+    "new": "ɯ",
+    "corrected": 3,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 2
+  },
+  {
+    "part": "rhyme",
+    "point": "11",
+    "source": "agent:Codex-C9",
+    "old": "u̠",
+    "new": "ɯ̠",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "11",
+    "source": "agent:Codex-C9",
+    "old": "ᴀ",
+    "new": "ᴀ̠",
+    "corrected": 0,
+    "retained": 2,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "15",
+    "source": "agent:Codex-C9",
+    "old": "ə",
+    "new": "ə̠",
+    "corrected": 0,
+    "retained": 3,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "18",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "i",
+    "new": "i̠",
+    "corrected": 0,
+    "retained": 2,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "18",
+    "source": "agent:Codex-C9",
+    "old": "ɪ",
+    "new": "ɪ̠",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "19",
+    "source": "agent:Codex-LA10",
+    "old": "u̠",
+    "new": "u̪",
+    "corrected": 1,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "28",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "ɪ",
+    "new": "ɿ",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "syllable",
+    "point": "09",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "p‘u̠²¹",
+    "new": "p‘ɯ̠²¹",
+    "corrected": 9,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 1
+  },
+  {
+    "part": "syllable",
+    "point": "11",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "ts‘u̠²²",
+    "new": "ts‘ɯ²²",
+    "corrected": 2,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "syllable",
+    "point": "14",
+    "source": "agent:Codex-B5-multimodal",
+    "old": "saŋ⁵³",
+    "new": "sɑŋ⁵³",
+    "corrected": 2,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  }
+]

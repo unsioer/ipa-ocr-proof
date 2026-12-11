@@ -1,0 +1,100 @@
+[
+ {
+  "record_id": "yndy2016-p0229-t01-r19-c03",
+  "old_value": "ʐye³³ lu̠³³",
+  "dialect_id": "19",
+  "dialect_name": "19. 永胜 (它六)",
+  "headword_raw": "天花",
+  "book_entry_id": "206-3",
+  "ocr_source": "agent:Codex-A4-multimodal",
+  "base_fingerprint": "25f259c64499e5536ed0a2e49b8be14df3fde11c279e7789d95a8a8d83728609",
+  "crop_path": "derived/ocr/p0229/crops/yndy2016-p0229-t01-r19-c03.png",
+  "pdf_page": 229,
+  "page_image": "derived/ocr/p0229/source.png",
+  "bbox_image": [
+   685,
+   947,
+   954,
+   1001
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    7,
+    9
+   ]
+  ],
+  "j": 1311,
+  "index": 0
+ },
+ {
+  "record_id": "yndy2016-p0230-t01-r19-c04",
+  "old_value": "bu̠²¹ mu³³ nu⁵⁵",
+  "dialect_id": "19",
+  "dialect_name": "19. 永胜 (它六)",
+  "headword_raw": "肺病",
+  "book_entry_id": "207-4",
+  "ocr_source": "agent:Codex-A4-multimodal",
+  "base_fingerprint": "2084bb32c4c4c99ee2a36b4144536696a6239b2ffa9af4e6b1a542ad63147658",
+  "crop_path": "derived/ocr/p0230/crops/yndy2016-p0230-t01-r19-c04.png",
+  "pdf_page": 230,
+  "page_image": "derived/ocr/p0230/source.png",
+  "bbox_image": [
+   734,
+   938,
+   953,
+   987
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    3
+   ]
+  ],
+  "j": 1311,
+  "index": 1
+ },
+ {
+  "record_id": "yndy2016-p0228-t01-r02-c02",
+  "old_value": "bo̠³³mo̠³³mo̠²¹",
+  "dialect_id": "02",
+  "dialect_name": "2. 武定",
+  "headword_raw": "大毒疮",
+  "book_entry_id": "205-2",
+  "ocr_source": "agent:Codex-A4-multimodal",
+  "base_fingerprint": "3eb625cf895c201df917f9981d6c31b2efd59fc996447088a66298f9371039bb",
+  "crop_path": "derived/ocr/p0228/crops/yndy2016-p0228-t01-r02-c02.png",
+  "pdf_page": 228,
+  "page_image": "derived/ocr/p0228/source.png",
+  "bbox_image": [
+   260,
+   235,
+   517,
+   290
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    3
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    11,
+    13
+   ]
+  ],
+  "j": 208,
+  "index": 2
+ }
+]

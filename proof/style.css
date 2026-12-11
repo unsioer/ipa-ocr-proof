@@ -101,8 +101,9 @@ aside .blank-filter input{width:auto;margin:0;accent-color:var(--ink)}
 #jump-form{display:flex;align-items:center;gap:6px}
 #jump-form label,#jump-form button{white-space:nowrap}
 #jump-page{min-width:0;flex:1;margin:0;padding:4px}
+#jump-pending{width:100%;margin-top:6px}
 #jump-status{font-size:12px}
-aside{scroll-padding-top:95px}
+aside{scroll-padding-top:130px}
 
 #export-menu{position:relative;padding:0;border:0;font:inherit}
 #export-menu summary{padding:6px 10px;border:1px solid #688176;border-radius:4px;color:white}
@@ -112,7 +113,7 @@ aside{scroll-padding-top:95px}
 .exports .export-links a:is(:hover,:focus-visible){background:var(--ui-subtle, #eff1e9)}
 .exports:not(:has(#contributions:not([hidden]))) .export-links{left:auto;right:0}
 
-#jump-help{display:none;color:var(--muted)}
+#jump-help{display:none;position:absolute;top:calc(100% - 4px);left:0;right:0;max-width:240px;margin:0;padding:5px 8px;z-index:5;pointer-events:none;font-size:12px;line-height:1.45;overflow-wrap:anywhere;color:var(--ink);background:var(--ui-surface, #fff);border:1px solid var(--line);border-radius:4px;box-shadow:0 4px 14px #213e3526}
 #jump-form:focus-within + #jump-help{display:block}
 
 .cell-heading{display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px}

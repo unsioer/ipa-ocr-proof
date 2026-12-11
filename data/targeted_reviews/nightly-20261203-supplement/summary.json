@@ -1,0 +1,36 @@
+{
+  "sampled_unique": 41,
+  "history_skips": 4,
+  "date_taipei": "2026-12-03",
+  "initial_snapshot_seq": 9676,
+  "decided_at": "2026-12-03T09:41:51.526356+08:00",
+  "results": {
+    "corrected": 7,
+    "retained": 14,
+    "uncertain": 16
+  },
+  "positions": {
+    "corrected": 8,
+    "retained": 15,
+    "uncertain": 16
+  },
+  "results_by_part": {
+    "onset": {
+      "corrected": 1,
+      "retained": 3,
+      "uncertain": 0
+    },
+    "rhyme": {
+      "corrected": 6,
+      "retained": 11,
+      "uncertain": 16
+    },
+    "syllable": {
+      "corrected": 0,
+      "retained": 0,
+      "uncertain": 0
+    }
+  },
+  "proposals_count": 7,
+  "refined_exact_glyph_count": 1
+}

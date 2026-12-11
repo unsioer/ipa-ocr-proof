@@ -1,0 +1,133 @@
+{
+  "date_beijing": "2026-12-02",
+  "round_name": "nightly-20261202-run3",
+  "prepared_at": "2026-12-02T21:34:41.951835+08:00",
+  "reviewer": "agent:Codex",
+  "model": "Codex",
+  "pipeline": "ipa_postprocessing_v18",
+  "ocr_snapshot_id": "aeed1c9804f4a096d3061490934fd2b5d55d010b49f32bc533a7d95e056cff9f",
+  "corpus_sha256": "276b7123d93221997885ce92e4161583f9a4e7f4760e5b69f1346ff5c2498ca8",
+  "ai_revisions_before_sha256": "420ee7b8ba7c70fb7b64592273058c4ef9228efc5e6d65f20790da0a5807fb63",
+  "ai_revisions_before_count": 6189,
+  "ai_revisions_applied_count": 6189,
+  "review_snapshot_sha256": "bf71129d593c946244fdc11cfd0da02ba454a6f68ea9b6daf108105cf2cfe62f",
+  "production_mysql": {
+    "total_events": 9255,
+    "shared_events": 9236,
+    "non_shared_events": 19,
+    "active_drafts": 0,
+    "max_seq": 9255,
+    "unique_human_records": 9058,
+    "latest_shared_records": 9058,
+    "ai_overlap_records": 806,
+    "ai_overlap_agree": 553,
+    "ai_overlap_modified_by_human": 253
+  },
+  "dedup_index": {
+    "records": 8449,
+    "pairs": 13047,
+    "sources": {
+      "ai-revisions.jsonl": 6189,
+      "components-20261130/decisions.jsonl": 16,
+      "components-20261130-run2/decisions.jsonl": 135,
+      "components-20261130-run3/decisions.jsonl": 1474,
+      "dot-below-20261202/codex-decisions.jsonl": 849,
+      "markers-20261130/review.jsonl": 47,
+      "ngi-20261202/codex-decisions.jsonl": 210,
+      "nightly-20261130-trial/decisions.jsonl": 12,
+      "nightly-20261201/decisions.jsonl": 211,
+      "nightly-20261202/decisions.jsonl": 221,
+      "nightly-20261202-run2/decisions.jsonl": 6,
+      "ny-syllabic-20261202/codex-decisions.jsonl": 343,
+      "nz-other-20261202/codex-decisions.jsonl": 768,
+      "pattern-20261112/batch001-agent-reviews.jsonl": 41,
+      "pattern-20261112/batch002-agent-reviews.jsonl": 22,
+      "rogue-diacritics-20261202/decisions.jsonl": 0,
+      "sh-apical-20261202/codex-decisions.jsonl": 192,
+      "special-p0101-20261130/decisions.jsonl": 15,
+      "tilde-below-20261202/decisions.jsonl": 0,
+      "u-apical-20261201/decisions.jsonl": 0,
+      "u-smallcap-i-20261201/decisions.jsonl": 3,
+      "upsilon-20261202/codex-decisions.jsonl": 159,
+      "z-sub-20261202/codex-decisions.jsonl": 1661
+    }
+  },
+  "reference": {
+    "certain": 8187,
+    "raw_placeholder_cells": 48,
+    "raw_diff": 3465,
+    "post_diff": 2260,
+    "aligned_cells": 8069,
+    "unique_split_pairs": 14204,
+    "ambiguous_or_unparsed_pairs": 2659,
+    "unaligned_or_nonstandard_cells": 118,
+    "human_uncertain_ref_only": 45
+  },
+  "ocr_sources_in_certain_count": 78,
+  "repeated_patterns": {
+    "total": 534,
+    "by_part": {
+      "onset": 70,
+      "syllable": 306,
+      "rhyme": 158
+    },
+    "by_kind": {
+      "base": 394,
+      "diacritic": 198,
+      "placeholder": 6
+    },
+    "active_with_candidates": 64,
+    "uncertain_split_repeated_count": 176
+  },
+  "candidates": {
+    "onset": 39,
+    "rhyme": 294,
+    "syllable": 47
+  },
+  "unique_candidates": 372,
+  "sampled": {
+    "onset": 39,
+    "rhyme": 290,
+    "syllable": 43
+  },
+  "sampled_unique": 372,
+  "remaining_unsampled_unique": 0,
+  "sampled_pages": 56,
+  "sampled_points": 26,
+  "sampled_words": 151,
+  "sampled_patterns": 61,
+  "sampled_pattern_classes": {
+    "base": 177,
+    "diacritic": 197
+  },
+  "decided_at": "2026-12-02T21:38:46.628951+08:00",
+  "results": {
+    "corrected": 170,
+    "retained": 179,
+    "uncertain": 23
+  },
+  "positions": {
+    "corrected": 176,
+    "retained": 195,
+    "uncertain": 26
+  },
+  "results_by_part": {
+    "onset": {
+      "corrected": 18,
+      "retained": 19,
+      "uncertain": 2
+    },
+    "rhyme": {
+      "corrected": 112,
+      "retained": 160,
+      "uncertain": 18
+    },
+    "syllable": {
+      "corrected": 40,
+      "retained": 0,
+      "uncertain": 3
+    }
+  },
+  "proposals_count": 170,
+  "refined_exact_glyph_count": 29
+}

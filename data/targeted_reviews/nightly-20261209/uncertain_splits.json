@@ -1,0 +1,6141 @@
+[
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lɔ³³",
+  "new": "lɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 14,
+  "pages": 6,
+  "words": 14
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mɔ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 9,
+  "pages": 7,
+  "words": 9
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ma³³",
+  "new": "mɑ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 9,
+  "pages": 8,
+  "words": 9
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "vɿ̠²¹",
+  "new": "vɪ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 9,
+  "pages": 5,
+  "words": 9
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ⁵⁵",
+  "new": "sɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 9,
+  "pages": 4,
+  "words": 9
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "pɔ⁵⁵",
+  "new": "pɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 8,
+  "pages": 8,
+  "words": 8
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "hũ̠²¹",
+  "new": "hʉ̃²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 8,
+  "pages": 4,
+  "words": 8
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ts‘ɿ³³",
+  "new": "ts‘ɪ̠³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 8,
+  "pages": 6,
+  "words": 8
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ṇ²¹",
+  "new": "n̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 8,
+  "pages": 6,
+  "words": 8
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑɻ̠³³",
+  "new": "ʐʅ³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 7,
+  "pages": 3,
+  "words": 7
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "zɔ²¹",
+  "new": "zɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 7,
+  "pages": 6,
+  "words": 7
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "dzɛr²¹",
+  "new": "dʐer²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 7,
+  "pages": 4,
+  "words": 7
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ̠³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 7,
+  "pages": 3,
+  "words": 7
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ̠³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 7,
+  "pages": 2,
+  "words": 7
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "xɔ²¹",
+  "new": "xɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 7,
+  "pages": 4,
+  "words": 7
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-A6-multimodal",
+  "old": "zᴅ²¹",
+  "new": "zɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-LC16",
+  "old": "nuu³³",
+  "new": "nɯ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 2,
+  "words": 6
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "zɔ³³",
+  "new": "zɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-multimodal",
+  "old": "v[?]¹³",
+  "new": "vɤ¹³",
+  "kind": [
+   "base",
+   "placeholder"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A6-multimodal",
+  "old": "zᴅ⁴⁴",
+  "new": "zɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 4,
+  "words": 6
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ɡɔ⁴⁴",
+  "new": "ɡɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 2,
+  "words": 6
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ts‘ɿ̠²¹",
+  "new": "ts‘ɪ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A3-multimodal",
+  "old": "mei⁵⁵",
+  "new": "mɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ʑᴀ³³",
+  "new": "ʑʌ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 5,
+  "words": 6
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ̠³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "bɣ²¹",
+  "new": "bɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 2,
+  "words": 6
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ʔũ³³",
+  "new": "ʔũ³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mer³³",
+  "new": "mɛr³³",
+  "kind": [
+   "base"
+  ],
+  "count": 6,
+  "pages": 3,
+  "words": 6
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ṇ²¹",
+  "new": "n̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 6,
+  "pages": 4,
+  "words": 6
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-multimodal",
+  "old": "v[?]³³",
+  "new": "vɤ³³",
+  "kind": [
+   "base",
+   "placeholder"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-A6-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ṇ³³",
+  "new": "n̩³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 5,
+  "pages": 5,
+  "words": 5
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "m̠³³",
+  "new": "m̩³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ṇ⁵⁵",
+  "new": "n̩⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 5,
+  "pages": 4,
+  "words": 5
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "nᴅ³³",
+  "new": "nɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "m̠²¹",
+  "new": "m̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "p‘ɣ̠²¹",
+  "new": "p‘ɤ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "my³³",
+  "new": "mɤ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "ʔᴅ⁵⁵",
+  "new": "ʔɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "14",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "mə²¹",
+  "new": "mɔ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dei¹³",
+  "new": "dɛi¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "vu̠ɯ²¹",
+  "new": "vɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-LC16",
+  "old": "nuu⁵⁵",
+  "new": "nɯ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "mɣ³³",
+  "new": "mɤ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "zɣ⁵⁵",
+  "new": "zɤ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 2,
+  "words": 5
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ʔɔ³³",
+  "new": "ʔɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ̠³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "p‘ɣ²¹",
+  "new": "p‘ɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋi²¹",
+  "new": "ȵi²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "26",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "p‘ɣ²¹",
+  "new": "p‘ɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "26",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋi²¹",
+  "new": "ȵi²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "p‘ɣ²¹",
+  "new": "p‘ɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 5,
+  "pages": 3,
+  "words": 5
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LC10",
+  "old": "sə̠⁵⁵",
+  "new": "sɚ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 1,
+  "words": 4
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-C10",
+  "old": "tɕ‘ə²¹",
+  "new": "tɕ‘ə˞²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "hɔ²¹",
+  "new": "hɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "sə³³",
+  "new": "sɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 4,
+  "words": 4
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "mu̠ɯ³³",
+  "new": "mɯ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-C5-multimodal",
+  "old": "nᴅ²¹",
+  "new": "nɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dlɔ²¹",
+  "new": "dlɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "dzᴅ²¹",
+  "new": "dzɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "mɔ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 3,
+  "words": 4
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B4-multimodal",
+  "old": "ʔʋ³³",
+  "new": "ʔɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 3,
+  "words": 4
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "bɑ³³",
+  "new": "bɷ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C5-multimodal",
+  "old": "nᴅ²¹",
+  "new": "nɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "m̠²¹",
+  "new": "m̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "lei⁵⁵",
+  "new": "lɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-C9",
+  "old": "tsei²¹",
+  "new": "tsɛi²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "old": "dzᴀ̠²¹",
+  "new": "dʐᴀ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "old": "k‘u̠¹³",
+  "new": "k‘u̪¹³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ⁵³",
+  "new": "sɪ⁵³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 3,
+  "words": 4
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lɔ³³",
+  "new": "lɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-A3-multimodal",
+  "old": "nḁ²¹",
+  "new": "n̥a²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 4,
+  "pages": 3,
+  "words": 4
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "mɣ²¹",
+  "new": "mɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 2,
+  "words": 4
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ʔũ³³",
+  "new": "ʔũ³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 4,
+  "pages": 3,
+  "words": 4
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋi²¹",
+  "new": "ȵi²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 4,
+  "pages": 3,
+  "words": 4
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-B7-multimodal",
+  "old": "hə²¹",
+  "new": "ɦɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-C10",
+  "old": "sɪ̠²¹",
+  "new": "si̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-C9",
+  "old": "ndʑ‘i²¹",
+  "new": "ndʐ‘i²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA2",
+  "old": "ʂə̠²¹",
+  "new": "ʂɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA6",
+  "old": "xɒ⁵⁵",
+  "new": "xo̧⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex",
+  "old": "tɚ³³",
+  "new": "tə˞³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LC19",
+  "old": "sə⁵⁵",
+  "new": "sə˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "fɑ̠⁵⁵",
+  "new": "fo̧⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex",
+  "old": "ɦo³³",
+  "new": "ɦ‘o³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LA2",
+  "old": "ʂə̠²¹",
+  "new": "ʂɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LB3",
+  "old": "ky³³",
+  "new": "kɤ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LC11",
+  "old": "tʂɔ³³",
+  "new": "tʂɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mə̠⁵⁵",
+  "new": "mə̠˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "zɿ⁵⁵",
+  "new": "zɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LC8",
+  "old": "tɭ‘ɿ⁵⁵",
+  "new": "ʈɭ‘ɿ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex",
+  "old": "tɚ⁵⁵",
+  "new": "tə˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA10",
+  "old": "lə̠²¹",
+  "new": "lɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA2",
+  "old": "sə²¹",
+  "new": "sɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-C5-multimodal",
+  "old": "nᴅ³³",
+  "new": "nɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LB10",
+  "old": "zɛ̠⁵⁵",
+  "new": "ʐɛ⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "bɑ̠²¹",
+  "new": "ba̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lɔ̠³³",
+  "new": "lɒ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "m̠²¹",
+  "new": "m̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mɔ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lɔ²¹",
+  "new": "lɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex",
+  "old": "tɚ⁴⁴",
+  "new": "tə˞⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-C11",
+  "old": "m̥²¹",
+  "new": "m̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "p‘u̠ɯ²¹",
+  "new": "p‘ɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "hũ̠²¹",
+  "new": "hʉ̠̃²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "ʑi̪²²",
+  "new": "ʐi²²",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "dzᴅ⁴⁴",
+  "new": "dzɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A6-multimodal",
+  "old": "ᴅ⁴⁴",
+  "new": "ɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "dzᴅ⁴⁴",
+  "new": "dzɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "mʙ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "zɔ⁴⁴",
+  "new": "zɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋɔ⁵⁵",
+  "new": "ŋɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ʔɔ³³",
+  "new": "ʔɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "14",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "mə¹³",
+  "new": "mɔ¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "[?]u⁵⁵",
+  "new": "ʔu⁵⁵",
+  "kind": [
+   "base",
+   "placeholder"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "fu̠³³",
+  "new": "fu̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ʑɑ̠⁵⁵",
+  "new": "ʐɑ⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "ṇ³³",
+  "new": "n̩³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "m̩²¹",
+  "new": "ṃ²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ʔnɤ⁵⁵",
+  "new": "ʔny⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ʝɤ⁵⁵",
+  "new": "ɟy⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A3-multimodal",
+  "old": "lei⁵⁵",
+  "new": "lɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A9",
+  "old": "xei³⁴",
+  "new": "xɛi³⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "mei⁵⁵",
+  "new": "mɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "mei⁵⁵",
+  "new": "mɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB10",
+  "old": "zei⁵⁵",
+  "new": "zɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "sei³³",
+  "new": "sɛi³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ə²¹",
+  "new": "ə˞²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ʑo̠²¹",
+  "new": "ʐo²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lu̠²¹",
+  "new": "lu̪²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ts‘ei⁵⁵",
+  "new": "ts‘ɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "ei¹³",
+  "new": "ɛi¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "ə³³",
+  "new": "ə̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ts‘ɤ⁵⁵",
+  "new": "ts‘y⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ts‘ɿ⁵⁵",
+  "new": "ts‘ɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "zɪ⁵⁵",
+  "new": "zɿ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "[?]u⁵⁵",
+  "new": "ʔu⁵⁵",
+  "kind": [
+   "base",
+   "placeholder"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ŋ²¹",
+  "new": "ŋ̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "dʑʅ²¹",
+  "new": "dʐʅ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ⁵⁵",
+  "new": "sɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mɤ̠³³",
+  "new": "mv̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "[?]o⁵⁵",
+  "new": "ʔo⁵⁵",
+  "kind": [
+   "base",
+   "placeholder"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "sɪ³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "zɪ⁴⁴",
+  "new": "zɿ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "dʑʅ³³",
+  "new": "dʐʅ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "ɡɣ²¹",
+  "new": "ɡɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-C8",
+  "old": "zʅ³³",
+  "new": "ʐʅ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "tsɿ³³",
+  "new": "tsɪ̠³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ne̠²¹",
+  "new": "ȵe²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-multimodal",
+  "old": "ȵu⁵⁵",
+  "new": "ȵɯ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "fer³³",
+  "new": "fɛr³³",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "ʂu²¹",
+  "new": "su̠²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 2,
+  "words": 3
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ser⁵⁵",
+  "new": "sɛr⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-LC11",
+  "old": "m̩²¹",
+  "new": "ṃ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "[?]u⁵⁵",
+  "new": "ʔu⁵⁵",
+  "kind": [
+   "base",
+   "placeholder"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ʑɑ̠⁵⁵",
+  "new": "ʐɑ⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "ṇ³³",
+  "new": "n̩³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 3,
+  "pages": 1,
+  "words": 3
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋɤ⁵⁵",
+  "new": "ȵy⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 3,
+  "pages": 3,
+  "words": 3
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-A3-multimodal",
+  "old": "nɛ⁵⁵",
+  "new": "ȵe̠⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "sə̠³³",
+  "new": "sɚ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-A7",
+  "old": "ɦə²¹",
+  "new": "ɦɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-A7",
+  "old": "ɦə³³",
+  "new": "ɦɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ŋɛ̠⁵⁵",
+  "new": "ȵe̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "tsq³³",
+  "new": "tso̧³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "ʔʌ⁵⁵",
+  "new": "ʔᴀ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-C7",
+  "old": "ɦə²¹",
+  "new": "ɦɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA2",
+  "old": "ɣə̠²¹",
+  "new": "ɣɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA3",
+  "old": "kə̠⁵⁵",
+  "new": "kɚ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA3",
+  "old": "mb‘ə̠²¹",
+  "new": "mb‘ɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA5",
+  "old": "xə³³",
+  "new": "xɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LA7",
+  "old": "ndʑ‘o³³",
+  "new": "ndʐ‘o³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LB10",
+  "old": "tɕ‘ə³³",
+  "new": "tɕ‘ɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LB2",
+  "old": "fə̠³³",
+  "new": "fɚ³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LB4",
+  "old": "nə̠⁵⁵",
+  "new": "nɚ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LC11",
+  "old": "ɬə²¹",
+  "new": "ɬɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LC4",
+  "old": "kə̠⁵⁵",
+  "new": "kɚ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LC4",
+  "old": "mb‘ə̠²¹",
+  "new": "mb‘ɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LC5",
+  "old": "t̠e²¹",
+  "new": "ʈe²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex-LC7",
+  "old": "p‘ə̠²¹",
+  "new": "p‘ɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "01",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋdʑ‘ɔ³³",
+  "new": "ɳdʐ‘ɔ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LA10",
+  "old": "k‘ə̠⁵⁵",
+  "new": "k‘ə̠˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LA2",
+  "old": "hə̠²¹",
+  "new": "hɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LA2",
+  "old": "sə²¹",
+  "new": "sɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LA3",
+  "old": "bə̠²¹",
+  "new": "bɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LA3",
+  "old": "kə̠⁵⁵",
+  "new": "kɚ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LB11",
+  "old": "də³³",
+  "new": "də˞³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LB3",
+  "old": "ɬə²¹",
+  "new": "ɬɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-LC4",
+  "old": "s̥u³³",
+  "new": "ʂu³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mə̠⁵⁵",
+  "new": "mə̠˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "tə³³",
+  "new": "tɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "t‘ə̠⁵⁵",
+  "new": "t‘ɚ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "02",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋ̥e³³",
+  "new": "ȵe³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "ts‘ᴅ³³",
+  "new": "ts‘ɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-A6-multimodal",
+  "old": "ɣᴅ³³",
+  "new": "ɣɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "k‘ᴅ³³",
+  "new": "k‘ɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "my³³",
+  "new": "mʏ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "pᴅ²¹",
+  "new": "pɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "pᴅ⁵⁵",
+  "new": "pɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LA10",
+  "old": "k‘ə̠⁵⁵",
+  "new": "k‘ə̠˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LA9",
+  "old": "ɡọ⁵⁵",
+  "new": "ɡo̠⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LB3",
+  "old": "by⁵⁵",
+  "new": "bʏ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LB3",
+  "old": "ɬy³³",
+  "new": "ɬɤ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LC11",
+  "old": "my³³",
+  "new": "mʏ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-LC2",
+  "old": "p‘ə̠²¹",
+  "new": "p‘ɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "n̠i²¹",
+  "new": "ȵi²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "t‘ɔ³³",
+  "new": "t‘ɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ŋdz‘ɒ³³",
+  "new": "ɳdʐ‘ɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "03",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ʂɔ³³",
+  "new": "ʂɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex",
+  "old": "hu²¹",
+  "new": "h‘u²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex",
+  "old": "sɛ³³",
+  "new": "sε³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex",
+  "old": "ɦu³³",
+  "new": "ɦ‘u³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-A11",
+  "old": "tɭɛ³³",
+  "new": "ʈɭɛ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "dzu̠ɯ²¹",
+  "new": "dzɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-B9",
+  "old": "tɭ‘u³³",
+  "new": "ʈɭ‘u³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LA10",
+  "old": "ɬ‘ɛ̠²¹",
+  "new": "ɦ‘ɛ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LB3",
+  "old": "ly̠²¹",
+  "new": "lɤ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LC11",
+  "old": "m̩³³",
+  "new": "m̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LC11",
+  "old": "tɭɑ̠²¹",
+  "new": "ʈɭɑ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LC14",
+  "old": "tɭ‘i³³",
+  "new": "ʈɭ‘ɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LC2",
+  "old": "mu̠⁵⁵",
+  "new": "mɯ⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-LC2",
+  "old": "ɬu̠³³",
+  "new": "ɬɯ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "k‘u²¹",
+  "new": "k‘u̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ṇ⁵⁵",
+  "new": "n̩⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "z̠i²¹",
+  "new": "ʑi²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "tɬɑ̠²¹",
+  "new": "ʈlɑ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "04",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "kɔ³³",
+  "new": "kɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex",
+  "old": "tʂɚ⁵⁵",
+  "new": "tʂə˞⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "sə³³",
+  "new": "sɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "tɑ̠²¹",
+  "new": "ta̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "ʔɑ³³",
+  "new": "ʔa³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "ʔɑ⁵⁵",
+  "new": "ʔa⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-C11",
+  "old": "bu̠ɯ¹³",
+  "new": "bɯ̠¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA10",
+  "old": "fə̠²¹",
+  "new": "fə̠˞²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA10",
+  "old": "k‘ə̠¹³",
+  "new": "k‘ə̠˞¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA2",
+  "old": "zu̠¹³",
+  "new": "zɯ̠¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA2",
+  "old": "ɣə̠³³",
+  "new": "ɣɚ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA3",
+  "old": "kə̠¹³",
+  "new": "kɚ̠¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA3",
+  "old": "tʂ‘ə⁵⁵",
+  "new": "tʂ‘ɚ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LA9",
+  "old": "ɡọ¹³",
+  "new": "ɡo̠¹³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LB3",
+  "old": "lə̠²¹",
+  "new": "lɚ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LB3",
+  "old": "tʂ‘ə²¹",
+  "new": "tʂ‘ɚ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LB3",
+  "old": "ɬə̠³³",
+  "new": "ɬɚ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-LC2",
+  "old": "nu̠³³",
+  "new": "nɯ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "05",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "tsə³³",
+  "new": "tsɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "06",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "d̠e²¹",
+  "new": "ɖe²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "06",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ne̠¹³",
+  "new": "ɳe¹³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "06",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dṵ³³",
+  "new": "ɖu³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "tʂᴅ³³",
+  "new": "tʂɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "zʅ²¹",
+  "new": "ʐʅ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "ʔɑ̠²¹",
+  "new": "ʔa̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-B4-multimodal",
+  "old": "tʂʋ³³",
+  "new": "tʂɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "nu̠ɯ³³",
+  "new": "nɯ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "ɡu̠ɯ³³",
+  "new": "ɡɯ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LA1",
+  "old": "n̩³³",
+  "new": "n̩̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LA2",
+  "old": "mə³³",
+  "new": "mɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LB19",
+  "old": "z̠i³³",
+  "new": "ʑi̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LB3",
+  "old": "ʔə³³",
+  "new": "ʔɚ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LB9",
+  "old": "ʂuu⁵⁵",
+  "new": "ʂɯ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-LC11",
+  "old": "m̩²¹",
+  "new": "ṃ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "xu̠i³³",
+  "new": "xui̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "ʂə³³",
+  "new": "ʂɚ̠³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "zɿ²¹",
+  "new": "ʑi̠²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "kṵ³³",
+  "new": "ku̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "07",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "m̩²¹",
+  "new": "ṃ²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "p‘ᴅ²¹",
+  "new": "p‘ɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-B4-multimodal",
+  "old": "zʋ²¹",
+  "new": "zɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "zᴅ²¹",
+  "new": "zɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "pɣ⁵⁵",
+  "new": "pɤ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "k‘ᴅ²¹",
+  "new": "k‘ɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "zᴅ²¹",
+  "new": "zɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-C5-multimodal",
+  "old": "nᴅ³³",
+  "new": "nɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LA10",
+  "old": "lu̠²¹",
+  "new": "lɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LA16",
+  "old": "xɔ³³",
+  "new": "xɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LB17",
+  "old": "qɔ³³",
+  "new": "qɒ̠³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LB9",
+  "old": "nuu³³",
+  "new": "nɯ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LB9",
+  "old": "quu⁵⁵",
+  "new": "qɯ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LB9",
+  "old": "ɣuu²¹",
+  "new": "ɣɯ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LC10",
+  "old": "luu⁵⁵",
+  "new": "lɯ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LC17",
+  "old": "nɔ²¹",
+  "new": "nɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-LC17",
+  "old": "q‘ɔ³³",
+  "new": "q‘ɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "dɪɒ³³",
+  "new": "dlɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lɔ³³",
+  "new": "lɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "lɔ⁵⁵",
+  "new": "lɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "nɔ³³",
+  "new": "nɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ɬɔ³³",
+  "new": "ɬɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex-multimodal",
+  "old": "ma³³",
+  "new": "mɑ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "08",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "kɔ³³",
+  "new": "kɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-A10",
+  "old": "pʌ³³",
+  "new": "pᴀ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "tɕ‘æ̠r²¹³",
+  "new": "tɕ‘ær²¹³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ɡo²¹",
+  "new": "ɡo̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "m̩²¹",
+  "new": "ṃ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-C6-multimodal",
+  "old": "p‘u̠ɪ²¹",
+  "new": "p‘ɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LA10",
+  "old": "hær̠²¹³",
+  "new": "hæ̠r²¹³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LA16",
+  "old": "mᴀ̃²¹",
+  "new": "mᴀ̠̃²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LA2",
+  "old": "sær̠²¹",
+  "new": "sæ̠r²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LB18",
+  "old": "bu̠²¹",
+  "new": "bɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LB3",
+  "old": "lær̠²¹",
+  "new": "læ̠r²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LB3",
+  "old": "ŋə̠²¹",
+  "new": "ŋɚ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-LB9",
+  "old": "t‘uu²¹",
+  "new": "t‘ɯ̠²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ɬu²¹",
+  "new": "ɬu̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "tɕ‘ær²¹³",
+  "new": "tɕ‘æ̠r²¹³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "ʂə⁴⁴",
+  "new": "ʂɚ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "bɿ̠²¹³",
+  "new": "bɪ̠²¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dɿ̠²¹³",
+  "new": "dɪ̠²¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "09",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mo²¹",
+  "new": "mo̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex",
+  "old": "tʂɛ²²",
+  "new": "tʂε²²",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-LA9",
+  "old": "dzɯ²²",
+  "new": "dʐʉ²²",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "10",
+  "source": "agent:Codex-LB9",
+  "old": "ŋuu⁵⁵",
+  "new": "ŋɯ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex",
+  "old": "ʂɛ³³",
+  "new": "ʂε³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-A11",
+  "old": "zʅ²²",
+  "new": "ʐi²²",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "bu̠ɯ²¹",
+  "new": "bɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "dzu̠ɯ²¹",
+  "new": "dzɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-B7-multimodal",
+  "old": "dzʅ²²",
+  "new": "dʐi²²",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-C11",
+  "old": "bu̠ɯ²¹",
+  "new": "bɯ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "nʑɪ²²",
+  "new": "ȵɪ̠²²",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "nʑɪ³³",
+  "new": "ȵɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-LB19",
+  "old": "dz̠ʉ²²",
+  "new": "dʐʉ²²",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-LB9",
+  "old": "nuu³³",
+  "new": "nɯ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-LB9",
+  "old": "nuu³³",
+  "new": "nɯ̠³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-LC16",
+  "old": "nuu²²",
+  "new": "nɯ²²",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dz̠i²¹",
+  "new": "dʐi²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "xɿ̠²²",
+  "new": "xɪ̠²²",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "11",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "tɿ̠⁵⁵",
+  "new": "tɪ̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-LA10",
+  "old": "ʐe̠³³",
+  "new": "ʑe̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-LB10",
+  "old": "lɤ̣²¹",
+  "new": "lɤ̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-LC2",
+  "old": "sɿ⁵⁵",
+  "new": "sɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "dzɯ̠²¹",
+  "new": "dzu̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "pã³³",
+  "new": "pᴀ̃³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "12",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "z̠e̠³³",
+  "new": "ʑe̠³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "nᴅ²¹",
+  "new": "nɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "zᴅ⁴⁴",
+  "new": "zɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-A6-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B4-multimodal",
+  "old": "mʋ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B4-multimodal",
+  "old": "nʋ³³",
+  "new": "nɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "puu³⁵",
+  "new": "pɯ³⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "t‘ᴅ⁴⁴",
+  "new": "t‘ɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-B5-multimodal",
+  "old": "ᴅ⁴⁴",
+  "new": "ɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "k‘ᴅ⁴⁴",
+  "new": "k‘ɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "ʔᴅ³³",
+  "new": "ʔɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "zᴅ⁴⁴",
+  "new": "zɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C4-multimodal",
+  "old": "ᴅ⁵⁵",
+  "new": "ɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-C5-multimodal",
+  "old": "mᴅ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-LB9",
+  "old": "ɣuu³⁵",
+  "new": "ɣɯ³⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mɔ²¹",
+  "new": "mɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mɔ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "pɔ⁵⁵",
+  "new": "pɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "tɕ‘i²¹",
+  "new": "tɕ‘ɪ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "t‘ɔ⁴⁴",
+  "new": "t‘ɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ɔ⁴⁴",
+  "new": "ɒ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ʔɔ³³",
+  "new": "ʔɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ʔɔ⁵⁵",
+  "new": "ʔɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "lɔ³³",
+  "new": "lɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mɔ³³",
+  "new": "mɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "13",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ʔɔ⁵⁵",
+  "new": "ʔɒ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex",
+  "old": "ȵe²¹",
+  "new": "ȵe̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ŋe̠³³",
+  "new": "ȵe̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-LA10",
+  "old": "xɛ̠̃²¹",
+  "new": "xɛ̠̃²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-LB18",
+  "old": "dʐe³³",
+  "new": "dʑe³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "dz̠ᴀ²¹",
+  "new": "dʐᴀ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "fie²¹",
+  "new": "fie̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ne̠²¹",
+  "new": "ȵe̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "sɪ³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ts‘ɿ³³",
+  "new": "ts‘ɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "15",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ts‘i̠²¹",
+  "new": "ts‘ɪ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "tɕ‘ɤ⁵⁵",
+  "new": "tɕ‘y⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ʔɤ²¹",
+  "new": "ʔy²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-C6-multimodal",
+  "old": "lu̥³³",
+  "new": "lu̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-LA1",
+  "old": "vu̠⁵⁵",
+  "new": "vu̪⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-LC11",
+  "old": "m̩²¹",
+  "new": "ṃ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "m̠³¹",
+  "new": "m̩³¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "lu̠²¹",
+  "new": "lu̪²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "ɕɤ⁵⁵",
+  "new": "ɕy⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ku̠⁵⁵",
+  "new": "ku̪⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "tɕ‘i⁵⁵",
+  "new": "tɕ͡‘i⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "vu̠⁵⁵",
+  "new": "vu̪⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dzɛ̠²¹",
+  "new": "dʐe²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "k‘ṵ³³",
+  "new": "k‘u̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "16",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "nɤ⁵⁵",
+  "new": "ny⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A10",
+  "old": "kei³³",
+  "new": "kɛi³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A10",
+  "old": "ʌ³³",
+  "new": "ᴀ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A3-multimodal",
+  "old": "k‘u̠³³",
+  "new": "k‘u̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A4-multimodal",
+  "old": "xei⁵⁵",
+  "new": "xɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-A7",
+  "old": "lei⁵⁵",
+  "new": "lɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "ɡu̠³³",
+  "new": "ɡu̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB11",
+  "old": "bei⁵⁵",
+  "new": "bɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB11",
+  "old": "nei¹³",
+  "new": "nɛi¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB11",
+  "old": "ten⁵⁵",
+  "new": "tɛn⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB11",
+  "old": "tɕie²¹",
+  "new": "tɕiɛ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB3",
+  "old": "ku̠²¹",
+  "new": "ku̪²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB9",
+  "old": "bei⁵⁵",
+  "new": "bɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LB9",
+  "old": "ɡuu³³",
+  "new": "ɡɯ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-LC2",
+  "old": "ʐu̠²¹",
+  "new": "ʐu²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "p‘ei⁵⁵",
+  "new": "p‘ɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "vei⁵⁵",
+  "new": "vɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dzɿ²¹",
+  "new": "dzɪ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-multimodal",
+  "old": "p‘u̠¹³",
+  "new": "p‘u̪¹³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "dzᴀ̪²¹",
+  "new": "dʐᴀ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mei²¹",
+  "new": "mɛi²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "m̩⁵⁵",
+  "new": "ṃ⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "nei⁵⁵",
+  "new": "nɛi⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "nɤ⁵⁵",
+  "new": "ny⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "tsei¹³",
+  "new": "tsɛi¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ts‘ei³³",
+  "new": "ts‘ɛi³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "17",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ɡu̠³³",
+  "new": "ɡu̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "n̠i³³",
+  "new": "ni̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "sə³³",
+  "new": "sə̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ɡə²¹",
+  "new": "ɡə̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "18",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "nə³³",
+  "new": "nə̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex",
+  "old": "a⁵⁵",
+  "new": "ɑ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ts‘ɤ⁵⁵",
+  "new": "ts‘y⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-LA12",
+  "old": "tɕ‘ɤɑ⁵⁵",
+  "new": "tɕ‘yɑ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "tsɪ³³",
+  "new": "tsɿ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ̠²¹",
+  "new": "sɪ̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ŋ²¹",
+  "new": "ŋ̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "19",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "old": "ʔɿ⁵⁵",
+  "new": "ʔɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex",
+  "old": "a³³",
+  "new": "ɑ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex",
+  "old": "ŋ̩²¹",
+  "new": "ŋ²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "lɑ¹³",
+  "new": "la¹³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "t‘ɛ⁵⁵",
+  "new": "ʈ‘ɛ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "ŋ²¹",
+  "new": "ŋ̩²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-C6-multimodal",
+  "old": "vu̥⁵⁵",
+  "new": "vu̪⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "tɑ²¹",
+  "new": "ta²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "tsɪ²¹",
+  "new": "tsɪ̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ma²¹",
+  "new": "mɑ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ̠³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ⁵⁵",
+  "new": "sɪ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "tso̠³³",
+  "new": "tʂo³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "20",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "bɤ²¹",
+  "new": "by²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-C3-multimodal",
+  "old": "tʂ‘ɿ³³",
+  "new": "tʂ‘ʅ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-LB18",
+  "old": "dzɑ̠²¹",
+  "new": "dʐɑ²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-LB3",
+  "old": "ly⁵⁵",
+  "new": "lɤ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-LB5",
+  "old": "tʂ‘ɿ⁵³",
+  "new": "tʂ‘ʅ⁵³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-LC19",
+  "old": "ŋ̩i³³",
+  "new": "ȵi³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "sʅ³³",
+  "new": "ʂʅ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "mɤ̠³³",
+  "new": "mv̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "ŋɒ³³",
+  "new": "ŋɒ̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "dɑ̪³³",
+  "new": "ɖɑ³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "21",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dzᴀ⁵³",
+  "new": "dʐʌ⁵³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "ɡ‘ɣ²¹",
+  "new": "ɡ‘ɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-LC11",
+  "old": "dɔ³³",
+  "new": "dɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-LC11",
+  "old": "tɕ‘ɔ³³",
+  "new": "tɕ‘ɒ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-LC3",
+  "old": "tie³³",
+  "new": "tiɛ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "n̠i³³",
+  "new": "ȵi³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "n̠i⁵⁵",
+  "new": "ȵi⁵⁵",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "sɪ⁴⁴",
+  "new": "sɿ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ʂe³³",
+  "new": "ʂɛ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dzɿ⁴⁴",
+  "new": "dzɪ⁴⁴",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "tie³³",
+  "new": "tiɛ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "tsɿ³³",
+  "new": "tsɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "ʔe³³",
+  "new": "ʔɛ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "nie³³",
+  "new": "niɛ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "zɪ³³",
+  "new": "zɿ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "22",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "lɔ²¹",
+  "new": "lɒ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-A3-multimodal",
+  "old": "nḁ³³",
+  "new": "n̥a³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-B2-multimodal",
+  "old": "kɑ³³",
+  "new": "ka³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-B4-multimodal",
+  "old": "dʑɿ³³",
+  "new": "dʑɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-B6-multimodal",
+  "old": "mḁ²¹",
+  "new": "m̥a²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-B6-multimodal",
+  "old": "ni̥²¹",
+  "new": "n̥i²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-C8",
+  "old": "nɛ̥³³",
+  "new": "n̥ɛ³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-C8",
+  "old": "nɤ̥³³",
+  "new": "n̥ɤ³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-LB3",
+  "old": "tɕ‘i²¹",
+  "new": "tɕ‘ɪ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-LC19",
+  "old": "ŋ̩i²¹",
+  "new": "ȵi²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "dzɯ̠³³",
+  "new": "dʑu̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "tsɪ³³",
+  "new": "tsɪ̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "nə³³",
+  "new": "nɔ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "sɪ³³",
+  "new": "sɪ̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "23",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "sɿ³³",
+  "new": "sɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-LC4",
+  "old": "s̥e²¹",
+  "new": "ʂe²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-LC8",
+  "old": "qu²¹",
+  "new": "ɡu²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "24",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dz̠i³³",
+  "new": "dʑi³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex",
+  "old": "vɛ³³",
+  "new": "vε³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex",
+  "old": "ɑ⁵⁵",
+  "new": "ᴀ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-A5-multimodal",
+  "old": "tʂ‘ɿ³³",
+  "new": "ts‘ɪ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "bɣ²¹",
+  "new": "bɤ²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "mɣ²¹",
+  "new": "mɤ̠²¹",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-LB18",
+  "old": "dʐe³³",
+  "new": "dʑe³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-lane_A2-multimodal",
+  "old": "nie³³",
+  "new": "nie̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dz̠i³³",
+  "new": "dʑi³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "25",
+  "source": "agent:Codex-lane_D-multimodal",
+  "old": "xie³³",
+  "new": "xie̠³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "26",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "dz̠i³³",
+  "new": "dʑi³³",
+  "kind": [
+   "base",
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "26",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "mer³³",
+  "new": "mɛr³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex",
+  "old": "tɕɛr̠⁵⁵",
+  "new": "tsɛr̠⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "nɣ⁵⁵",
+  "new": "nɤ⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-C2-multimodal",
+  "old": "ɣɣ³³",
+  "new": "ɣɤ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-LA10",
+  "old": "xɛ̠̃²¹",
+  "new": "xɛ̠̃²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-LA3",
+  "old": "kɛr²¹",
+  "new": "kɛr̠²¹",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-LB11",
+  "old": "zer³³",
+  "new": "zɛr³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-LB3",
+  "old": "ly³³",
+  "new": "lɤ³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "k‘er²¹",
+  "new": "k‘ɛr²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "ŋie̠²¹",
+  "new": "ȵie̠²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ner⁵⁵",
+  "new": "nɛr⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "t‘er³³",
+  "new": "t‘ɛr³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "ʔɛ̃³³",
+  "new": "ʔɛ̠̃³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "ts‘er³³",
+  "new": "ts‘ɛr³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "27",
+  "source": "agent:ZCode-GLM-5.3-Flash",
+  "old": "ʐɪ²¹",
+  "new": "ʑi²¹",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-B3-multimodal",
+  "old": "tɕ‘ɤ⁵⁵",
+  "new": "tɕ‘y⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-LA10",
+  "old": "lu̠³³",
+  "new": "lu̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-lane-A-multimodal",
+  "old": "n̠i³³",
+  "new": "ȵi̠³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-lane_B-multimodal",
+  "old": "tɕ‘ɑɯ³³",
+  "new": "tɕ‘ɑu³³",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 2,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-ocr_body14_16-multimodal",
+  "old": "nu⁵⁵",
+  "new": "ɪu⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex-ocr_body17_18-multimodal",
+  "old": "k‘u̠⁵⁵",
+  "new": "k‘u̪⁵⁵",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "dʑɤ⁵⁵",
+  "new": "dʑy⁵⁵",
+  "kind": [
+   "base"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ },
+ {
+  "point": "28",
+  "source": "agent:Codex/ocr_body19_20-multimodal",
+  "old": "k‘ṵ³³",
+  "new": "k‘u̪³³",
+  "kind": [
+   "diacritic"
+  ],
+  "count": 2,
+  "pages": 1,
+  "words": 2
+ }
+]
