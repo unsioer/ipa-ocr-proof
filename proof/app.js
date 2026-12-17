@@ -309,6 +309,7 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
  if(jumpPage){params.set('jump_page',jumpPage);params.set('page','all');}
  else if(afterConfirm){params.set('locate','pending');params.set('after',afterConfirm);}else if(locateFirstPending)params.set('locate','pending');else if(restore?.word){params.set('word',restore.word);}else if(word&&(keepSelection||navigate)){params.set('word',word);if(navigate)params.set('navigate',navigate);}
  if(pendingJump)params.set('pending_from_page','1');
+ if(collaborative)params.set('include_word','1');
  try{
   const data=await getJSON('../api/words?'+params,browseAbort.signal);if(seq!==browseSeq)return;
   if((jumpPage||pendingJump)&&!data.selection){
@@ -321,7 +322,7 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
   if(target){
    const exactTarget=Boolean(afterConfirm||locateFirstPending);
    const rid=restore?.word===target.book_entry_id?restore.recordId:!exactTarget&&!navigate&&target.book_entry_id===word?selected?.record_id:target.record_id;
-   const loaded=await loadWord(target.book_entry_id,rid,seq,params,exactTarget,lastCell);
+   const loaded=await loadWord(target.book_entry_id,rid,seq,params,exactTarget,lastCell,data.selected_word);
    if(!loaded||seq!==browseSeq)return;
   }
   else{records=visible=[];reviews={};personalDrafts={};selected=null;word=null;syncJumpPage(null);loading=false;renderCells();}
@@ -343,13 +344,13 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
   }else $('save-message').textContent=`读取未完成：${error.message}`;
  }
 }
-async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryParams(),exactTarget=false,lastCell=false){
+async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryParams(),exactTarget=false,lastCell=false,included=null){
  const draftAtStart=draftGeneration;
  retainDraft();const seq=++wordSeq;wordAbort?.abort();wordAbort=new AbortController();loading=true;editingState();
  clearEvidenceImages('正在读取词目…');
  const params=new URLSearchParams(filters);params.set('word',key);
  try{
-  const data=await getJSON('../api/word?'+params,wordAbort.signal);if(seq!==wordSeq||catalogToken!==browseSeq)return;
+  const data=included??await getJSON('../api/word?'+params,wordAbort.signal);if(seq!==wordSeq||catalogToken!==browseSeq)return;
   if(draftAtStart!==draftGeneration)return loadWord(key,preferred,catalogToken,filters,exactTarget,lastCell);
   const rows=data.records.map(record=>({...record,corpus_version:data.corpus_version}));
   const target=lastCell?rows.at(-1):rows.find(r=>r.record_id===preferred);
@@ -382,14 +383,15 @@ async function syncSharedWord(version){
    if(data.pinned_review)data.reviews[pinned]=data.pinned_review;
    if(data.pinned_draft)data.drafts[pinned]=data.pinned_draft;
   }
+  const reviewChanged=id=>JSON.stringify(data.reviews[id])!==JSON.stringify(reviews[id]);
   const changed=rows.length!==records.length||rows.some((r,i)=>r.record_id!==records[i]?.record_id||
-   data.reviews[r.record_id]?.revision!==reviews[r.record_id]?.revision||
+   reviewChanged(r.record_id)||
    data.drafts[r.record_id]?.revision!==personalDrafts[r.record_id]?.revision);
   sharedVersion=data.shared_version;
   detailCache.clear();detailFlight?.controller.abort();detailFlight=null;
   if(!changed)return;
   if(!rows.length){await renderWords({offset:indexPage.offset});return;}
-  const selectedChanged=!next||data.reviews[pinned]?.revision!==reviews[pinned]?.revision||
+  const selectedChanged=!next||reviewChanged(pinned)||
    data.drafts[pinned]?.revision!==personalDrafts[pinned]?.revision;
   if(preserve&&selectedChanged)retainDraft(); // Capture the version the user actually edited.
   reviews=data.reviews;personalDrafts=data.drafts;records=visible=rows;
@@ -527,6 +529,7 @@ function updateSelection(){
  let p=r.polygon_image;if(!p&&r.bbox_image){const [x,y,xx,yy]=r.bbox_image;p=[[x,y],[xx,y],[xx,yy],[x,yy]];}
  $('overlay').querySelector('polygon').setAttribute('points',(p||[]).map(p=>p.join(',')).join(' '));
  refreshEvidenceImages();
+ scheduleNextCrop();
  for(const [key,value] of Object.entries(fields)){
   if(key==='chinese_loanword')$('chinese-loanword').checked=value;
   else $(key).value=value;
@@ -793,6 +796,35 @@ function showImageState(image, message, ready=false){
   if(!ready)$('page-tab').removeAttribute('title');
  }
 }
+let nextCrop=null, cropTimer=null, cropFlight=null;
+function scheduleNextCrop(){
+ if(!collaborative||typeof Image==='undefined')return;
+ clearTimeout(cropTimer);cropFlight?.abort();cropFlight=null;
+ const origin=selected, generation=wordSeq, version=sharedVersion;
+ cropTimer=setTimeout(async()=>{
+  if(!origin||selected!==origin||generation!==wordSeq||version!==sharedVersion||loading)return;
+  let candidate=visible.slice(visible.indexOf(origin)+1).find(r=>currentReview(r)?.action!=='confirm');
+  if(!candidate){
+   const i=wordSummaries.findIndex(w=>w.book_entry_id===word);
+   if(i<0)return;
+   const next=wordSummaries.slice(i+1).find(w=>w.first_pending_record_id);
+   if(!next)return;
+   const params=queryParams();params.set('word',next.book_entry_id);
+   const controller=cropFlight=new AbortController();
+   try{
+    const data=await getJSON('../api/word?'+params,controller.signal);
+    if(controller.signal.aborted||selected!==origin||generation!==wordSeq||
+       version!==sharedVersion||data.shared_version!==version||data.corpus_version!==origin.corpus_version)return;
+    candidate=data.records.find(r=>r.record_id===next.first_pending_record_id);
+   }catch{return;}
+  }
+  if(!candidate?.crop_path)return;
+  // Only reuse the immutable crop. Reviews and private drafts always come from navigation.
+  const image=new Image();image.fetchPriority='low';
+  nextCrop={id:candidate.record_id,version:origin.corpus_version,src:asset(candidate.crop_path),image};
+  image.src=nextCrop.src;
+ },180);
+}
 function setEvidenceImage(kind, path, emptyMessage){
  const previous=$(kind), src=path?asset(path):null;
  const label=kind==='crop'?'切片':'原页图';
@@ -801,11 +833,15 @@ function setEvidenceImage(kind, path, emptyMessage){
   if(!src||previous.dataset.failed!=='true')return;
  }
  // Each request owns its element; a late event from an older element cannot show that image.
- const image=document.createElement('img');
+ const warm=kind==='crop'&&src&&nextCrop?.src===src&&nextCrop.id===selected?.record_id&&
+  nextCrop.version===selected.corpus_version&&nextCrop.image.complete&&nextCrop.image.naturalWidth;
+ const image=warm?nextCrop.image:document.createElement('img');
+ if(warm)nextCrop=null;
  image.id=kind;image.alt=previous.alt;image.hidden=true;
  previous.replaceWith(image);
  showImageState(image,src?`正在加载${label}…`:emptyMessage??`当前格没有${label}。`);
  if(!src)return;
+ if(warm){showImageState(image,'',true);editingState();return;}
  image.addEventListener('load',()=>{
   if($(kind)!==image)return;
   showImageState(image,'',true);

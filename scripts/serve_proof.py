@@ -23,7 +23,8 @@ import traceback
 import unicodedata
 import uuid
 import weakref
-from collections import Counter
+from collections import Counter, OrderedDict
+from contextlib import contextmanager, nullcontext
 from functools import lru_cache
 from http.cookies import CookieError, SimpleCookie
 from types import SimpleNamespace
@@ -212,14 +213,15 @@ def review_event(record, latest, body, reviewer):
                  timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
 
 
+def confirmation_key(event):
+    return (event.get('base_fingerprint'), event.get('text_status'), event.get('diacritic_status'),
+            event.get('tone_status'), normalize_current_reading(event['value']),
+            event.get('note', ''), event.get('chinese_loanword', False))
+
+
 def unchanged_confirmation(latest, event):
-    if not latest or latest.get('action') != 'confirm' or event['action'] != 'confirm':
-        return False
-    fields = ('base_fingerprint', 'text_status', 'diacritic_status', 'tone_status')
-    return (all(latest.get(key) == event.get(key) for key in fields)
-            and normalize_current_reading(latest['value']) == normalize_current_reading(event['value'])
-            and latest.get('note', '') == event.get('note', '')
-            and latest.get('chinese_loanword', False) == event.get('chinese_loanword', False))
+    return (bool(latest) and latest.get('action') == event['action'] == 'confirm'
+            and confirmation_key(latest) == confirmation_key(event))
 
 
 def substantive_history(events):
@@ -228,11 +230,12 @@ def substantive_history(events):
     for event in events:
         if event['action'] == 'confirm':
             rid = event['record_id']
+            signature = confirmation_key(event)
             latest = latest_confirmation.get(rid)
-            if unchanged_confirmation(latest, event):
-                skipped_revisions[event['revision']] = latest['revision']
+            if latest and latest[0] == signature:
+                skipped_revisions[event['revision']] = latest[1]
                 continue
-            latest_confirmation[rid] = event
+            latest_confirmation[rid] = signature, event['revision']
         links = {key: skipped_revisions[event[key]]
                  for key in ('previous_revision', 'previous_shared_revision')
                  if event.get(key) in skipped_revisions}
@@ -251,18 +254,150 @@ class Unauthorized(Exception):
     pass
 
 
+class ExportIndex:
+    """Spool complete events in a private temporary file, in one read transaction."""
+    def __init__(self, file, events):
+        self.file = file
+        self.offsets = {}
+        for event in events:
+            self.offsets[event['record_id']] = file.tell()
+            file.write(json.dumps(event, ensure_ascii=False).encode('utf-8') + b'\n')
+
+    def get(self, rid):
+        if rid in self.offsets:
+            self.file.seek(self.offsets[rid])
+            return json.loads(self.file.readline())
+
+
+def navigation_generation(connection):
+    row = connection.execute("SELECT value FROM settings WHERE `key`='navigation_generation'").fetchone()
+    return int(row['value']) if row else None
+
+
+class Navigation:
+    """One immutable generation of shared readings. Memoize only public filters."""
+    def __init__(self, generation, seq, latest, previous=None, changed=()):
+        self.generation, self.seq, self.latest = generation, seq, latest
+        self.lock = threading.Lock()
+        self.filters = OrderedDict()
+        if previous:
+            with previous.lock:
+                for key, summaries in previous.filters.items():
+                    self.filters[key] = {k: v for k, v in summaries.items() if k not in changed}
+
+    def summaries(self, catalog, opts):
+        if opts['filter'] == 'drafts':
+            return None
+        # Cache completed summaries, never a regex callable with an expired deadline.
+        key = ('regex_match' in opts, tuple(sorted((k,v) for k,v in opts.items() if k != 'regex_match')))
+        with self.lock:
+            cached = self.filters.get(key, {})
+            if len(cached) == len(catalog.words):
+                self.filters.move_to_end(key)
+                return cached
+        # Compute outside the lock. An old reader can publish only to its own generation.
+        result = {k: cached[k] if k in cached else catalog.word_summary(k, rows, opts)
+                  for k, rows in catalog.words.items()}
+        with self.lock:
+            self.filters[key] = result
+            self.filters.move_to_end(key)
+            if len(self.filters) > 4:
+                self.filters.popitem(last=False)
+        return result
+
+
 class CollaborationStore:
     def __init__(self, records, database, corpus_version, read_record=None):
         self.records = {r['record_id']: r for r in records}
         self.read_record = read_record or self.records.__getitem__
         self.database = database
         self.corpus_version = corpus_version
+        self.navigation_lock = threading.Lock()
+        self.navigation = None
         self.lock = threading.Lock()
         self.retired = False
 
     @staticmethod
     def event(row):
         return json.loads(row['payload']) if row else None
+
+    def reading_index(self, connection, include_reviewer=False, events=None):
+        # Both browsing and wide export only need the effective reading and conflict state.
+        latest = {}
+        if events is None:
+            events = self.database.iter_current_confirmations(connection)
+        for event in events:
+            rid = event['record_id']
+            record = self.records.get(rid)
+            if record is None:
+                continue
+            valid = event['base_fingerprint'] == record['base_fingerprint']
+            item = dict(base_fingerprint=record['base_fingerprint'] if valid else event['base_fingerprint'],
+                        action=event['action'], value=event['value'])
+            if include_reviewer:
+                item.update(author_id=event.get('author_id'), reviewer=event.get('reviewer'),
+                            timestamp=event.get('timestamp'))
+            latest[record['record_id']] = item
+        return latest
+
+    def navigation_snapshot(self, connection):
+        # All reads in the caller's repeatable-read transaction. Without the SQL
+        # migration (including local SQLite) preserve the uncached behaviour.
+        with self.navigation_lock:
+            generation = navigation_generation(connection)
+            old = self.navigation
+            if generation is None:
+                return Navigation(None, 0, self.reading_index(connection, True))
+            if old and old.generation == generation:
+                return old
+            current = None
+            if old and 0 < generation - old.generation <= 256:
+                rows = list(connection.execute(
+                    'SELECT seq,payload,user_id FROM review_events WHERE seq>? AND shared=1 '
+                    'ORDER BY seq LIMIT 257', (old.seq,)))
+                # Updates, deletions and out-of-order commits increment the counter
+                # without a matching new seq. Rebuild rather than trust stale values.
+                if len(rows) == generation - old.generation:
+                    updates = self.reading_index(connection, True, map(self.database.attributed_event, rows))
+                    changed = {self.records[rid]['book_entry_id'] for rid in updates}
+                    current = Navigation(generation, rows[-1]['seq'], old.latest | updates, old, changed)
+            if current is None:
+                seq = connection.execute('SELECT COALESCE(MAX(seq),0) AS seq FROM review_events WHERE shared=1').fetchone()['seq']
+                current = Navigation(generation, seq, self.reading_index(connection, True))
+            if old is None or old.generation < generation:
+                self.navigation = current
+            return current
+
+    def browse_view(self, connection, user_id, query):
+        navigation = self.navigation_snapshot(connection)
+        drafts = set()
+        if query.get('filter', [''])[0] == 'drafts':
+            drafts = {row['record_id'] for row in connection.execute(
+                'SELECT record_id FROM drafts WHERE user_id=?', (user_id,))}
+        return SimpleNamespace(latest=navigation.latest, drafts=drafts, events=(), navigation=navigation)
+
+    @contextmanager
+    def export_view(self, fmt, user_id):
+        if fmt == 'wide':
+            with self.database.connect() as connection:
+                latest = self.reading_index(connection)
+            yield SimpleNamespace(latest=latest)
+            return
+        with tempfile.TemporaryFile() as file:
+            with self.database.connect() as connection:
+                read = getattr(connection, 'stream', connection.execute)
+                if fmt == 'history':
+                    rows = read('SELECT payload,user_id FROM review_events WHERE shared=1 OR user_id=? '
+                                'ORDER BY seq', (user_id,))
+                    yield SimpleNamespace(events=map(self.database.attributed_event, rows))
+                    return
+                if fmt == 'drafts':
+                    rows = read('SELECT payload,review_events.user_id FROM drafts JOIN review_events '
+                                'USING(revision) WHERE drafts.user_id=?', (user_id,))
+                    yield SimpleNamespace(drafts=map(self.database.attributed_event, rows))
+                    return
+                latest = ExportIndex(file, self.database.iter_current_confirmations(connection))
+            yield SimpleNamespace(latest=latest)
 
     def view(self, connection, user_id, *, record_id=None, word_ids=None, history=False, personal=True):
         latest, drafts, events = {}, {}, []
@@ -444,6 +579,7 @@ class Catalog:
         self.human_ids = {r['record_id'] for r in self.records
                           if re.search('human|manual|人工',str(r.get('base_provenance','')),re.I)}
         self.positions = {record['record_id']: i for i, record in enumerate(self.records)}
+        self.normalize_shared = lru_cache(maxsize=90000)(normalize_current_reading)
 
     @staticmethod
     def reviewer_key(review):
@@ -455,8 +591,11 @@ class Catalog:
         return 'name:' + (review.get('reviewer') or '未署名')
 
     def reviewer_options(self, latest):
+        return self.reviewer_pairs(latest.items())
+
+    def reviewer_pairs(self, pairs):
         reviewers = {}
-        for rid, review in latest.items():
+        for rid, review in pairs:
             pos = self.positions.get(rid)
             if pos is None or self.records[pos]['base_fingerprint'] != review['base_fingerprint']:
                 continue
@@ -503,7 +642,10 @@ class Catalog:
         latest=self.store.latest.get(r['record_id'])
         conflict=bool(latest and latest['base_fingerprint']!=r['base_fingerprint'])
         review=None if conflict else latest
-        value=current_reading(r, review)
+        if hasattr(self.store, 'navigation'):
+            value=self.normalize_shared(review['value'] if review else r.get('postprocessed_value', r['base_value']))
+        else:
+            value=current_reading(r, review)
         return latest,review,conflict,value
 
     def in_scope(self,r,opts,value,review):
@@ -517,7 +659,7 @@ class Catalog:
         kind=opts['kind']
         if not (kind=='all' or kind=='notes' and note or kind=='human' and human or kind=='ocr' and not human and not note):return False
         if opts['q']:
-            fields = (r['book_entry_id'], r['headword_raw'], r.get('dialect_name'), r['record_id'], value)
+            fields = (r['book_entry_id'], r['headword_raw'], r['record_id'], value)
             match = opts.get('regex_match')
             if match:
                 return any(match(unicodedata.normalize('NFD', str(field or ''))) for field in fields)
@@ -537,6 +679,39 @@ class Catalog:
             return False
         return self.in_scope(r,opts,value,review) and self.matches_status(r,opts['filter'],latest,conflict,value,confirmed)
 
+    def word_summary(self, key, rows, opts):
+        total=confirmed=filtered=0
+        pending=[]
+        item=None
+        nonempty=remaining=0
+        for r in rows:
+            latest,review,conflict,value=self.state(r)
+            done=bool(review and review['action']=='confirm')
+            blank=bool(BLANK_VALUE.fullmatch(value))
+            if not blank and r.get('dialect_id') and r.get('dialect_association_status')!='not_asserted_source_position_only':
+                nonempty+=1
+                remaining+=not done
+            if not self.in_scope(r,opts,value,review):continue
+            if blank and opts['exclude_blank']=='1':
+                if opts['filter']!='drafts':continue
+            else:
+                total+=1
+                confirmed+=done
+            if not self.matches_status(r,opts['filter'],latest,conflict,value,done):continue
+            filtered+=1
+            if item is None:
+                item=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],
+                          printed_page=r.get('printed_page'),cells=0,confirmed=0,
+                          first_record_id=r['record_id'],first_pending_record_id=None)
+            item['cells']+=1
+            item['confirmed']+=done
+            if not done:
+                pending.append(r)
+                if item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
+        if item is not None:
+            item.update(nonempty=nonempty,remaining=remaining)
+        return item,total,confirmed,filtered,tuple(pending)
+
     def browse(self,query):
         opts=self.options(query);limit=int(query.get('limit',['100'])[0]);offset=int(query.get('offset',['0'])[0])
         if not 1<=limit<=200 or offset<0:raise ValueError('索引分页范围无效')
@@ -546,38 +721,20 @@ class Catalog:
                 raise ValueError('请输入有词目的正文页码')
             jump=str(int(jump))
         groups={};total=confirmed=filtered=0;pending=[]
+        navigation = getattr(self.store, 'navigation', None)
+        summaries = navigation.summaries(self, opts) if navigation else None
+        after=query.get('after',[''])[0]
         for key,rows in self.words.items():
-            item=None
-            nonempty=remaining=0
-            for r in rows:
-                latest,review,conflict,value=self.state(r)
-                done=bool(review and review['action']=='confirm')
-                blank=bool(BLANK_VALUE.fullmatch(value))
-                if not blank and r.get('dialect_id') and r.get('dialect_association_status')!='not_asserted_source_position_only':
-                    nonempty+=1
-                    remaining+=not done
-                if not self.in_scope(r,opts,value,review):continue
-                if blank and opts['exclude_blank']=='1':
-                    if opts['filter']!='drafts':continue
-                else:
-                    total+=1
-                    confirmed+=done
-                if not self.matches_status(r,opts['filter'],latest,conflict,value,done):continue
-                filtered+=1
-                if item is None:
-                    item=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],
-                              printed_page=r.get('printed_page'),cells=0,confirmed=0,
-                              first_record_id=r['record_id'],first_pending_record_id=None)
-                    groups[key]=item
-                item['cells']+=1
-                item['confirmed']+=done
-                if not done:
-                    pending.append(r)
-                    if item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
+            item, n, done, count, waiting = summaries[key] if summaries is not None else self.word_summary(key, rows, opts)
+            total += n
+            confirmed += done
+            filtered += count
             if item is not None:
-                item.update(nonempty=nonempty,remaining=remaining)
+                groups[key] = item
+            if after and waiting:
+                pending.append(waiting)
         words=list(groups.values());anchor=query.get('word',[''])[0];selected=None
-        after=query.get('after',[''])[0];next_pending=None
+        next_pending=None
         if jump:
             selected=next((i for i,w in enumerate(words) if str(w['printed_page'])==jump),None)
         elif after:
@@ -585,10 +742,11 @@ class Catalog:
             position = self.positions[after]
             if query.get('pending_from_page', ['0'])[0] == '1':
                 page = self.records[position]['pdf_page']
-                next_pending = min((r for r in pending if r['pdf_page'] >= page),
+                next_pending = min((r for batch in pending for r in batch if r['pdf_page'] >= page),
                                    key=lambda r: r['pdf_page'], default=None)
             else:
-                next_pending=next((r for r in pending if self.positions[r['record_id']]>position),None)
+                next_pending=next((r for batch in pending if self.positions[batch[-1]['record_id']] > position
+                                   for r in batch if self.positions[r['record_id']] > position), None)
             if next_pending:selected=next(i for i,w in enumerate(words) if w['book_entry_id']==next_pending['book_entry_id'])
         elif query.get('locate',[''])[0]=='pending':
             selected=next((i for i,w in enumerate(words) if w['first_pending_record_id']),None)
@@ -782,7 +940,7 @@ class CorpusSnapshot:
             yield self.read_record(summary['record_id'])
 
 
-def make_handler(root, reviews=None, *, database_path=None, base_path='', public_origin=None):
+def make_handler(root, reviews=None, *, database_path=None, base_path='', public_origin=None, handoff=None):
     database = None
     if database_path is not None:
         if reviews is not None:
@@ -801,12 +959,22 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
     elif base_path or public_origin:
         raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
     login_slots = threading.BoundedSemaphore(2)
-    corpus = CorpusSnapshot(root / 'data/proof/corpus.jsonl', root / 'data/proof/ai-revisions.jsonl')
+    browse_slots = threading.BoundedSemaphore(2)
+    export_slot = threading.BoundedSemaphore(1)
+    corpus_path = root / 'data/proof/corpus.jsonl'
+    ai_path = corpus_path.with_name('ai-revisions.jsonl')
+    if cache_directory := os.environ.get('IPA_PROOF_SNAPSHOT_CACHE'):
+        from proof_snapshot_cache import open_snapshot
+        corpus = open_snapshot(corpus_path, ai_path, cache_directory, CorpusSnapshot,
+                               handoff['key'] if handoff else None)
+    else:
+        corpus = CorpusSnapshot(corpus_path, ai_path)
     records = corpus.records
     corpus_version = corpus.version
     ai_revision_count = corpus.ai_revision_count
     manifest_path = root / 'data/proof/manifest.json'
-    manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
+    manifest = (handoff['manifest'] if handoff else
+                json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {})
     if manifest.get('records', len(records)) != len(records):
         raise ValueError('语料与清单格数不一致')
     legacy_path = root / 'data/proof/reviews.jsonl'
@@ -823,6 +991,23 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 
     class Handler(BaseHTTPRequestHandler):
         timeout = 30
+
+        @staticmethod
+        def warm_navigation():
+            if not database or not database.mysql:
+                return
+            try:
+                with database.connect() as connection:
+                    if navigation_generation(connection) is None:
+                        return
+                    view = store.browse_view(connection, '', {})
+                scoped = copy.copy(catalog)
+                scoped.store = view
+                for status in ('all', 'pending', 'confirmed'):
+                    scoped.browse({'filter': [status]})
+            except Exception:
+                # Warmup is optional. Normal requests retry from their own transaction.
+                traceback.print_exc()
 
         def log_message(self, *args):
             pass
@@ -1012,7 +1197,7 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                         if user:
                             data['user'] = dict(user)
                             with database.connect() as connection:
-                                data['reviewers'] = catalog.reviewer_options(database.current_confirmations(connection))
+                                data['reviewers'] = catalog.reviewer_options(store.navigation_snapshot(connection).latest)
                         else:
                             with store.lock:
                                 data['reviewers'] = catalog.reviewer_options(store.latest)
@@ -1024,11 +1209,29 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                             if word not in catalog.words:
                                 raise KeyError('词目不存在')
                             word_ids = [r['record_id'] for r in catalog.words[word]]
-                        with database.connect() as connection:
-                            view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
-                            if parsed.path in ('/api/words', '/api/word'):
-                                shared_version = self.shared_version(connection)
-                        data = self.catalog_data(parsed.path, query, view)
+                        browsing = parsed.path == '/api/words'
+                        with browse_slots if browsing else nullcontext():
+                            with database.connect() as connection:
+                                if browsing:
+                                    view = store.browse_view(connection, user['id'], query)
+                                else:
+                                    view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
+                                if parsed.path in ('/api/words', '/api/word'):
+                                    shared_version = self.shared_version(connection)
+                            data = self.catalog_data(parsed.path, query, view)
+                            if browsing:
+                                del view
+                                # Save one round trip on navigation. A concurrent confirmation
+                                # invalidates the combined response; use the normal word fetch.
+                                if query.get('include_word') == ['1'] and data['selection']:
+                                    key = data['selection']['book_entry_id']
+                                    ids = [r['record_id'] for r in catalog.words[key]]
+                                    with database.connect() as connection:
+                                        if self.shared_version(connection) == shared_version:
+                                            detail = store.view(connection, user['id'], word_ids=ids)
+                                            data['selected_word'] = self.catalog_data(
+                                                '/api/word', dict(query, word=[key]), detail)
+                                            data['selected_word']['shared_version'] = shared_version
                         if parsed.path in ('/api/words', '/api/word'):
                             data['shared_version'] = shared_version
                         if parsed.path == '/api/word':
@@ -1061,19 +1264,18 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 sid = json.loads((folder / 'current.json').read_text(encoding='utf-8'))['snapshot_id']
                 if len(sid) != 64 or any(c not in '0123456789abcdef' for c in sid):
                     return self.respond(500, {'error': 'OCR快照索引异常'})
-                return self.respond(200, (folder / sid / f'ocr.{fmt}').read_bytes(),
-                                    'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson', f'ocr-source.{fmt}')
+                with (folder / sid / f'ocr.{fmt}').open('rb') as source:
+                    kind = 'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson'
+                    return self.download(source, kind, f'ocr-source.{fmt}')
             if parsed.path == '/api/export':
                 fmt = parse_qs(parsed.query).get('format', ['csv'])[0]
                 if fmt not in ('csv', 'wide', 'jsonl', 'history', 'confirmed', 'drafts') or fmt == 'drafts' and not user:
                     return self.respond(400, {'error': '未知导出格式'})
                 if user:
-                    with database.connect() as connection:
-                        snapshot = store.view(connection, user['id'], history=fmt == 'history',
-                                              personal=fmt == 'drafts')
+                    snapshot = store.export_view(fmt, user['id'])
                 else:
                     with store.lock:
-                        snapshot = SimpleNamespace(latest=store.latest.copy(), events=tuple(store.events))
+                        snapshot = nullcontext(SimpleNamespace(latest=store.latest.copy(), events=tuple(store.events)))
                 return self.export(fmt, snapshot)
             relative = unquote(parsed.path).lstrip('/') or 'proof/index.html'
             if relative == 'proof/':
@@ -1127,6 +1329,9 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
 
         @staticmethod
         def shared_version(connection):
+            generation = navigation_generation(connection)
+            if generation is not None:
+                return generation
             return connection.execute('SELECT COALESCE(MAX(seq),0) AS version FROM review_events WHERE shared=1').fetchone()['version']
 
         def catalog_data(self, path, query, snapshot):
@@ -1142,7 +1347,14 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
                 return scoped.browse(query)
             return dict(scoped.word(query), corpus_version=corpus_version)
 
-        def export(self, fmt, snapshot):
+        def download(self, raw, kind, name):
+            self.start_response(200, kind, os.fstat(raw.fileno()).st_size, name)
+            try:
+                shutil.copyfileobj(raw, self.wfile, length=256 * 1024)
+            except (BrokenPipeError, ConnectionResetError):
+                pass
+
+        def export(self, fmt, source):
             names = {'history': 'review-history.jsonl', 'drafts': 'proof-my-drafts.jsonl',
                      'jsonl': 'proof-current.jsonl', 'csv': 'proof-current.csv',
                      'confirmed': 'proof-confirmed.csv', 'wide': 'proof-current-by-dialect.csv'}
@@ -1150,26 +1362,22 @@ def make_handler(root, reviews=None, *, database_path=None, base_path='', public
             kind = 'text/csv; charset=utf-8' if csv_output else 'application/x-ndjson'
             with tempfile.TemporaryFile(mode='w+b') as raw:
                 with io.TextIOWrapper(raw, encoding='utf-8-sig' if csv_output else 'utf-8', newline='') as output:
-                    if fmt in ('history', 'drafts'):
-                        events = substantive_history(snapshot.events) if fmt == 'history' else snapshot.drafts.values()
-                        for event in events:
-                            output.write(json.dumps(event, ensure_ascii=False) + '\n')
-                    elif fmt == 'wide':
-                        export_wide_csv(output, records, snapshot.latest)
-                    elif csv_output:
-                        export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
-                    else:
-                        for record in corpus.full_records():
-                            fields = export_fields(record, snapshot.latest.get(record['record_id']))
-                            output.write(json.dumps(dict(record, **fields), ensure_ascii=False) + '\n')
-                    output.flush()
-                    length = raw.tell()
+                    with export_slot, source as snapshot:
+                        if fmt in ('history', 'drafts'):
+                            events = substantive_history(snapshot.events) if fmt == 'history' else snapshot.drafts
+                            for event in events:
+                                output.write(json.dumps(event, ensure_ascii=False) + '\n')
+                        elif fmt == 'wide':
+                            export_wide_csv(output, records, snapshot.latest)
+                        elif csv_output:
+                            export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
+                        else:
+                            for record in corpus.full_records():
+                                fields = export_fields(record, snapshot.latest.get(record['record_id']))
+                                output.write(json.dumps(dict(record, **fields), ensure_ascii=False) + '\n')
+                        output.flush()
                     raw.seek(0)
-                    self.start_response(200, kind, length, names[fmt])
-                    try:
-                        shutil.copyfileobj(raw, self.wfile, length=256 * 1024)
-                    except (BrokenPipeError, ConnectionResetError):
-                        pass
+                    return self.download(raw, kind, names[fmt])
 
         def read_body(self, max_bytes=100000):
             length = int(self.headers.get('Content-Length', '0'))
@@ -1269,7 +1477,23 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False, *, database
         database_file = Path(database_path).resolve()
         if any(database_file.is_relative_to(root.resolve() / folder) for folder in ('proof', 'derived')):
             raise ValueError('协作数据库必须放在网页和图片目录以外。')
-    handler, store = make_handler(root, reviews, **options)
+    backend, paths = watched_files(root)
+    def stamps():
+        return tuple(file_stamp(path) for path in paths)
+    saved = os.environ.pop('IPA_PROOF_RELOAD_HANDOFF', None)
+    handoff = json.loads(saved) if saved else None
+    initial = stamps()
+    if handoff:
+        initial = tuple(tuple(value) if value else None for value in handoff['stamps'])
+    while True:
+        try:
+            handler, store = make_handler(root, reviews, **options, handoff=handoff)
+            break
+        except (ValueError, OSError, subprocess.CalledProcessError):
+            current = stamps()
+            if handoff or current == initial:
+                raise
+            initial = current
     candidate = port
     while True:
         try:
@@ -1282,6 +1506,7 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False, *, database
             print(f'端口 {candidate} 已占用或不可用，尝试 {candidate + 1}…', flush=True)
             candidate += 1
     server.restart_requested = False
+    server.loaded_stamps = initial
     if database_path is not None:
         # server_close waits for accepted requests (including saves) before exec.
         server.daemon_threads = False
@@ -1289,6 +1514,15 @@ def make_server(root=ROOT, port=8765, reviews=None, auto_port=False, *, database
     server.collaboration_options = options
     server.backend_version = uuid.uuid4().hex
     return server
+
+
+def watched_files(root):
+    from proof_snapshot_cache import builder_inputs
+    backend = (*builder_inputs(root), *(root / 'scripts' / name for name in
+                ('proof_accounts.py', 'proof_mysql.py', 'proof_members.py')))
+    data = root / 'data/proof'
+    return backend, (*backend, data / 'manifest.json', data / 'corpus.jsonl',
+                     data / 'ai-revisions.jsonl', root / 'data/ocr/snapshots/current.json')
 
 
 def enable_live_reload(server, root=ROOT, reviews=None):
@@ -1299,11 +1533,7 @@ def enable_live_reload(server, root=ROOT, reviews=None):
     collaborative = options['database_path'] is not None
     if not collaborative and reviews is None:
         reviews = server.review_store.path
-    backend_files = (script, script.with_name('proof_ai_revisions.py'), script.with_name('proof_accounts.py'),
-                     script.with_name('proof_mysql.py'), script.with_name('proof_members.py'))
-    paths = (*backend_files, manifest,
-             manifest.with_name('corpus.jsonl'), manifest.with_name('ai-revisions.jsonl'),
-             root / 'data/ocr/snapshots/current.json')
+    backend_files, paths = watched_files(root)
 
     def runtime_stamps():
         return tuple(file_stamp(path) for path in paths)
@@ -1313,7 +1543,8 @@ def enable_live_reload(server, root=ROOT, reviews=None):
 
     built_inputs = source_stamps()
     observed = (built_inputs, runtime_stamps())
-    attempted = observed
+    attempted = (built_inputs, server.loaded_stamps)
+    retry_at = 0
     manifest_stamp = file_stamp(manifest)
     if manifest_stamp and any(stamp and stamp[0] > manifest_stamp[0] for stamp in built_inputs.values()):
         # Source edits made while the server was stopped also need a build.
@@ -1350,27 +1581,46 @@ def enable_live_reload(server, root=ROOT, reviews=None):
                 server.review_store = store
                 server.backend_version = uuid.uuid4().hex
             attempted = observed = (inputs, runtime)
+            server.loaded_stamps = runtime
             print(f'校对服务已更新（端口 {server.server_port}）', flush=True)
         except Exception:
             print('校对服务更新失败，继续使用上一版，等待下一次文件变动。', flush=True)
             traceback.print_exc()
+            if collaborative:
+                raise
 
     def check_updates():
-        nonlocal attempted, observed, failed_review
+        nonlocal attempted, observed, failed_review, retry_at
         try:
             current = source_stamps(), runtime_stamps()
             if current != observed:
                 observed = current
-            elif current != attempted:
+                retry_at = 0
+            elif current != attempted or (retry_at and time.monotonic() >= retry_at):
                 attempted = current
-                if collaborative:
+                retry_at = 0
+                cache = os.environ.get('IPA_PROOF_SNAPSHOT_CACHE')
+                code_changed = current[1][:len(backend_files)] != server.loaded_stamps[:len(backend_files)]
+                if collaborative and (not cache or code_changed):
+                    if cache:
+                        result = subprocess.check_output([
+                            sys.executable, '-X', 'utf8', str(script.with_name('proof_snapshot_cache.py')),
+                            '--prepare', str(manifest.with_name('corpus.jsonl')),
+                            str(manifest.with_name('ai-revisions.jsonl')), cache])
+                        handoff = json.loads(result)
+                        if runtime_stamps() != current[1]:
+                            return
+                        handoff['stamps'] = current[1]
+                        os.environ['IPA_PROOF_RELOAD_HANDOFF'] = json.dumps(handoff, ensure_ascii=False)
                     server.restart_requested = True
                     server.shutdown()
                 else:
                     reload_backend(*current)
                 return
-        except OSError:
-            # Editors can temporarily lock a file while saving it.
+        except Exception:
+            retry_at = time.monotonic() + 30
+            print('候选版本未启用，当前服务继续运行，30 秒后重试。', flush=True)
+            traceback.print_exc()
             return
         if collaborative:
             return
@@ -1419,6 +1669,7 @@ if __name__ == '__main__':
     except (OSError, ValueError, sqlite3.Error) as error:
         parser.exit(1, f'{error}\n')
     enable_live_reload(server, reviews=args.reviews)
+    threading.Thread(target=server.RequestHandlerClass.warm_navigation, daemon=True).start()
     url = f'{args.public_origin}{base_path}/' if args.database else f'http://127.0.0.1:{server.server_port}/proof/'
     print(f'校对网页：{url} （Ctrl+C 关闭）', flush=True)
     if args.open_browser:

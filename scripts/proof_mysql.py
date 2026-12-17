@@ -50,6 +50,13 @@ class Connection:
         cursor.execute(query.replace('?', '%s'), params or None)
         return cursor
 
+    def stream(self, query, params=()):
+        """Consume one result before issuing another statement on this connection."""
+        from MySQLdb.cursors import SSDictCursor
+        with self.raw.cursor(SSDictCursor) as cursor:
+            cursor.execute(query.replace('?', '%s'), params or None)
+            yield from cursor
+
     def executemany(self, query, rows):
         with self.raw.cursor() as cursor:
             cursor.executemany(query.replace('?', '%s'), rows)

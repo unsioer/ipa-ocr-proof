@@ -219,15 +219,25 @@ class Database:
         return event
 
     @staticmethod
-    def current_confirmations(connection, record_ids=None):
+    def iter_current_confirmations(connection, record_ids=None):
         if record_ids is not None and not record_ids:
-            return {}
+            return
         scope = '' if record_ids is None else ' AND record_id IN (' + ','.join('?' for _ in record_ids) + ')'
-        rows = connection.execute('SELECT payload,user_id FROM review_events WHERE seq IN '
-                                  '(SELECT max(seq) FROM review_events WHERE shared=1' + scope + ' GROUP BY record_id)',
-                                  record_ids or ())
-        events = map(Database.attributed_event, rows)
-        return {event['record_id']: event for event in events}
+        read = getattr(connection, 'stream', connection.execute)
+        # MySQL scans every payload for WHERE seq IN (SELECT MAX(...) GROUP BY ...).
+        # Drive small word queries from their grouped IDs and look up rows by primary key.
+        if record_ids is not None:
+            rows = read('SELECT payload,user_id FROM review_events JOIN '
+                        '(SELECT MAX(seq) AS last_seq FROM review_events WHERE shared=1' +
+                        scope + ' GROUP BY record_id) AS latest ON seq=last_seq', record_ids)
+        else:
+            rows = read('SELECT payload,user_id FROM review_events WHERE seq IN '
+                        '(SELECT MAX(seq) FROM review_events WHERE shared=1 GROUP BY record_id)')
+        yield from map(Database.attributed_event, rows)
+
+    @staticmethod
+    def current_confirmations(connection, record_ids=None):
+        return {event['record_id']: event for event in Database.iter_current_confirmations(connection, record_ids)}
 
     @staticmethod
     def shared_confirmations(connection):

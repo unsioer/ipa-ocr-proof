@@ -130,6 +130,16 @@ aside{scroll-padding-top:130px}
 
 .mobile-jumps { display: none; }
 
+#dialect-list {
+    display: block;
+    min-height: 0;
+    overflow: auto;
+}
+
+#dialect-list .table-scroll {
+    overflow: visible;
+}
+
 @media (max-width: 649px) {
     header { display: grid; gap: 10px; padding: 12px; }
     h1 { margin: 0; font-size: 21px; }
