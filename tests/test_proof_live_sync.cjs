@@ -4,6 +4,28 @@ const path = require('node:path');
 const vm = require('node:vm');
 const test = require('node:test');
 
+test('shared revision refreshes index fractions without reloading the selected word', async () => {
+  const elements = new Map();
+  const element = id => {
+    if (!elements.has(id)) elements.set(id, {value:'', querySelectorAll:()=>[]});
+    return elements.get(id);
+  };
+  const context = vm.createContext({window:{},document:{querySelector:()=>null,getElementById:element},
+    URLSearchParams,AbortSignal});
+  const source = readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
+  vm.runInContext(source.replace(/init\(\);\s*$/, ''), context);
+  await vm.runInContext(`
+    word='002-1'; dirty=true; sharedVersion=2; indexSharedVersion=1;
+    editingState=()=>{}; loadWord=()=>{throw Error('unexpected navigation');};
+    getJSON=async()=>({shared_version:2,words:[{book_entry_id:word,headword_raw:'天',remaining:2,nonempty:3}],
+      cell_count:3,word_count:1,offset:0,limit:100,progress:{confirmed:1,total:3}});
+    syncWordIndex(2);
+  `,context);
+  assert.match(element('words').innerHTML,/2\/3/);
+  assert.equal(element('review-progress-bar').value,1);
+  assert.equal(vm.runInContext('dirty && word === "002-1" && indexSharedVersion === 2',context),true);
+});
+
 test('input normalization decomposes NFD and adjusts the selection', () => {
   const context = vm.createContext({window:{},document:{querySelector:()=>null}});
   const source = readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
@@ -101,7 +123,7 @@ test('page jump follows the active word and validates corpus ranges before brows
   const button={};
   const input={setCustomValidity(value){this.error=value;},addEventListener(){},reportValidity(){}};
   const form={querySelector:()=>button};
-  const elements={'jump-page':input,'jump-form':form,'jump-status':{},'jump-help':{}};
+  const elements={'jump-page':input,'jump-form':form,'jump-status':{},'jump-help':{},'jump-pending':{}};
   const context=vm.createContext({window:{},document:{querySelector:()=>null,getElementById:id=>elements[id]},clearTimeout});
   const source=readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
   vm.runInContext(source.replace(/init\(\);\s*$/,''),context);
@@ -117,6 +139,11 @@ test('page jump follows the active word and validates corpus ranges before brows
   input.value='005';
   form.onsubmit({preventDefault(){}});
   assert.equal(context.window.jump,'5');
+  vm.runInContext("selected={record_id:'r3'};indexPage.offset=100;renderWords=options=>window.pending=options;",context);
+  elements['jump-pending'].onclick();
+  assert.equal(context.window.pending.afterConfirm,'r3');
+  assert.equal(context.window.pending.offset,100);
+  assert.equal(context.window.pending.pendingJump,true);
   vm.runInContext('syncJumpPage(null)',context);
   assert.equal(input.value,'');
 });
@@ -170,4 +197,61 @@ test('saving a private draft updates the word without requesting an index', asyn
   assert.deepEqual(requests,['../api/reviews']);
   assert.equal(vm.runInContext('personalDrafts.r.revision',context),'saved');
   assert.equal(context.window.rendered,true);
+});
+
+test('preloaded evidence is used only for the matching record and corpus', async () => {
+  const nodes=new Map();
+  class MockImage {
+    constructor(){this.dataset={};this.complete=true;this.naturalWidth=12;}
+    getAttribute(name){return this[name]||null;}
+    replaceWith(next){nodes.set(this.id,next);}
+    addEventListener(){}
+  }
+  const node=id=>{
+    if(!nodes.has(id))nodes.set(id,Object.assign(new MockImage(),{id}));
+    return nodes.get(id);
+  };
+  let scheduled;
+  const context=vm.createContext({window:{},document:{querySelector:()=>({}),getElementById:node,
+    createElement:()=>new MockImage()},Image:MockImage,clearTimeout(){},setTimeout(fn){scheduled=fn;}});
+  const source=readFileSync(path.join(__dirname,'../proof/app.js'),'utf8');
+  const run=code=>vm.runInContext(code,context);
+  run(source.replace(/init\(\);\s*$/,''));
+  run(`
+    editingState=()=>{};
+    visible=[{record_id:'a',corpus_version:'v'},{record_id:'b',base_fingerprint:'f'},
+             {record_id:'c',crop_path:'c.png',corpus_version:'v'}];
+    reviews.b={action:'confirm',base_fingerprint:'f'};
+    selected=visible[0];scheduleNextCrop();
+  `);
+  await scheduled();
+  assert.equal(run('nextCrop.id'),'c');
+  const warm=run('nextCrop.image');
+  run("selected=visible[2];setEvidenceImage('crop','c.png')");
+  assert.equal(node('crop'),warm);
+  assert.equal(node('crop').hidden,false);
+  run("selected=visible[0];scheduleNextCrop()");
+  await scheduled();
+  const stale=run('nextCrop.image');
+  run("setEvidenceImage('crop',null);selected={...visible[2],corpus_version:'new'};setEvidenceImage('crop','c.png')");
+  assert.notEqual(node('crop'),stale);
+  assert.equal(node('crop').hidden,true);
+});
+
+test('combined navigation consumes the returned word without a second fetch',async()=>{
+  const elements=new Map();
+  const node=id=>{if(!elements.has(id))elements.set(id,{value:'',querySelectorAll:()=>[]});return elements.get(id);};
+  const context=vm.createContext({window:{},document:{querySelector:()=>({}),getElementById:node},
+    URLSearchParams,AbortController});
+  const run=code=>vm.runInContext(code,context);
+  run(readFileSync(path.join(__dirname,'../proof/app.js'),'utf8').replace(/init\(\);\s*$/,''));
+  const result=await run(`
+    clearEvidenceImages=editingState=syncJumpPage=connectionMessage=renderCells=()=>{};
+    getJSON=async()=>{throw Error('unexpected second fetch')};
+    loadWord('w','r',0,new URLSearchParams(),true,false,{
+      records:[{record_id:'r'}],reviews:{},drafts:{},shared_version:12,corpus_version:'v'})
+  `);
+  assert.equal(result,true);
+  assert.equal(run('selected.record_id'),'r');
+  assert.equal(run('sharedVersion'),12);
 });

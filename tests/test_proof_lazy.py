@@ -120,6 +120,22 @@ class ProofNavigationTests(unittest.TestCase):
             store.save(dict(record_id='blank', base_fingerprint='blank', value='b', action='confirm'))
             self.assertIn('blank', visible_ids())
 
+    def test_pending_page_jump_includes_first_unreviewed_cell_and_is_repeatable(self):
+        rows = [dict(record_id=rid, book_entry_id=rid, headword_raw=rid, pdf_page=page,
+                     base_value='a³³', base_fingerprint=rid)
+                for rid, page in [('a',25), ('b',25), ('c',26)]]
+        with tempfile.TemporaryDirectory() as tmp:
+            store = proof.ReviewStore(rows, Path(tmp) / 'reviews.jsonl')
+            catalog = proof.Catalog(rows, store)
+            def jump(anchor):
+                return catalog.browse({'after':[anchor], 'pending_from_page':['1']})['selection']['record_id']
+            self.assertEqual(jump('b'), 'a')
+            self.assertEqual(jump('a'), 'a')
+            for rid in ('a','b'):
+                store.save(dict(record_id=rid, base_fingerprint=rid, value='a³³', action='confirm'))
+            self.assertEqual(jump('b'), 'c')
+            self.assertEqual(jump('c'), 'c')
+
     def test_next_pending_follows_displayed_words_when_source_rows_interleave(self):
         rows = [
             dict(record_id=rid, book_entry_id=word, headword_raw=word, pdf_page=32,

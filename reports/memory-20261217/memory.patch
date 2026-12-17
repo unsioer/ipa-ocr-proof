@@ -1,0 +1,310 @@
+--- a/scripts/serve_proof.py
++++ b/scripts/serve_proof.py
+@@ -24,6 +24,7 @@
+ import uuid
+ import weakref
+ from collections import Counter
++from contextlib import contextmanager, nullcontext
+ from functools import lru_cache
+ from http.cookies import CookieError, SimpleCookie
+ from types import SimpleNamespace
+@@ -212,14 +213,15 @@
+                  timestamp=datetime.now(timezone.utc).isoformat(), **statuses)
+
+
++def confirmation_key(event):
++    return (event.get('base_fingerprint'), event.get('text_status'), event.get('diacritic_status'),
++            event.get('tone_status'), normalize_current_reading(event['value']),
++            event.get('note', ''), event.get('chinese_loanword', False))
++
++
+ def unchanged_confirmation(latest, event):
+-    if not latest or latest.get('action') != 'confirm' or event['action'] != 'confirm':
+-        return False
+-    fields = ('base_fingerprint', 'text_status', 'diacritic_status', 'tone_status')
+-    return (all(latest.get(key) == event.get(key) for key in fields)
+-            and normalize_current_reading(latest['value']) == normalize_current_reading(event['value'])
+-            and latest.get('note', '') == event.get('note', '')
+-            and latest.get('chinese_loanword', False) == event.get('chinese_loanword', False))
++    return (bool(latest) and latest.get('action') == event['action'] == 'confirm'
++            and confirmation_key(latest) == confirmation_key(event))
+
+
+ def substantive_history(events):
+@@ -228,11 +230,12 @@
+     for event in events:
+         if event['action'] == 'confirm':
+             rid = event['record_id']
++            signature = confirmation_key(event)
+             latest = latest_confirmation.get(rid)
+-            if unchanged_confirmation(latest, event):
+-                skipped_revisions[event['revision']] = latest['revision']
++            if latest and latest[0] == signature:
++                skipped_revisions[event['revision']] = latest[1]
+                 continue
+-            latest_confirmation[rid] = event
++            latest_confirmation[rid] = signature, event['revision']
+         links = {key: skipped_revisions[event[key]]
+                  for key in ('previous_revision', 'previous_shared_revision')
+                  if event.get(key) in skipped_revisions}
+@@ -249,6 +252,21 @@
+
+ class Unauthorized(Exception):
+     pass
++
++
++class ExportIndex:
++    """Spool complete events in a private temporary file, in one read transaction."""
++    def __init__(self, file, events):
++        self.file = file
++        self.offsets = {}
++        for event in events:
++            self.offsets[event['record_id']] = file.tell()
++            file.write(json.dumps(event, ensure_ascii=False).encode('utf-8') + b'\n')
++
++    def get(self, rid):
++        if rid in self.offsets:
++            self.file.seek(self.offsets[rid])
++            return json.loads(self.file.readline())
+
+
+ class CollaborationStore:
+@@ -263,6 +281,53 @@
+     @staticmethod
+     def event(row):
+         return json.loads(row['payload']) if row else None
++
++    def reading_index(self, connection, include_reviewer=False):
++        # Both browsing and wide export only need the effective reading and conflict state.
++        latest = {}
++        for event in self.database.iter_current_confirmations(connection):
++            rid = event['record_id']
++            record = self.records.get(rid)
++            if record is None:
++                continue
++            valid = event['base_fingerprint'] == record['base_fingerprint']
++            item = dict(base_fingerprint=record['base_fingerprint'] if valid else event['base_fingerprint'],
++                        action=event['action'], value=event['value'])
++            if include_reviewer:
++                item.update(author_id=event.get('author_id'), reviewer=event.get('reviewer'))
++            latest[record['record_id']] = item
++        return latest
++
++    def browse_view(self, connection, user_id, query):
++        latest = self.reading_index(connection, bool(query.get('reviewer', [''])[0]))
++        drafts = set()
++        if query.get('filter', [''])[0] == 'drafts':
++            drafts = {row['record_id'] for row in connection.execute(
++                'SELECT record_id FROM drafts WHERE user_id=?', (user_id,))}
++        return SimpleNamespace(latest=latest, drafts=drafts, events=())
++
++    @contextmanager
++    def export_view(self, fmt, user_id):
++        if fmt == 'wide':
++            with self.database.connect() as connection:
++                latest = self.reading_index(connection)
++            yield SimpleNamespace(latest=latest)
++            return
++        with tempfile.TemporaryFile() as file:
++            with self.database.connect() as connection:
++                read = getattr(connection, 'stream', connection.execute)
++                if fmt == 'history':
++                    rows = read('SELECT payload,user_id FROM review_events WHERE shared=1 OR user_id=? '
++                                'ORDER BY seq', (user_id,))
++                    yield SimpleNamespace(events=map(self.database.attributed_event, rows))
++                    return
++                if fmt == 'drafts':
++                    rows = read('SELECT payload,review_events.user_id FROM drafts JOIN review_events '
++                                'USING(revision) WHERE drafts.user_id=?', (user_id,))
++                    yield SimpleNamespace(drafts=map(self.database.attributed_event, rows))
++                    return
++                latest = ExportIndex(file, self.database.iter_current_confirmations(connection))
++            yield SimpleNamespace(latest=latest)
+
+     def view(self, connection, user_id, *, record_id=None, word_ids=None, history=False, personal=True):
+         latest, drafts, events = {}, {}, []
+@@ -455,8 +520,11 @@
+         return 'name:' + (review.get('reviewer') or '未署名')
+
+     def reviewer_options(self, latest):
++        return self.reviewer_pairs(latest.items())
++
++    def reviewer_pairs(self, pairs):
+         reviewers = {}
+-        for rid, review in latest.items():
++        for rid, review in pairs:
+             pos = self.positions.get(rid)
+             if pos is None or self.records[pos]['base_fingerprint'] != review['base_fingerprint']:
+                 continue
+@@ -801,6 +869,8 @@
+     elif base_path or public_origin:
+         raise ValueError('子路径和公开 HTTPS 来源须与协作数据库一起启用。')
+     login_slots = threading.BoundedSemaphore(2)
++    browse_slots = threading.BoundedSemaphore(2)
++    export_slot = threading.BoundedSemaphore(1)
+     corpus_path = root / 'data/proof/corpus.jsonl'
+     ai_path = corpus_path.with_name('ai-revisions.jsonl')
+     if cache_directory := os.environ.get('IPA_PROOF_SNAPSHOT_CACHE'):
+@@ -1020,7 +1090,8 @@
+                         if user:
+                             data['user'] = dict(user)
+                             with database.connect() as connection:
+-                                data['reviewers'] = catalog.reviewer_options(database.current_confirmations(connection))
++                                events = database.iter_current_confirmations(connection)
++                                data['reviewers'] = catalog.reviewer_pairs((e['record_id'], e) for e in events)
+                         else:
+                             with store.lock:
+                                 data['reviewers'] = catalog.reviewer_options(store.latest)
+@@ -1032,11 +1103,18 @@
+                             if word not in catalog.words:
+                                 raise KeyError('词目不存在')
+                             word_ids = [r['record_id'] for r in catalog.words[word]]
+-                        with database.connect() as connection:
+-                            view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
+-                            if parsed.path in ('/api/words', '/api/word'):
+-                                shared_version = self.shared_version(connection)
+-                        data = self.catalog_data(parsed.path, query, view)
++                        browsing = parsed.path == '/api/words'
++                        with browse_slots if browsing else nullcontext():
++                            with database.connect() as connection:
++                                if browsing:
++                                    view = store.browse_view(connection, user['id'], query)
++                                else:
++                                    view = store.view(connection, user['id'], record_id=rid, word_ids=word_ids)
++                                if parsed.path in ('/api/words', '/api/word'):
++                                    shared_version = self.shared_version(connection)
++                            data = self.catalog_data(parsed.path, query, view)
++                            if browsing:
++                                del view
+                         if parsed.path in ('/api/words', '/api/word'):
+                             data['shared_version'] = shared_version
+                         if parsed.path == '/api/word':
+@@ -1069,19 +1147,18 @@
+                 sid = json.loads((folder / 'current.json').read_text(encoding='utf-8'))['snapshot_id']
+                 if len(sid) != 64 or any(c not in '0123456789abcdef' for c in sid):
+                     return self.respond(500, {'error': 'OCR快照索引异常'})
+-                return self.respond(200, (folder / sid / f'ocr.{fmt}').read_bytes(),
+-                                    'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson', f'ocr-source.{fmt}')
++                with (folder / sid / f'ocr.{fmt}').open('rb') as source:
++                    kind = 'text/csv; charset=utf-8' if fmt == 'csv' else 'application/x-ndjson'
++                    return self.download(source, kind, f'ocr-source.{fmt}')
+             if parsed.path == '/api/export':
+                 fmt = parse_qs(parsed.query).get('format', ['csv'])[0]
+                 if fmt not in ('csv', 'wide', 'jsonl', 'history', 'confirmed', 'drafts') or fmt == 'drafts' and not user:
+                     return self.respond(400, {'error': '未知导出格式'})
+                 if user:
+-                    with database.connect() as connection:
+-                        snapshot = store.view(connection, user['id'], history=fmt == 'history',
+-                                              personal=fmt == 'drafts')
++                    snapshot = store.export_view(fmt, user['id'])
+                 else:
+                     with store.lock:
+-                        snapshot = SimpleNamespace(latest=store.latest.copy(), events=tuple(store.events))
++                        snapshot = nullcontext(SimpleNamespace(latest=store.latest.copy(), events=tuple(store.events)))
+                 return self.export(fmt, snapshot)
+             relative = unquote(parsed.path).lstrip('/') or 'proof/index.html'
+             if relative == 'proof/':
+@@ -1150,7 +1227,14 @@
+                 return scoped.browse(query)
+             return dict(scoped.word(query), corpus_version=corpus_version)
+
+-        def export(self, fmt, snapshot):
++        def download(self, raw, kind, name):
++            self.start_response(200, kind, os.fstat(raw.fileno()).st_size, name)
++            try:
++                shutil.copyfileobj(raw, self.wfile, length=256 * 1024)
++            except (BrokenPipeError, ConnectionResetError):
++                pass
++
++        def export(self, fmt, source):
+             names = {'history': 'review-history.jsonl', 'drafts': 'proof-my-drafts.jsonl',
+                      'jsonl': 'proof-current.jsonl', 'csv': 'proof-current.csv',
+                      'confirmed': 'proof-confirmed.csv', 'wide': 'proof-current-by-dialect.csv'}
+@@ -1158,26 +1242,22 @@
+             kind = 'text/csv; charset=utf-8' if csv_output else 'application/x-ndjson'
+             with tempfile.TemporaryFile(mode='w+b') as raw:
+                 with io.TextIOWrapper(raw, encoding='utf-8-sig' if csv_output else 'utf-8', newline='') as output:
+-                    if fmt in ('history', 'drafts'):
+-                        events = substantive_history(snapshot.events) if fmt == 'history' else snapshot.drafts.values()
+-                        for event in events:
+-                            output.write(json.dumps(event, ensure_ascii=False) + '\n')
+-                    elif fmt == 'wide':
+-                        export_wide_csv(output, records, snapshot.latest)
+-                    elif csv_output:
+-                        export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
+-                    else:
+-                        for record in corpus.full_records():
+-                            fields = export_fields(record, snapshot.latest.get(record['record_id']))
+-                            output.write(json.dumps(dict(record, **fields), ensure_ascii=False) + '\n')
+-                    output.flush()
+-                    length = raw.tell()
++                    with export_slot, source as snapshot:
++                        if fmt in ('history', 'drafts'):
++                            events = substantive_history(snapshot.events) if fmt == 'history' else snapshot.drafts
++                            for event in events:
++                                output.write(json.dumps(event, ensure_ascii=False) + '\n')
++                        elif fmt == 'wide':
++                            export_wide_csv(output, records, snapshot.latest)
++                        elif csv_output:
++                            export_csv(output, records, snapshot.latest, fmt == 'confirmed', bool(database))
++                        else:
++                            for record in corpus.full_records():
++                                fields = export_fields(record, snapshot.latest.get(record['record_id']))
++                                output.write(json.dumps(dict(record, **fields), ensure_ascii=False) + '\n')
++                        output.flush()
+                     raw.seek(0)
+-                    self.start_response(200, kind, length, names[fmt])
+-                    try:
+-                        shutil.copyfileobj(raw, self.wfile, length=256 * 1024)
+-                    except (BrokenPipeError, ConnectionResetError):
+-                        pass
++                    return self.download(raw, kind, names[fmt])
+
+         def read_body(self, max_bytes=100000):
+             length = int(self.headers.get('Content-Length', '0'))
+--- a/scripts/proof_mysql.py
++++ b/scripts/proof_mysql.py
+@@ -49,6 +49,13 @@
+         cursor = self.raw.cursor()
+         cursor.execute(query.replace('?', '%s'), params or None)
+         return cursor
++
++    def stream(self, query, params=()):
++        """Consume one result before issuing another statement on this connection."""
++        from MySQLdb.cursors import SSDictCursor
++        with self.raw.cursor(SSDictCursor) as cursor:
++            cursor.execute(query.replace('?', '%s'), params or None)
++            yield from cursor
+
+     def executemany(self, query, rows):
+         with self.raw.cursor() as cursor:
+--- a/scripts/proof_accounts.py
++++ b/scripts/proof_accounts.py
+@@ -219,15 +219,19 @@
+         return event
+
+     @staticmethod
++    def iter_current_confirmations(connection, record_ids=None):
++        if record_ids is not None and not record_ids:
++            return
++        scope = '' if record_ids is None else ' AND record_id IN (' + ','.join('?' for _ in record_ids) + ')'
++        read = getattr(connection, 'stream', connection.execute)
++        rows = read('SELECT payload,user_id FROM review_events WHERE seq IN '
++                    '(SELECT max(seq) FROM review_events WHERE shared=1' + scope + ' GROUP BY record_id)',
++                    record_ids or ())
++        yield from map(Database.attributed_event, rows)
++
++    @staticmethod
+     def current_confirmations(connection, record_ids=None):
+-        if record_ids is not None and not record_ids:
+-            return {}
+-        scope = '' if record_ids is None else ' AND record_id IN (' + ','.join('?' for _ in record_ids) + ')'
+-        rows = connection.execute('SELECT payload,user_id FROM review_events WHERE seq IN '
+-                                  '(SELECT max(seq) FROM review_events WHERE shared=1' + scope + ' GROUP BY record_id)',
+-                                  record_ids or ())
+-        events = map(Database.attributed_event, rows)
+-        return {event['record_id']: event for event in events}
++        return {event['record_id']: event for event in Database.iter_current_confirmations(connection, record_ids)}
+
+     @staticmethod
+     def shared_confirmations(connection):

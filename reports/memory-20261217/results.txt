@@ -1,0 +1,68 @@
+==== old
+imports VmRSS=22.96 VmHWM=22.96 VmSwap=0.0
+ready VmRSS=138.69 VmHWM=138.69 VmSwap=0.0 seconds=2.896
+seq 46253 records 78876
+bootstrap 6b8736585a13dfbfbf29092c9ff69d0d33ddbb92d7ed4604ea2abaaea6ad6a10
+finished VmRSS=293.53 VmHWM=485.97 VmSwap=0.0 seconds=1.453
+words 15f658bea977ac03084b3f8b938e1d4e9d66c95aac2528c855b98869391f0f52
+finished VmRSS=327.5 VmHWM=514.44 VmSwap=0.0 seconds=1.561
+words?filter=pending 4532a6b93c36ad92175227049dddf043a671d74de8c3549d40bba10d6ff600b8
+finished VmRSS=457.54 VmHWM=642.31 VmSwap=0.0 seconds=1.61
+words?filter=confirmed 1ddd3e66dd3c8ba5681f891936b86ca84befcc25df3d26950e4c467aed7d2a52
+finished VmRSS=463.0 VmHWM=642.94 VmSwap=0.0 seconds=1.626
+export?format=history 609e07d59fdc4dc6382783502aedd70079c796695d1b06ed92497a1b08a2bba4
+finished VmRSS=464.77 VmHWM=649.29 VmSwap=0.0 seconds=2.413
+export?format=wide 84bd65b5468dccd00c41f0ac94df40e22cc5799511ae1623df3dcdd136c41d69
+finished VmRSS=468.41 VmHWM=649.29 VmSwap=0.0 seconds=1.577
+ocr-export?format=jsonl aeed1c9804f4a096d3061490934fd2b5d55d010b49f32bc533a7d95e056cff9f
+finished VmRSS=468.41 VmHWM=649.29 VmSwap=0.0 seconds=0.611
+idle VmRSS=468.41 VmHWM=649.29 VmSwap=0.0
+maxrss 664876
+==== final
+imports VmRSS=22.79 VmHWM=22.79 VmSwap=0.0
+ready VmRSS=138.62 VmHWM=138.62 VmSwap=0.0 seconds=2.914
+seq 46253 records 78876
+bootstrap 6b8736585a13dfbfbf29092c9ff69d0d33ddbb92d7ed4604ea2abaaea6ad6a10
+finished VmRSS=139.63 VmHWM=139.63 VmSwap=0.0 seconds=0.89
+words 15f658bea977ac03084b3f8b938e1d4e9d66c95aac2528c855b98869391f0f52
+finished VmRSS=149.7 VmHWM=162.42 VmSwap=0.0 seconds=1.393
+words?filter=pending 4532a6b93c36ad92175227049dddf043a671d74de8c3549d40bba10d6ff600b8
+finished VmRSS=150.11 VmHWM=162.42 VmSwap=0.0 seconds=1.279
+words?filter=confirmed 1ddd3e66dd3c8ba5681f891936b86ca84befcc25df3d26950e4c467aed7d2a52
+finished VmRSS=151.68 VmHWM=162.48 VmSwap=0.0 seconds=1.266
+export?format=history 609e07d59fdc4dc6382783502aedd70079c796695d1b06ed92497a1b08a2bba4
+finished VmRSS=157.26 VmHWM=176.94 VmSwap=0.0 seconds=2.546
+export?format=wide 84bd65b5468dccd00c41f0ac94df40e22cc5799511ae1623df3dcdd136c41d69
+finished VmRSS=153.55 VmHWM=176.94 VmSwap=0.0 seconds=1.321
+ocr-export?format=jsonl aeed1c9804f4a096d3061490934fd2b5d55d010b49f32bc533a7d95e056cff9f
+finished VmRSS=153.93 VmHWM=176.94 VmSwap=0.0 seconds=0.365
+idle VmRSS=153.93 VmHWM=176.94 VmSwap=0.0
+maxrss 181184
+==== profile
+imports VmRSS=22.94 VmHWM=22.94 VmSwap=0.0
+ready VmRSS=138.5 VmHWM=138.5 VmSwap=0.0 seconds=2.844
+seq 46253 records 78876
+buffered VmRSS=258.33 VmHWM=303.81 VmSwap=0.0
+decoded-45192 VmRSS=482.88 VmHWM=482.88 VmSwap=0.0
+released-cursor VmRSS=471.11 VmHWM=482.88 VmSwap=0.0
+released-all VmRSS=290.02 VmHWM=482.88 VmSwap=0.0
+maxrss 494468
+==== parallel
+imports VmRSS=22.85 VmHWM=22.85 VmSwap=0.0
+ready VmRSS=138.73 VmHWM=138.73 VmSwap=0.0 seconds=2.895
+seq 46253 records 78876
+15f658bea977ac03084b3f8b938e1d4e9d66c95aac2528c855b98869391f0f52
+round-1 VmRSS=174.82 VmHWM=194.55 VmSwap=0.0
+15f658bea977ac03084b3f8b938e1d4e9d66c95aac2528c855b98869391f0f52
+round-2 VmRSS=181.88 VmHWM=195.08 VmSwap=0.0
+15f658bea977ac03084b3f8b938e1d4e9d66c95aac2528c855b98869391f0f52
+round-3 VmRSS=183.59 VmHWM=196.11 VmSwap=0.0
+idle VmRSS=178.07 VmHWM=196.11 VmSwap=0.0
+maxrss 200812
+==== reload-final
+imports VmRSS=22.69 VmHWM=22.69 VmSwap=0.0
+ready VmRSS=138.43 VmHWM=138.43 VmSwap=0.0 seconds=2.855
+seq 46253 records 78876
+two-indexes VmRSS=248.0 VmHWM=248.0 VmSwap=0.0
+after-reload VmRSS=212.97 VmHWM=248.26 VmSwap=0.0
+maxrss 254220

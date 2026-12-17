@@ -246,6 +246,16 @@ class CollaborationHttpTest(unittest.TestCase):
         self.assertEqual(filtered['records'], [])
         self.assertEqual(filtered['pinned_review']['revision'], current['revision'])
         self.assertEqual(filtered['pinned_draft']['value'], 'b-private')
+        # The compact list projection must agree with the full single-word view.
+        for cookie, query, expected in (
+                (a, 'filter=drafts', 0), (b, 'filter=drafts', 1),
+                (b, 'filter=manual-doubt&reviewer=account:jianheng', 1),
+                (b, 'filter=confirmed&reviewer=account:reader', 0),
+                (b, 'filter=pending', 0), (a, 'filter=edited', 1)):
+            listing = json.loads(self.request('/api/words?' + query, cookie=cookie)[2])
+            self.assertEqual(listing['cell_count'], expected, query)
+            self.assertEqual(listing['shared_version'], version)
+            self.assertNotIn('private', json.dumps(listing))
         self.assertEqual(self.save(b, action='confirm', expected_draft_revision=b_draft['revision'])[0], 409)
         self.assertEqual(self.save(b, expected_revision=current['revision'],
                                    expected_draft_revision=b_draft['revision'], expected_author_id='jianheng')[0], 409)
@@ -266,6 +276,39 @@ class CollaborationHttpTest(unittest.TestCase):
         row, = csv.DictReader(io.StringIO(csv_bytes.decode('utf-8-sig')))
         self.assertEqual(row['汉借词'], 'True')
         self.assertEqual((row['当前读音'], row['校对者'], row['备注']), ('m̩³⁵/?', 'Jianheng', "'=1+1"))
+
+    def test_navigation_generation_and_combined_response(self):
+        if MYSQL_TEST_SCHEMA:
+            self.skipTest('SQLite fixture emulates the MySQL generation triggers')
+        a, b = self.login('Jianheng'), self.login('Reader')
+        with self.database.connect(write=True) as c:
+            c.execute("INSERT INTO settings VALUES('navigation_generation','0')")
+            for op in ('INSERT','UPDATE','DELETE'):
+                c.execute(f"""CREATE TRIGGER gen_{op} AFTER {op} ON review_events
+                    BEGIN UPDATE settings SET value=value+1 WHERE key='navigation_generation'; END""")
+        def listing(cookie, query=''):
+            return json.loads(self.request('/api/words?include_word=1'+query, cookie=cookie)[2])
+        self.assertEqual(listing(a)['progress']['confirmed'],0)
+        self.assertEqual(self.save(a,action='confirm',value='abc')[0],201)
+        saved = listing(b)
+        self.assertEqual(saved['progress']['confirmed'],1)
+        self.assertEqual(saved['selected_word']['reviews']['r1']['value'],'abc')
+        self.assertEqual(saved['shared_version'],saved['selected_word']['shared_version'])
+        self.assertNotIn('selected_word',listing(b,'&after=r1'))
+        self.assertEqual(listing(b,'&q=abc')['cell_count'],1)
+        with self.database.connect(write=True) as c:
+            row = c.execute("SELECT payload FROM review_events WHERE shared=1").fetchone()
+            payload = dict(json.loads(row['payload']),value='xyz')
+            c.execute('UPDATE review_events SET payload=? WHERE shared=1',(json.dumps(payload),))
+        self.assertEqual(listing(b,'&q=abc')['cell_count'],0)
+        self.assertEqual(listing(a,'&q=xyz')['cell_count'],1)
+        with self.database.connect(write=True) as c:
+            c.execute('DELETE FROM review_events')
+        self.assertEqual(listing(b)['progress']['confirmed'],0)
+        self.assertEqual(self.save(a,value='private')[0],201)
+        self.assertEqual(listing(a,'&filter=drafts')['cell_count'],1)
+        self.assertEqual(listing(b,'&filter=drafts')['cell_count'],0)
+        self.assertNotIn('private',json.dumps(listing(b)))
 
     def test_presence_is_authenticated_and_reports_only_peer_location_and_activity(self):
         route = '/api/presence'

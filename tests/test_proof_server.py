@@ -52,6 +52,9 @@ class ProofServerTest(unittest.TestCase):
         return urlopen(Request(self.url+'/api/reviews', json.dumps(body).encode(), {'Content-Type':'application/json'}))
 
     def test_live_reload_rebuilds_source_and_loads_published_data(self):
+        # Create watched files before taking the startup stamps. Otherwise the
+        # watcher can publish the fixture itself between the first two reads.
+        self.stop_server()
         scripts = self.root / 'scripts'
         scripts.mkdir()
         shutil.copyfile(SPEC.origin, scripts / 'serve_proof.py')
@@ -62,6 +65,7 @@ class ProofServerTest(unittest.TestCase):
             "from pathlib import Path\n"
             "Path('data/proof/corpus.jsonl').write_bytes(Path('data/cells.jsonl').read_bytes())\n",
             encoding='utf-8')
+        self.start_server()
         MODULE.enable_live_reload(self.server, self.root)
 
         def get(path):

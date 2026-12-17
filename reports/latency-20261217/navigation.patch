@@ -1,0 +1,457 @@
+--- a/scripts/serve_proof.py
++++ b/scripts/serve_proof.py
+@@ -23,7 +23,7 @@
+ import unicodedata
+ import uuid
+ import weakref
+-from collections import Counter
++from collections import Counter, OrderedDict
+ from contextlib import contextmanager, nullcontext
+ from functools import lru_cache
+ from http.cookies import CookieError, SimpleCookie
+@@ -269,12 +269,51 @@
+             return json.loads(self.file.readline())
+
+
++def navigation_generation(connection):
++    row = connection.execute("SELECT value FROM settings WHERE `key`='navigation_generation'").fetchone()
++    return int(row['value']) if row else None
++
++
++class Navigation:
++    """One immutable generation of shared readings. Memoize only public filters."""
++    def __init__(self, generation, seq, latest, previous=None, changed=()):
++        self.generation, self.seq, self.latest = generation, seq, latest
++        self.lock = threading.Lock()
++        self.filters = OrderedDict()
++        if previous:
++            with previous.lock:
++                for key, summaries in previous.filters.items():
++                    self.filters[key] = {k: v for k, v in summaries.items() if k not in changed}
++
++    def summaries(self, catalog, opts):
++        if opts['filter'] == 'drafts':
++            return None
++        # Cache completed summaries, never a regex callable with an expired deadline.
++        key = ('regex_match' in opts, tuple(sorted((k,v) for k,v in opts.items() if k != 'regex_match')))
++        with self.lock:
++            cached = self.filters.get(key, {})
++            if len(cached) == len(catalog.words):
++                self.filters.move_to_end(key)
++                return cached
++        # Compute outside the lock. An old reader can publish only to its own generation.
++        result = {k: cached[k] if k in cached else catalog.word_summary(k, rows, opts)
++                  for k, rows in catalog.words.items()}
++        with self.lock:
++            self.filters[key] = result
++            self.filters.move_to_end(key)
++            if len(self.filters) > 4:
++                self.filters.popitem(last=False)
++        return result
++
++
+ class CollaborationStore:
+     def __init__(self, records, database, corpus_version, read_record=None):
+         self.records = {r['record_id']: r for r in records}
+         self.read_record = read_record or self.records.__getitem__
+         self.database = database
+         self.corpus_version = corpus_version
++        self.navigation_lock = threading.Lock()
++        self.navigation = None
+         self.lock = threading.Lock()
+         self.retired = False
+
+@@ -282,10 +321,12 @@
+     def event(row):
+         return json.loads(row['payload']) if row else None
+
+-    def reading_index(self, connection, include_reviewer=False):
++    def reading_index(self, connection, include_reviewer=False, events=None):
+         # Both browsing and wide export only need the effective reading and conflict state.
+         latest = {}
+-        for event in self.database.iter_current_confirmations(connection):
++        if events is None:
++            events = self.database.iter_current_confirmations(connection)
++        for event in events:
+             rid = event['record_id']
+             record = self.records.get(rid)
+             if record is None:
+@@ -294,17 +335,46 @@
+             item = dict(base_fingerprint=record['base_fingerprint'] if valid else event['base_fingerprint'],
+                         action=event['action'], value=event['value'])
+             if include_reviewer:
+-                item.update(author_id=event.get('author_id'), reviewer=event.get('reviewer'))
++                item.update(author_id=event.get('author_id'), reviewer=event.get('reviewer'),
++                            timestamp=event.get('timestamp'))
+             latest[record['record_id']] = item
+         return latest
+
++    def navigation_snapshot(self, connection):
++        # All reads in the caller's repeatable-read transaction. Without the SQL
++        # migration (including local SQLite) preserve the uncached behaviour.
++        with self.navigation_lock:
++            generation = navigation_generation(connection)
++            old = self.navigation
++            if generation is None:
++                return Navigation(None, 0, self.reading_index(connection, True))
++            if old and old.generation == generation:
++                return old
++            current = None
++            if old and 0 < generation - old.generation <= 256:
++                rows = list(connection.execute(
++                    'SELECT seq,payload,user_id FROM review_events WHERE seq>? AND shared=1 '
++                    'ORDER BY seq LIMIT 257', (old.seq,)))
++                # Updates, deletions and out-of-order commits increment the counter
++                # without a matching new seq. Rebuild rather than trust stale values.
++                if len(rows) == generation - old.generation:
++                    updates = self.reading_index(connection, True, map(self.database.attributed_event, rows))
++                    changed = {self.records[rid]['book_entry_id'] for rid in updates}
++                    current = Navigation(generation, rows[-1]['seq'], old.latest | updates, old, changed)
++            if current is None:
++                seq = connection.execute('SELECT COALESCE(MAX(seq),0) AS seq FROM review_events WHERE shared=1').fetchone()['seq']
++                current = Navigation(generation, seq, self.reading_index(connection, True))
++            if old is None or old.generation < generation:
++                self.navigation = current
++            return current
++
+     def browse_view(self, connection, user_id, query):
+-        latest = self.reading_index(connection, bool(query.get('reviewer', [''])[0]))
++        navigation = self.navigation_snapshot(connection)
+         drafts = set()
+         if query.get('filter', [''])[0] == 'drafts':
+             drafts = {row['record_id'] for row in connection.execute(
+                 'SELECT record_id FROM drafts WHERE user_id=?', (user_id,))}
+-        return SimpleNamespace(latest=latest, drafts=drafts, events=())
++        return SimpleNamespace(latest=navigation.latest, drafts=drafts, events=(), navigation=navigation)
+
+     @contextmanager
+     def export_view(self, fmt, user_id):
+@@ -509,6 +579,7 @@
+         self.human_ids = {r['record_id'] for r in self.records
+                           if re.search('human|manual|人工',str(r.get('base_provenance','')),re.I)}
+         self.positions = {record['record_id']: i for i, record in enumerate(self.records)}
++        self.normalize_shared = lru_cache(maxsize=90000)(normalize_current_reading)
+
+     @staticmethod
+     def reviewer_key(review):
+@@ -571,7 +642,10 @@
+         latest=self.store.latest.get(r['record_id'])
+         conflict=bool(latest and latest['base_fingerprint']!=r['base_fingerprint'])
+         review=None if conflict else latest
+-        value=current_reading(r, review)
++        if hasattr(self.store, 'navigation'):
++            value=self.normalize_shared(review['value'] if review else r.get('postprocessed_value', r['base_value']))
++        else:
++            value=current_reading(r, review)
+         return latest,review,conflict,value
+
+     def in_scope(self,r,opts,value,review):
+@@ -605,6 +679,39 @@
+             return False
+         return self.in_scope(r,opts,value,review) and self.matches_status(r,opts['filter'],latest,conflict,value,confirmed)
+
++    def word_summary(self, key, rows, opts):
++        total=confirmed=filtered=0
++        pending=[]
++        item=None
++        nonempty=remaining=0
++        for r in rows:
++            latest,review,conflict,value=self.state(r)
++            done=bool(review and review['action']=='confirm')
++            blank=bool(BLANK_VALUE.fullmatch(value))
++            if not blank and r.get('dialect_id') and r.get('dialect_association_status')!='not_asserted_source_position_only':
++                nonempty+=1
++                remaining+=not done
++            if not self.in_scope(r,opts,value,review):continue
++            if blank and opts['exclude_blank']=='1':
++                if opts['filter']!='drafts':continue
++            else:
++                total+=1
++                confirmed+=done
++            if not self.matches_status(r,opts['filter'],latest,conflict,value,done):continue
++            filtered+=1
++            if item is None:
++                item=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],
++                          printed_page=r.get('printed_page'),cells=0,confirmed=0,
++                          first_record_id=r['record_id'],first_pending_record_id=None)
++            item['cells']+=1
++            item['confirmed']+=done
++            if not done:
++                pending.append(r)
++                if item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
++        if item is not None:
++            item.update(nonempty=nonempty,remaining=remaining)
++        return item,total,confirmed,filtered,tuple(pending)
++
+     def browse(self,query):
+         opts=self.options(query);limit=int(query.get('limit',['100'])[0]);offset=int(query.get('offset',['0'])[0])
+         if not 1<=limit<=200 or offset<0:raise ValueError('索引分页范围无效')
+@@ -614,38 +721,20 @@
+                 raise ValueError('请输入有词目的正文页码')
+             jump=str(int(jump))
+         groups={};total=confirmed=filtered=0;pending=[]
++        navigation = getattr(self.store, 'navigation', None)
++        summaries = navigation.summaries(self, opts) if navigation else None
++        after=query.get('after',[''])[0]
+         for key,rows in self.words.items():
+-            item=None
+-            nonempty=remaining=0
+-            for r in rows:
+-                latest,review,conflict,value=self.state(r)
+-                done=bool(review and review['action']=='confirm')
+-                blank=bool(BLANK_VALUE.fullmatch(value))
+-                if not blank and r.get('dialect_id') and r.get('dialect_association_status')!='not_asserted_source_position_only':
+-                    nonempty+=1
+-                    remaining+=not done
+-                if not self.in_scope(r,opts,value,review):continue
+-                if blank and opts['exclude_blank']=='1':
+-                    if opts['filter']!='drafts':continue
+-                else:
+-                    total+=1
+-                    confirmed+=done
+-                if not self.matches_status(r,opts['filter'],latest,conflict,value,done):continue
+-                filtered+=1
+-                if item is None:
+-                    item=dict(book_entry_id=key,headword_raw=r['headword_raw'],pdf_page=r['pdf_page'],
+-                              printed_page=r.get('printed_page'),cells=0,confirmed=0,
+-                              first_record_id=r['record_id'],first_pending_record_id=None)
+-                    groups[key]=item
+-                item['cells']+=1
+-                item['confirmed']+=done
+-                if not done:
+-                    pending.append(r)
+-                    if item['first_pending_record_id'] is None:item['first_pending_record_id']=r['record_id']
++            item, n, done, count, waiting = summaries[key] if summaries is not None else self.word_summary(key, rows, opts)
++            total += n
++            confirmed += done
++            filtered += count
+             if item is not None:
+-                item.update(nonempty=nonempty,remaining=remaining)
++                groups[key] = item
++            if after and waiting:
++                pending.append(waiting)
+         words=list(groups.values());anchor=query.get('word',[''])[0];selected=None
+-        after=query.get('after',[''])[0];next_pending=None
++        next_pending=None
+         if jump:
+             selected=next((i for i,w in enumerate(words) if str(w['printed_page'])==jump),None)
+         elif after:
+@@ -653,10 +742,11 @@
+             position = self.positions[after]
+             if query.get('pending_from_page', ['0'])[0] == '1':
+                 page = self.records[position]['pdf_page']
+-                next_pending = min((r for r in pending if r['pdf_page'] >= page),
++                next_pending = min((r for batch in pending for r in batch if r['pdf_page'] >= page),
+                                    key=lambda r: r['pdf_page'], default=None)
+             else:
+-                next_pending=next((r for r in pending if self.positions[r['record_id']]>position),None)
++                next_pending=next((r for batch in pending if self.positions[batch[-1]['record_id']] > position
++                                   for r in batch if self.positions[r['record_id']] > position), None)
+             if next_pending:selected=next(i for i,w in enumerate(words) if w['book_entry_id']==next_pending['book_entry_id'])
+         elif query.get('locate',[''])[0]=='pending':
+             selected=next((i for i,w in enumerate(words) if w['first_pending_record_id']),None)
+@@ -902,6 +992,23 @@
+     class Handler(BaseHTTPRequestHandler):
+         timeout = 30
+
++        @staticmethod
++        def warm_navigation():
++            if not database or not database.mysql:
++                return
++            try:
++                with database.connect() as connection:
++                    if navigation_generation(connection) is None:
++                        return
++                    view = store.browse_view(connection, '', {})
++                scoped = copy.copy(catalog)
++                scoped.store = view
++                for status in ('all', 'pending', 'confirmed'):
++                    scoped.browse({'filter': [status]})
++            except Exception:
++                # Warmup is optional. Normal requests retry from their own transaction.
++                traceback.print_exc()
++
+         def log_message(self, *args):
+             pass
+
+@@ -1090,8 +1197,7 @@
+                         if user:
+                             data['user'] = dict(user)
+                             with database.connect() as connection:
+-                                events = database.iter_current_confirmations(connection)
+-                                data['reviewers'] = catalog.reviewer_pairs((e['record_id'], e) for e in events)
++                                data['reviewers'] = catalog.reviewer_options(store.navigation_snapshot(connection).latest)
+                         else:
+                             with store.lock:
+                                 data['reviewers'] = catalog.reviewer_options(store.latest)
+@@ -1115,6 +1221,17 @@
+                             data = self.catalog_data(parsed.path, query, view)
+                             if browsing:
+                                 del view
++                                # Save one round trip on navigation. A concurrent confirmation
++                                # invalidates the combined response; use the normal word fetch.
++                                if query.get('include_word') == ['1'] and data['selection']:
++                                    key = data['selection']['book_entry_id']
++                                    ids = [r['record_id'] for r in catalog.words[key]]
++                                    with database.connect() as connection:
++                                        if self.shared_version(connection) == shared_version:
++                                            detail = store.view(connection, user['id'], word_ids=ids)
++                                            data['selected_word'] = self.catalog_data(
++                                                '/api/word', dict(query, word=[key]), detail)
++                                            data['selected_word']['shared_version'] = shared_version
+                         if parsed.path in ('/api/words', '/api/word'):
+                             data['shared_version'] = shared_version
+                         if parsed.path == '/api/word':
+@@ -1212,6 +1329,9 @@
+
+         @staticmethod
+         def shared_version(connection):
++            generation = navigation_generation(connection)
++            if generation is not None:
++                return generation
+             return connection.execute('SELECT COALESCE(MAX(seq),0) AS version FROM review_events WHERE shared=1').fetchone()['version']
+
+         def catalog_data(self, path, query, snapshot):
+@@ -1549,6 +1669,7 @@
+     except (OSError, ValueError, sqlite3.Error) as error:
+         parser.exit(1, f'{error}\n')
+     enable_live_reload(server, reviews=args.reviews)
++    threading.Thread(target=server.RequestHandlerClass.warm_navigation, daemon=True).start()
+     url = f'{args.public_origin}{base_path}/' if args.database else f'http://127.0.0.1:{server.server_port}/proof/'
+     print(f'校对网页：{url} （Ctrl+C 关闭）', flush=True)
+     if args.open_browser:
+--- a/proof/app.js
++++ b/proof/app.js
+@@ -309,6 +309,7 @@
+  if(jumpPage){params.set('jump_page',jumpPage);params.set('page','all');}
+  else if(afterConfirm){params.set('locate','pending');params.set('after',afterConfirm);}else if(locateFirstPending)params.set('locate','pending');else if(restore?.word){params.set('word',restore.word);}else if(word&&(keepSelection||navigate)){params.set('word',word);if(navigate)params.set('navigate',navigate);}
+  if(pendingJump)params.set('pending_from_page','1');
++ if(collaborative)params.set('include_word','1');
+  try{
+   const data=await getJSON('../api/words?'+params,browseAbort.signal);if(seq!==browseSeq)return;
+   if((jumpPage||pendingJump)&&!data.selection){
+@@ -321,7 +322,7 @@
+   if(target){
+    const exactTarget=Boolean(afterConfirm||locateFirstPending);
+    const rid=restore?.word===target.book_entry_id?restore.recordId:!exactTarget&&!navigate&&target.book_entry_id===word?selected?.record_id:target.record_id;
+-   const loaded=await loadWord(target.book_entry_id,rid,seq,params,exactTarget,lastCell);
++   const loaded=await loadWord(target.book_entry_id,rid,seq,params,exactTarget,lastCell,data.selected_word);
+    if(!loaded||seq!==browseSeq)return;
+   }
+   else{records=visible=[];reviews={};personalDrafts={};selected=null;word=null;syncJumpPage(null);loading=false;renderCells();}
+@@ -343,13 +344,13 @@
+   }else $('save-message').textContent=`读取未完成：${error.message}`;
+  }
+ }
+-async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryParams(),exactTarget=false,lastCell=false){
++async function loadWord(key,preferred=null,catalogToken=browseSeq,filters=queryParams(),exactTarget=false,lastCell=false,included=null){
+  const draftAtStart=draftGeneration;
+  retainDraft();const seq=++wordSeq;wordAbort?.abort();wordAbort=new AbortController();loading=true;editingState();
+  clearEvidenceImages('正在读取词目…');
+  const params=new URLSearchParams(filters);params.set('word',key);
+  try{
+-  const data=await getJSON('../api/word?'+params,wordAbort.signal);if(seq!==wordSeq||catalogToken!==browseSeq)return;
++  const data=included??await getJSON('../api/word?'+params,wordAbort.signal);if(seq!==wordSeq||catalogToken!==browseSeq)return;
+   if(draftAtStart!==draftGeneration)return loadWord(key,preferred,catalogToken,filters,exactTarget,lastCell);
+   const rows=data.records.map(record=>({...record,corpus_version:data.corpus_version}));
+   const target=lastCell?rows.at(-1):rows.find(r=>r.record_id===preferred);
+@@ -382,14 +383,15 @@
+    if(data.pinned_review)data.reviews[pinned]=data.pinned_review;
+    if(data.pinned_draft)data.drafts[pinned]=data.pinned_draft;
+   }
++  const reviewChanged=id=>JSON.stringify(data.reviews[id])!==JSON.stringify(reviews[id]);
+   const changed=rows.length!==records.length||rows.some((r,i)=>r.record_id!==records[i]?.record_id||
+-   data.reviews[r.record_id]?.revision!==reviews[r.record_id]?.revision||
++   reviewChanged(r.record_id)||
+    data.drafts[r.record_id]?.revision!==personalDrafts[r.record_id]?.revision);
+   sharedVersion=data.shared_version;
+   detailCache.clear();detailFlight?.controller.abort();detailFlight=null;
+   if(!changed)return;
+   if(!rows.length){await renderWords({offset:indexPage.offset});return;}
+-  const selectedChanged=!next||data.reviews[pinned]?.revision!==reviews[pinned]?.revision||
++  const selectedChanged=!next||reviewChanged(pinned)||
+    data.drafts[pinned]?.revision!==personalDrafts[pinned]?.revision;
+   if(preserve&&selectedChanged)retainDraft(); // Capture the version the user actually edited.
+   reviews=data.reviews;personalDrafts=data.drafts;records=visible=rows;
+@@ -527,6 +529,7 @@
+  let p=r.polygon_image;if(!p&&r.bbox_image){const [x,y,xx,yy]=r.bbox_image;p=[[x,y],[xx,y],[xx,yy],[x,yy]];}
+  $('overlay').querySelector('polygon').setAttribute('points',(p||[]).map(p=>p.join(',')).join(' '));
+  refreshEvidenceImages();
++ scheduleNextCrop();
+  for(const [key,value] of Object.entries(fields)){
+   if(key==='chinese_loanword')$('chinese-loanword').checked=value;
+   else $(key).value=value;
+@@ -793,6 +796,35 @@
+   if(!ready)$('page-tab').removeAttribute('title');
+  }
+ }
++let nextCrop=null, cropTimer=null, cropFlight=null;
++function scheduleNextCrop(){
++ if(!collaborative||typeof Image==='undefined')return;
++ clearTimeout(cropTimer);cropFlight?.abort();cropFlight=null;
++ const origin=selected, generation=wordSeq, version=sharedVersion;
++ cropTimer=setTimeout(async()=>{
++  if(!origin||selected!==origin||generation!==wordSeq||version!==sharedVersion||loading)return;
++  let candidate=visible.slice(visible.indexOf(origin)+1).find(r=>currentReview(r)?.action!=='confirm');
++  if(!candidate){
++   const i=wordSummaries.findIndex(w=>w.book_entry_id===word);
++   if(i<0)return;
++   const next=wordSummaries.slice(i+1).find(w=>w.first_pending_record_id);
++   if(!next)return;
++   const params=queryParams();params.set('word',next.book_entry_id);
++   const controller=cropFlight=new AbortController();
++   try{
++    const data=await getJSON('../api/word?'+params,controller.signal);
++    if(controller.signal.aborted||selected!==origin||generation!==wordSeq||
++       version!==sharedVersion||data.shared_version!==version||data.corpus_version!==origin.corpus_version)return;
++    candidate=data.records.find(r=>r.record_id===next.first_pending_record_id);
++   }catch{return;}
++  }
++  if(!candidate?.crop_path)return;
++  // Only reuse the immutable crop. Reviews and private drafts always come from navigation.
++  const image=new Image();image.fetchPriority='low';
++  nextCrop={id:candidate.record_id,version:origin.corpus_version,src:asset(candidate.crop_path),image};
++  image.src=nextCrop.src;
++ },180);
++}
+ function setEvidenceImage(kind, path, emptyMessage){
+  const previous=$(kind), src=path?asset(path):null;
+  const label=kind==='crop'?'切片':'原页图';
+@@ -801,11 +833,15 @@
+   if(!src||previous.dataset.failed!=='true')return;
+  }
+  // Each request owns its element; a late event from an older element cannot show that image.
+- const image=document.createElement('img');
++ const warm=kind==='crop'&&src&&nextCrop?.src===src&&nextCrop.id===selected?.record_id&&
++  nextCrop.version===selected.corpus_version&&nextCrop.image.complete&&nextCrop.image.naturalWidth;
++ const image=warm?nextCrop.image:document.createElement('img');
++ if(warm)nextCrop=null;
+  image.id=kind;image.alt=previous.alt;image.hidden=true;
+  previous.replaceWith(image);
+  showImageState(image,src?`正在加载${label}…`:emptyMessage??`当前格没有${label}。`);
+  if(!src)return;
++ if(warm){showImageState(image,'',true);editingState();return;}
+  image.addEventListener('load',()=>{
+   if($(kind)!==image)return;
+   showImageState(image,'',true);
+--- a/scripts/proof_accounts.py
++++ b/scripts/proof_accounts.py
+@@ -224,9 +224,15 @@
+             return
+         scope = '' if record_ids is None else ' AND record_id IN (' + ','.join('?' for _ in record_ids) + ')'
+         read = getattr(connection, 'stream', connection.execute)
+-        rows = read('SELECT payload,user_id FROM review_events WHERE seq IN '
+-                    '(SELECT max(seq) FROM review_events WHERE shared=1' + scope + ' GROUP BY record_id)',
+-                    record_ids or ())
++        # MySQL scans every payload for WHERE seq IN (SELECT MAX(...) GROUP BY ...).
++        # Drive small word queries from their grouped IDs and look up rows by primary key.
++        if record_ids is not None:
++            rows = read('SELECT payload,user_id FROM review_events JOIN '
++                        '(SELECT MAX(seq) AS last_seq FROM review_events WHERE shared=1' +
++                        scope + ' GROUP BY record_id) AS latest ON seq=last_seq', record_ids)
++        else:
++            rows = read('SELECT payload,user_id FROM review_events WHERE seq IN '
++                        '(SELECT MAX(seq) FROM review_events WHERE shared=1 GROUP BY record_id)')
+         yield from map(Database.attributed_event, rows)
+
+     @staticmethod

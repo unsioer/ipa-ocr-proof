@@ -1,0 +1,54 @@
+==== old
+imports VmRSS=23.02 VmHWM=23.02 VmSwap=0.0
+ready VmRSS=138.52 VmHWM=138.52 VmSwap=0.0 seconds=2.432
+seq 46257 records 78876
+result bootstrap b22c5053350496bc3c1cad6259f23846627785a30c87939eaae03e188726de27
+bootstrap ms [697.92, 701.01] median 699.4649999999999
+result locate 66038e4ddf2b2028baa2449bd35e4caea5d988ad1bc7d5c61dbb9c5f1327c64a
+locate ms [1084.11, 1192.7, 1070.14] median 1084.11
+result navigate b3cc9ac7053ddb2cafb8445da1b46d430ed37b3a57b53e17448bcf71a2145d0f
+navigate ms [1267.91, 1144.92, 1238.48] median 1238.48
+result pending 5e1ae1bc959b562feffa02133a9082cce54edfa45846be543d4a66e985aac534
+pending ms [1060.28] median 1060.28
+result confirmed a525706fd889c590c17f4bc0e3f35ed6e763b0d13f0f2137437bfd09d3b97d00
+confirmed ms [1353.63] median 1353.63
+result jump e5a82cb0d8a784667107c7e2548d253bd28b8f4fc80d41b4f905c86bf749a293
+jump ms [1221.04] median 1221.04
+result search a26de04abf957c7e82e26b96bcaa51b29ca32e9bdd8727fd19207693dfb2f9db
+search ms [1250.95] median 1250.95
+result dialect f96f52730b71a070bafbf43df52914bc44a05f8a74f4684205bb5b63adfca57a
+dialect ms [1015.91] median 1015.91
+result regex a7edf7f5104b73fe808794f99ebed709263d4328e97c0de7a3d933ed3f3d2c2f
+regex ms [1618.74] median 1618.74
+result drafts b0ae001fea4b4700c71ed50aa1abcffc80e8b4ed3479209ad03ed99652cd629b
+drafts ms [1098.11] median 1098.11
+idle VmRSS=162.7 VmHWM=168.42 VmSwap=0.0
+==== new
+imports VmRSS=22.85 VmHWM=22.85 VmSwap=0.0
+ready VmRSS=138.54 VmHWM=138.54 VmSwap=0.0 seconds=2.522
+seq 46257 records 78876
+warm VmRSS=183.12 VmHWM=183.12 VmSwap=0.0 seconds=1.654
+result bootstrap b22c5053350496bc3c1cad6259f23846627785a30c87939eaae03e188726de27
+bootstrap ms [102.05, 99.97] median 101.00999999999999
+result locate 66038e4ddf2b2028baa2449bd35e4caea5d988ad1bc7d5c61dbb9c5f1327c64a
+locate ms [6.13, 5.88, 5.97, 6.57, 7.13, 7.4, 7.13] median 6.57
+result navigate b3cc9ac7053ddb2cafb8445da1b46d430ed37b3a57b53e17448bcf71a2145d0f
+navigate ms [18.05, 15.04, 17.89, 15.56, 15.97, 12.42, 13.3] median 15.56
+result pending 5e1ae1bc959b562feffa02133a9082cce54edfa45846be543d4a66e985aac534
+pending ms [4.6, 8.0] median 6.3
+result confirmed a525706fd889c590c17f4bc0e3f35ed6e763b0d13f0f2137437bfd09d3b97d00
+confirmed ms [5.53, 5.61] median 5.57
+result jump e5a82cb0d8a784667107c7e2548d253bd28b8f4fc80d41b4f905c86bf749a293
+jump ms [7.23, 5.9] median 6.565
+result search a26de04abf957c7e82e26b96bcaa51b29ca32e9bdd8727fd19207693dfb2f9db
+search ms [425.79, 5.7] median 215.745
+result dialect f96f52730b71a070bafbf43df52914bc44a05f8a74f4684205bb5b63adfca57a
+dialect ms [247.5, 4.15] median 125.825
+result regex a7edf7f5104b73fe808794f99ebed709263d4328e97c0de7a3d933ed3f3d2c2f
+regex ms [785.16, 4.33] median 394.745
+result drafts b0ae001fea4b4700c71ed50aa1abcffc80e8b4ed3479209ad03ed99652cd629b
+drafts ms [253.08, 283.1] median 268.09000000000003
+result replay b3cc9ac7053ddb2cafb8445da1b46d430ed37b3a57b53e17448bcf71a2145d0f
+replay ms [29.3, 27.75, 30.03, 28.73, 30.82] median 29.3
+parallel VmRSS=194.4 VmHWM=194.4 VmSwap=0.0
+idle VmRSS=194.4 VmHWM=194.4 VmSwap=0.0
