@@ -1,0 +1,122 @@
+[
+ {
+  "record_id": "yndy2016-p0106-t01-r11-c04",
+  "old_value": "zi̠²¹vɿ²²[?]o⁵⁵vɿ²²",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "野兽",
+  "book_entry_id": "083-4",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "base_fingerprint": "b80e01cdf02e0b0bebbafbb1ef9e42a0a798d3eaf5571bb3be68d5ccc5c57e10",
+  "crop_path": "derived/ocr/p0106/crops/yndy2016-p0106-t01-r11-c04.png",
+  "pdf_page": 106,
+  "page_image": "derived/ocr/p0106/source.png",
+  "bbox_image": [
+   711,
+   611,
+   973,
+   663
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    3
+   ]
+  ],
+  "j": 237,
+  "index": 71
+ },
+ {
+  "record_id": "yndy2016-p0109-t01-r11-c01",
+  "old_value": "zi̠²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "豹",
+  "book_entry_id": "086-1",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "base_fingerprint": "9aa3b40f6ee7f4e0af39e402b83c3ef0ef5f8978ec4b6854431deeffddac8878",
+  "crop_path": "derived/ocr/p0109/crops/yndy2016-p0109-t01-r11-c01.png",
+  "pdf_page": 109,
+  "page_image": "derived/ocr/p0109/source.png",
+  "bbox_image": [
+   295,
+   612,
+   484,
+   661
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    3
+   ]
+  ],
+  "j": 237,
+  "index": 72
+ },
+ {
+  "record_id": "yndy2016-p0132-t01-r11-c01",
+  "old_value": "bᴀ²¹zi̠²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "毛毛虫",
+  "book_entry_id": "109-1",
+  "ocr_source": "agent:Codex-lane_B-multimodal",
+  "base_fingerprint": "c9a11186f0434341aca9885b80a9cde029d3846a33298549e6f68af0686c2350",
+  "crop_path": "derived/ocr/p0132/crops/yndy2016-p0132-t01-r11-c01.png",
+  "pdf_page": 132,
+  "page_image": "derived/ocr/p0132/source.png",
+  "bbox_image": [
+   55,
+   606,
+   286,
+   656
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 237,
+  "index": 73
+ },
+ {
+  "record_id": "yndy2016-p0131-t01-r24-c02",
+  "old_value": "ma⁵⁵ȵᴀ̠²¹k‘e²¹mo²¹",
+  "dialect_id": "24",
+  "dialect_name": "24. 红河",
+  "headword_raw": "蜘蛛网",
+  "book_entry_id": "108-2",
+  "ocr_source": "agent:Codex/ocr_body19_20-multimodal",
+  "base_fingerprint": "91d97cf24c20692543d290488352512fc404aad85452705c4c32dd263fc6a40c",
+  "crop_path": "derived/ocr/p0131/crops/yndy2016-p0131-t01-r24-c02.png",
+  "pdf_page": 131,
+  "page_image": "derived/ocr/p0131/source.png",
+  "bbox_image": [
+   468,
+   1157,
+   683,
+   1209
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    11,
+    12
+   ]
+  ],
+  "j": 476,
+  "index": 79
+ }
+]

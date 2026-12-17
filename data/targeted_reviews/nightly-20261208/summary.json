@@ -1,0 +1,143 @@
+{
+  "date_taipei": "2026-12-03",
+  "round_name": "nightly-20261203",
+  "prepared_at": "2026-12-08T02:05:00.579773+08:00",
+  "reviewer": "agent:Codex",
+  "model": "Codex",
+  "pipeline": "ipa_postprocessing_v20",
+  "ocr_snapshot_id": "aeed1c9804f4a096d3061490934fd2b5d55d010b49f32bc533a7d95e056cff9f",
+  "corpus_sha256": "276b7123d93221997885ce92e4161583f9a4e7f4760e5b69f1346ff5c2498ca8",
+  "ai_revisions_before_sha256": "64ef027b879e16a3c5acc6f8afa1c36b6a2a9dd2514da8874fe755d601c1302b",
+  "ai_revisions_before_count": 6921,
+  "ai_revisions_applied_count": 6921,
+  "review_snapshot_sha256": "9115d3a9a64f67ff67a3d6bdebff21101ae494f63aedc4e01a4530fd3ebb6684",
+  "production_mysql": {
+    "total_events": 23674,
+    "shared_events": 23648,
+    "non_shared_events": 26,
+    "active_drafts": 0,
+    "max_seq": 23674,
+    "unique_human_records": 23099,
+    "latest_shared_records": 23099,
+    "ai_overlap_records": 2673,
+    "ai_overlap_agree": 1573,
+    "ai_overlap_modified_by_human": 1100
+  },
+  "dedup_index": {
+    "records": 9947,
+    "pairs": 15018,
+    "sources": {
+      "ai-revisions.jsonl": 6921,
+      "components-20261130/decisions.jsonl": 16,
+      "components-20261130-run2/decisions.jsonl": 135,
+      "components-20261130-run3/decisions.jsonl": 1474,
+      "dot-below-20261202/codex-decisions.jsonl": 849,
+      "markers-20261130/review.jsonl": 18,
+      "ngi-20261202/codex-decisions.jsonl": 210,
+      "nightly-20261130-trial/decisions.jsonl": 12,
+      "nightly-20261201/decisions.jsonl": 211,
+      "nightly-20261202/decisions.jsonl": 221,
+      "nightly-20261202-run2/decisions.jsonl": 6,
+      "nightly-20261202-run3/decisions.jsonl": 231,
+      "nightly-20261203/decisions.jsonl": 55,
+      "nightly-20261203-manual/decisions.jsonl": 33,
+      "nightly-20261203-supplement/decisions.jsonl": 31,
+      "nightly-20261207/decisions.jsonl": 26,
+      "nsyllabic-20261202/decisions.jsonl": 397,
+      "ny-syllabic-20261202/codex-decisions.jsonl": 345,
+      "nz-other-20261202/codex-decisions.jsonl": 791,
+      "pattern-20261112/batch001-agent-reviews.jsonl": 41,
+      "pattern-20261112/batch002-agent-reviews.jsonl": 22,
+      "rogue-diacritics-20261202/decisions.jsonl": 0,
+      "s-below-20261203/decisions.jsonl": 10,
+      "s-dental-20261203/decisions.jsonl": 1,
+      "sh-apical-20261202/codex-decisions.jsonl": 199,
+      "small-cap-d-20261207/decisions.jsonl": 1,
+      "special-p0101-20261130/decisions.jsonl": 15,
+      "tilde-below-20261202/decisions.jsonl": 329,
+      "u-apical-20261201/decisions.jsonl": 0,
+      "u-smallcap-i-20261201/decisions.jsonl": 3,
+      "upsilon-20261202/codex-decisions.jsonl": 159,
+      "z-sub-20261202/codex-decisions.jsonl": 1693,
+      "zh-vline-20261203/decisions.jsonl": 44
+    }
+  },
+  "reference": {
+    "certain": 20339,
+    "raw_placeholder_cells": 52,
+    "raw_diff": 9308,
+    "post_diff": 5714,
+    "aligned_cells": 19819,
+    "unique_split_pairs": 32595,
+    "ambiguous_or_unparsed_pairs": 6545,
+    "unaligned_or_nonstandard_cells": 520,
+    "human_uncertain_ref_only": 67
+  },
+  "ocr_sources_in_certain_count": 93,
+  "repeated_patterns": {
+    "total": 1400,
+    "by_part": {
+      "onset": 150,
+      "syllable": 830,
+      "rhyme": 420
+    },
+    "by_kind": {
+      "base": 991,
+      "diacritic": 534,
+      "placeholder": 6
+    },
+    "active_with_candidates": 52,
+    "uncertain_split_repeated_count": 475
+  },
+  "candidates": {
+    "onset": 13,
+    "rhyme": 94,
+    "syllable": 21
+  },
+  "unique_candidates": 107,
+  "sampled": {
+    "syllable": 12,
+    "onset": 8,
+    "rhyme": 87
+  },
+  "sampled_unique": 107,
+  "remaining_unsampled_unique": 0,
+  "sampled_pages": 51,
+  "sampled_points": 19,
+  "sampled_words": 77,
+  "sampled_patterns": 45,
+  "sampled_pattern_classes": {
+    "base": 69,
+    "diacritic": 60
+  },
+  "decided_at": "2026-12-08T02:05:33.616072+08:00",
+  "results": {
+    "retained": 12,
+    "uncertain": 3,
+    "corrected": 11
+  },
+  "positions": {
+    "retained": 12,
+    "uncertain": 4,
+    "corrected": 12
+  },
+  "results_by_part": {
+    "onset": {
+      "corrected": 1,
+      "retained": 3,
+      "uncertain": 2
+    },
+    "rhyme": {
+      "corrected": 6,
+      "retained": 8,
+      "uncertain": 1
+    },
+    "syllable": {
+      "corrected": 4,
+      "retained": 1,
+      "uncertain": 0
+    }
+  },
+  "proposals_count": 11,
+  "refined_exact_glyph_count": 1
+}

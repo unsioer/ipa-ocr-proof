@@ -1,0 +1,24 @@
+[
+  {
+    "part": "rhyme",
+    "point": "02",
+    "source": "agent:Codex-A4-multimodal",
+    "old": "o̠",
+    "new": "o̧",
+    "corrected": 1,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "19",
+    "source": "agent:Codex-A4-multimodal",
+    "old": "u̠",
+    "new": "u̪",
+    "corrected": 2,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  }
+]

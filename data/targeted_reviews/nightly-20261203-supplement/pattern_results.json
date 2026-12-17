@@ -1,0 +1,189 @@
+[
+  {
+    "part": "onset",
+    "point": "02",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "h",
+    "new": "ɦ",
+    "corrected": 1,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "onset",
+    "point": "09",
+    "source": "agent:Codex/ocr_body19_20-multimodal",
+    "old": "ŋ",
+    "new": "ȵ",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "onset",
+    "point": "15",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "ʂ",
+    "new": "s",
+    "corrected": 0,
+    "retained": 2,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "03",
+    "source": "agent:Codex/ocr_body19_20-multimodal",
+    "old": "ɤ",
+    "new": "ʏ",
+    "corrected": 1,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "04",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "ɿ",
+    "new": "ɪ",
+    "corrected": 0,
+    "retained": 0,
+    "uncertain": 3,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "04",
+    "source": "agent:Codex/ocr_body19_20-multimodal",
+    "old": "ɑ",
+    "new": "ɑ̠",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "07",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "u̠",
+    "new": "u̪",
+    "corrected": 2,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 1
+  },
+  {
+    "part": "rhyme",
+    "point": "08",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "ɿ",
+    "new": "ɪ",
+    "corrected": 0,
+    "retained": 0,
+    "uncertain": 1,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "09",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "ə",
+    "new": "ə˞",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "09",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "ɿ",
+    "new": "ɪ",
+    "corrected": 0,
+    "retained": 0,
+    "uncertain": 2,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "11",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "ɿ",
+    "new": "ɪ",
+    "corrected": 0,
+    "retained": 0,
+    "uncertain": 8,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "15",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "u",
+    "new": "u̠",
+    "corrected": 0,
+    "retained": 3,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "18",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "i",
+    "new": "i̠",
+    "corrected": 2,
+    "retained": 2,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "19",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "u̠",
+    "new": "u̪",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 2,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "25",
+    "source": "agent:Codex-lane_B-multimodal",
+    "old": "e",
+    "new": "ɛ",
+    "corrected": 0,
+    "retained": 1,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "26",
+    "source": "agent:Codex/ocr_body19_20-multimodal",
+    "old": "e",
+    "new": "e̠",
+    "corrected": 0,
+    "retained": 2,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  },
+  {
+    "part": "rhyme",
+    "point": "28",
+    "source": "agent:Codex-lane-A-multimodal",
+    "old": "ɛ",
+    "new": "ᴇ",
+    "corrected": 1,
+    "retained": 0,
+    "uncertain": 0,
+    "refined_to_exact_glyph": 0
+  }
+]

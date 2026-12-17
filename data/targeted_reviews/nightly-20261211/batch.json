@@ -1,0 +1,1420 @@
+[
+ {
+  "record_id": "yndy2016-p0332-t01-r10-c01",
+  "old_value": "mi⁵⁵ t‘o²¹ i³³ si²¹",
+  "dialect_id": "10",
+  "dialect_name": "10. 弥勒 (阿细)",
+  "headword_raw": "刀刃",
+  "book_entry_id": "309-1",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "66ae59295633767825184231a0d55ea8624722203747959a6ecc353343f29a1f",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r10-c01.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   37,
+   564,
+   271,
+   614
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 813,
+  "index": 0
+ },
+ {
+  "record_id": "yndy2016-p0332-t01-r10-c02",
+  "old_value": "mi⁵⁵ t‘o²¹ i³³no³³",
+  "dialect_id": "10",
+  "dialect_name": "10. 弥勒 (阿细)",
+  "headword_raw": "刀背",
+  "book_entry_id": "309-2",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "bb4cf4a0926e1185ee3378f4cec9e31f5ea21b89d81f112b956e6714d7b148d1",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r10-c02.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   264,
+   567,
+   503,
+   617
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 813,
+  "index": 1
+ },
+ {
+  "record_id": "yndy2016-p0332-t01-r10-c03",
+  "old_value": "mi⁵⁵ t‘o²¹ i³³po⁵⁵",
+  "dialect_id": "10",
+  "dialect_name": "10. 弥勒 (阿细)",
+  "headword_raw": "刀鞘",
+  "book_entry_id": "309-3",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "0712c950e8951f4c4fd3ec3d1dd2ba7c0cf1856f1d2fe2c42a8a308ad7d56433",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r10-c03.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   496,
+   569,
+   726,
+   619
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 813,
+  "index": 2
+ },
+ {
+  "record_id": "yndy2016-p0332-t01-r10-c04",
+  "old_value": "mi⁵⁵ t‘o²¹ i³³ɣɯ²¹",
+  "dialect_id": "10",
+  "dialect_name": "10. 弥勒 (阿细)",
+  "headword_raw": "刀把",
+  "book_entry_id": "309-4",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "773c4fd6db4a3087ed3efc8ced3858464e17f32eadb484815ebf0e2655b36b17",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r10-c04.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   719,
+   572,
+   945,
+   622
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 813,
+  "index": 3
+ },
+ {
+  "record_id": "yndy2016-p0335-t01-r10-c02",
+  "old_value": "te̠³³ t‘u²¹",
+  "dialect_id": "10",
+  "dialect_name": "10. 弥勒 (阿细)",
+  "headword_raw": "犁板",
+  "book_entry_id": "312-2",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "47c5cd05f049ba618c7c94c22be76600c261b9baffad15ed570f95ce2a2aeeef",
+  "crop_path": "derived/ocr/p0335/crops/yndy2016-p0335-t01-r10-c02.png",
+  "pdf_page": 335,
+  "page_image": "derived/ocr/p0335/source.png",
+  "bbox_image": [
+   491,
+   572,
+   728,
+   620
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    6,
+    8
+   ]
+  ],
+  "j": 813,
+  "index": 4
+ },
+ {
+  "record_id": "yndy2016-p0651-t01-r16-c03",
+  "old_value": "dʐi⁵⁵tɕi³³",
+  "dialect_id": "16",
+  "dialect_name": "16. 巍山",
+  "headword_raw": "滴（水往下滴）",
+  "book_entry_id": "628-3",
+  "ocr_source": "agent:Codex-LA10",
+  "base_fingerprint": "90ba91efebb745fed9d2352377a5079c26ba4c0aec1c08d3c03c3df7f9508f41",
+  "crop_path": "derived/ocr/p0651/crops/yndy2016-p0651-t01-r16-c03.png",
+  "pdf_page": 651,
+  "page_image": "derived/ocr/p0651/source.png",
+  "bbox_image": [
+   775,
+   824,
+   1001,
+   877
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    0,
+    2
+   ]
+  ],
+  "j": 1194,
+  "index": 5
+ },
+ {
+  "record_id": "yndy2016-p0329-t01-r07-c03",
+  "old_value": "vɛ⁵⁵dʑɒ³³",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "食（猪食）",
+  "book_entry_id": "306-3",
+  "ocr_source": "agent:Codex-A8",
+  "base_fingerprint": "7f781d3d2ba4ec60b6a1b3c413f58be929ad6bdb5cc1db188acf17a636c1134d",
+  "crop_path": "derived/ocr/p0329/crops/yndy2016-p0329-t01-r07-c03.png",
+  "pdf_page": 329,
+  "page_image": "derived/ocr/p0329/source.png",
+  "bbox_image": [
+   753,
+   454,
+   991,
+   512
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    4,
+    6
+   ]
+  ],
+  "j": 544,
+  "index": 6
+ },
+ {
+  "record_id": "yndy2016-p0330-t01-r07-c01",
+  "old_value": "no⁵¹ dʑo⁵¹",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "斧头",
+  "book_entry_id": "307-1",
+  "ocr_source": "agent:Codex-A8",
+  "base_fingerprint": "4d318d1b5279162634dd8d3075f63ddea1b3126360097f5c0c457eb8709206b6",
+  "crop_path": "derived/ocr/p0330/crops/yndy2016-p0330-t01-r07-c01.png",
+  "pdf_page": 330,
+  "page_image": "derived/ocr/p0330/source.png",
+  "bbox_image": [
+   38,
+   435,
+   271,
+   485
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 544,
+  "index": 7
+ },
+ {
+  "record_id": "yndy2016-p0330-t01-r07-c02",
+  "old_value": "no⁵¹ dʑo⁵¹ mə³³",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "斧背",
+  "book_entry_id": "307-2",
+  "ocr_source": "agent:Codex-A8",
+  "base_fingerprint": "aad45ecb857f3e20ae6ba6fc9f34b20fe57ade75c211470c13e2529c90529d82",
+  "crop_path": "derived/ocr/p0330/crops/yndy2016-p0330-t01-r07-c02.png",
+  "pdf_page": 330,
+  "page_image": "derived/ocr/p0330/source.png",
+  "bbox_image": [
+   263,
+   438,
+   516,
+   489
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 544,
+  "index": 8
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r11-c04",
+  "old_value": "ɣo²¹mo²²ŋu̠⁵⁵",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "短工",
+  "book_entry_id": "225-4",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "29b0b9d857443ec63f575d322f21970001c801121470f7bd9e847ba482d71fc2",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r11-c04.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   724,
+   612,
+   940,
+   663
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    9,
+    11
+   ]
+  ],
+  "j": 884,
+  "index": 9
+ },
+ {
+  "record_id": "yndy2016-p0250-t01-r11-c02",
+  "old_value": "vʉ⁵⁵bu̠²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "官",
+  "book_entry_id": "227-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "86466521f724b8afbdc59bfca5667757d5cc54f4a820683aa899ee4a942a060e",
+  "crop_path": "derived/ocr/p0250/crops/yndy2016-p0250-t01-r11-c02.png",
+  "pdf_page": 250,
+  "page_image": "derived/ocr/p0250/source.png",
+  "bbox_image": [
+   245,
+   604,
+   505,
+   656
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 884,
+  "index": 10
+ },
+ {
+  "record_id": "yndy2016-p0250-t01-r11-c03",
+  "old_value": "pu²¹tui³³k‘o²¹vu⁵⁵bu̠²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "军官",
+  "book_entry_id": "227-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "8896dfa735608c443755c9c9f8c3ed8dd2cbba5503677d38c5c61459bf8cf45b",
+  "crop_path": "derived/ocr/p0250/crops/yndy2016-p0250-t01-r11-c03.png",
+  "pdf_page": 250,
+  "page_image": "derived/ocr/p0250/source.png",
+  "bbox_image": [
+   498,
+   608,
+   732,
+   659
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    19,
+    21
+   ]
+  ],
+  "j": 884,
+  "index": 11
+ },
+ {
+  "record_id": "yndy2016-p0332-t01-r04-c02",
+  "old_value": "bɑ⁵⁵tɪ³³no³³",
+  "dialect_id": "04",
+  "dialect_name": "4. 路南 (黑彝)",
+  "headword_raw": "刀背",
+  "book_entry_id": "309-2",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "b64d8f82d6b079487d9430ad88a962d347dddeb818a6325dd7c39917de17ffe4",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r04-c02.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   265,
+   322,
+   504,
+   372
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 389,
+  "index": 12
+ },
+ {
+  "record_id": "yndy2016-p0247-t01-r07-c02",
+  "old_value": "ʂʅ⁵¹no²¹ ṃ³³p‘ɑ̠²¹",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "木匠",
+  "book_entry_id": "224-2",
+  "ocr_source": "agent:Codex-C5-multimodal",
+  "base_fingerprint": "3adc20d0c5002da5d7165ea20384ac22b729c1ffd8afefc0dd8d23e0c1ca3014",
+  "crop_path": "derived/ocr/p0247/crops/yndy2016-p0247-t01-r07-c02.png",
+  "pdf_page": 247,
+  "page_image": "derived/ocr/p0247/source.png",
+  "bbox_image": [
+   640,
+   449,
+   843,
+   498
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 579,
+  "index": 13
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r28-c03",
+  "old_value": "mi⁵⁵sɪ²¹p‘ɑ²¹",
+  "dialect_id": "28",
+  "dialect_name": "28. 南涧",
+  "headword_raw": "地主（阶级）",
+  "book_entry_id": "226-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "18011b3362850aa968a799ec603631778e27582a92bc55ba8484e5794817e0b2",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r28-c03.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   732,
+   1322,
+   958,
+   1371
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    6
+   ]
+  ],
+  "j": 1846,
+  "index": 14
+ },
+ {
+  "record_id": "yndy2016-p0652-t01-r19-c01",
+  "old_value": "tsu̠⁵⁵",
+  "dialect_id": "19",
+  "dialect_name": "19. 永胜 (它六)",
+  "headword_raw": "沸（水开）",
+  "book_entry_id": "629-1",
+  "ocr_source": "agent:Codex-LA10",
+  "base_fingerprint": "c5e7befb535940e622b0f513954acce3112af1384fdacffbe96c65fcbe4c3ba7",
+  "crop_path": "derived/ocr/p0652/crops/yndy2016-p0652-t01-r19-c01.png",
+  "pdf_page": 652,
+  "page_image": "derived/ocr/p0652/source.png",
+  "bbox_image": [
+   29,
+   932,
+   251,
+   982
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    2,
+    4
+   ]
+  ],
+  "j": 1424,
+  "index": 15
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r02-c01",
+  "old_value": "ɕe²¹do̠³³lᴀ̠⁵⁵ku̠³³",
+  "dialect_id": "02",
+  "dialect_name": "2. 武定",
+  "headword_raw": "铁匠",
+  "book_entry_id": "225-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "483ae1d321ea3525d27c8638f746be492af99f20f309acca5b3cb34b8df1e4e5",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r02-c01.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   35,
+   234,
+   262,
+   285
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    5,
+    7
+   ]
+  ],
+  "j": 219,
+  "index": 16
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r02-c02",
+  "old_value": "t‘u³³do̠³³lᴀ̠⁵⁵ku̠³³",
+  "dialect_id": "02",
+  "dialect_name": "2. 武定",
+  "headword_raw": "银匠",
+  "book_entry_id": "225-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "f6c197cdc4bb277590d4d5ece6eb6cd3e3e7d8a825269b6cdaef6539f1684139",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r02-c02.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   254,
+   237,
+   509,
+   289
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    6,
+    8
+   ]
+  ],
+  "j": 219,
+  "index": 17
+ },
+ {
+  "record_id": "yndy2016-p0320-t01-r02-c03",
+  "old_value": "ts‘o̠²¹",
+  "dialect_id": "02",
+  "dialect_name": "2. 武定",
+  "headword_raw": "油（动物）",
+  "book_entry_id": "297-3",
+  "ocr_source": "agent:Codex-A8",
+  "base_fingerprint": "f06eac170c9359342d17911d3820d9bccdadd6cde8f3dc4fb7c6c8f4b7519456",
+  "crop_path": "derived/ocr/p0320/crops/yndy2016-p0320-t01-r02-c03.png",
+  "pdf_page": 320,
+  "page_image": "derived/ocr/p0320/source.png",
+  "bbox_image": [
+   501,
+   238,
+   731,
+   291
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    3,
+    5
+   ]
+  ],
+  "j": 209,
+  "index": 18
+ },
+ {
+  "record_id": "yndy2016-p0321-t01-r02-c01",
+  "old_value": "vᴀ̠⁵⁵ ts‘o̠²¹",
+  "dialect_id": "02",
+  "dialect_name": "2. 武定",
+  "headword_raw": "猪油",
+  "book_entry_id": "298-1",
+  "ocr_source": "agent:Codex-A8",
+  "base_fingerprint": "4f011d95eec605362117096150cf37715db7c2631317db380dab4efa73de0399",
+  "crop_path": "derived/ocr/p0321/crops/yndy2016-p0321-t01-r02-c01.png",
+  "pdf_page": 321,
+  "page_image": "derived/ocr/p0321/source.png",
+  "bbox_image": [
+   434,
+   236,
+   670,
+   291
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    9,
+    11
+   ]
+  ],
+  "j": 209,
+  "index": 19
+ },
+ {
+  "record_id": "yndy2016-p0330-t01-r02-c04",
+  "old_value": "be²¹ t‘o³³ mo̠²¹",
+  "dialect_id": "02",
+  "dialect_name": "2. 武定",
+  "headword_raw": "砍刀",
+  "book_entry_id": "307-4",
+  "ocr_source": "agent:Codex-A8",
+  "base_fingerprint": "7723a2c030bb5e18440ae5e432599821a712f533942d4e8bc9bae0a849e64c60",
+  "crop_path": "derived/ocr/p0330/crops/yndy2016-p0330-t01-r02-c04.png",
+  "pdf_page": 330,
+  "page_image": "derived/ocr/p0330/source.png",
+  "bbox_image": [
+   717,
+   241,
+   945,
+   292
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    12,
+    14
+   ]
+  ],
+  "j": 209,
+  "index": 20
+ },
+ {
+  "record_id": "yndy2016-p0334-t01-r11-c04",
+  "old_value": "ɡo²¹ ʑu̠²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "犁弯（犁上套千斤处）",
+  "book_entry_id": "311-4",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "94e2e68471f3fda11702887d572f3c819dc017a6abd6bcc859bcf8b22ac48f79",
+  "crop_path": "derived/ocr/p0334/crops/yndy2016-p0334-t01-r11-c04.png",
+  "pdf_page": 334,
+  "page_image": "derived/ocr/p0334/source.png",
+  "bbox_image": [
+   721,
+   613,
+   943,
+   664
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    6,
+    8
+   ]
+  ],
+  "j": 897,
+  "index": 21
+ },
+ {
+  "record_id": "yndy2016-p0332-t01-r11-c02",
+  "old_value": "mɪ⁵⁵ t‘o²¹nᴀ⁵⁵do²²",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "刀背",
+  "book_entry_id": "309-2",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "24498a2f0fe59ad7b79164607716374fb6ede917dd38e840de962eb0d6d5d1f1",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r11-c02.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   264,
+   607,
+   503,
+   658
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    11,
+    12
+   ]
+  ],
+  "j": 898,
+  "index": 22
+ },
+ {
+  "record_id": "yndy2016-p0335-t01-r11-c01",
+  "old_value": "lᴀ²¹ ts‘i²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "犁铧",
+  "book_entry_id": "312-1",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "f4f83a8635a883f438999ab9d16860955863f9b78c0dd13ecef3fffa4ad8f6b6",
+  "crop_path": "derived/ocr/p0335/crops/yndy2016-p0335-t01-r11-c01.png",
+  "pdf_page": 335,
+  "page_image": "derived/ocr/p0335/source.png",
+  "bbox_image": [
+   302,
+   613,
+   498,
+   661
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 898,
+  "index": 23
+ },
+ {
+  "record_id": "yndy2016-p0250-t01-r04-c03",
+  "old_value": "mɑ²¹ndz‘ɪ³³mo⁵⁵",
+  "dialect_id": "04",
+  "dialect_name": "4. 路南 (黑彝)",
+  "headword_raw": "军官",
+  "book_entry_id": "227-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "669c85a3742dc91fba11b9942e579111acb94ea8c024518a55e1e002d5a1741b",
+  "crop_path": "derived/ocr/p0250/crops/yndy2016-p0250-t01-r04-c03.png",
+  "pdf_page": 250,
+  "page_image": "derived/ocr/p0250/source.png",
+  "bbox_image": [
+   501,
+   321,
+   734,
+   373
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "j": 384,
+  "index": 24
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r07-c01",
+  "old_value": "ʂʅ²¹ʂa⁵⁵",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "穷人",
+  "book_entry_id": "226-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "3147eabd88581a9fcedb8394b926855332eafcda1b5876843c60224f006de9d8",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r07-c01.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   298,
+   449,
+   545,
+   498
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    5,
+    6
+   ]
+  ],
+  "j": 561,
+  "index": 25
+ },
+ {
+  "record_id": "yndy2016-p0251-t01-r07-c01",
+  "old_value": "no⁵⁵ʔa⁵⁵ṃ³³dʐɑ²¹p‘a̠²¹",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "农民",
+  "book_entry_id": "228-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "979acfe3946a97542eedc2aaec664a96005588dff359f27fd842b31854375e14",
+  "crop_path": "derived/ocr/p0251/crops/yndy2016-p0251-t01-r07-c01.png",
+  "pdf_page": 251,
+  "page_image": "derived/ocr/p0251/source.png",
+  "bbox_image": [
+   306,
+   444,
+   541,
+   495
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    5,
+    6
+   ]
+  ],
+  "j": 561,
+  "index": 26
+ },
+ {
+  "record_id": "yndy2016-p0251-t01-r07-c03",
+  "old_value": "ve⁵⁵ɕi⁵⁵p‘a⁵⁵",
+  "dialect_id": "07",
+  "dialect_name": "7. 昆明",
+  "headword_raw": "屠夫",
+  "book_entry_id": "228-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "54319c27145560ff4c69ed42bd1eca6db93f9938bb63454b0095e36ce3768f80",
+  "crop_path": "derived/ocr/p0251/crops/yndy2016-p0251-t01-r07-c03.png",
+  "pdf_page": 251,
+  "page_image": "derived/ocr/p0251/source.png",
+  "bbox_image": [
+   748,
+   450,
+   973,
+   502
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    10,
+    11
+   ]
+  ],
+  "j": 561,
+  "index": 27
+ },
+ {
+  "record_id": "yndy2016-p0333-t01-r15-c02",
+  "old_value": "tʂə²¹ k‘u²¹",
+  "dialect_id": "15",
+  "dialect_name": "15. 新平",
+  "headword_raw": "锄头",
+  "book_entry_id": "310-2",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "e75686454bfb55156b57772d8101875a26747f6a2474b0a641fc1b4778707ed8",
+  "crop_path": "derived/ocr/p0333/crops/yndy2016-p0333-t01-r15-c02.png",
+  "pdf_page": 333,
+  "page_image": "derived/ocr/p0333/source.png",
+  "bbox_image": [
+   587,
+   778,
+   824,
+   827
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    2,
+    3
+   ]
+  ],
+  "j": 1128,
+  "index": 28
+ },
+ {
+  "record_id": "yndy2016-p0334-t01-r15-c01",
+  "old_value": "tʂə²¹ dʑɔ³³",
+  "dialect_id": "15",
+  "dialect_name": "15. 新平",
+  "headword_raw": "条锄",
+  "book_entry_id": "311-1",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "bccd7073e3928de5c40a0f40e1fda06769fdfc0fa9b580592ec983b230694b2f",
+  "crop_path": "derived/ocr/p0334/crops/yndy2016-p0334-t01-r15-c01.png",
+  "pdf_page": 334,
+  "page_image": "derived/ocr/p0334/source.png",
+  "bbox_image": [
+   32,
+   767,
+   271,
+   818
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    2,
+    3
+   ]
+  ],
+  "j": 1128,
+  "index": 29
+ },
+ {
+  "record_id": "yndy2016-p0335-t01-r15-c03",
+  "old_value": "dʑo³³ k‘ə³³",
+  "dialect_id": "15",
+  "dialect_name": "15. 新平",
+  "headword_raw": "犁箭（犁上架犁板那根）",
+  "book_entry_id": "312-3",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "5b256beabaa597b90b6879791d3548345c4bc7c6bf2a488e53e8467cc6606748",
+  "crop_path": "derived/ocr/p0335/crops/yndy2016-p0335-t01-r15-c03.png",
+  "pdf_page": 335,
+  "page_image": "derived/ocr/p0335/source.png",
+  "bbox_image": [
+   719,
+   778,
+   979,
+   826
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    8,
+    9
+   ]
+  ],
+  "j": 1128,
+  "index": 30
+ },
+ {
+  "record_id": "yndy2016-p0332-t01-r18-c03",
+  "old_value": "ɑ⁵⁵t‘o²¹xɪ³³",
+  "dialect_id": "18",
+  "dialect_name": "18. 永仁",
+  "headword_raw": "刀鞘",
+  "book_entry_id": "309-3",
+  "ocr_source": "agent:Codex-C9",
+  "base_fingerprint": "b509a07cd8ee791b63d9dc0839887785d15273f199a2831408b245e8e5cc41ce",
+  "crop_path": "derived/ocr/p0332/crops/yndy2016-p0332-t01-r18-c03.png",
+  "pdf_page": 332,
+  "page_image": "derived/ocr/p0332/source.png",
+  "bbox_image": [
+   495,
+   898,
+   727,
+   950
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    9,
+    10
+   ]
+  ],
+  "j": 1333,
+  "index": 31
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r18-c03",
+  "old_value": "mi³³si²¹p‘o²¹",
+  "dialect_id": "18",
+  "dialect_name": "18. 永仁",
+  "headword_raw": "地主（阶级）",
+  "book_entry_id": "226-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "43b76519a163975437d6cce66477c4b87e9dee3e78589a3ed83494fe01d2bc33",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r18-c03.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   736,
+   902,
+   960,
+   951
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "j": 1322,
+  "index": 32
+ },
+ {
+  "record_id": "yndy2016-p0250-t01-r18-c01",
+  "old_value": "mi³³si²¹p‘o²¹",
+  "dialect_id": "18",
+  "dialect_name": "18. 永仁",
+  "headword_raw": "地主（土地主人）",
+  "book_entry_id": "227-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "e33e28c840bd1ebbff3b0e08a3d06e357ddeb6765845bfcf0d34937c57d6d193",
+  "crop_path": "derived/ocr/p0250/crops/yndy2016-p0250-t01-r18-c01.png",
+  "pdf_page": 250,
+  "page_image": "derived/ocr/p0250/source.png",
+  "bbox_image": [
+   29,
+   888,
+   248,
+   941
+  ],
+  "text_status": "verified",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    1,
+    2
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "j": 1322,
+  "index": 33
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r11-c01",
+  "old_value": "ts‘u̠²²ʂo⁵⁵ʂi²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "穷人",
+  "book_entry_id": "226-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "b9d1cd16f5f8d7da45378b13490253e408def23b288ac9b251f51063d62bf8d6",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r11-c01.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   295,
+   613,
+   543,
+   662
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    0,
+    7
+   ]
+  ],
+  "j": 885,
+  "index": 34
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r11-c02",
+  "old_value": "ts‘u̠²²bu̠²²ʂi²¹",
+  "dialect_id": "11",
+  "dialect_name": "11. 弥勒 (阿哲)",
+  "headword_raw": "富人",
+  "book_entry_id": "226-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "f8c48e6fe99a8ed049a769dc7a4a8aba19960f67ef96c783a171b985dbe31495",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r11-c02.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   535,
+   613,
+   746,
+   662
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    0,
+    7
+   ]
+  ],
+  "j": 885,
+  "index": 35
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r09-c01",
+  "old_value": "xæ̠²¹³dæ̠²¹³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "铁匠",
+  "book_entry_id": "225-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "4eb19d5f62a55a6b71772e43a26be92ac30bcd6df3f7b5c81e18dfbce7f13caf",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r09-c01.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   31,
+   520,
+   259,
+   570
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    12,
+    18
+   ]
+  ],
+  "j": 741,
+  "index": 36
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r09-c02",
+  "old_value": "t‘u̠²¹³dæ̠²¹³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "银匠",
+  "book_entry_id": "225-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "6014375e10a26de6c4b52426ac3b33b3673d45d59aedf8dff025a3e7ccd29e4a",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r09-c02.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   251,
+   523,
+   507,
+   574
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    13,
+    19
+   ]
+  ],
+  "j": 741,
+  "index": 37
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r09-c03",
+  "old_value": "vu³³ʂæ⁴⁴mu̠²¹³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "长工",
+  "book_entry_id": "225-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "434f3fac99082fd776c75a53c34b37619a20f958c29c064036e970c90277d279",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r09-c03.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   500,
+   527,
+   731,
+   578
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    14,
+    20
+   ]
+  ],
+  "j": 741,
+  "index": 38
+ },
+ {
+  "record_id": "yndy2016-p0248-t01-r09-c04",
+  "old_value": "vu³³ȵə³³mu̠²¹³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "短工",
+  "book_entry_id": "225-4",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "1d27f2c4b9d937927f74e09a38119dc665ff3af85dd719d61fa20cf3cf4fa285",
+  "crop_path": "derived/ocr/p0248/crops/yndy2016-p0248-t01-r09-c04.png",
+  "pdf_page": 248,
+  "page_image": "derived/ocr/p0248/source.png",
+  "bbox_image": [
+   724,
+   530,
+   940,
+   581
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    14,
+    20
+   ]
+  ],
+  "j": 741,
+  "index": 39
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r09-c01",
+  "old_value": "ts‘o̠²¹³ʂu³³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "穷人",
+  "book_entry_id": "226-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "2a80ceec1b3f2133e75271d48b8e652a760ac8f50e3f4a0a262cda23033d47cd",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r09-c01.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   296,
+   531,
+   544,
+   580
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    12,
+    18
+   ]
+  ],
+  "j": 741,
+  "index": 40
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r09-c02",
+  "old_value": "ts‘o̠²¹³bo²¹p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "富人",
+  "book_entry_id": "226-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "d0beb085668d95a39f9e66a55b47718906964581e647463bd9a6915ca33b6a79",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r09-c02.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   536,
+   531,
+   746,
+   580
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    12,
+    18
+   ]
+  ],
+  "j": 741,
+  "index": 41
+ },
+ {
+  "record_id": "yndy2016-p0251-t01-r09-c01",
+  "old_value": "no⁵⁵mu̠²¹³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "农民",
+  "book_entry_id": "228-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "e293d2d345f965243f24ef462dcb3f98d18b2e0d03a27ec9f02722fabef7126b",
+  "crop_path": "derived/ocr/p0251/crops/yndy2016-p0251-t01-r09-c01.png",
+  "pdf_page": 251,
+  "page_image": "derived/ocr/p0251/source.png",
+  "bbox_image": [
+   304,
+   526,
+   540,
+   577
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    10,
+    16
+   ]
+  ],
+  "j": 741,
+  "index": 42
+ },
+ {
+  "record_id": "yndy2016-p0251-t01-r09-c02",
+  "old_value": "væ̠²¹lᴀ⁵⁵mu̠²¹³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "商人",
+  "book_entry_id": "228-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "a52ce59f6b2ce528fc1a06f0ba3e7104cbd4d621acbecfe80da89d952e4dfe2b",
+  "crop_path": "derived/ocr/p0251/crops/yndy2016-p0251-t01-r09-c02.png",
+  "pdf_page": 251,
+  "page_image": "derived/ocr/p0251/source.png",
+  "bbox_image": [
+   532,
+   529,
+   755,
+   580
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    15,
+    21
+   ]
+  ],
+  "j": 741,
+  "index": 43
+ },
+ {
+  "record_id": "yndy2016-p0251-t01-r09-c03",
+  "old_value": "vᴀ⁵⁵xu³³p‘u̠²¹",
+  "dialect_id": "09",
+  "dialect_name": "9. 弥勒 (阿务)",
+  "headword_raw": "屠夫",
+  "book_entry_id": "228-3",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "2d93ddbd97916b161faf9455e24831dd7d6d2364ceae2579ebc30f92182977b5",
+  "crop_path": "derived/ocr/p0251/crops/yndy2016-p0251-t01-r09-c03.png",
+  "pdf_page": 251,
+  "page_image": "derived/ocr/p0251/source.png",
+  "bbox_image": [
+   747,
+   532,
+   972,
+   583
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "needs_review",
+  "spans": [
+   [
+    8,
+    14
+   ]
+  ],
+  "j": 741,
+  "index": 44
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r14-c01",
+  "old_value": "saŋ⁵³ɕɔ⁴⁴",
+  "dialect_id": "14",
+  "dialect_name": "14. 富宁",
+  "headword_raw": "穷人",
+  "book_entry_id": "226-1",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "1bf08dee3464856d576ad313eea9685b9e8f78dd23cd7645adee63f6b59daf27",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r14-c01.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   293,
+   738,
+   541,
+   786
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    0,
+    5
+   ]
+  ],
+  "j": 1096,
+  "index": 45
+ },
+ {
+  "record_id": "yndy2016-p0249-t01-r14-c02",
+  "old_value": "saŋ⁵³sɔ¹³",
+  "dialect_id": "14",
+  "dialect_name": "14. 富宁",
+  "headword_raw": "富人",
+  "book_entry_id": "226-2",
+  "ocr_source": "agent:Codex-B5-multimodal",
+  "base_fingerprint": "d65121691e99adfc24ffdc6ed1b698126344fa7d8b2dc5f41d63569947774398",
+  "crop_path": "derived/ocr/p0249/crops/yndy2016-p0249-t01-r14-c02.png",
+  "pdf_page": 249,
+  "page_image": "derived/ocr/p0249/source.png",
+  "bbox_image": [
+   534,
+   738,
+   744,
+   786
+  ],
+  "text_status": "needs_review",
+  "tone_status": "verified",
+  "diacritic_status": "not_applicable",
+  "spans": [
+   [
+    0,
+    5
+   ]
+  ],
+  "j": 1096,
+  "index": 46
+ }
+]
