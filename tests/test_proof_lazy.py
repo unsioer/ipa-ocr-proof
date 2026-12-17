@@ -55,7 +55,7 @@ class ProofNavigationTests(unittest.TestCase):
     def test_optional_regex_filters_index_and_word(self):
         rows = [
             dict(record_id=rid, book_entry_id='002-1', headword_raw='天', pdf_page=25,
-                 base_value=value, base_fingerprint=rid)
+                 dialect_name='禄劝', base_value=value, base_fingerprint=rid)
             for rid, value in [('first', 'ȵo³³'), ('second', 'ȵo³⁵')]
         ]
         with tempfile.TemporaryDirectory() as tmp:
@@ -63,6 +63,9 @@ class ProofNavigationTests(unittest.TestCase):
             query = {'q': [r'^ȵ\w³³$'], 'word': ['002-1'], 'page': ['25']}
             self.assertEqual(catalog.browse(query)['cell_count'], 0)
             regex_query = dict(query, regex=['1'])
+            for search in (query, regex_query):
+                self.assertEqual(catalog.browse(dict(search, q=['禄劝']))['cell_count'], 0)
+                self.assertEqual(catalog.browse(dict(search, q=['天']))['cell_count'], 2)
             self.assertEqual(catalog.browse(regex_query)['cell_count'], 1)
             self.assertEqual([r['record_id'] for r in catalog.word(regex_query)['records']], ['first'])
             with self.assertRaisesRegex(ValueError, '正则表达式无效'):

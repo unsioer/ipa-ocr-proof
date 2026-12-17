@@ -111,12 +111,14 @@ test('shared confirmation updates the table and keeps the edited value and base 
   element('presence-peers').replaceChildren=(...nodes)=>{entries=nodes;};
   vm.runInContext(`
     renderPresence({online_count:2,peers:[{name:'同事',id:'reader',cells:[
-      {record_id:'r',headword:'天',pdf_page:25,activity:'editing'},
+      {record_id:'r',headword:'天',printed_page:2,pdf_page:25,activity:'editing'},
       {record_id:'s',headword:'地',pdf_page:26,activity:'viewing'}]}]});
   `,context);
   assert.equal(entries.length,1);
   assert.equal(element('presence-count').textContent,'在线 2 人');
   assert.match(entries[0].textContent,/同事（reader）.*天.*地/);
+  assert.match(entries[0].textContent,/正文2 PDF25/);
+  assert.match(entries[0].textContent,/地.*PDF26/);
 });
 
 test('page jump follows the active word and validates corpus ranges before browsing', () => {

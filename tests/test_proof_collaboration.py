@@ -337,7 +337,9 @@ class CollaborationHttpTest(unittest.TestCase):
         view = dict(tab_id='a'*32, sequence=1, record_id='r1', activity='viewing')
         edit = view | {'tab_id': 'b'*32, 'activity': 'editing'}
         observe = view | {'tab_id': 'c'*32, 'record_id': None}
-        tracker.update(alice, view)
+        alone = tracker.update(alice, view)
+        self.assertEqual(alone['online_count'], 1)
+        self.assertEqual(alone['self_location']['cells'][0]['record_id'], 'r1')
         tracker.update(alice, edit)
         snapshot = tracker.update(bob, observe)
         self.assertEqual(snapshot['online_count'], 2)
@@ -349,7 +351,8 @@ class CollaborationHttpTest(unittest.TestCase):
         self.assertEqual(snapshot['peers'][0]['cells'][0]['activity'], 'viewing')
         elapsed[0] = 31
         snapshot = tracker.update(bob, observe | {'sequence': 3})
-        self.assertEqual(snapshot, {'online_count': 1, 'peers': []})
+        self.assertEqual(snapshot, {'online_count': 1, 'peers': [],
+                                    'self_location': {'id': 'b', 'name': 'B', 'cells': []}})
 
     def test_exports_resolve_placeholder_from_event_owner(self):
         cookie = self.login('Jianheng')

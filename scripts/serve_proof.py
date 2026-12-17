@@ -515,18 +515,20 @@ class Presence:
                 if state['activity'] == 'away':
                     continue
                 online.add(peer_id)
-                if peer_id == user_id:
-                    continue
                 peer = peers.setdefault(peer_id, dict(name=state['name'], cells={}))
                 rid = state['record_id']
                 if rid is not None and (rid not in peer['cells'] or state['activity'] == 'editing'):
                     record = self.records[rid]
                     peer['cells'][rid] = dict(record_id=rid, activity=state['activity'],
                                               headword=record['headword_raw'], pdf_page=record['pdf_page'],
+                                              printed_page=record.get('printed_page'),
                                               dialect_id=record.get('dialect_id'), dialect_name=record.get('dialect_name'),
                                               source_row_number=record.get('source_row_number'))
-            return dict(online_count=len(online), peers=[dict(id=uid, name=peer['name'], cells=list(peer['cells'].values()))
-                                                        for uid, peer in sorted(peers.items())])
+            users = [dict(id=uid, name=peer['name'], cells=list(peer['cells'].values()))
+                     for uid, peer in sorted(peers.items())]
+            return dict(online_count=len(online),
+                        self_location=next((entry for entry in users if entry['id'] == user_id), None),
+                        peers=[entry for entry in users if entry['id'] != user_id])
 
 
 def regex_matcher(pattern):
@@ -657,7 +659,7 @@ class Catalog:
         kind=opts['kind']
         if not (kind=='all' or kind=='notes' and note or kind=='human' and human or kind=='ocr' and not human and not note):return False
         if opts['q']:
-            fields = (r['book_entry_id'], r['headword_raw'], r.get('dialect_name'), r['record_id'], value)
+            fields = (r['book_entry_id'], r['headword_raw'], r['record_id'], value)
             match = opts.get('regex_match')
             if match:
                 return any(match(unicodedata.normalize('NFD', str(field or ''))) for field in fields)

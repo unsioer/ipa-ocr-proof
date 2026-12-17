@@ -113,7 +113,7 @@ aside{scroll-padding-top:130px}
 .exports .export-links a:is(:hover,:focus-visible){background:var(--ui-subtle, #eff1e9)}
 .exports:not(:has(#contributions:not([hidden]))) .export-links{left:auto;right:0}
 
-#jump-help{display:none;color:var(--muted)}
+#jump-help{display:none;position:absolute;top:calc(100% - 4px);left:0;right:0;max-width:240px;margin:0;padding:5px 8px;z-index:5;pointer-events:none;font-size:12px;line-height:1.45;overflow-wrap:anywhere;color:var(--ink);background:var(--ui-surface, #fff);border:1px solid var(--line);border-radius:4px;box-shadow:0 4px 14px #213e3526}
 #jump-form:focus-within + #jump-help{display:block}
 
 .cell-heading{display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px}
@@ -129,6 +129,16 @@ aside{scroll-padding-top:130px}
 }
 
 .mobile-jumps { display: none; }
+
+#dialect-list {
+    display: block;
+    min-height: 0;
+    overflow: auto;
+}
+
+#dialect-list .table-scroll {
+    overflow: visible;
+}
 
 @media (max-width: 649px) {
     header { display: grid; gap: 10px; padding: 12px; }

@@ -68,14 +68,16 @@ function renderCellPresence(){
 function renderPresence(snapshot){
  presencePeers=snapshot?.peers||[];
  $('presence-count').textContent=snapshot?`在线 ${snapshot.online_count} 人`:'协作状态暂不可用';
- const lines=presencePeers.map(peer=>{
+ const selfLocation=snapshot?.self_location;
+ const lines=(selfLocation?[selfLocation,...presencePeers]:presencePeers).map(peer=>{
   const locations=[...new Set(peer.cells.map(cell=>{
    const position=cell.dialect_name||cell.dialect_id||(cell.source_row_number?`来源第 ${cell.source_row_number} 行`:'');
-   return `${presenceActivity(cell.activity)} · ${[cell.headword,position,`PDF ${cell.pdf_page}`].filter(Boolean).join(' · ')}`;
+   const page=cell.printed_page==null?`PDF${cell.pdf_page}`:`正文${cell.printed_page} PDF${cell.pdf_page}`;
+   return `${presenceActivity(cell.activity)} · ${[cell.headword,position,page].filter(Boolean).join(' · ')}`;
   }))];
-  return `${peer.name}（${peer.id}） · ${locations.join('；')||'未选择来源格'}`;
+  return `${peer.name}（${peer===selfLocation?'自己':peer.id}） · ${locations.join('；')||'未选择来源格'}`;
  });
- $('presence-peers').replaceChildren(...(lines.length?lines:[snapshot?'当前没有其他活跃账号。':'正在重试连接。']).map(text=>{
+ $('presence-peers').replaceChildren(...(lines.length?lines:[snapshot?'当前没有活跃账号。':'正在重试连接。']).map(text=>{
   const item=document.createElement('li');item.textContent=text;return item;
  }));
  renderCellPresence();
