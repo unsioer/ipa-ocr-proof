@@ -140,6 +140,24 @@ aside{scroll-padding-top:130px}
     overflow: visible;
 }
 
+#cells .short-status { display: none; }
+@media (max-width: 850px) {
+    #dialect-list th:last-child { width: 74px; }
+    #cells td:last-child { padding-inline: 4px; }
+    #cells .badge {
+        padding-inline: 3px;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        vertical-align: middle;
+    }
+    #cells .full-status { display: none; }
+    #cells .short-status { display: inline; }
+    #word-title { min-width: 0; overflow-wrap: anywhere; }
+    .word-heading button { flex-shrink: 0; }
+}
+
 @media (max-width: 649px) {
     header { display: grid; gap: 10px; padding: 12px; }
     h1 { margin: 0; font-size: 21px; }
@@ -159,7 +177,13 @@ aside{scroll-padding-top:130px}
     .mobile-jumps { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 12px; }
     .mobile-jumps a { padding: 10px 6px; color: var(--ink); }
     #word-index, #dialect-list, #cell-editor { scroll-margin-top: 5rem; }
-    aside, .entries { max-height: min(58vh, 440px); max-height: min(58svh, 440px); border-right: 0; }
+    /* Both lists scroll independently. Short filtered results must not move the editor. */
+    aside, .entries {
+        height: min(58vh, 440px);
+        height: min(58svh, 440px);
+        border-right: 0;
+        overflow-anchor: none;
+    }
     aside { padding: 12px; }
     .index-tools { top: -12px; }
     .index-pager, nav button small, td:last-child { font-size: 12px; }

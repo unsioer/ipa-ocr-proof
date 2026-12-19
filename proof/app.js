@@ -300,6 +300,21 @@ async function syncWordIndex(version){
  }catch{ /* Retry on the next heartbeat. */ }
  finally{syncingIndex=false;}
 }
+function revealListItem(list,item,sticky){
+ if(!item)return;
+ if(!window.matchMedia('(max-width: 649px)').matches){
+  item.scrollIntoView({block:'nearest'});
+  return;
+ }
+ // On phones scroll only the list, never its parent page and editor.
+ const bounds=list.getBoundingClientRect(), target=item.getBoundingClientRect();
+ const top=bounds.top+(sticky?.getBoundingClientRect().height||0);
+ if(target.top<top||target.height>bounds.bottom-top)list.scrollTop+=target.top-top;
+ else if(target.bottom>bounds.bottom)list.scrollTop+=target.bottom-bounds.bottom;
+}
+function revealSelectedRow(){
+ revealListItem($('dialect-list'),$('cells').querySelector('tr.selected'),document.querySelector('#dialect-list th'));
+}
 async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,keepSelection=true,navigate=null,lastCell=false,restore=null,jumpPage=null,pendingJump=false}={}){
  retainDraft();const seq=++browseSeq;browseAbort?.abort();wordAbort?.abort();++wordSeq;browseAbort=new AbortController();loading=true;editingState();
  clearEvidenceImages('正在读取词目…');
@@ -328,11 +343,8 @@ async function renderWords({locateFirstPending=false,afterConfirm=null,offset=0,
   else{records=visible=[];reviews={};personalDrafts={};selected=null;word=null;syncJumpPage(null);loading=false;renderCells();}
   if(jumpPage||locateFirstPending||afterConfirm||restore)requestAnimationFrame(()=>{
    if(seq!==browseSeq)return;
-   // In the stacked layout, revealing either list would scroll the editor off screen.
-   if(afterConfirm&&document.querySelector('.inspector').getBoundingClientRect().top>=
-                    document.querySelector('.entries').getBoundingClientRect().bottom-1)return;
-   $('words').querySelector('button.active')?.scrollIntoView({block:'nearest'});
-   document.querySelector('#cells tr.selected')?.scrollIntoView({block:'nearest'});
+   revealListItem($('word-index'),$('words').querySelector('button.active'),document.querySelector('.index-tools'));
+   revealSelectedRow();
   });
   return data;
  }catch(error){
@@ -420,20 +432,28 @@ function cellBadge(r){
  else label=isHuman(r)?'人工未审':'OCR 未审';
  return {label,className:confirmed?'badge good':'badge'};
 }
+const shortStatuses={
+ '来源已更新':'源已更新','人工确认 · 未保存草稿':'确认·未存','未保存草稿':'未存稿',
+ '人工确认 · 我的草稿':'确认·稿','人工确认·存疑':'确认·疑','AI修订 · 待人工确认':'AI待核','OCR 未审':'OCR待核'
+};
+function rowBadge({label,className}){
+ const short=shortStatuses[label];
+ const text=short?`<span class="full-status">${label}</span><span class="short-status" aria-hidden="true">${short}</span>`:label;
+ return `<span class="${className}" title="${label}" aria-label="${label}">${text}</span>`;
+}
 function updateCellBadge(){
  const header=$('cell-status');
  header.hidden=!selected;
  if(!selected)return;
  const {label,className}=cellBadge(selected);
  const row=$('cells').querySelector('tr.selected .badge');
- for(const badge of [header,row]){
-  if(badge){badge.textContent=label;badge.className=className;}
- }
+ header.textContent=label;header.className=className;
+ if(row)row.outerHTML=rowBadge({label,className});
 }
 function renderCellRows(){
  const rows=visible.filter(r=>r.book_entry_id===word), first=rows[0];
  $('word-title').innerHTML=first?`${esc(first.headword_raw)}<small>${esc(word)} · PDF ${first.pdf_page} / 印刷页 ${first.printed_page}</small>`:'没有匹配的词目';
- $('cells').innerHTML=rows.map(r=>{const {label,className}=cellBadge(r);return `<tr data-id="${esc(r.record_id)}" class="${selected?.record_id===r.record_id?'selected':''}"><td>${esc(positionDisplay(r))}</td><td title="${esc(valueOf(r))}">${esc(valueOf(r))||'<span style="font-size:12px;color:#999">空格</span>'}</td><td><span class="${className}">${label}</span></td></tr>`;}).join('');
+ $('cells').innerHTML=rows.map(r=>`<tr data-id="${esc(r.record_id)}" class="${selected?.record_id===r.record_id?'selected':''}"><td>${esc(positionDisplay(r))}</td><td title="${esc(valueOf(r))}">${esc(valueOf(r))||'<span style="font-size:12px;color:#999">空格</span>'}</td><td>${rowBadge(cellBadge(r))}</td></tr>`).join('');
  $('cells').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>select(rows.find(r=>r.record_id===tr.dataset.id)));
  updateCellBadge();
  return rows;
@@ -751,7 +771,7 @@ async function init(){
     return;
    }
   }
-  if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){const rows=visible.filter(r=>r.book_entry_id===word),i=rows.findIndex(r=>r.record_id===selected?.record_id);const r=rows[i+(e.key==='ArrowDown'?1:-1)];if(r){e.preventDefault();select(r);document.querySelector('#cells tr.selected')?.scrollIntoView({block:'nearest'});}}},true);
+  if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){const rows=visible.filter(r=>r.book_entry_id===word),i=rows.findIndex(r=>r.record_id===selected?.record_id);const r=rows[i+(e.key==='ArrowDown'?1:-1)];if(r){e.preventDefault();select(r);revealSelectedRow();}}},true);
  let restore;
  try {
   restore=JSON.parse(sessionStorage.getItem(reloadBookmarkKey));
